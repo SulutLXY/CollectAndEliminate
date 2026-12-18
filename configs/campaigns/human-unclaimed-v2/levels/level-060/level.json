@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-060",
+  "number": 60,
+  "title": "四个人才能打开的搬家单",
+  "chapterId": "chapter-06",
+  "type": "主线线索第 2 关／团队配合。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-059",
+  "nextLevelId": "level-061",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-060/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-060/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-060/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-060/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-060/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 60 关｜四个人才能打开的搬家单"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-5b34878c5be6",
+      "category-76fae5570fab",
+      "category-d472e89f11b8",
+      "category-49c1c2a94c98",
+      "category-ccfae3f5d02d",
+      "category-6d132744a95c",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d",
+      "category-f47ecaf6654b",
+      "category-1d0fd5f9336d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-059-060",
+  "unitStage": 2,
+  "unitStages": 2
+}

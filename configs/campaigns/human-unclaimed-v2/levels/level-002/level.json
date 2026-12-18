@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-002",
+  "number": 2,
+  "title": "打烊以后的面馆",
+  "chapterId": "chapter-01",
+  "type": "首次灵气收集／规则教学。",
+  "battle": false,
+  "status": "scene-assembled",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-001",
+  "nextLevelId": "level-003",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-002-002-npc-1e2f8dc5c0b7"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-002/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-002/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-002/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-002/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-002/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 2 关｜打烊以后的面馆"
+  },
+  "runtimeBinding": {
+    "registryId": "chapter-02",
+    "bundle": "level-restaurant",
+    "scene": "prefabs/chapters/Level002",
+    "scenePresentation": "native-pan"
+  },
+  "orderWaves": [
+    {
+      "id": "staggered-schedule",
+      "orders": [
+        {
+          "id": "restaurant-dish-1",
+          "kind": "dish",
+          "required": 6
+        },
+        {
+          "id": "restaurant-package-1",
+          "kind": "package",
+          "required": 5
+        },
+        {
+          "id": "restaurant-cleaning-1",
+          "kind": "cleaning",
+          "required": 6
+        },
+        {
+          "id": "restaurant-cookware-1",
+          "kind": "cookware",
+          "required": 5
+        },
+        {
+          "id": "restaurant-condiment-1",
+          "kind": "condiment",
+          "required": 5
+        },
+        {
+          "id": "restaurant-document-1",
+          "kind": "document",
+          "required": 5
+        },
+        {
+          "id": "restaurant-dish-2",
+          "kind": "dish",
+          "required": 6
+        },
+        {
+          "id": "restaurant-package-2",
+          "kind": "package",
+          "required": 5
+        },
+        {
+          "id": "restaurant-cleaning-2",
+          "kind": "cleaning",
+          "required": 6
+        },
+        {
+          "id": "restaurant-cookware-2",
+          "kind": "cookware",
+          "required": 5
+        },
+        {
+          "id": "restaurant-condiment-2",
+          "kind": "condiment",
+          "required": 5
+        },
+        {
+          "id": "restaurant-document-2",
+          "kind": "document",
+          "required": 5
+        },
+        {
+          "id": "restaurant-dish-3",
+          "kind": "dish",
+          "required": 6
+        },
+        {
+          "id": "restaurant-package-3",
+          "kind": "package",
+          "required": 5
+        },
+        {
+          "id": "restaurant-cleaning-3",
+          "kind": "cleaning",
+          "required": 6
+        },
+        {
+          "id": "restaurant-cookware-3",
+          "kind": "cookware",
+          "required": 5
+        },
+        {
+          "id": "restaurant-document-3",
+          "kind": "document",
+          "required": 6
+        },
+        {
+          "id": "restaurant-dish-4",
+          "kind": "dish",
+          "required": 7
+        }
+      ]
+    }
+  ],
+  "trayCapacity": 7,
+  "completion": {
+    "type": "all-orders",
+    "requiredCategories": [
+      "restaurant-category-dish",
+      "restaurant-category-package",
+      "restaurant-category-cookware",
+      "restaurant-category-cleaning",
+      "restaurant-category-condiment",
+      "restaurant-category-document"
+    ],
+    "keyPropAssetIds": [
+      "level-002-key-prop-01"
+    ],
+    "collectibleCount": 99
+  },
+  "production": {
+    "scene": "assembled",
+    "props": "configured",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-002-002",
+  "unitStage": 1,
+  "unitStages": 1,
+  "runtimePreviewEnabled": true
+}

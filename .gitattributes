@@ -1,0 +1,22 @@
+# Cocos source/config files stay diffable; imported runtime textures stay binary.
+* text=auto
+*.ts text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.meta text eol=lf
+*.prefab text eol=lf
+*.scene text eol=lf
+# Story source hashes refer to the original Markdown bytes.
+*.md -text whitespace=-blank-at-eol
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp3 binary
+*.ogg binary
+*.wav binary
+*.mp4 binary
+*.webm binary

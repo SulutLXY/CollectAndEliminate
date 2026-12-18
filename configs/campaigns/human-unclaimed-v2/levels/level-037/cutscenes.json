@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-037",
+  "clips": [
+    {
+      "id": "level-037-clip-opening",
+      "phase": "opening",
+      "assetId": "level-037-video-opening",
+      "enabled": false,
+      "triggerId": "level-037-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-037-opening",
+      "fallback": "dialogue",
+      "brief": "账里既有异常订单，也有牛头多年记的“谁欠我一顿饭”。马面翻到自己的名字比异常亡者还多，立刻说这是伪证。牛头承认当年按命令运走一批异常主灵，以为照做至少能保住其他人。"
+    },
+    {
+      "id": "level-037-clip-during",
+      "phase": "during",
+      "assetId": "level-037-video-during",
+      "enabled": false,
+      "triggerId": "level-037-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-037-during",
+      "fallback": "dialogue",
+      "brief": "账里既有异常订单，也有牛头多年记的“谁欠我一顿饭”。马面翻到自己的名字比异常亡者还多，立刻说这是伪证。牛头承认当年按命令运走一批异常主灵，以为照做至少能保住其他人。"
+    },
+    {
+      "id": "level-037-clip-ending",
+      "phase": "ending",
+      "assetId": "level-037-video-ending",
+      "enabled": false,
+      "triggerId": "level-037-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-037-ending",
+      "fallback": "dialogue",
+      "brief": "最后一页写着“万相识别结果：不可删除”，旁边盖着陆衡私章。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

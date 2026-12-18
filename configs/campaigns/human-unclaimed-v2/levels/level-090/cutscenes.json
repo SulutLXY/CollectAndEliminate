@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-090",
+  "clips": [
+    {
+      "id": "level-090-clip-opening",
+      "phase": "opening",
+      "assetId": "level-090-video-opening",
+      "enabled": false,
+      "triggerId": "level-090-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-090-opening",
+      "fallback": "dialogue",
+      "brief": "众人无法搬空所有库存，只能先转移最紧急的一批。主角放弃“能搬多少算多少”，严格按名单装车。系统给无标签箱子统一写“随便”，牛头第一次对主角说“你现在像个负责人了”。"
+    },
+    {
+      "id": "level-090-clip-during",
+      "phase": "during",
+      "assetId": "level-090-video-during",
+      "enabled": false,
+      "triggerId": "level-090-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-090-during",
+      "fallback": "dialogue",
+      "brief": "众人无法搬空所有库存，只能先转移最紧急的一批。主角放弃“能搬多少算多少”，严格按名单装车。系统给无标签箱子统一写“随便”，牛头第一次对主角说“你现在像个负责人了”。"
+    },
+    {
+      "id": "level-090-clip-ending",
+      "phase": "ending",
+      "assetId": "level-090-video-ending",
+      "enabled": false,
+      "triggerId": "level-090-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-090-ending",
+      "fallback": "dialogue",
+      "brief": "格式化车队改道拦截，需要熟悉城市的旧角色协助。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

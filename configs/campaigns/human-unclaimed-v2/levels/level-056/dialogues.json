@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "levelId": "level-056",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "meng-po",
+    "unit-056-057-npc-ba555b56a9dc",
+    "unit-056-057-npc-a43f37a8f932"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-056-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 孟婆汤奶茶铺前厅（孟婆长期经营之地，拒喝亡魂的执念被一种熟悉味道吸引到这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-056-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "菜单有“三分忘”“全糖去冰”“前世奶盖”。统一配方导致有人忘了仇家却记得对方欠钱。马面想点“忘掉本月罚款”，孟婆说那属于违规删除经营数据。一个亡者拒绝喝汤，因为味道让他想起尚未交付的信。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-056-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-056-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "特别遗物的气味来自后厨，而不是汤里。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-056-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-056-quote-001",
+      "phase": "during",
+      "text": "三分忘",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-056-quote-002",
+      "phase": "during",
+      "text": "全糖去冰",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-056-quote-003",
+      "phase": "during",
+      "text": "前世奶盖",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-056-quote-004",
+      "phase": "during",
+      "text": "忘掉本月罚款",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "菜单有“三分忘”“全糖去冰”“前世奶盖”。统一配方导致有人忘了仇家却记得对方欠钱。马面想点“忘掉本月罚款”，孟婆说那属于违规删除经营数据。一个亡者拒绝喝汤，因为味道让他想起尚未交付的信。",
+    "关尾": "特别遗物的气味来自后厨，而不是汤里。"
+  }
+}

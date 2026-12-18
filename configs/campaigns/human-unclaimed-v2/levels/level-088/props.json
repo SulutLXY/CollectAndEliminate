@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "levelId": "level-088",
+  "categories": [
+    {
+      "id": "category-bb247e684919",
+      "name": "纸箱",
+      "assetIds": [
+        "prop-bb247e684919"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-aeddb2012914",
+      "name": "家具用品",
+      "assetIds": [
+        "prop-aeddb2012914"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-f55106548967",
+      "name": "厨房用品",
+      "assetIds": [
+        "prop-f55106548967"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-a2bfbd5ce09d",
+      "name": "情侣共同物品",
+      "assetIds": [
+        "prop-a2bfbd5ce09d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-fde0277e041d",
+      "name": "衣物",
+      "assetIds": [
+        "prop-fde0277e041d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-1ee4e22b2e6e",
+      "name": "书籍",
+      "assetIds": [
+        "prop-1ee4e22b2e6e"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-b163da16a6c7",
+      "name": "清洁用品",
+      "assetIds": [
+        "prop-b163da16a6c7"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-126c07af6e92",
+      "name": "塑料制品",
+      "assetIds": [
+        "prop-126c07af6e92"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-6a1db5c1a87d",
+      "name": "金属用品",
+      "assetIds": [
+        "prop-6a1db5c1a87d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-3d59e0ff431f",
+      "name": "灯具",
+      "assetIds": [
+        "prop-3d59e0ff431f"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    }
+  ],
+  "keyProps": [],
+  "instances": [],
+  "notes": "补实际数量、款式、绑定ID与归一化轮廓；坐标只放场景Prefab。"
+}

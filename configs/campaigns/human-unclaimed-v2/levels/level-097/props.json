@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "levelId": "level-097",
+  "categories": [
+    {
+      "id": "category-36610fdba417",
+      "name": "路线标识",
+      "assetIds": [
+        "prop-36610fdba417"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-fcf6bb6ccef5",
+      "name": "车辆零件",
+      "assetIds": [
+        "prop-fcf6bb6ccef5"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-9b4ee2af37b9",
+      "name": "通讯设备",
+      "assetIds": [
+        "prop-9b4ee2af37b9"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-ff462082af96",
+      "name": "备用电源",
+      "assetIds": [
+        "prop-ff462082af96"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-4a2ca4695c26",
+      "name": "固定带",
+      "assetIds": [
+        "prop-4a2ca4695c26"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-1fb4c0592ac0",
+      "name": "维修工具",
+      "assetIds": [
+        "prop-1fb4c0592ac0"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-f8b0d11c8b7a",
+      "name": "电子设备",
+      "assetIds": [
+        "prop-f8b0d11c8b7a"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-b10cbce11a2a",
+      "name": "照明用品",
+      "assetIds": [
+        "prop-b10cbce11a2a"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-4476bc039bce",
+      "name": "绳索",
+      "assetIds": [
+        "prop-4476bc039bce"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-1d0fd5f9336d",
+      "name": "标签",
+      "assetIds": [
+        "prop-1d0fd5f9336d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    }
+  ],
+  "keyProps": [],
+  "instances": [],
+  "notes": "补实际数量、款式、绑定ID与归一化轮廓；坐标只放场景Prefab。"
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-081",
+  "clips": [
+    {
+      "id": "level-081-clip-opening",
+      "phase": "opening",
+      "assetId": "level-081-video-opening",
+      "enabled": false,
+      "triggerId": "level-081-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-081-opening",
+      "fallback": "dialogue",
+      "brief": "主播以为原屋主回来，吓得重新开启探灵直播，却先检查燃气、电路和消防，弹幕反而怀念他以前“比较莽”。最后发现既有系统异常，也有一根真正松脱的电线，不能什么都怪鬼。"
+    },
+    {
+      "id": "level-081-clip-during",
+      "phase": "during",
+      "assetId": "level-081-video-during",
+      "enabled": false,
+      "triggerId": "level-081-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-081-during",
+      "fallback": "dialogue",
+      "brief": "主播以为原屋主回来，吓得重新开启探灵直播，却先检查燃气、电路和消防，弹幕反而怀念他以前“比较莽”。最后发现既有系统异常，也有一根真正松脱的电线，不能什么都怪鬼。"
+    },
+    {
+      "id": "level-081-clip-ending",
+      "phase": "ending",
+      "assetId": "level-081-video-ending",
+      "enabled": false,
+      "triggerId": "level-081-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-081-ending",
+      "fallback": "dialogue",
+      "brief": "主播提出用直播网络通知各社区整理异常遗物，为终局建立民间收集网。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

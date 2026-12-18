@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-031",
+  "number": 31,
+  "title": "不是续弦，是请你跳最后一支舞",
+  "chapterId": "chapter-04",
+  "type": "常规单元第 3 关／温馨收尾。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-030",
+  "nextLevelId": "level-032",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "fox-matchmaker",
+    "unit-029-031-npc-c3275b129260"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-031/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-031/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-031/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-031/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-031/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 31 关｜不是续弦，是请你跳最后一支舞"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-55091a73fc89",
+      "category-daf2e4facaa7",
+      "category-f892078afded",
+      "category-7b50017ae47e",
+      "category-2b5b8dcea428",
+      "category-0aae905ecea0",
+      "category-be24524d45a7",
+      "category-97e7141015fb",
+      "category-8362011f8e6d",
+      "category-fb48923cab72"
+    ],
+    "keyPropAssetIds": [
+      "level-031-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-029-031",
+  "unitStage": 3,
+  "unitStages": 3
+}

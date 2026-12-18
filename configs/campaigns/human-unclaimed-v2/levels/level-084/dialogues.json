@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-084",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "zhong-kui",
+    "streamer"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-084-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "回访单元下篇／证据传播。 画皮原始素材库（真实证据与被盗脸模同时存放，假公告利用素材库不断生成新外观）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-084-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "玩家逐层拆掉假公告脸模，钟馗证明亡者声音，安全主播演示现实操作。假消息最后生成一张“权威认证马面”，马面本人看了都说“这脸确实比我可信”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-084-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-084-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "结果与收尾",
+          "text": "普通外勤和居民开始配合余灵回收；画皮把真实直播信号接入末班地铁广告屏。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-084-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-084-quote-001",
+      "phase": "during",
+      "text": "权威认证马面",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-084-quote-002",
+      "phase": "during",
+      "text": "这脸确实比我可信",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "玩家逐层拆掉假公告脸模，钟馗证明亡者声音，安全主播演示现实操作。假消息最后生成一张“权威认证马面”，马面本人看了都说“这脸确实比我可信”。",
+    "结果与收尾": "普通外勤和居民开始配合余灵回收；画皮把真实直播信号接入末班地铁广告屏。"
+  }
+}

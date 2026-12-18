@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "levelId": "level-007",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "door-gods",
+    "unit-007-007-npc-ebcfddd741c9",
+    "unit-007-007-npc-b5a3f9bb2764"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-007-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关短单元／民俗现代梗。 新建小区住户玄关（旧年画贴于门内，是门神灵气和异常邪气聚集处；鞋柜、快递与门锁零件形成堆叠）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-007-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "智能锁反复提示“门外有两人”，监控却只有外卖员。两位门神因人脸识别失败无法返岗，外卖员则因为系统一直显示“门口已有两人配送”而怀疑平台又派了竞争者。真相是门神故意报警，挡住跟着外卖员的邪气。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-007-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关键物与收尾",
+          "text": "被裁成两半的旧年画。住户把门神设成门锁开屏，系统第一次提示“欢迎两位老员工返岗”。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-007-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-007-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-007-quote-001",
+      "phase": "during",
+      "text": "门外有两人",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-007-quote-002",
+      "phase": "during",
+      "text": "门口已有两人配送",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-007-quote-003",
+      "phase": "discovery",
+      "text": "欢迎两位老员工返岗",
+      "speakerId": null,
+      "sourceField": "关键物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "智能锁反复提示“门外有两人”，监控却只有外卖员。两位门神因人脸识别失败无法返岗，外卖员则因为系统一直显示“门口已有两人配送”而怀疑平台又派了竞争者。真相是门神故意报警，挡住跟着外卖员的邪气。",
+    "关键物与收尾": "被裁成两半的旧年画。住户把门神设成门锁开屏，系统第一次提示“欢迎两位老员工返岗”。"
+  }
+}

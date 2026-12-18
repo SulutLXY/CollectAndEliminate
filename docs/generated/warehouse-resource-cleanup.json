@@ -1,0 +1,23 @@
+{
+  "removed": [
+    "textures/shared/furniture/后排空铁架.png",
+    "textures/shared/furniture/左排空铁架.png",
+    "textures/shared/furniture/右侧空工具柜.png",
+    "textures/shared/furniture/空挂板.png",
+    "textures/shared/furniture/墙面日光灯.png",
+    "textures/shared/furniture/空推车.png",
+    "textures/shared/furniture/空木桌.png",
+    "textures/shared/backgrounds/家具周边墙地适配.png",
+    "textures/shared/props/卷状护垫.png",
+    "textures/shared/props/搬运毛毯.png",
+    "textures/shared/props/金属收纳箱.png",
+    "textures/shared/props/黄铜台灯.png",
+    "textures/shared/unique/挂板左工牌.png",
+    "textures/shared/unique/挂板中工牌.png",
+    "textures/shared/unique/挂板右工牌.png",
+    "textures/shared/unique/挂板左记录板.png",
+    "textures/shared/unique/挂板右记录板.png"
+  ],
+  "retained": [],
+  "scope": "assets/bundles/level-warehouse"
+}

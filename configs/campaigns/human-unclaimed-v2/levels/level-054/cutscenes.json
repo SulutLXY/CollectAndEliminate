@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-054",
+  "clips": [
+    {
+      "id": "level-054-clip-opening",
+      "phase": "opening",
+      "assetId": "level-054-video-opening",
+      "enabled": false,
+      "triggerId": "level-054-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-054-opening",
+      "fallback": "dialogue",
+      "brief": "快递柜多出 0 号柜，每晚吐出无人认领的包裹。马面扫码后，柜机提示“您有一件人生遗憾已滞留超期”。居民都想来薅免费快递，打开后却发现全是自己多年前没取的的东西。"
+    },
+    {
+      "id": "level-054-clip-during",
+      "phase": "during",
+      "assetId": "level-054-video-during",
+      "enabled": false,
+      "triggerId": "level-054-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-054-during",
+      "fallback": "dialogue",
+      "brief": "快递柜多出 0 号柜，每晚吐出无人认领的包裹。马面扫码后，柜机提示“您有一件人生遗憾已滞留超期”。居民都想来薅免费快递，打开后却发现全是自己多年前没取的的东西。"
+    },
+    {
+      "id": "level-054-clip-ending",
+      "phase": "ending",
+      "assetId": "level-054-video-ending",
+      "enabled": false,
+      "triggerId": "level-054-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-054-ending",
+      "fallback": "dialogue",
+      "brief": "所有包裹属于同一位已故快递员，0 号柜里还留着最后一盒药。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,502 @@
+﻿levelId,phase,sequenceId,status,lineCount,sourceBeats
+level-001,opening,level-001-opening,needs-script,0,新手教学／开场。 拾遗司旧仓库（入职测试与打包教学地，仓库堆满历代外勤留下的工具；出租屋和被裁员过程仅用开场 CG 交代）。
+level-001,during,level-001-during,needs-script,0,年糕把招聘单叼给被裁员的主角：包吃住、日结、夜班、不要求经验。入职后，马面保证“客户从不给差评”，牛头补充“因为大部分客户不会用手机”。年糕被介绍为司里遗留的猫，来得比谁都早，宿舍床位却比谁都多。
+level-001,discovery,level-001-discovery,needs-script,0,
+level-001,ending,level-001-ending,needs-script,0,年糕从旧搬家单下扒出第一张委托，顺手把主角的工牌推到他脚边。
+level-001,failure,level-001-failure,needs-script,0,
+level-002,opening,level-002-opening,needs-script,0,首次灵气收集／规则教学。 打烊的社区面馆（老板生前长期经营，也是其亡魂反复回来收拾的地方，桌椅、后厨与收银台形成自然遮挡）。
+level-002,during,level-002-during,needs-script,0,普通物品化为淡金色灵气，牛头解释“人用过的东西会沾灵气”，马面补充“系统知道类别，不知道人为什么舍不得”。老板一直跟在玩家后面擦桌子，马面差点顺手点单，被提醒这是收遗物，不是吃宵夜。
+level-002,discovery,level-002-discovery,needs-script,0,年糕从外卖单下找出记满常客口味的点餐本。老板不强求儿子继承面馆，只希望老熟客别惦记。灯光逐盏熄灭，老板完整进入轮回。
+level-002,ending,level-002-ending,needs-script,0,
+level-002,failure,level-002-failure,needs-script,0,
+level-003,opening,level-003-opening,needs-script,0,常规单元上篇。 凶宅公寓客厅（屋主生前常住，也是亡魂游荡处；直播设备、旧家具与杂物构成主要堆叠）。
+level-003,during,level-003-during,needs-script,0,弹幕不断提醒主播“身后有人”，镜头里一只半透明的手却只在敲厨房方向。主播把牛头当平台演员，让他“妆效很好但别挡主机位”。年糕入镜后，直播间礼物全变成猫粮，主播第一次主动要求鬼晚点再来。
+level-003,discovery,level-003-discovery,needs-script,0,
+level-003,ending,level-003-ending,needs-script,0,收集到的维修工具全带有燃气味，玩家发现亡者一直在示警，而不是吓人。
+level-003,failure,level-003-failure,needs-script,0,
+level-004,opening,level-004-opening,needs-script,0,常规单元下篇。 凶宅公寓厨房（屋主反复报修的燃气隐患所在，也是其执念核心，橱柜、维修箱和报警设备可密集摆放）。
+level-004,during,level-004-during,needs-script,0,主播此前为了效果，把报警器响声当“阴间伴奏”。马面问能否先关直播，主播却问安全科普能不能也算探灵。牛头一手托住松脱的橱柜，一手把主播从镜头前拎开。
+level-004,discovery,level-004-discovery,needs-script,0,外壳陈旧却不断更换电池的燃气报警器。事故被避免，屋主灵气完整；主播改做安全科普，年糕成为“全直播间唯一认真上班的人”。
+level-004,ending,level-004-ending,needs-script,0,
+level-004,failure,level-004-failure,needs-script,0,
+level-005,opening,level-005-opening,needs-script,0,常规单元上篇。 雨夜网约车车厢（女子亡魂随儿童安全座椅滞留于此，车厢内堆有乘客失物、儿童用品和马面接单杂物）。
+level-005,during,level-005-during,needs-script,0,后排女子没有倒影，却一直提醒“开稳一点，孩子在睡觉”。马面让她系安全带，她反问“我都死了，还有必要吗”。马面嘴硬说这是平台扣分习惯，牛头则悄悄把自己安全带又拉紧了一次。
+level-005,discovery,level-005-discovery,needs-script,0,
+level-005,ending,level-005-ending,needs-script,0,导航自动跳成三年前的医院订单，车内儿童用品开始发出微弱灵气。
+level-005,failure,level-005-failure,needs-script,0,
+level-006,opening,level-006-opening,needs-script,0,常规单元下篇。 医院产科失物招领室（女子生前寄存安全座椅之处，也是特别遗物与妹妹签收执念的汇合点）。
+level-006,during,level-006-during,needs-script,0,女子并非带亡婴回家，而是没来得及把安全座椅送给即将生产的妹妹。她记忆里“孩子在睡觉”，只是反复想象孩子坐上去的样子。马面试图核对三年前的订单，失物柜却提示“滞留已超过平台最长客服寿命”。
+level-006,discovery,level-006-discovery,needs-script,0,座椅标签背后写着孩子小名的纸条。妹妹完成签收，女子离开；平台弹出“默认五星好评”，马面偷偷截图保存。
+level-006,ending,level-006-ending,needs-script,0,
+level-006,failure,level-006-failure,needs-script,0,
+level-007,opening,level-007-opening,needs-script,0,一关短单元／民俗现代梗。 新建小区住户玄关（旧年画贴于门内，是门神灵气和异常邪气聚集处；鞋柜、快递与门锁零件形成堆叠）。
+level-007,during,level-007-during,needs-script,0,智能锁反复提示“门外有两人”，监控却只有外卖员。两位门神因人脸识别失败无法返岗，外卖员则因为系统一直显示“门口已有两人配送”而怀疑平台又派了竞争者。真相是门神故意报警，挡住跟着外卖员的邪气。
+level-007,discovery,level-007-discovery,needs-script,0,被裁成两半的旧年画。住户把门神设成门锁开屏，系统第一次提示“欢迎两位老员工返岗”。
+level-007,ending,level-007-ending,needs-script,0,
+level-007,failure,level-007-failure,needs-script,0,
+level-008,opening,level-008-opening,needs-script,0,重点单元第 1 关。 美妆直播间（画皮妖长期工作、脸模妖力最集中的地方，化妆品与直播器材可大量堆叠）。
+level-008,during,level-008-during,needs-script,0,主播下播后，屏幕里的“她”仍在微笑，并逐张换成观众的脸。画皮妖实际正在同时运营八个账号，抱怨“每张脸只签了一份劳动合同”。年糕跳上主播椅试播，因猫脸无法通过人脸识别，被判“非本人开播”。
+level-008,discovery,level-008-discovery,needs-script,0,
+level-008,ending,level-008-ending,needs-script,0,画皮妖承认追查盗脸平台，但她真正要找的旧面谱已经被送进素材报废区。
+level-008,failure,level-008-failure,needs-script,0,
+level-009,opening,level-009-opening,needs-script,0,重点单元第 2 关。 直播平台脸模素材库（被盗脸模与画皮旧面谱集中存放，是其执念被系统扣押的位置）。
+level-009,during,level-009-during,needs-script,0,平台批量生成“永远微笑、永不离职”的虚拟主播。主管自豪介绍新脸模不会老、不会请假，马面问会不会讨薪，主管立刻结束参观。报废区所有假脸同时睁眼，却先统一念出平台欢迎词。
+level-009,discovery,level-009-discovery,needs-script,0,
+level-009,ending,level-009-ending,needs-script,0,玩家必须在素材格式化前收齐真实物品，找到被归进“低商业价值”的旧面谱。
+level-009,failure,level-009-failure,needs-script,0,
+level-010,opening,level-010-opening,needs-script,0,重点单元第 3 关／收集战斗。 画皮妖的原始素材摄影棚（旧面谱与最初舞台照片所在，假脸妖力在此形成外观替换异常）。
+level-010,during,level-010-during,needs-script,0,画皮不断替换物品外观，年糕跳上反射台拨动镜面，猫牌映出真实轮廓。平台生成的完美脸被迫下线前，还自动弹出“是否给本次换脸五星好评”。
+level-010,discovery,level-010-discovery,needs-script,0,没有固定五官、只写着“今天想画成什么样？”的旧面谱。女孩为画皮妖设计一张属于自己的脸，她第一次不用别人的脸下播。
+level-010,ending,level-010-ending,needs-script,0,
+level-010,failure,level-010-failure,needs-script,0,
+level-011,opening,level-011-opening,needs-script,0,首个主线异常第 1 关。 快递驿站退货间（母亲亡魂反复寻找包裹之处，生日包裹与普通灵气都滞留在这里）。
+level-011,during,level-011-during,needs-script,0,系统三次显示“已投递”，包裹却三次回到原位。驿站老板以为平台又推出“自动后悔服务”，马面则发现每次签收人都是“默认本人”。母亲收齐普通灵气后仍然残缺，系统却提前显示轮回办结。
+level-011,discovery,level-011-discovery,needs-script,0,
+level-011,ending,level-011-ending,needs-script,0,年糕对空盒低吼，盒内留下主灵被扫描抽走的蓝色痕迹。
+level-011,failure,level-011-failure,needs-script,0,
+level-012,opening,level-012-opening,needs-script,0,首个主线异常第 2 关。 母亲生前旧居卧室（其长期生活、修理音乐盒之地，家具与旧物保存完整）。
+level-012,during,level-012-during,needs-script,0,女儿小时候怕打雷，母亲每年生日都修同一只旧音乐盒。女儿嘴上说早就不需要，却连空盒都搬了三次家。马面感慨“嘴硬也会遗传”，被母女同时瞪了一眼。
+level-012,discovery,level-012-discovery,needs-script,0,能播放摇篮曲的机芯被系统判为“无经济价值、无轮回必要”。
+level-012,ending,level-012-ending,needs-script,0,牛头第一次主动压下办结按钮：“这单先别结。”
+level-012,failure,level-012-failure,needs-script,0,
+level-013,opening,level-013-opening,needs-script,0,首个主线异常第 3 关／小型追查。 驿站夜班扫描装车区（机芯随退货进入此处，是主灵被抽离和重新装车的异常现场）。
+level-013,during,level-013-during,needs-script,0,扫描员不断提醒超时会扣绩效，马面用投诉流程拖住系统，投诉理由写“我的母亲包裹被平台私自投胎”。牛头扛着自动关闭的闸门，主角与年糕找回机芯。
+level-013,discovery,level-013-discovery,needs-script,0,
+level-013,ending,level-013-ending,needs-script,0,音乐盒响起，母亲灵气完整离开。主角留下“主灵回收／轮回云能源支线”标签，第一次不按期交付却真正完成了订单。
+level-013,failure,level-013-failure,needs-script,0,
+level-014,opening,level-014-opening,needs-script,0,常规单元上篇。 共享办公室夜班区（前同学生前工位与旧手机所在，亡者灵气随电子设备反复上线）。
+level-014,during,level-014-during,needs-script,0,已解散的工作群凌晨重新邀请成员：“还差一个人。”马面先问笔仙能不能写周报，牛头入群后认真做自我介绍，立刻被设为群主。所有手机自动回复“收到”，只有旧手机始终显示语音未发送。
+level-014,discovery,level-014-discovery,needs-script,0,
+level-014,ending,level-014-ending,needs-script,0,最后一名被邀请者不是员工，而是前同事的母亲。
+level-014,failure,level-014-failure,needs-script,0,
+level-015,opening,level-015-opening,needs-script,0,常规单元下篇。 前同事的旧工位（其私人物品、盆栽与旧手机构成核心执念，亡者反复在这里试图发送语音）。
+level-015,during,level-015-during,needs-script,0,旧手机不断建群，只是在寻找能播放语音的人。内容不是控诉加班，而是告诉母亲“腊肠收到了”。马面听完先把办公室的自动回复关掉，结果所有电脑统一弹出“是否确认退出内卷”。
+level-015,discovery,level-015-discovery,needs-script,0,手机中唯一没有上传云端的本机语音。语音播放后群聊解散，亡者完整离开。
+level-015,ending,level-015-ending,needs-script,0,
+level-015,failure,level-015-failure,needs-script,0,
+level-016,opening,level-016-opening,needs-script,0,一关单元／纸扎现代梗。 纸扎店内堂（店主生前长期生活，亡父仍在这里整理货物，纸扎和包装盒密集）。
+level-016,during,level-016-during,needs-script,0,纸人排队领取纸手机，还问有没有分期、以旧换新和七天无理由。一个纸人嫌新款太贵，问能不能烧个模型机先撑场面。儿子以为父亲逼自己继承店铺，收齐后才发现父亲只怕全家福也被清仓。
+level-016,discovery,level-016-discovery,needs-script,0,夹在纸手机包装盒里的全家福。“店可以关，你别把我一起清仓。”父亲安心离开，纸人因无人下单集体申请退货。
+level-016,ending,level-016-ending,needs-script,0,
+level-016,failure,level-016-failure,needs-script,0,
+level-017,opening,level-017-opening,needs-script,0,常规单元上篇。 环卫休息站（黄皮子长期被奶奶投喂之处，其妖力和“变成人签合同”的执念都聚在这里）。
+level-017,during,level-017-during,needs-script,0,黄皮子人立而起问“你看我像不像人”，马面答“像甲方”，它立刻要求全车改方案。它认真研究劳动合同，是因为听说人才能签长期合同照顾奶奶。牛头被问包吃住算不算福利，差点成为劳动仲裁证人。
+level-017,discovery,level-017-discovery,needs-script,0,
+level-017,ending,level-017-ending,needs-script,0,黄皮子拿出被撕坏的志愿证，发现不变成人似乎也有别的办法留下。
+level-017,failure,level-017-failure,needs-script,0,
+level-018,opening,level-018-opening,needs-script,0,常规单元下篇。 社区动物志愿站（黄皮子准备办理新身份之地，也是奶奶旧饭盒与志愿资料所在）。
+level-018,during,level-018-during,needs-script,0,马面试图给它伪造人类简历，牛头否决；主角改为登记“社区环境协助动物”。黄皮子穿小号反光背心上岗，第一条规定是“不许再问路人像不像甲方”。
+level-018,discovery,level-018-discovery,needs-script,0,奶奶旧饭盒，盒盖上一直给它留着位置。奶奶早知道它不是人：“是不是人不要紧，明天记得来吃饭。”
+level-018,ending,level-018-ending,needs-script,0,
+level-018,failure,level-018-failure,needs-script,0,
+level-019,opening,level-019-opening,needs-script,0,常规单元上篇。 闭馆后的游泳馆泳池（救生员最后救人和反复训练之地，灵气随水线、救生设备与更衣柜物品聚集）。
+level-019,during,level-019-during,needs-script,0,只有三条泳道的泳池总多出第四条，水花里有人喊“再坚持一下”。马面先问闹鬼能不能退卡，牛头穿救生衣进场却被亡魂嫌弃动作不标准。年糕拒绝碰水，坐在高处像真正的场馆主管。
+level-019,discovery,level-019-discovery,needs-script,0,
+level-019,ending,level-019-ending,needs-script,0,第四条泳道尽头浮出旧救生哨，水面重复一场没有结束的训练。
+level-019,failure,level-019-failure,needs-script,0,
+level-020,opening,level-020-opening,needs-script,0,常规单元下篇。 游泳馆救生员休息区（救生员生前值班、保存训练记录与特别遗物的位置）。
+level-020,during,level-020-during,needs-script,0,当年被救的孩子已成为救生员，亡者却一直以为还有学员没上岸。徒弟带来完整结业名单，马面才发现这位鬼不是在追人，是在逐个点名。牛头被点到时本能答“到”，被正式列入补考。
+level-020,discovery,level-020-discovery,needs-script,0,刻着“先保证自己安全”的旧救生哨。水面恢复三条泳道，徒弟给新学员讲的第一课仍是这句话。
+level-020,ending,level-020-ending,needs-script,0,
+level-020,failure,level-020-failure,needs-script,0,
+level-021,opening,level-021-opening,needs-script,0,独立战斗／纸扎店回访。 纸扎店退货间（纸人妖力与积压订单集中处，退货流水线不断把物品搬回原位）。
+level-021,during,level-021-during,needs-script,0,纸人严格执行“原路返还”，把桌椅、工具和牛头都贴上退货标签。牛头被扫码后显示“超大件，需两人抬”，他坚持自己走。马面关闭自动续费，平台却问“是否用继续闹鬼代替取消”。
+level-021,discovery,level-021-discovery,needs-script,0,
+level-021,ending,level-021-ending,needs-script,0,退货停止，最后一张旧订单盖着与第 13 关相同的蓝色能源支线印章。
+level-021,failure,level-021-failure,needs-script,0,
+level-022,opening,level-022-opening,needs-script,0,重点单元第 1 关。 合租房共用客厅（红衣女魂生前租住并持续缝衣之处，合租杂物与服装材料遍布）。
+level-022,during,level-022-during,needs-script,0,女鬼每晚坐客厅缝衣服，还提醒现租客“别动我的针”。马面先吐槽凶宅也得押一付三，随后发现二房东拿她当涨租工具。女鬼每吓走一任租客，二房东就给她换一张更差的水电费表。
+level-022,discovery,level-022-discovery,needs-script,0,
+level-022,ending,level-022-ending,needs-script,0,她收起未完成的演出服，说自己只是在等一个人来试衣服。
+level-022,failure,level-022-failure,needs-script,0,
+level-023,opening,level-023-opening,needs-script,0,重点单元第 2 关。 合租房缝纫工作间（女魂生前制作演出服之处，核心灵气随布料、订单和工具聚集）。
+level-023,during,level-023-during,needs-script,0,系统把“未完成订单”写成唯一可识别执念，她因此不断重复“尾款”。马面以为终于遇到同行，认真拿出计算器，结果发现她想结清的不是钱。二房东偷偷直播女鬼，被她用一根线缝住了美颜开关。
+level-023,discovery,level-023-discovery,needs-script,0,
+level-023,ending,level-023-ending,needs-script,0,真正的学员出现，却因多年放弃舞台而不敢穿那件衣服。
+level-023,failure,level-023-failure,needs-script,0,
+level-024,opening,level-024-opening,needs-script,0,重点单元第 3 关／温馨收尾。 旧剧院后台（演出服原定交付地，特别遗物与女魂最后的舞台执念都随衣服回到这里）。
+level-024,during,level-024-during,needs-script,0,学员已成为普通上班族，女魂不要求她重新追梦，只希望作品真正被穿过一次。马面把空后台当正式首演，牛头坐在唯一观众席，鼓掌声音大得像设备故障。
+level-024,discovery,level-024-discovery,needs-script,0,缝在衣摆内侧、写着学员名字的布标。学员走完短短一段台步，女魂完整离开。
+level-024,ending,level-024-ending,needs-script,0,
+level-024,failure,level-024-failure,needs-script,0,
+level-025,opening,level-025-opening,needs-script,0,一关日常／团队关系。 拾遗司员工宿舍（主角团长期生活处，本关任务是整理宿舍和给主角增加床位，不需要亡者灵气理由）。
+level-025,during,level-025-during,needs-script,0,系统只登记三张床，牛头和马面都争着把最差的位置让给别人。年糕却每晚轮流占领三个人的枕头，被系统识别为“多处固定资产”。马面给新床贴标签“纸箱，非床”，成功绕开固定资产审查。
+level-025,discovery,level-025-discovery,needs-script,0,
+level-025,ending,level-025-ending,needs-script,0,主角第一次觉得，这里不只是临时包吃住。
+level-025,failure,level-025-failure,needs-script,0,
+level-026,opening,level-026-opening,needs-script,0,年糕主线第 1 关／公司喜剧。 拾遗司年检证物间（员工档案、异常证物与扫描设备集中地，本关任务是完成年检物品分类并找出年糕档案）。
+level-026,during,level-026-during,needs-script,0,总部要求所有员工和“辅助工具”扫码。年糕的猫牌让扫描仪连续死机，审计员先要求补猫证，又准备把它登记成固定资产。年糕为躲扫描变成纸箱、拖把和牛头，三个牛头同时到场，审计员在表格上写“疑似批量复制老员工”。
+level-026,discovery,level-026-discovery,needs-script,0,
+level-026,ending,level-026-ending,needs-script,0,年糕本体扫描结果为“档案不存在／权限不足”。
+level-026,failure,level-026-failure,needs-script,0,
+level-027,opening,level-027-opening,needs-script,0,年糕主线第 2 关／能力揭示。 拾遗司旧档案封闭仓（年糕旧档案和早期识灵物品存放处，也是系统试图扣押它的异常现场）。
+level-027,during,level-027-during,needs-script,0,仓库门封闭，年糕先变钥匙，再变主角引开守卫，最后短暂恢复巨大妖影护住货架。马面刚拍完“巨猫视频”就默默删除，因为上传会先暴露位置。牛头没问身份，只先把吓呆的主角拉起来。
+level-027,discovery,level-027-discovery,needs-script,0,
+level-027,ending,level-027-ending,needs-script,0,年糕变回猫，累得连罐头也吃不下；主角第一次主动把它抱进怀里。
+level-027,failure,level-027-failure,needs-script,0,
+level-028,opening,level-028-opening,needs-script,0,年糕主线第 3 关／身份说明。 拾遗司员工宿舍（年糕长期猫窝和私藏旧图纸所在，身份揭示后需要整理其遗留物品并准备撤离）。
+level-028,during,level-028-during,needs-script,0,年糕用文字投影承认自己是“万相”，曾负责辨认万物灵气，后来因为“无法量化、无法复核、无法纳入绩效”被除名。马面看完淘汰理由，说这比他上份工作的离职证明还客气。主角发现它和自己一样，不是没能力，只是能力填不进表格。
+level-028,discovery,level-028-discovery,needs-script,0,
+level-028,ending,level-028-ending,needs-script,0,总部把年糕标为“待回收旧设备”，牛头开始收拾纸质旧账。
+level-028,failure,level-028-failure,needs-script,0,
+level-029,opening,level-029-opening,needs-script,0,常规单元第 1 关。 狐仙相亲工作室（老先生亡魂反复修改相亲资料之处，其灵气附在纸质档案与直播设备上）。
+level-029,during,level-029-during,needs-script,0,工作室每晚多出一份亡者相亲资料，要求却是“会做饭、能散步、不嫌她唠叨”。狐仙以为系统被黑，马面羡慕她连鬼都能获客。牛头被误录成会员，标签“老实、稳定、力大、不会聊天”，咨询量瞬间超过马面。
+level-029,discovery,level-029-discovery,needs-script,0,
+level-029,ending,level-029-ending,needs-script,0,资料的服务对象不是老先生，而是仍在世的老伴。
+level-029,failure,level-029-failure,needs-script,0,
+level-030,opening,level-030-opening,needs-script,0,常规单元第 2 关。 老先生生前旧居（两位老人长期共同生活之处，老先生的担心、照片和未完成安排都留在家里）。
+level-030,during,level-030-during,needs-script,0,老先生担心自己走后老伴没人照顾，固执替她找对象。老奶奶拒绝后，两人隔着主角团吵架，狐仙第一次发现“匹配成功”不等于“本人同意”。马面试图当感情顾问，被两位老人同时批评“没成家的少插嘴”。
+level-030,discovery,level-030-discovery,needs-script,0,
+level-030,ending,level-030-ending,needs-script,0,老奶奶不要新对象，只要求他陪自己最后去一次社区舞会。
+level-030,failure,level-030-failure,needs-script,0,
+level-031,opening,level-031-opening,needs-script,0,常规单元第 3 关／温馨收尾。 社区活动室（两人年轻时最常参加舞会的地方，双人票与最后一支舞的执念留在这里）。
+level-031,during,level-031-during,needs-script,0,老奶奶承认自己怕孤单，却不接受老伴用“安排好”回避道别。马面播放音乐，第一首竟是相亲广告主题曲，被狐仙当场切歌。老先生终于把担心说完，灵气完整。
+level-031,discovery,level-031-discovery,needs-script,0,写着两人名字却从未使用过的双人票。老奶奶后来加入舞蹈队，狐仙把宣传语改成“先学会把话说完”。
+level-031,ending,level-031-ending,needs-script,0,
+level-031,failure,level-031-failure,needs-script,0,
+level-032,opening,level-032-opening,needs-script,0,常规单元上篇。 城郊物流园赶尸装卸区（木匠亡魂随工具被运到这里，货物与工匠灵气集中，脱离队伍造成订单异常）。
+level-032,during,level-032-during,needs-script,0,赶尸匠把传统行业改成同城急送，最怕的不是诈尸，而是导航进村和收货人写“放门口”。木匠突然离队找凿子，导致整队超时。牛头被系统识别为“超重大件”，要求单独打木架，他自己走到打包区表示不用麻烦。
+level-032,discovery,level-032-discovery,needs-script,0,
+level-032,ending,level-032-ending,needs-script,0,木匠真正要去的是一所尚未完工的乡村小学。
+level-032,failure,level-032-failure,needs-script,0,
+level-033,opening,level-033-opening,needs-script,0,常规单元下篇。 乡村小学图书角（木匠生前最后工作地点，未装好的木牌和工具灵气都留在这里）。
+level-033,during,level-033-during,needs-script,0,木匠不断找凿子，是想完成最后一个榫卯。赶尸匠和马面临时合作，把其他“货物”送完再回来交货。牛头拿起锤子的姿势过于专业，被木匠当场安排为临时工，还不包饭。
+level-033,discovery,level-033-discovery,needs-script,0,刻着孩子们名字的小木牌。教师把木牌装上，木匠安心离开，赶尸匠把口号改成“生人死人，都准时送达”。
+level-033,ending,level-033-ending,needs-script,0,
+level-033,failure,level-033-failure,needs-script,0,
+level-034,opening,level-034-opening,needs-script,0,常规单元上篇。 写字楼负四层维修间（现实中被封闭的故障空间，维修工亡魂在此游荡，旧零件与监控杂物密集）。
+level-034,during,level-034-during,needs-script,0,写字楼没有负四层，电梯却每天凌晨开门。白领以为鬼要拉人下去，亡魂却一直喊“别关门”。牛头用身体挡门，门因检测到超大货物不断重开，反而破解循环。马面感叹“第一次靠体型通过安全测试”。
+level-034,discovery,level-034-discovery,needs-script,0,
+level-034,ending,level-034-ending,needs-script,0,监控显示亡魂每次都出现在电梯骤停之前，他是在示警。
+level-034,failure,level-034-failure,needs-script,0,
+level-035,opening,level-035-opening,needs-script,0,常规单元下篇。 电梯设备控制室（维修工生前值班和提交报修之地，被压下的记录与旧扳手构成执念）。
+level-035,during,level-035-during,needs-script,0,维修工生前发现制动隐患，报告被物业压下。去世后他制造负四层，只为逼电梯停用。物业负责人一开始问能不能先恢复再写检讨，牛头把厚厚一沓报修单放到他面前，纸张比电梯零件还重。
+level-035,discovery,level-035-discovery,needs-script,0,贴满检修日期的旧扳手。电梯正式检修，亡者离开；新检修表第一次有负责人实名签字。
+level-035,ending,level-035-ending,needs-script,0,
+level-035,failure,level-035-failure,needs-script,0,
+level-036,opening,level-036-opening,needs-script,0,一关温情单元。 宠物医院住院部（兽医生前长期值班，也是其亡魂反复巡房之处，医疗用品和宠物用品丰富）。
+level-036,during,level-036-during,needs-script,0,空笼子轮流传出叫声，监控里只有去世兽医巡房。护士以为他舍不得医院，实际他守着最后一只没人收养的小猫。年糕把罐头推过去，又假装只是罐头滚了。马面问小猫会不会给五星好评，兽医说“不挠你就不错了”。
+level-036,discovery,level-036-discovery,needs-script,0,住院牌背后写着“找到家再划掉名字”的登记卡。护士收养小猫，兽医灵气完整离开。
+level-036,ending,level-036-ending,needs-script,0,
+level-036,failure,level-036-failure,needs-script,0,
+level-037,opening,level-037-opening,needs-script,0,牛头主线第 1 关。 旧搬家车货厢（牛头多年私人物品和纸质旧账藏匿处，本关任务是整理夹层、抢救被潮气损坏的账页）。
+level-037,during,level-037-during,needs-script,0,账里既有异常订单，也有牛头多年记的“谁欠我一顿饭”。马面翻到自己的名字比异常亡者还多，立刻说这是伪证。牛头承认当年按命令运走一批异常主灵，以为照做至少能保住其他人。
+level-037,discovery,level-037-discovery,needs-script,0,
+level-037,ending,level-037-ending,needs-script,0,最后一页写着“万相识别结果：不可删除”，旁边盖着陆衡私章。
+level-037,failure,level-037-failure,needs-script,0,
+level-038,opening,level-038-opening,needs-script,0,牛头主线第 2 关。 停用的轮回客服中心票据库（旧能源支线运输记录集中地，退休扫描员一直在此保存原始录音和票据）。
+level-038,during,level-038-during,needs-script,0,退休扫描员记得当年系统无法判断特别遗物价值，陆衡下令先转为“临时能源”。马面问临时多久，扫描员查完单据说“按阴间流程，临时一般先按几十年算”。所谓临时能源实际被长期储备。
+level-038,discovery,level-038-discovery,needs-script,0,
+level-038,ending,level-038-ending,needs-script,0,旧录音里，陆衡说“先保系统，名字以后再补”。
+level-038,failure,level-038-failure,needs-script,0,
+level-039,opening,level-039-opening,needs-script,0,牛头主线第 3 关。 旧转运站台货场（当年异常主灵装车之地，牛头账页与遗留标签可在此一一对应）。
+level-039,during,level-039-during,needs-script,0,牛头想独自承担旧账，主角告诉他真正要做的是把东西搬回来。马面按票据还原路线，发现自己当年也送过其中一箱，只是箱上写“办公耗材”，他至今记得自己还嫌特别沉。
+level-039,discovery,level-039-discovery,needs-script,0,
+level-039,ending,level-039-ending,needs-script,0,旧录音、蓝色标签和纸账形成证据链，总部审计车也抵达站台。
+level-039,failure,level-039-failure,needs-script,0,
+level-040,opening,level-040-opening,needs-script,0,重点单元第 1 关。 钟馗反诈直播间（受骗老人手机中的异常声音被引到这里，钟馗长期镇守的设备和宣传品遍布）。
+level-040,during,level-040-during,needs-script,0,老人不断接到已故亲人电话并被要求转账。钟馗直播抓鬼，却因形象过于惊悚被限流，换头像后更像诈骗账号。牛头担任“温和助播”，全程只说“别转账”，观看人数反而上涨。
+level-040,discovery,level-040-discovery,needs-script,0,
+level-040,ending,level-040-ending,needs-script,0,主角发现假声音中混有真正的亡者余音，诈骗团伙还在使用灵气。
+level-040,failure,level-040-failure,needs-script,0,
+level-041,opening,level-041-opening,needs-script,0,重点单元第 2 关。 旧手机回收仓（诈骗团伙提取灵气之处，大量旧手机、录音与家庭资料成为亡者声音被困的载体）。
+level-041,during,level-041-during,needs-script,0,亡者被困在循环话术里，每天重复“我是你亲人，请转账”。真正的亲人声音恢复后只说“别转钱，先吃饭”。钟馗听完后顺手把自己直播间打赏功能也关了，马面评价“这才是反诈的决绝”。
+level-041,discovery,level-041-discovery,needs-script,0,
+level-041,ending,level-041-ending,needs-script,0,回收仓启动自毁，证据与话术纸鹤同时飞散。
+level-041,failure,level-041-failure,needs-script,0,
+level-042,opening,level-042-opening,needs-script,0,重点单元第 3 关／收集战斗。 旧手机回收仓证据区（同一异常现场，本关集中回收可证明诈骗和灵气来源的实物，不切换地点）。
+level-042,during,level-042-during,needs-script,0,钟馗阻挡纸鹤，年糕变成读卡器识别真设备。假客服不断问“是否转接高级诈骗专员”，马面直接回答“转你们负责人，我谈收购”。证据收齐后，诈骗团伙被控制，亡者声音恢复。
+level-042,discovery,level-042-discovery,needs-script,0,老人家只接家人电话的旧座机。钟馗临走提醒：“能偷灵气的地方，不止阳间这一处。”
+level-042,ending,level-042-ending,needs-script,0,
+level-042,failure,level-042-failure,needs-script,0,
+level-043,opening,level-043-opening,needs-script,0,常规单元上篇／轻松回访。 纸扎店改成的旧物寄卖店（无名亡者纸箱混入库存，纸人客服与旧物灵气造成持续错单）。
+level-043,during,level-043-during,needs-script,0,纸人把“烧给先人”理解成“烧掉库存”，一边直播一边准备点火。马面要求按大小分类，纸人把牛头归入“大型闲置家具”。无人下单的旧纸箱却连续冲上销量第一，因为每个用户都收到“只差一人拼单”。
+level-043,discovery,level-043-discovery,needs-script,0,
+level-043,ending,level-043-ending,needs-script,0,箱内传出轮回云客服提示音，证明它不是普通旧物。
+level-043,failure,level-043-failure,needs-script,0,
+level-044,opening,level-044-opening,needs-script,0,常规单元下篇／轻暗线。 旧纸箱内部异常居所（无名亡者生前住处被灵气压缩在箱内，家具、信件和生活痕迹完整保留）。
+level-044,during,level-044-during,needs-script,0,亡者没有家人可签收，系统便不断转单。主角从物品发现他一直受邻居照顾，门口便签全是“饭放这里”“药记得吃”。马面看完问“这算没有收件人，还是收件人太多”，牛头第一次没有叫他闭嘴。
+level-044,discovery,level-044-discovery,needs-script,0,写着“放门口就行，谢谢大家”的便签盒。邻居共同签收，亡者得以离开。
+level-044,ending,level-044-ending,needs-script,0,
+level-044,failure,level-044-failure,needs-script,0,
+level-045,opening,level-045-opening,needs-script,0,一关短单元／民俗现代梗。 河神失物寄存站（河道打捞物、共享单车零件与河神妖力集中处，少年书包也在此等待认领）。
+level-045,during,level-045-during,needs-script,0,河神分别捞起金书包、银书包和一堆共享单车。马面问是否业务扩张，河神叹气说现在最常被许愿的是“别再往河里扔车”。金书包和银书包都贴着“展示样品，禁止许愿”，因为之前认错书包的人实在太多。
+level-045,discovery,level-045-discovery,needs-script,0,书包里的海洋馆志愿者报名表。少年取回旧书包并报名清理河道，河神收回金银书包：“真给他，他也不敢背去上学。”
+level-045,ending,level-045-ending,needs-script,0,
+level-045,failure,level-045-failure,needs-script,0,
+level-046,opening,level-046-opening,needs-script,0,马面主线第 1 关。 拾遗司异常证物审计室（主角团收集的异常标签、旧账和档案被暂扣于此，本关任务是按审计要求重新分类证物）。
+level-046,during,level-046-during,needs-script,0,陆衡提出交出证据和年糕，就保留班组。他不威胁命，只准确说出主角会失去工资、宿舍和刚稳定的生活。马面查看复职条件，发现“包吃住”被写成“按实际库存分配”，第一次觉得总部比鬼还懂吓人。
+level-046,discovery,level-046-discovery,needs-script,0,
+level-046,ending,level-046-ending,needs-script,0,马面独自拿走举报表，试图利用正式扣押流程追查年糕去向。
+level-046,failure,level-046-failure,needs-script,0,
+level-047,opening,level-047-opening,needs-script,0,马面主线第 2 关／队伍破裂。 拾遗司员工宿舍（举报当夜，主角团被要求立即收拾私人物品，年糕运输时间与举报回执混在宿舍杂物中）。
+level-047,during,level-047-during,needs-script,0,举报人是马面，主角和牛头都认为他出卖了队伍。马面不解释，只催他们交猫。年糕反而先把举报信叼出来，因为背面那串运输时间比正面那堆官话更像线索。
+level-047,discovery,level-047-discovery,needs-script,0,
+level-047,ending,level-047-ending,needs-script,0,总部临时改变扣押路线，马面的计划也失控。
+level-047,failure,level-047-failure,needs-script,0,
+level-048,opening,level-048-opening,needs-script,0,马面主线第 3 关。 拾遗司封条仓库（年糕被装箱之处，员工物资、异常证物和搬运工具集中，停业封存与搜救都发生在这里）。
+level-048,during,level-048-during,needs-script,0,年糕被装入抑制变化的运输箱，临走只留下猫牌。马面承认举报，也发现总部准备直接拆解妖力。牛头第一次对他发火：“你想保我们，怎么不先问我们愿不愿意？”审计系统还在旁边提示“离职物品不得超过一箱”，被主角直接关机。
+level-048,discovery,level-048-discovery,needs-script,0,
+level-048,ending,level-048-ending,needs-script,0,主角抱着纸箱离开，猫牌在箱内发热，指向已经离开的运输车。
+level-048,failure,level-048-failure,needs-script,0,
+level-049,opening,level-049-opening,needs-script,0,主线缓冲／团队日常。 旧搬家车货厢（停业后的临时住所，三人的寝具、工具和年糕用品全堆在这里，本关任务是整理住处和修车）。
+level-049,during,level-049-during,needs-script,0,主角发现自己又回到失业状态，只是这次多了两个抢被子的同事。马面提议卖车救年糕，牛头说可以先卖马面的直播会员。三人为谁付晚饭吵架，最后一致决定先吃居民订单可能送的便当。
+level-049,discovery,level-049-discovery,needs-script,0,
+level-049,ending,level-049-ending,needs-script,0,一张没有系统编号的订单被塞到车门上。
+level-049,failure,level-049-failure,needs-script,0,
+level-050,opening,level-050-opening,needs-script,0,主线中的独立委托／主角价值转变。 社区门卫室（老保安生前长期值班，亡魂仍在整理手电、记录和居民便签）。
+level-050,during,level-050-during,needs-script,0,老保安放不下的是新保安总忘记检查独居老人较多的楼。年轻保安以为鬼在查岗，进门就先解释自己没有睡觉。老保安却只是把巡楼顺序重新排好。马面发现居民凑的搬运费全用硬币装在饭盒里，饭盒比钱更像遗物。
+level-050,discovery,level-050-discovery,needs-script,0,贴满紧急联系人的旧手电。年轻保安接手巡楼，老保安完整离开；三人收下便当，决定去把年糕搬回来。
+level-050,ending,level-050-ending,needs-script,0,
+level-050,failure,level-050-failure,needs-script,0,
+level-051,opening,level-051-opening,needs-script,0,营救年糕第 1 关／潜入收集。 轮回云转运中心卸货区（年糕运输箱和能源支线货物都在这里卸货，本关需从运输杂物中找出对应箱号与开启工具）。
+level-051,during,level-051-during,needs-script,0,三人没有权限，只能让牛头装成大型货物。牛头标签写“易碎”，运输员因此轻拿轻放，他反而觉得有损威严。马面拿过期单据吵架，成功让所有人默认他是“最难缠的那类供应商”。
+level-051,discovery,level-051-discovery,needs-script,0,
+level-051,ending,level-051-ending,needs-script,0,猫牌热量指向能源支线，年糕要被送去的不是档案库，而是动力机房。
+level-051,failure,level-051-failure,needs-script,0,
+level-052,opening,level-052-opening,needs-script,0,营救年糕第 2 关。 动力机房旧设备回收间（年糕被扣押在拆分机旁，旧识灵设备与机房工具堆积，是其妖力异常中心）。
+level-052,during,level-052-during,needs-script,0,机房准备抽取年糕的识灵能力升级系统。主管只按“旧设备再利用”操作，还问马面是否需要拆机回执。马面假装验收，挑剔设备没有七天无理由，主管居然真的开始翻售后条款。
+level-052,discovery,level-052-discovery,needs-script,0,
+level-052,ending,level-052-ending,needs-script,0,机器提前启动，年糕猫形开始透明，必须收齐断电与稳定妖力的物品。
+level-052,failure,level-052-failure,needs-script,0,
+level-053,opening,level-053-opening,needs-script,0,营救年糕第 3 关／收集战斗。 失控的旧设备拆分机房（同一妖力异常中心，本关通过分类收集关闭抽取管线，不切换空间）。
+level-053,during,level-053-during,needs-script,0,年糕无法维持猫形，不断变成工具帮助玩家。主角最后用它在第一关睡过的普通纸箱把它“装回来”。系统提示“容器规格不符”，年糕探出脑袋后，马面补写“规格不符，但猫同意”。
+level-053,discovery,level-053-discovery,needs-script,0,
+level-053,ending,level-053-ending,needs-script,0,主管发现目标有自我意识，暗中放行。拆机记录显示“主灵能源库”真实存在。
+level-053,failure,level-053-failure,needs-script,0,
+level-054,opening,level-054-opening,needs-script,0,常规单元上篇。 老小区快递柜间（快递员亡魂反复投放包裹之地，0 号柜与大量滞留件形成主要堆叠）。
+level-054,during,level-054-during,needs-script,0,快递柜多出 0 号柜，每晚吐出无人认领的包裹。马面扫码后，柜机提示“您有一件人生遗憾已滞留超期”。居民都想来薅免费快递，打开后却发现全是自己多年前没取的的东西。
+level-054,discovery,level-054-discovery,needs-script,0,
+level-054,ending,level-054-ending,needs-script,0,所有包裹属于同一位已故快递员，0 号柜里还留着最后一盒药。
+level-054,failure,level-054-failure,needs-script,0,
+level-055,opening,level-055-opening,needs-script,0,常规单元下篇。 社区快递站（快递员生前长期工作之处，最后一盒药、送货便签与剩余包裹都保存在这里）。
+level-055,during,level-055-during,needs-script,0,快递员生前总替行动不便的老人送药上楼，去世后仍机械派件。驿站老板和居民一起送完包裹，马面发现“本人签收”最难解决的不是本人不在，而是本人总让放门口。
+level-055,discovery,level-055-discovery,needs-script,0,写着“这户不方便下楼，送上去”的磨旧便签。亡者离开，快递柜改成便民物资格，年糕获得专用“猫件暂存格”。
+level-055,ending,level-055-ending,needs-script,0,
+level-055,failure,level-055-failure,needs-script,0,
+level-056,opening,level-056-opening,needs-script,0,常规单元上篇。 孟婆汤奶茶铺前厅（孟婆长期经营之地，拒喝亡魂的执念被一种熟悉味道吸引到这里）。
+level-056,during,level-056-during,needs-script,0,菜单有“三分忘”“全糖去冰”“前世奶盖”。统一配方导致有人忘了仇家却记得对方欠钱。马面想点“忘掉本月罚款”，孟婆说那属于违规删除经营数据。一个亡者拒绝喝汤，因为味道让他想起尚未交付的信。
+level-056,discovery,level-056-discovery,needs-script,0,
+level-056,ending,level-056-ending,needs-script,0,特别遗物的气味来自后厨，而不是汤里。
+level-056,failure,level-056-failure,needs-script,0,
+level-057,opening,level-057-opening,needs-script,0,常规单元下篇。 孟婆汤奶茶铺后厨（拒喝亡魂生前与老友共同做糖之处，旧糖果和信件被孟婆替他保存在这里）。
+level-057,during,level-057-during,needs-script,0,亡者只是要先确认老友收到信。孟婆坚持“喝多少可以谈，不能替人硬灌”。马面想替牛头点全糖，牛头说他只是长得壮，不代表耐甜。亡者最后自己选择喝半杯。
+level-057,discovery,level-057-discovery,needs-script,0,两颗分别写着“苦”和“甜”的旧水果糖。孟婆恢复人工选择，送主角团四杯奶茶，年糕那杯只有奶盖。
+level-057,ending,level-057-ending,needs-script,0,
+level-057,failure,level-057-failure,needs-script,0,
+level-058,opening,level-058-opening,needs-script,0,一关短单元／神明现代梗。 月老直播间（月老长期牵线之地，红线妖力和错误资料导致全房间红线自动打结）。
+level-058,during,level-058-during,needs-script,0,观众纷纷要求“只牵财，不牵缘”。所有红线却自动绑到马面身上，因为他把职业填成“负责见面”。牛头被问择偶标准，只说“按时下班”，直播间瞬间爆满。月老发现自动匹配比鬼还容易产生孽缘。
+level-058,discovery,level-058-discovery,needs-script,0,一轴打结的旧红线。月老改做情感沟通咨询，马面偷偷留下一根红线，嘴硬说是捆纸箱的。
+level-058,ending,level-058-ending,needs-script,0,
+level-058,failure,level-058-failure,needs-script,0,
+level-059,opening,level-059-opening,needs-script,0,主线线索第 1 关。 拾遗司废弃地图档案室（年糕旧猫牌、人工复核路线与马面运输回执集中保存之地）。
+level-059,during,level-059-during,needs-script,0,猫牌在旧地图上投出被删除的路线。马面发现旧账号还能开门，系统先提示“路线会员已过期”，续费页面倒是一直能用。他早年不知道车里是主灵，却保留了运输回执。
+level-059,discovery,level-059-discovery,needs-script,0,
+level-059,ending,level-059-ending,needs-script,0,旧地图要求外勤、路线、识灵、余温四项同时在场，正好对应四名成员。
+level-059,failure,level-059-failure,needs-script,0,
+level-060,opening,level-060-opening,needs-script,0,主线线索第 2 关／团队配合。 人工复核旧档案库（四锁门后的原始档案存放地，四人必须在此找齐各自印章、回执和门锁零件）。
+level-060,during,level-060-during,needs-script,0,年糕能变成任何人的样子，却无法伪造长期工作留下的痕迹。马面问能不能变四个自己提高效率，牛头让他先保证一个自己别添乱。四锁打开后，获得能源库旧坐标与未完全解码的名单。
+level-060,discovery,level-060-discovery,needs-script,0,
+level-060,ending,level-060-ending,needs-script,0,马面交出私藏回执，为正式道歉和修复信任提供实质证据。
+level-060,failure,level-060-failure,needs-script,0,
+level-061,opening,level-061-opening,needs-script,0,角色主线第 1 关／信任修复。 废弃加油站修理间（马面多年藏匿备用车辆与运输记录之地，修车过程中必须找齐工具和剩余回执）。
+level-061,during,level-061-during,needs-script,0,马面用一大段油滑的话道歉，被牛头打断，要求别再说“为了你们好”。他承认自己既想保人也怕失去工作。年糕占走他的座位，表示“猫暂时不批准”。马面最后交出唯一能直接进入能源库的通行卡。
+level-061,discovery,level-061-discovery,needs-script,0,
+level-061,ending,level-061-ending,needs-script,0,主角没有立刻说原谅，只让他以后不准替全队做决定。
+level-061,failure,level-061-failure,needs-script,0,
+level-062,opening,level-062-opening,needs-script,0,角色主线第 2 关。 旧搬家车货厢（重新出发前的装备整理地，本关任务是按四人新分工打包工具、通讯设备和主灵标签）。
+level-062,during,level-062-during,needs-script,0,主角管现场，牛头管安全，马面管路线但不得擅自改道，年糕管识灵。马面问谁管财务，三人一致回答“所以你不能管财务”。没有隆重和解，牛头只是把副驾驶还给他，年糕继续坐他头上。
+level-062,discovery,level-062-discovery,needs-script,0,
+level-062,ending,level-062-ending,needs-script,0,众人先做几笔正常委托，稳定状态后再进入能源库。
+level-062,failure,level-062-failure,needs-script,0,
+level-063,opening,level-063-opening,needs-script,0,常规单元上篇／数字纪念。 奶奶旧居的数字纪念室（孙子在其生前住所布置数字形象，照片、电子设备和奶奶灵气混在同一空间）。
+level-063,during,level-063-during,needs-script,0,数字奶奶起初十分温馨，后来自动推销会员和保健品。真正的奶奶站在屏幕后一直纠正“我不会这么说”。数字形象问马面是否办理转世至尊卡，他差点问价格，被牛头捂住嘴。
+level-063,discovery,level-063-discovery,needs-script,0,
+level-063,ending,level-063-ending,needs-script,0,普通灵气已齐，奶奶仍不完整，因为全家最熟悉的声音根本不在云端。
+level-063,failure,level-063-failure,needs-script,0,
+level-064,opening,level-064-opening,needs-script,0,常规单元下篇。 奶奶生前旧厨房（她长期做饭、录下生活视频的地方，手写菜谱与未数字化录像都保存在这里）。
+level-064,during,level-064-during,needs-script,0,孙子只上传清晰体面的影像，却漏掉奶奶边做饭边骂他把盐当糖的视频。数字形象听完原声后自动识别为“不文明用语”，奶奶本人差点把它拔电源。
+level-064,discovery,level-064-discovery,needs-script,0,写着“别照做，自己尝”的手写菜谱和原始录像。孙子关闭自动营销，奶奶灵气完整，临走仍吐槽他做饭难吃。
+level-064,ending,level-064-ending,needs-script,0,
+level-064,failure,level-064-failure,needs-script,0,
+level-065,opening,level-065-opening,needs-script,0,重点单元第 1 关／职场微恐。 共享办公室夜班区（行政亡魂生前长期工作之处，旧门禁、盆栽和办公杂物保留其灵气）。
+level-065,during,level-065-during,needs-script,0,电脑凌晨统一打印“别走”，创业团队以为前行政回来催加班。马面感同身受，差点先替她劳动仲裁。牛头一坐下，所有人体工学椅同时发出超载警报，恐怖气氛被迫暂停。
+level-065,discovery,level-065-discovery,needs-script,0,
+level-065,ending,level-065-ending,needs-script,0,“别走”后面还有半句，完整原文是“别走，后门有人”。
+level-065,failure,level-065-failure,needs-script,0,
+level-066,opening,level-066-opening,needs-script,0,重点单元第 2 关。 办公室行政储物间（行政生前保管员工私物、消防记录和离职祝福之地，也是其核心执念所在）。
+level-066,during,level-066-during,needs-script,0,行政生前发现电路隐患，去世后一直引人从安全通道离开。创始人却以为她嫌大家效率低。她替每个人保存离职祝福，马面翻到自己的空白模板，发现上面写“别只祝大家暴富，也祝大家下班”。
+level-066,discovery,level-066-discovery,needs-script,0,
+level-066,ending,level-066-ending,needs-script,0,异常电路起火，打印机疯狂吐出“别走”，消防通道被纸张堵住。
+level-066,failure,level-066-failure,needs-script,0,
+level-067,opening,level-067-opening,needs-script,0,重点单元第 3 关／收集战斗。 办公室消防通道（行政反复示警的异常现场，灭火设备、门禁与员工待搬纸箱集中在这里）。
+level-067,during,level-067-during,needs-script,0,纸张遮挡物品，年糕变成碎纸机开路，却因工作太投入差点把员工离职祝福也碎了。牛头搬走倒柜，马面边疏散边喊“先走人，再拿电脑”，创业团队居然真的有人犹豫。
+level-067,discovery,level-067-discovery,needs-script,0,给每盆绿植写好的领养说明。所有人员安全离开，公司正式解散，行政亡魂安心离开。
+level-067,ending,level-067-ending,needs-script,0,
+level-067,failure,level-067-failure,needs-script,0,
+level-068,opening,level-068-opening,needs-script,0,一关单元／数据与遗物。 旧手机回收站数据清除间（维修师生前长期工作之地，未归还存储卡与旧设备灵气集中）。
+level-068,during,level-068-during,needs-script,0,维修师每晚把已清除的手机重新开机，回收站老板以为他在反抗数据清除。实际他只是还有一张存储卡没还。马面交出自己的旧手机，却死活不肯说里面有什么，年糕一爪按下“公开预览”，他立刻抢回。
+level-068,discovery,level-068-discovery,needs-script,0,存着一家小店从摆摊到开店全部照片的存储卡。卡片归还后，维修师灵气完整离开。
+level-068,ending,level-068-ending,needs-script,0,
+level-068,failure,level-068-failure,needs-script,0,
+level-069,opening,level-069-opening,needs-script,0,能源库主线前置。 废弃运输站装卸区（异常主灵箱长期自动发车之地，运输单据、旧制服与密封箱保存完整）。
+level-069,during,level-069-during,needs-script,0,旧运输员一直以为自己送的是报废设备。马面旧账号余额还在，却提示“冻结五十年，利息照旧”，他第一次认真考虑活得久是否有收益。主角打开箱内余温，运输员才看见里面反复做出生活动作的亡者投影。
+level-069,discovery,level-069-discovery,needs-script,0,
+level-069,ending,level-069-ending,needs-script,0,运输员愿意开门，但警告库内会自动整理“人”。
+level-069,failure,level-069-failure,needs-script,0,
+level-070,opening,level-070-opening,needs-script,0,能源库主线第 1 关。 无主灵气库外廊分拣区（异常遗物进入库内的第一站，分拣货架和密封箱密集，物品会被系统自动改类）。
+level-070,during,level-070-during,needs-script,0,系统试图把主角也标成“无主”，马面立刻出示身份证明，结果被标成“争议资产”。牛头被归为“重型搬运设备”，他已经懒得反驳。年糕被识别为“万相”后，最深层大门主动打开。
+level-070,discovery,level-070-discovery,needs-script,0,
+level-070,ending,level-070-ending,needs-script,0,仓库像早就等年糕回来，四人意识到旧识灵系统与这里关系更深。
+level-070,failure,level-070-failure,needs-script,0,
+level-071,opening,level-071-opening,needs-script,0,能源库主线第 2 关。 无主灵气库生活物品区（被抽走核心灵气的特别遗物原物集中储存，残缺亡魂只能在箱旁重复生前动作）。
+level-071,during,level-071-during,needs-script,0,亡魂无法完整说话，只能重复做饭、补衣、关灯等动作。一个投影仍对着马面做“催付款”，他立刻说自己只是司机。年糕承认旧时代曾参与最初分类，因此记得其中一些物品。
+level-071,discovery,level-071-discovery,needs-script,0,
+level-071,ending,level-071-ending,needs-script,0,一个投影认出牛头，重复当年请他搬东西的动作。
+level-071,failure,level-071-failure,needs-script,0,
+level-072,opening,level-072-opening,needs-script,0,能源库主线第 3 关。 无主灵气库核心储存区（牛头账页对应的主灵容器与原始遗物集中地，可逐箱核对名单）。
+level-072,during,level-072-during,needs-script,0,牛头发现当年运来的亡者没有被销毁，而是被长期抽取主灵。陆衡保留他们既是储备能源，也是在等一个不断延后的“以后”。马面看着巨大库存，第一次不用“暂存”开玩笑。
+level-072,discovery,level-072-discovery,needs-script,0,
+level-072,ending,level-072-ending,needs-script,0,陆衡接通广播，只允许他们带走一人的主灵，条件是停止开其他箱子。
+level-072,failure,level-072-failure,needs-script,0,
+level-073,opening,level-073-opening,needs-script,0,能源库主线第 4 关／正面对话。 能源库系统控制室（轮回负载记录、异常订单和能源管线实物都在此，主角需要收集能反驳“唯一方案”的证据）。
+level-073,during,level-073-during,needs-script,0,陆衡展示真实负载：没有能源，普通轮回也会延误。主角不能只喊“情感无价”，而是指出系统从未公开异常、从未允许寄存和人工复核。陆衡关闭出口时，系统还询问“是否给本次谈判评分”，马面终于遇到比自己更不合时宜的客服。
+level-073,discovery,level-073-discovery,needs-script,0,
+level-073,ending,level-073-ending,needs-script,0,牛头抬起总闸门，其他人带样本突围。
+level-073,failure,level-073-failure,needs-script,0,
+level-074,opening,level-074-opening,needs-script,0,主线战斗／逃离。 能源库运输通道（主灵样本转运的必经之路，货架、车辆零件和出口设备集中，本关在同一条通道内完成突围）。
+level-074,during,level-074-during,needs-script,0,年糕短暂变大妖固定空间，马面开旧转运车接应。牛头没有留下牺牲，而是在最后零件收齐后被强行拉上车，嘴里还在说“我还没放完”。主角只带证据与样本，不逞强搬空仓库。
+level-074,discovery,level-074-discovery,needs-script,0,
+level-074,ending,level-074-ending,needs-script,0,众人逃出，被宣布为“非法搬离资产”。必须找到可执行的寄存与替代能源方案。
+level-074,failure,level-074-failure,needs-script,0,
+level-075,opening,level-075-opening,needs-script,0,一关缓冲／现代神明与庇护。 城隍庙社区快递站（城隍长期驻地，寄存柜、包裹与社区物品密集，可为主灵样本提供临时寄存）。
+level-075,during,level-075-during,needs-script,0,城隍说“以前管一城平安，现在先管一城别丢件”。马面想寄存罚款，城隍表示“本柜不存垃圾，也不存赖账”。主角从寄存柜得到启发：异常主灵可以先存、可追踪、可取回，而不是直接抽走。
+level-075,discovery,level-075-discovery,needs-script,0,
+level-075,ending,level-075-ending,needs-script,0,城隍同意在终局作证，并提供第一个合法临时寄存点。
+level-075,failure,level-075-failure,needs-script,0,
+level-076,opening,level-076-opening,needs-script,0,常规单元上篇／轻喜剧。 土地庙共享充电间（土地公长期驻地，祈愿灵气附在充电宝、电子配件和失物上，老人旧手机也被误存到这里）。
+level-076,during,level-076-during,needs-script,0,充电宝夜里轮流开口许愿，有人求发财，有人只求明天别下雨。马面提出按愿望大小收费，土地公以“扰乱香火市场”把他请出去。牛头的老年机完全不需要充电宝，被称为“最稳定的法器”。
+level-076,discovery,level-076-discovery,needs-script,0,
+level-076,ending,level-076-ending,needs-script,0,一只永远只剩 1% 电的充电宝里，存着老人尚未发完的语音。
+level-076,failure,level-076-failure,needs-script,0,
+level-077,opening,level-077-opening,needs-script,0,常规单元下篇／寄存案例。 老人旧居卧室（老人长期生活、分段录制语音的地方，旧手机与家属共同记忆都留在这里）。
+level-077,during,level-077-during,needs-script,0,老人怕打扰外地工作的孩子，把想说的话分成几十段，最短一段只有“忙就算了”。马面听完准备替他群发，被主角阻止：哪些语音公开，应由本人和家属决定。
+level-077,discovery,level-077-discovery,needs-script,0,只有 1% 电量却一直被保留的旧电池。老人完成语音后离开，手机由家属自愿寄存，形成“可存、可取、有签收人”的现实参照。
+level-077,ending,level-077-ending,needs-script,0,
+level-077,failure,level-077-failure,needs-script,0,
+level-078,opening,level-078-opening,needs-script,0,解决方案主线第 1 关。 城隍快递站人工复核台（从能源库带出的主灵样本与特别遗物都在此，本关任务是修复遗物并建立寄存记录）。
+level-078,during,level-078-during,needs-script,0,主角先修复遗物、补全亡魂表达，再让他决定现在离开还是等待签收。城隍给每个柜子贴上“存可以，扔不行”，马面问能不能存自己的坏运气，被提示“请先证明那不是个人经营问题”。
+level-078,discovery,level-078-discovery,needs-script,0,
+level-078,ending,level-078-ending,needs-script,0,异常主灵可以寄存，但陆衡指出：这解决不了轮回云眼前的能源缺口。
+level-078,failure,level-078-failure,needs-script,0,
+level-079,opening,level-079-opening,needs-script,0,解决方案主线第 2 关。 旧面馆余灵回收现场（老板正常轮回后，自然逸散且不再属于他的余灵仍留在桌椅与旧设备上，可作为替代能源示范）。
+level-079,during,level-079-during,needs-script,0,牛头旧账证明早期外勤会回收正常订单完成后的普通余灵，能量低却不含执念。马面问能否把面馆剩的饭也当能源，老板说儿子“那是你们午饭，别什么都能源化”。恢复回收网可以逐步替代主灵，不必一夜关停轮回。
+level-079,discovery,level-079-discovery,needs-script,0,
+level-079,ending,level-079-ending,needs-script,0,陆衡承认“不是没有办法，是我当年选了最快的办法”，同时警告清仓预案已启动。
+level-079,failure,level-079-failure,needs-script,0,
+level-080,opening,level-080-opening,needs-script,0,解决方案主线第 3 关。 轮回云异常订单集散厅（被统一抽回的异常遗物和清仓终端集中地，本关需整理主灵运输箱并找出可保留的订单）。
+level-080,during,level-080-during,needs-script,0,总部决定提前销毁无主灵气库。系统一边倒计时，一边询问“是否预约下一次清仓”，马面评价它至少很懂复盘。阳间遗物开始错位，普通订单类别也频繁混乱。
+level-080,discovery,level-080-discovery,needs-script,0,
+level-080,ending,level-080-ending,needs-script,0,主角团必须通过后续回访和正常委托恢复民间运输路线，证明替代方案能实际运行。
+level-080,failure,level-080-failure,needs-script,0,
+level-081,opening,level-081-opening,needs-script,0,回访单元上篇。 原凶宅改造的安全科普工作室（旧报警器与主播长期设备共存，轮回云异常使周边灵气设备集中失灵）。
+level-081,during,level-081-during,needs-script,0,主播以为原屋主回来，吓得重新开启探灵直播，却先检查燃气、电路和消防，弹幕反而怀念他以前“比较莽”。最后发现既有系统异常，也有一根真正松脱的电线，不能什么都怪鬼。
+level-081,discovery,level-081-discovery,needs-script,0,
+level-081,ending,level-081-ending,needs-script,0,主播提出用直播网络通知各社区整理异常遗物，为终局建立民间收集网。
+level-081,failure,level-081-failure,needs-script,0,
+level-082,opening,level-082-opening,needs-script,0,回访单元下篇／群众协助。 安全主播的示范直播间（用于演示家庭遗物分类，样品、打包物资和运输箱集中，观众连线只用画面背景呈现）。
+level-082,during,level-082-during,needs-script,0,主播把寻灵直播改成“家庭遗物安全整理”，观众不断问前男友送的礼物算什么类别、能否到付给孟婆。主角按实物回答，逐渐整理出可复制的分类方法。
+level-082,discovery,level-082-discovery,needs-script,0,
+level-082,ending,level-082-ending,needs-script,0,证明普通余灵能靠大量小订单汇聚。直播间改名“人间未签收临时服务站”，年糕成为永久封面。
+level-082,failure,level-082-failure,needs-script,0,
+level-083,opening,level-083-opening,needs-script,0,回访单元上篇。 画皮特效工作室（假公告盗用其旧脸模，妖力、原始视频和辟谣素材都集中在这里）。
+level-083,during,level-083-during,needs-script,0,谣言称收集遗物会让人失去记忆，居民开始焚烧旧物。马面开官方账号辟谣，粉丝只有七个，其中三个是牛头、年糕和钟馗小号。画皮妖发现假公告连她的直播水印都没去，盗脸者比她本人还懂流量。
+level-083,discovery,level-083-discovery,needs-script,0,
+level-083,ending,level-083-ending,needs-script,0,她决定用真实主灵样本和系统记录做一场无法再换脸的直播。
+level-083,failure,level-083-failure,needs-script,0,
+level-084,opening,level-084-opening,needs-script,0,回访单元下篇／证据传播。 画皮原始素材库（真实证据与被盗脸模同时存放，假公告利用素材库不断生成新外观）。
+level-084,during,level-084-during,needs-script,0,玩家逐层拆掉假公告脸模，钟馗证明亡者声音，安全主播演示现实操作。假消息最后生成一张“权威认证马面”，马面本人看了都说“这脸确实比我可信”。
+level-084,discovery,level-084-discovery,needs-script,0,
+level-084,ending,level-084-ending,needs-script,0,普通外勤和居民开始配合余灵回收；画皮把真实直播信号接入末班地铁广告屏。
+level-084,failure,level-084-failure,needs-script,0,
+level-085,opening,level-085-opening,needs-script,0,重点单元第 1 关。 午夜末班地铁站台（司机亡魂反复出现之处，旧站牌、失物与司机用品在清站后集中堆叠）。
+level-085,during,level-085-during,needs-script,0,末班车每晚多停“回头路站”，下车的人会回到最遗憾的一天。马面刷搬家车卡进站，闸机提示“大型车辆请走货运通道”；牛头跟着通过，又被判为货物。
+level-085,discovery,level-085-discovery,needs-script,0,
+level-085,ending,level-085-ending,needs-script,0,司机不是困住乘客，而是在逐个提醒“可以回头看，不能留在过去”。
+level-085,failure,level-085-failure,needs-script,0,
+level-086,opening,level-086-opening,needs-script,0,重点单元第 2 关。 末班地铁记忆车厢（乘客与司机的遗憾共同形成异常空间，退租纸箱、关店物品和旧工作记录堆满车厢）。
+level-086,during,level-086-during,needs-script,0,每节车厢都是一段现代记忆：退租房间、关店柜台、空教室。马面差点在自己的遗憾车厢里留下，因为那里显示“所有订单均已结账”。司机真正想确认的是所有乘客都能继续往前。
+level-086,discovery,level-086-discovery,needs-script,0,司机手册最后一页写着“末班车不是让人回头，是让人回家”。
+level-086,ending,level-086-ending,needs-script,0,
+level-086,failure,level-086-failure,needs-script,0,
+level-087,opening,level-087-opening,needs-script,0,重点单元第 3 关／收集战斗。 末班地铁司机室（司机手册与信号设备所在，清仓异常在这里改写路线和站名）。
+level-087,during,level-087-during,needs-script,0,年糕变成线路牌稳定方向，马面辨认真实路线。系统不断把终点改成“本次服务已结束”，马面一路改回“还有一站”。列车抵达终点后，司机灵气完整，完成最后一班。
+level-087,discovery,level-087-discovery,needs-script,0,
+level-087,ending,level-087-ending,needs-script,0,地铁维修通道加入民间运输线，终局可避开总部扫描。
+level-087,failure,level-087-failure,needs-script,0,
+level-088,opening,level-088-opening,needs-script,0,一关日常／回归搬家本质。 年轻夫妻的旧出租屋（正常搬家现场，纸箱、家具和生活杂物足够丰富，本关不需要异常灵气）。
+level-088,during,level-088-during,needs-script,0,没有鬼也没有妖，主角团反而因找不到异常疑神疑鬼。夫妻问马面能否提供“前世姻缘打包”，牛头认真回答只负责易碎品。年糕躲进锅里，被四个人当成最终 Boss 找了半小时。
+level-088,discovery,level-088-discovery,needs-script,0,
+level-088,ending,level-088-ending,needs-script,0,普通搬家同样包含告别与新生活，夫妻留下热水和五星好评。
+level-088,failure,level-088-failure,needs-script,0,
+level-089,opening,level-089-opening,needs-script,0,终局主线第 1 关。 城市异常遗物集散仓（总部统一抽回遗物的第一站，异常标签、主灵箱与普通余灵容器集中堆放）。
+level-089,during,level-089-during,needs-script,0,物品不断消失又换类，一个电饭煲被系统标成“高浓度情绪容器”，马面说至少这次它没说错。陆衡公开真实负载数据，让普通外勤自行判断是否协助，而非靠主角演讲强行说服。
+level-089,discovery,level-089-discovery,needs-script,0,
+level-089,ending,level-089-ending,needs-script,0,清仓车队提前出发，目标是会直接打散主灵的格式化处理场。
+level-089,failure,level-089-failure,needs-script,0,
+level-090,opening,level-090-opening,needs-script,0,终局主线第 2 关／紧急收集。 无主灵气库外场装车区（即将处理的主灵箱集中待运，本关需要按名单完成第一批转运打包）。
+level-090,during,level-090-during,needs-script,0,众人无法搬空所有库存，只能先转移最紧急的一批。主角放弃“能搬多少算多少”，严格按名单装车。系统给无标签箱子统一写“随便”，牛头第一次对主角说“你现在像个负责人了”。
+level-090,discovery,level-090-discovery,needs-script,0,
+level-090,ending,level-090-ending,needs-script,0,格式化车队改道拦截，需要熟悉城市的旧角色协助。
+level-090,failure,level-090-failure,needs-script,0,
+level-091,opening,level-091-opening,needs-script,0,前期角色回访第 1 关。 社区门岗与快递寄存间（门神长期驻守、黄皮子协助运送之地，社区物资和转运设备集中）。
+level-091,during,level-091-during,needs-script,0,黄皮子带车队走环卫小路，门神反复开关门拖住扫描车。黄皮子问自己像不像正式员工，马面回答“像外包”，它立刻要求牛头解释区别。环卫奶奶给每人发黄马甲：“干活可以，别挡道。”
+level-091,discovery,level-091-discovery,needs-script,0,
+level-091,ending,level-091-ending,needs-script,0,前期角色用原有能力回归，不临时增加新身份。
+level-091,failure,level-091-failure,needs-script,0,
+level-092,opening,level-092-opening,needs-script,0,前期角色回访第 2 关。 社区便民寄存室（主灵箱临时分流地，寄存柜、签收单与便民物资集中，需要按真实来源重新登记）。
+level-092,during,level-092-during,needs-script,0,居民愿意提供空间，但要求知道存什么、何时取走。一个大爷问能不能顺便寄存广场舞音响，被全体邻居拒绝。主角用明确清单换取信任，形成与总部“无主处理”完全不同的流程。
+level-092,discovery,level-092-discovery,needs-script,0,
+level-092,ending,level-092-ending,needs-script,0,最后一处分流点准备完毕，面馆老板儿子送来宵夜。
+level-092,failure,level-092-failure,needs-script,0,
+level-093,opening,level-093-opening,needs-script,0,情感回访单关。 原面馆门口的临时早餐窗口（老板儿子与老熟客共同准备食物之处，旧点餐单和餐具形成回访收集场景）。
+level-093,during,level-093-during,needs-script,0,老板儿子没有继承面馆，只短期开早餐窗口，请父亲照顾过的熟客帮忙。有人仍少辣，有人仍不要葱。马面试图按原价付三年前的面钱，老板儿子说“你再算，面就真凉了”。
+level-093,discovery,level-093-discovery,needs-script,0,
+level-093,ending,level-093-ending,needs-script,0,父亲留下的执念已解除，善意由活人自愿继续。众人吃完上车，点餐本复印件只提醒他们别忘吃饭。
+level-093,failure,level-093-failure,needs-script,0,
+level-094,opening,level-094-opening,needs-script,0,终局准备第 1 关。 城隍快递站临时调度台（民间路线、主灵名单和运输物资集中于此，本关任务是根据分工整理出发装备）。
+level-094,during,level-094-during,needs-script,0,主角管清单，牛头管安全，马面管路线但改道必须共同确认，年糕管识灵。马面问谁负责喊口号，牛头说“你负责闭嘴也是重要贡献”。陆衡留在系统开放接口，其他角色按原能力协助。
+level-094,discovery,level-094-discovery,needs-script,0,
+level-094,ending,level-094-ending,needs-script,0,阎王只回应：“东西带到，孤当面看。”
+level-094,failure,level-094-failure,needs-script,0,
+level-095,opening,level-095-opening,needs-script,0,终局准备第 2 关／出发前检查。 搬家车货厢（主灵箱与出发物资已全部装入，本关在封闭货厢内完成固定、封条和名单核对）。
+level-095,during,level-095-during,needs-script,0,一只箱子没有标签，众人停下核对，确认属于第 78 关等待家人签收的亡者。年糕把自己装进箱子贴“易碎”，牛头改贴“活物，勿压，且会自己开箱”。
+level-095,discovery,level-095-discovery,needs-script,0,
+level-095,ending,level-095-ending,needs-script,0,总部封锁路线，最终护送启动。
+level-095,failure,level-095-failure,needs-script,0,
+level-096,opening,level-096-opening,needs-script,0,终局战斗第 1 阶段。 社区临时装车区（最后一批主灵箱和固定物资集中，系统干扰使货架与打包台不断错位）。
+level-096,during,level-096-during,needs-script,0,玩家必须保持分类准确，误收普通杂物只会增加重量。牛头被不断提示“货物超载”，他指着箱子说“超的是我，不是车”。最后一块货厢门由他和旧运输员共同关上。
+level-096,discovery,level-096-discovery,needs-script,0,
+level-096,ending,level-096-ending,needs-script,0,车辆出发，所有箱子都有来源与去处。
+level-096,failure,level-096-failure,needs-script,0,
+level-097,opening,level-097-opening,needs-script,0,终局战斗第 2 阶段。 行驶中的搬家车货厢（道路变化仅通过车窗与导航演出，实际操作始终在货厢内，收集车辆维修、通讯和固定物资）。
+level-097,during,level-097-during,needs-script,0,道路被系统不断改写，画皮提供真实屏幕，黄皮子确认现实小路，马面必须与主角共同选路。马面喊“坐稳”，牛头问“车上哪有座位”，随后所有箱子一起滑向他。
+level-097,discovery,level-097-discovery,needs-script,0,
+level-097,ending,level-097-ending,needs-script,0,年糕变成巨型搬家公司招牌遮住扫描，落地后累成一只普通猫饼。
+level-097,failure,level-097-failure,needs-script,0,
+level-098,opening,level-098-opening,needs-script,0,终局战斗第 3 阶段。 轮回大厅卸货区（主灵箱最终卸货与分类之地，自动分拣设备、人工标签和卸货工具集中）。
+level-098,during,level-098-during,needs-script,0,系统不断把箱子重新归为“能源”，玩家用人工标签覆盖。陆衡无法直接取消自动命令，只能按新流程逐箱登记。系统问“是否确认保留不可量化价值”，主角选择“是，且不再询问”。
+level-098,discovery,level-098-discovery,needs-script,0,
+level-098,ending,level-098-ending,needs-script,0,替代能源网开始承担负载，轮回大厅大门打开。
+level-098,failure,level-098-failure,needs-script,0,
+level-099,opening,level-099-opening,needs-script,0,主线收束／制度解决。 轮回大厅人工复核台（异常订单原件、寄存签收单、能源记录和特别遗物样本集中展示，本关完成最终证物分类）。
+level-099,during,level-099-during,needs-script,0,主角依次展示异常订单、长期库存、寄存试验和替代能源数据。阎王不是等哭诉就改制的工具人，陆衡也说明负载不能靠口号消失。最终停止自动抽离，建立人工复核、寄存与普通余灵回收制度。
+level-099,discovery,level-099-discovery,needs-script,0,
+level-099,ending,level-099-ending,needs-script,0,亡者按本人选择离开或寄存。主角只要求恢复工资和宿舍，“另外猫得有编制”。
+level-099,failure,level-099-failure,needs-script,0,
+level-100,opening,level-100-opening,needs-script,0,结局／日常回收。 拾遗司新宿舍（主角与队友的新生活空间，开局纸箱、寝具和工作用品都已送到，本关通过收集与摆放完成最后一次“搬入”）。
+level-100,during,level-100-during,needs-script,0,订单收货人是主角，物品正是第一关的纸箱。系统备注“临时员工，随时退回”，牛头划掉改成“长期住宿，勿退”；马面补上“伙食费照扣”，立刻被主角追债。
+level-100,discovery,level-100-discovery,needs-script,0,
+level-100,ending,level-100-ending,needs-script,0,"档案提供“上古识灵官万相”和“拾遗司猫年糕”两个选项，它一爪按在后者，睡进刚整理好的纸箱。
+新订单出现，众人不想动，年糕先把清单叼来。字幕落下——**“人间总有些东西，还没有签收。”**"
+level-100,failure,level-100-failure,needs-script,0,

@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "id": "chapter-06",
+  "items": [
+    {
+      "id": "c6-cup-0",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "平安符",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-cup-1",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "平安符",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-cup-2",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "平安符",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-hat-0",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "粮票",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-hat-1",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "粮票",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-hat-2",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "粮票",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-book-0",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "存折",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-book-1",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "存折",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-book-2",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "存折",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-book-3",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "存折",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-bag-0",
+      "assetKey": "prototype/bag",
+      "kind": "bag",
+      "name": "许愿签",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-bag-1",
+      "assetKey": "prototype/bag",
+      "kind": "bag",
+      "name": "许愿签",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c6-bag-2",
+      "assetKey": "prototype/bag",
+      "kind": "bag",
+      "name": "许愿签",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "cup-all",
+      "kind": "cup",
+      "required": 3
+    },
+    {
+      "id": "hat-all",
+      "kind": "hat",
+      "required": 3
+    },
+    {
+      "id": "book-all",
+      "kind": "book",
+      "required": 4
+    },
+    {
+      "id": "bag-all",
+      "kind": "bag",
+      "required": 3
+    }
+  ],
+  "story": {
+    "id": 6,
+    "title": "一百年的愿望",
+    "room": "城隍庙 · 内院",
+    "atmosphere": "百年许愿陈列馆",
+    "furniture": [
+      "抗战厅",
+      "建国厅",
+      "改开厅",
+      "当代厅"
+    ],
+    "client": "城隍",
+    "remark": "这些，拜托了",
+    "chain": "temple",
+    "phaseComplete": true,
+    "kindNames": {
+      "cup": "平安符",
+      "hat": "粮票",
+      "book": "存折",
+      "bag": "许愿签"
+    },
+    "essentialId": null,
+    "essentialName": null,
+    "intro": [
+      {
+        "speaker": "马面",
+        "text": "各位游客，内院到了——百年许愿陈列馆。请按时间轴参观：抗战厅、建国厅、改开厅、当代厅。禁止投喂城隍。",
+        "portrait": "horse-face:scratch_head",
+        "direction": "推门，秒变导游腔"
+      },
+      {
+        "speaker": "玩家",
+        "text": "你还能兼职导游？",
+        "portrait": "player:shrug"
+      },
+      {
+        "speaker": "马面",
+        "text": "你马哥无所不能。我们先看第一站，抗战厅——\"求他活着回来\"。批注：已圆，人回来了。那年月，愿望就四个字：活着就好。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "牛头",
+        "text": "第二站，建国厅，\"求吃饱\"。批注：已圆，顿顿饱。讲解内容属实，予以放行。",
+        "portrait": "bull-head:recite",
+        "direction": "拿起粮票"
+      },
+      {
+        "speaker": "马面",
+        "text": "第三站，改开厅，\"求娃学费\"\"求娃进城\"——都圆了。第四站，当代厅……（凑近墙，忽然乐了）好家伙，这张是判官的——\"求今年不加班\"。批注：未圆。",
+        "portrait": "horse-face:stifled_laugh"
+      },
+      {
+        "speaker": "玩家",
+        "text": "地府也来这许愿？咦，还有阎王的——\"求别再掉头发\"，已圆。我记得……",
+        "portrait": "player:shrug"
+      },
+      {
+        "speaker": "马面",
+        "text": "嗯，阎王现在是光头，头上的头发其实是头套。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "城隍",
+        "text": "物理的圆也算是圆。",
+        "portrait": "none"
+      },
+      {
+        "speaker": "玩家",
+        "text": "好家伙这么玩也行？！",
+        "portrait": "player:surprised"
+      }
+    ],
+    "awakening": [],
+    "ending": [
+      {
+        "speaker": "马面",
+        "text": "内院清理完毕——（看手机）……还是\"执念未消\"。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "牛头",
+        "text": "最后一间——庙祝的小屋。",
+        "portrait": "bull-head:read_rulebook",
+        "direction": "查系统"
+      },
+      {
+        "speaker": "玩家",
+        "text": "这庙祝小屋对联的字……怎么跟批注一模一样？",
+        "portrait": "player:surprised"
+      },
+      {
+        "speaker": "马面",
+        "text": "……来都来了，进去吧。（他看出来了，但他不说。）",
+        "portrait": "horse-face:stifled_laugh",
+        "direction": "收声，立绘收笑，顿两秒"
+      }
+    ],
+    "relicId": null,
+    "provisionalInventory": true,
+    "specials": []
+  }
+}

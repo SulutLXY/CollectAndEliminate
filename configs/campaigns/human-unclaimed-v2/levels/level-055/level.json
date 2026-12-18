@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-055",
+  "number": 55,
+  "title": "最后一件不需要本人签收",
+  "chapterId": "chapter-06",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-054",
+  "nextLevelId": "level-056",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-054-055-npc-ee8f87b55fcd",
+    "unit-054-055-npc-88c3e879ed50",
+    "unit-054-055-npc-22aed2fc142d"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-055/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-055/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-055/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-055/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-055/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 55 关｜最后一件不需要本人签收"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-e382bf8374c9",
+      "category-897550227013",
+      "category-295211d442d5",
+      "category-fe82b93facb7",
+      "category-42745b34222c",
+      "category-24969c136e3b",
+      "category-f8b0d11c8b7a",
+      "category-1d0fd5f9336d",
+      "category-ad6998a97e98",
+      "category-126c07af6e92"
+    ],
+    "keyPropAssetIds": [
+      "level-055-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-054-055",
+  "unitStage": 2,
+  "unitStages": 2
+}

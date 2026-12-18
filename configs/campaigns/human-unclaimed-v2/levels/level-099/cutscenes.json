@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-099",
+  "clips": [
+    {
+      "id": "level-099-clip-opening",
+      "phase": "opening",
+      "assetId": "level-099-video-opening",
+      "enabled": false,
+      "triggerId": "level-099-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-099-opening",
+      "fallback": "dialogue",
+      "brief": "主角依次展示异常订单、长期库存、寄存试验和替代能源数据。阎王不是等哭诉就改制的工具人，陆衡也说明负载不能靠口号消失。最终停止自动抽离，建立人工复核、寄存与普通余灵回收制度。"
+    },
+    {
+      "id": "level-099-clip-during",
+      "phase": "during",
+      "assetId": "level-099-video-during",
+      "enabled": false,
+      "triggerId": "level-099-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-099-during",
+      "fallback": "dialogue",
+      "brief": "主角依次展示异常订单、长期库存、寄存试验和替代能源数据。阎王不是等哭诉就改制的工具人，陆衡也说明负载不能靠口号消失。最终停止自动抽离，建立人工复核、寄存与普通余灵回收制度。"
+    },
+    {
+      "id": "level-099-clip-ending",
+      "phase": "ending",
+      "assetId": "level-099-video-ending",
+      "enabled": false,
+      "triggerId": "level-099-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-099-ending",
+      "fallback": "dialogue",
+      "brief": "亡者按本人选择离开或寄存。主角只要求恢复工资和宿舍，“另外猫得有编制”。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

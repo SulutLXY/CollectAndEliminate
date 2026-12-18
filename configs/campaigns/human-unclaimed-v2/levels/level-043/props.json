@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "levelId": "level-043",
+  "categories": [
+    {
+      "id": "category-ef1cd5fb2a96",
+      "name": "订单标签",
+      "assetIds": [
+        "prop-ef1cd5fb2a96"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-601323a5c983",
+      "name": "包装盒",
+      "assetIds": [
+        "prop-601323a5c983"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-d4d51c5c506d",
+      "name": "电子纸扎",
+      "assetIds": [
+        "prop-d4d51c5c506d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-7981b6179b5e",
+      "name": "旧家具",
+      "assetIds": [
+        "prop-7981b6179b5e"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-f9f48ee27513",
+      "name": "旧衣物",
+      "assetIds": [
+        "prop-f9f48ee27513"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-7b50017ae47e",
+      "name": "照片",
+      "assetIds": [
+        "prop-7b50017ae47e"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-8362011f8e6d",
+      "name": "纸张",
+      "assetIds": [
+        "prop-8362011f8e6d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-6a1db5c1a87d",
+      "name": "金属用品",
+      "assetIds": [
+        "prop-6a1db5c1a87d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-f8b0d11c8b7a",
+      "name": "电子设备",
+      "assetIds": [
+        "prop-f8b0d11c8b7a"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-126c07af6e92",
+      "name": "塑料制品",
+      "assetIds": [
+        "prop-126c07af6e92"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    }
+  ],
+  "keyProps": [],
+  "instances": [],
+  "notes": "补实际数量、款式、绑定ID与归一化轮廓；坐标只放场景Prefab。"
+}

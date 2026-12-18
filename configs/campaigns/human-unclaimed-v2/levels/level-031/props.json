@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "levelId": "level-031",
+  "categories": [
+    {
+      "id": "category-55091a73fc89",
+      "name": "舞鞋",
+      "assetIds": [
+        "prop-55091a73fc89"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-daf2e4facaa7",
+      "name": "音乐设备",
+      "assetIds": [
+        "prop-daf2e4facaa7"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-f892078afded",
+      "name": "活动物品",
+      "assetIds": [
+        "prop-f892078afded"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-7b50017ae47e",
+      "name": "照片",
+      "assetIds": [
+        "prop-7b50017ae47e"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-2b5b8dcea428",
+      "name": "票根",
+      "assetIds": [
+        "prop-2b5b8dcea428"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-0aae905ecea0",
+      "name": "花卉",
+      "assetIds": [
+        "prop-0aae905ecea0"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-be24524d45a7",
+      "name": "服装",
+      "assetIds": [
+        "prop-be24524d45a7"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-97e7141015fb",
+      "name": "茶具",
+      "assetIds": [
+        "prop-97e7141015fb"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-8362011f8e6d",
+      "name": "纸张",
+      "assetIds": [
+        "prop-8362011f8e6d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-fb48923cab72",
+      "name": "灯光用品",
+      "assetIds": [
+        "prop-fb48923cab72"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    }
+  ],
+  "keyProps": [
+    {
+      "assetId": "level-031-key-prop-01",
+      "sourceField": "特别遗物与收尾",
+      "description": "写着两人名字却从未使用过的双人票。老奶奶后来加入舞蹈队，狐仙把宣传语改成“先学会把话说完”。",
+      "instanceId": null,
+      "revealTriggerId": "level-031-discovery",
+      "status": "outline"
+    }
+  ],
+  "instances": [],
+  "notes": "补实际数量、款式、绑定ID与归一化轮廓；坐标只放场景Prefab。"
+}

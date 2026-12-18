@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "levelId": "level-042",
+  "categories": [
+    {
+      "id": "category-2e07333c8c74",
+      "name": "手机",
+      "assetIds": [
+        "prop-2e07333c8c74"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-242485fbeb77",
+      "name": "电话卡",
+      "assetIds": [
+        "prop-242485fbeb77"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-8888bd564ea5",
+      "name": "话术本",
+      "assetIds": [
+        "prop-8888bd564ea5"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-de40a3a7e95b",
+      "name": "转账凭证",
+      "assetIds": [
+        "prop-de40a3a7e95b"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-63e7b26f4139",
+      "name": "录音设备",
+      "assetIds": [
+        "prop-63e7b26f4139"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-4f153b189439",
+      "name": "存储卡",
+      "assetIds": [
+        "prop-4f153b189439"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-aef0eb27f2c8",
+      "name": "纸质单据",
+      "assetIds": [
+        "prop-aef0eb27f2c8"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-379bf89233bc",
+      "name": "电子零件",
+      "assetIds": [
+        "prop-379bf89233bc"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-22083d4c3246",
+      "name": "家庭照片",
+      "assetIds": [
+        "prop-22083d4c3246"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-cf63cd9de4fb",
+      "name": "充电设备",
+      "assetIds": [
+        "prop-cf63cd9de4fb"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    }
+  ],
+  "keyProps": [
+    {
+      "assetId": "level-042-key-prop-01",
+      "sourceField": "特别遗物与收尾",
+      "description": "老人家只接家人电话的旧座机。钟馗临走提醒：“能偷灵气的地方，不止阳间这一处。”",
+      "instanceId": null,
+      "revealTriggerId": "level-042-discovery",
+      "status": "outline"
+    }
+  ],
+  "instances": [],
+  "notes": "补实际数量、款式、绑定ID与归一化轮廓；坐标只放场景Prefab。"
+}

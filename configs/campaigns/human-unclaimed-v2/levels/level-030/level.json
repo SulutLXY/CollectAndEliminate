@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-030",
+  "number": 30,
+  "title": "给老伴找一个以后",
+  "chapterId": "chapter-03",
+  "type": "常规单元第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-029",
+  "nextLevelId": "level-031",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "fox-matchmaker",
+    "unit-029-031-npc-9d804e3a0f59",
+    "unit-029-031-npc-bb1adff50edb"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-030/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-030/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-030/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-030/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-030/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 30 关｜给老伴找一个以后"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-66cfc2ba39c8",
+      "category-0c7403f7fd26",
+      "category-f55106548967",
+      "category-63f233b4ffa2",
+      "category-fde0277e041d",
+      "category-c9761925c500",
+      "category-0d54d9888ea0",
+      "category-8362011f8e6d",
+      "category-b079305a424b",
+      "category-88a8deb2d430"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-029-031",
+  "unitStage": 2,
+  "unitStages": 3
+}

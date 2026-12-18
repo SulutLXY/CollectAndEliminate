@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-009",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "unit-008-010-npc-4bb7b8a9013d"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-009-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 2 关。 直播平台脸模素材库（被盗脸模与画皮旧面谱集中存放，是其执念被系统扣押的位置）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-009-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "平台批量生成“永远微笑、永不离职”的虚拟主播。主管自豪介绍新脸模不会老、不会请假，马面问会不会讨薪，主管立刻结束参观。报废区所有假脸同时睁眼，却先统一念出平台欢迎词。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-009-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-009-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "玩家必须在素材格式化前收齐真实物品，找到被归进“低商业价值”的旧面谱。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-009-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-009-quote-001",
+      "phase": "during",
+      "text": "永远微笑、永不离职",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-009-quote-002",
+      "phase": "ending",
+      "text": "低商业价值",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "平台批量生成“永远微笑、永不离职”的虚拟主播。主管自豪介绍新脸模不会老、不会请假，马面问会不会讨薪，主管立刻结束参观。报废区所有假脸同时睁眼，却先统一念出平台欢迎词。",
+    "关尾": "玩家必须在素材格式化前收齐真实物品，找到被归进“低商业价值”的旧面谱。"
+  }
+}

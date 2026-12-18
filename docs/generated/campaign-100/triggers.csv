@@ -1,0 +1,501 @@
+﻿levelId,id,event,sequenceId,oncePerAttempt,videoClipId,condition,enabled,status
+level-001,level-001-opening,level-enter,level-001-opening,True,level-001-clip-opening,{},False,needs-binding
+level-001,level-001-during,collection-progress,level-001-during,True,level-001-clip-during,"{""threshold"": null}",False,needs-binding
+level-001,level-001-discovery,key-prop-revealed,level-001-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-001,level-001-ending,level-completed,level-001-ending,True,level-001-clip-ending,{},False,needs-binding
+level-001,level-001-failure,level-failed,level-001-failure,True,,{},False,needs-binding
+level-002,level-002-opening,level-enter,level-002-opening,True,level-002-clip-opening,{},False,needs-binding
+level-002,level-002-during,collection-progress,level-002-during,True,level-002-clip-during,"{""threshold"": null}",False,needs-binding
+level-002,level-002-discovery,key-prop-revealed,level-002-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-002,level-002-ending,level-completed,level-002-ending,True,level-002-clip-ending,{},False,needs-binding
+level-002,level-002-failure,level-failed,level-002-failure,True,,{},False,needs-binding
+level-003,level-003-opening,level-enter,level-003-opening,True,level-003-clip-opening,{},False,needs-binding
+level-003,level-003-during,collection-progress,level-003-during,True,level-003-clip-during,"{""threshold"": null}",False,needs-binding
+level-003,level-003-discovery,key-prop-revealed,level-003-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-003,level-003-ending,level-completed,level-003-ending,True,level-003-clip-ending,{},False,needs-binding
+level-003,level-003-failure,level-failed,level-003-failure,True,,{},False,needs-binding
+level-004,level-004-opening,level-enter,level-004-opening,True,level-004-clip-opening,{},False,needs-binding
+level-004,level-004-during,collection-progress,level-004-during,True,level-004-clip-during,"{""threshold"": null}",False,needs-binding
+level-004,level-004-discovery,key-prop-revealed,level-004-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-004,level-004-ending,level-completed,level-004-ending,True,level-004-clip-ending,{},False,needs-binding
+level-004,level-004-failure,level-failed,level-004-failure,True,,{},False,needs-binding
+level-005,level-005-opening,level-enter,level-005-opening,True,level-005-clip-opening,{},False,needs-binding
+level-005,level-005-during,collection-progress,level-005-during,True,level-005-clip-during,"{""threshold"": null}",False,needs-binding
+level-005,level-005-discovery,key-prop-revealed,level-005-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-005,level-005-ending,level-completed,level-005-ending,True,level-005-clip-ending,{},False,needs-binding
+level-005,level-005-failure,level-failed,level-005-failure,True,,{},False,needs-binding
+level-006,level-006-opening,level-enter,level-006-opening,True,level-006-clip-opening,{},False,needs-binding
+level-006,level-006-during,collection-progress,level-006-during,True,level-006-clip-during,"{""threshold"": null}",False,needs-binding
+level-006,level-006-discovery,key-prop-revealed,level-006-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-006,level-006-ending,level-completed,level-006-ending,True,level-006-clip-ending,{},False,needs-binding
+level-006,level-006-failure,level-failed,level-006-failure,True,,{},False,needs-binding
+level-007,level-007-opening,level-enter,level-007-opening,True,level-007-clip-opening,{},False,needs-binding
+level-007,level-007-during,collection-progress,level-007-during,True,level-007-clip-during,"{""threshold"": null}",False,needs-binding
+level-007,level-007-discovery,key-prop-revealed,level-007-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-007,level-007-ending,level-completed,level-007-ending,True,level-007-clip-ending,{},False,needs-binding
+level-007,level-007-failure,level-failed,level-007-failure,True,,{},False,needs-binding
+level-008,level-008-opening,level-enter,level-008-opening,True,level-008-clip-opening,{},False,needs-binding
+level-008,level-008-during,collection-progress,level-008-during,True,level-008-clip-during,"{""threshold"": null}",False,needs-binding
+level-008,level-008-discovery,key-prop-revealed,level-008-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-008,level-008-ending,level-completed,level-008-ending,True,level-008-clip-ending,{},False,needs-binding
+level-008,level-008-failure,level-failed,level-008-failure,True,,{},False,needs-binding
+level-009,level-009-opening,level-enter,level-009-opening,True,level-009-clip-opening,{},False,needs-binding
+level-009,level-009-during,collection-progress,level-009-during,True,level-009-clip-during,"{""threshold"": null}",False,needs-binding
+level-009,level-009-discovery,key-prop-revealed,level-009-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-009,level-009-ending,level-completed,level-009-ending,True,level-009-clip-ending,{},False,needs-binding
+level-009,level-009-failure,level-failed,level-009-failure,True,,{},False,needs-binding
+level-010,level-010-opening,level-enter,level-010-opening,True,level-010-clip-opening,{},False,needs-binding
+level-010,level-010-during,collection-progress,level-010-during,True,level-010-clip-during,"{""threshold"": null}",False,needs-binding
+level-010,level-010-discovery,key-prop-revealed,level-010-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-010,level-010-ending,level-completed,level-010-ending,True,level-010-clip-ending,{},False,needs-binding
+level-010,level-010-failure,level-failed,level-010-failure,True,,{},False,needs-binding
+level-011,level-011-opening,level-enter,level-011-opening,True,level-011-clip-opening,{},False,needs-binding
+level-011,level-011-during,collection-progress,level-011-during,True,level-011-clip-during,"{""threshold"": null}",False,needs-binding
+level-011,level-011-discovery,key-prop-revealed,level-011-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-011,level-011-ending,level-completed,level-011-ending,True,level-011-clip-ending,{},False,needs-binding
+level-011,level-011-failure,level-failed,level-011-failure,True,,{},False,needs-binding
+level-012,level-012-opening,level-enter,level-012-opening,True,level-012-clip-opening,{},False,needs-binding
+level-012,level-012-during,collection-progress,level-012-during,True,level-012-clip-during,"{""threshold"": null}",False,needs-binding
+level-012,level-012-discovery,key-prop-revealed,level-012-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-012,level-012-ending,level-completed,level-012-ending,True,level-012-clip-ending,{},False,needs-binding
+level-012,level-012-failure,level-failed,level-012-failure,True,,{},False,needs-binding
+level-013,level-013-opening,level-enter,level-013-opening,True,level-013-clip-opening,{},False,needs-binding
+level-013,level-013-during,collection-progress,level-013-during,True,level-013-clip-during,"{""threshold"": null}",False,needs-binding
+level-013,level-013-discovery,key-prop-revealed,level-013-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-013,level-013-ending,level-completed,level-013-ending,True,level-013-clip-ending,{},False,needs-binding
+level-013,level-013-failure,level-failed,level-013-failure,True,,{},False,needs-binding
+level-014,level-014-opening,level-enter,level-014-opening,True,level-014-clip-opening,{},False,needs-binding
+level-014,level-014-during,collection-progress,level-014-during,True,level-014-clip-during,"{""threshold"": null}",False,needs-binding
+level-014,level-014-discovery,key-prop-revealed,level-014-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-014,level-014-ending,level-completed,level-014-ending,True,level-014-clip-ending,{},False,needs-binding
+level-014,level-014-failure,level-failed,level-014-failure,True,,{},False,needs-binding
+level-015,level-015-opening,level-enter,level-015-opening,True,level-015-clip-opening,{},False,needs-binding
+level-015,level-015-during,collection-progress,level-015-during,True,level-015-clip-during,"{""threshold"": null}",False,needs-binding
+level-015,level-015-discovery,key-prop-revealed,level-015-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-015,level-015-ending,level-completed,level-015-ending,True,level-015-clip-ending,{},False,needs-binding
+level-015,level-015-failure,level-failed,level-015-failure,True,,{},False,needs-binding
+level-016,level-016-opening,level-enter,level-016-opening,True,level-016-clip-opening,{},False,needs-binding
+level-016,level-016-during,collection-progress,level-016-during,True,level-016-clip-during,"{""threshold"": null}",False,needs-binding
+level-016,level-016-discovery,key-prop-revealed,level-016-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-016,level-016-ending,level-completed,level-016-ending,True,level-016-clip-ending,{},False,needs-binding
+level-016,level-016-failure,level-failed,level-016-failure,True,,{},False,needs-binding
+level-017,level-017-opening,level-enter,level-017-opening,True,level-017-clip-opening,{},False,needs-binding
+level-017,level-017-during,collection-progress,level-017-during,True,level-017-clip-during,"{""threshold"": null}",False,needs-binding
+level-017,level-017-discovery,key-prop-revealed,level-017-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-017,level-017-ending,level-completed,level-017-ending,True,level-017-clip-ending,{},False,needs-binding
+level-017,level-017-failure,level-failed,level-017-failure,True,,{},False,needs-binding
+level-018,level-018-opening,level-enter,level-018-opening,True,level-018-clip-opening,{},False,needs-binding
+level-018,level-018-during,collection-progress,level-018-during,True,level-018-clip-during,"{""threshold"": null}",False,needs-binding
+level-018,level-018-discovery,key-prop-revealed,level-018-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-018,level-018-ending,level-completed,level-018-ending,True,level-018-clip-ending,{},False,needs-binding
+level-018,level-018-failure,level-failed,level-018-failure,True,,{},False,needs-binding
+level-019,level-019-opening,level-enter,level-019-opening,True,level-019-clip-opening,{},False,needs-binding
+level-019,level-019-during,collection-progress,level-019-during,True,level-019-clip-during,"{""threshold"": null}",False,needs-binding
+level-019,level-019-discovery,key-prop-revealed,level-019-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-019,level-019-ending,level-completed,level-019-ending,True,level-019-clip-ending,{},False,needs-binding
+level-019,level-019-failure,level-failed,level-019-failure,True,,{},False,needs-binding
+level-020,level-020-opening,level-enter,level-020-opening,True,level-020-clip-opening,{},False,needs-binding
+level-020,level-020-during,collection-progress,level-020-during,True,level-020-clip-during,"{""threshold"": null}",False,needs-binding
+level-020,level-020-discovery,key-prop-revealed,level-020-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-020,level-020-ending,level-completed,level-020-ending,True,level-020-clip-ending,{},False,needs-binding
+level-020,level-020-failure,level-failed,level-020-failure,True,,{},False,needs-binding
+level-021,level-021-opening,level-enter,level-021-opening,True,level-021-clip-opening,{},False,needs-binding
+level-021,level-021-during,collection-progress,level-021-during,True,level-021-clip-during,"{""threshold"": null}",False,needs-binding
+level-021,level-021-discovery,key-prop-revealed,level-021-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-021,level-021-ending,level-completed,level-021-ending,True,level-021-clip-ending,{},False,needs-binding
+level-021,level-021-failure,level-failed,level-021-failure,True,,{},False,needs-binding
+level-022,level-022-opening,level-enter,level-022-opening,True,level-022-clip-opening,{},False,needs-binding
+level-022,level-022-during,collection-progress,level-022-during,True,level-022-clip-during,"{""threshold"": null}",False,needs-binding
+level-022,level-022-discovery,key-prop-revealed,level-022-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-022,level-022-ending,level-completed,level-022-ending,True,level-022-clip-ending,{},False,needs-binding
+level-022,level-022-failure,level-failed,level-022-failure,True,,{},False,needs-binding
+level-023,level-023-opening,level-enter,level-023-opening,True,level-023-clip-opening,{},False,needs-binding
+level-023,level-023-during,collection-progress,level-023-during,True,level-023-clip-during,"{""threshold"": null}",False,needs-binding
+level-023,level-023-discovery,key-prop-revealed,level-023-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-023,level-023-ending,level-completed,level-023-ending,True,level-023-clip-ending,{},False,needs-binding
+level-023,level-023-failure,level-failed,level-023-failure,True,,{},False,needs-binding
+level-024,level-024-opening,level-enter,level-024-opening,True,level-024-clip-opening,{},False,needs-binding
+level-024,level-024-during,collection-progress,level-024-during,True,level-024-clip-during,"{""threshold"": null}",False,needs-binding
+level-024,level-024-discovery,key-prop-revealed,level-024-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-024,level-024-ending,level-completed,level-024-ending,True,level-024-clip-ending,{},False,needs-binding
+level-024,level-024-failure,level-failed,level-024-failure,True,,{},False,needs-binding
+level-025,level-025-opening,level-enter,level-025-opening,True,level-025-clip-opening,{},False,needs-binding
+level-025,level-025-during,collection-progress,level-025-during,True,level-025-clip-during,"{""threshold"": null}",False,needs-binding
+level-025,level-025-discovery,key-prop-revealed,level-025-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-025,level-025-ending,level-completed,level-025-ending,True,level-025-clip-ending,{},False,needs-binding
+level-025,level-025-failure,level-failed,level-025-failure,True,,{},False,needs-binding
+level-026,level-026-opening,level-enter,level-026-opening,True,level-026-clip-opening,{},False,needs-binding
+level-026,level-026-during,collection-progress,level-026-during,True,level-026-clip-during,"{""threshold"": null}",False,needs-binding
+level-026,level-026-discovery,key-prop-revealed,level-026-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-026,level-026-ending,level-completed,level-026-ending,True,level-026-clip-ending,{},False,needs-binding
+level-026,level-026-failure,level-failed,level-026-failure,True,,{},False,needs-binding
+level-027,level-027-opening,level-enter,level-027-opening,True,level-027-clip-opening,{},False,needs-binding
+level-027,level-027-during,collection-progress,level-027-during,True,level-027-clip-during,"{""threshold"": null}",False,needs-binding
+level-027,level-027-discovery,key-prop-revealed,level-027-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-027,level-027-ending,level-completed,level-027-ending,True,level-027-clip-ending,{},False,needs-binding
+level-027,level-027-failure,level-failed,level-027-failure,True,,{},False,needs-binding
+level-028,level-028-opening,level-enter,level-028-opening,True,level-028-clip-opening,{},False,needs-binding
+level-028,level-028-during,collection-progress,level-028-during,True,level-028-clip-during,"{""threshold"": null}",False,needs-binding
+level-028,level-028-discovery,key-prop-revealed,level-028-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-028,level-028-ending,level-completed,level-028-ending,True,level-028-clip-ending,{},False,needs-binding
+level-028,level-028-failure,level-failed,level-028-failure,True,,{},False,needs-binding
+level-029,level-029-opening,level-enter,level-029-opening,True,level-029-clip-opening,{},False,needs-binding
+level-029,level-029-during,collection-progress,level-029-during,True,level-029-clip-during,"{""threshold"": null}",False,needs-binding
+level-029,level-029-discovery,key-prop-revealed,level-029-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-029,level-029-ending,level-completed,level-029-ending,True,level-029-clip-ending,{},False,needs-binding
+level-029,level-029-failure,level-failed,level-029-failure,True,,{},False,needs-binding
+level-030,level-030-opening,level-enter,level-030-opening,True,level-030-clip-opening,{},False,needs-binding
+level-030,level-030-during,collection-progress,level-030-during,True,level-030-clip-during,"{""threshold"": null}",False,needs-binding
+level-030,level-030-discovery,key-prop-revealed,level-030-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-030,level-030-ending,level-completed,level-030-ending,True,level-030-clip-ending,{},False,needs-binding
+level-030,level-030-failure,level-failed,level-030-failure,True,,{},False,needs-binding
+level-031,level-031-opening,level-enter,level-031-opening,True,level-031-clip-opening,{},False,needs-binding
+level-031,level-031-during,collection-progress,level-031-during,True,level-031-clip-during,"{""threshold"": null}",False,needs-binding
+level-031,level-031-discovery,key-prop-revealed,level-031-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-031,level-031-ending,level-completed,level-031-ending,True,level-031-clip-ending,{},False,needs-binding
+level-031,level-031-failure,level-failed,level-031-failure,True,,{},False,needs-binding
+level-032,level-032-opening,level-enter,level-032-opening,True,level-032-clip-opening,{},False,needs-binding
+level-032,level-032-during,collection-progress,level-032-during,True,level-032-clip-during,"{""threshold"": null}",False,needs-binding
+level-032,level-032-discovery,key-prop-revealed,level-032-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-032,level-032-ending,level-completed,level-032-ending,True,level-032-clip-ending,{},False,needs-binding
+level-032,level-032-failure,level-failed,level-032-failure,True,,{},False,needs-binding
+level-033,level-033-opening,level-enter,level-033-opening,True,level-033-clip-opening,{},False,needs-binding
+level-033,level-033-during,collection-progress,level-033-during,True,level-033-clip-during,"{""threshold"": null}",False,needs-binding
+level-033,level-033-discovery,key-prop-revealed,level-033-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-033,level-033-ending,level-completed,level-033-ending,True,level-033-clip-ending,{},False,needs-binding
+level-033,level-033-failure,level-failed,level-033-failure,True,,{},False,needs-binding
+level-034,level-034-opening,level-enter,level-034-opening,True,level-034-clip-opening,{},False,needs-binding
+level-034,level-034-during,collection-progress,level-034-during,True,level-034-clip-during,"{""threshold"": null}",False,needs-binding
+level-034,level-034-discovery,key-prop-revealed,level-034-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-034,level-034-ending,level-completed,level-034-ending,True,level-034-clip-ending,{},False,needs-binding
+level-034,level-034-failure,level-failed,level-034-failure,True,,{},False,needs-binding
+level-035,level-035-opening,level-enter,level-035-opening,True,level-035-clip-opening,{},False,needs-binding
+level-035,level-035-during,collection-progress,level-035-during,True,level-035-clip-during,"{""threshold"": null}",False,needs-binding
+level-035,level-035-discovery,key-prop-revealed,level-035-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-035,level-035-ending,level-completed,level-035-ending,True,level-035-clip-ending,{},False,needs-binding
+level-035,level-035-failure,level-failed,level-035-failure,True,,{},False,needs-binding
+level-036,level-036-opening,level-enter,level-036-opening,True,level-036-clip-opening,{},False,needs-binding
+level-036,level-036-during,collection-progress,level-036-during,True,level-036-clip-during,"{""threshold"": null}",False,needs-binding
+level-036,level-036-discovery,key-prop-revealed,level-036-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-036,level-036-ending,level-completed,level-036-ending,True,level-036-clip-ending,{},False,needs-binding
+level-036,level-036-failure,level-failed,level-036-failure,True,,{},False,needs-binding
+level-037,level-037-opening,level-enter,level-037-opening,True,level-037-clip-opening,{},False,needs-binding
+level-037,level-037-during,collection-progress,level-037-during,True,level-037-clip-during,"{""threshold"": null}",False,needs-binding
+level-037,level-037-discovery,key-prop-revealed,level-037-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-037,level-037-ending,level-completed,level-037-ending,True,level-037-clip-ending,{},False,needs-binding
+level-037,level-037-failure,level-failed,level-037-failure,True,,{},False,needs-binding
+level-038,level-038-opening,level-enter,level-038-opening,True,level-038-clip-opening,{},False,needs-binding
+level-038,level-038-during,collection-progress,level-038-during,True,level-038-clip-during,"{""threshold"": null}",False,needs-binding
+level-038,level-038-discovery,key-prop-revealed,level-038-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-038,level-038-ending,level-completed,level-038-ending,True,level-038-clip-ending,{},False,needs-binding
+level-038,level-038-failure,level-failed,level-038-failure,True,,{},False,needs-binding
+level-039,level-039-opening,level-enter,level-039-opening,True,level-039-clip-opening,{},False,needs-binding
+level-039,level-039-during,collection-progress,level-039-during,True,level-039-clip-during,"{""threshold"": null}",False,needs-binding
+level-039,level-039-discovery,key-prop-revealed,level-039-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-039,level-039-ending,level-completed,level-039-ending,True,level-039-clip-ending,{},False,needs-binding
+level-039,level-039-failure,level-failed,level-039-failure,True,,{},False,needs-binding
+level-040,level-040-opening,level-enter,level-040-opening,True,level-040-clip-opening,{},False,needs-binding
+level-040,level-040-during,collection-progress,level-040-during,True,level-040-clip-during,"{""threshold"": null}",False,needs-binding
+level-040,level-040-discovery,key-prop-revealed,level-040-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-040,level-040-ending,level-completed,level-040-ending,True,level-040-clip-ending,{},False,needs-binding
+level-040,level-040-failure,level-failed,level-040-failure,True,,{},False,needs-binding
+level-041,level-041-opening,level-enter,level-041-opening,True,level-041-clip-opening,{},False,needs-binding
+level-041,level-041-during,collection-progress,level-041-during,True,level-041-clip-during,"{""threshold"": null}",False,needs-binding
+level-041,level-041-discovery,key-prop-revealed,level-041-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-041,level-041-ending,level-completed,level-041-ending,True,level-041-clip-ending,{},False,needs-binding
+level-041,level-041-failure,level-failed,level-041-failure,True,,{},False,needs-binding
+level-042,level-042-opening,level-enter,level-042-opening,True,level-042-clip-opening,{},False,needs-binding
+level-042,level-042-during,collection-progress,level-042-during,True,level-042-clip-during,"{""threshold"": null}",False,needs-binding
+level-042,level-042-discovery,key-prop-revealed,level-042-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-042,level-042-ending,level-completed,level-042-ending,True,level-042-clip-ending,{},False,needs-binding
+level-042,level-042-failure,level-failed,level-042-failure,True,,{},False,needs-binding
+level-043,level-043-opening,level-enter,level-043-opening,True,level-043-clip-opening,{},False,needs-binding
+level-043,level-043-during,collection-progress,level-043-during,True,level-043-clip-during,"{""threshold"": null}",False,needs-binding
+level-043,level-043-discovery,key-prop-revealed,level-043-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-043,level-043-ending,level-completed,level-043-ending,True,level-043-clip-ending,{},False,needs-binding
+level-043,level-043-failure,level-failed,level-043-failure,True,,{},False,needs-binding
+level-044,level-044-opening,level-enter,level-044-opening,True,level-044-clip-opening,{},False,needs-binding
+level-044,level-044-during,collection-progress,level-044-during,True,level-044-clip-during,"{""threshold"": null}",False,needs-binding
+level-044,level-044-discovery,key-prop-revealed,level-044-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-044,level-044-ending,level-completed,level-044-ending,True,level-044-clip-ending,{},False,needs-binding
+level-044,level-044-failure,level-failed,level-044-failure,True,,{},False,needs-binding
+level-045,level-045-opening,level-enter,level-045-opening,True,level-045-clip-opening,{},False,needs-binding
+level-045,level-045-during,collection-progress,level-045-during,True,level-045-clip-during,"{""threshold"": null}",False,needs-binding
+level-045,level-045-discovery,key-prop-revealed,level-045-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-045,level-045-ending,level-completed,level-045-ending,True,level-045-clip-ending,{},False,needs-binding
+level-045,level-045-failure,level-failed,level-045-failure,True,,{},False,needs-binding
+level-046,level-046-opening,level-enter,level-046-opening,True,level-046-clip-opening,{},False,needs-binding
+level-046,level-046-during,collection-progress,level-046-during,True,level-046-clip-during,"{""threshold"": null}",False,needs-binding
+level-046,level-046-discovery,key-prop-revealed,level-046-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-046,level-046-ending,level-completed,level-046-ending,True,level-046-clip-ending,{},False,needs-binding
+level-046,level-046-failure,level-failed,level-046-failure,True,,{},False,needs-binding
+level-047,level-047-opening,level-enter,level-047-opening,True,level-047-clip-opening,{},False,needs-binding
+level-047,level-047-during,collection-progress,level-047-during,True,level-047-clip-during,"{""threshold"": null}",False,needs-binding
+level-047,level-047-discovery,key-prop-revealed,level-047-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-047,level-047-ending,level-completed,level-047-ending,True,level-047-clip-ending,{},False,needs-binding
+level-047,level-047-failure,level-failed,level-047-failure,True,,{},False,needs-binding
+level-048,level-048-opening,level-enter,level-048-opening,True,level-048-clip-opening,{},False,needs-binding
+level-048,level-048-during,collection-progress,level-048-during,True,level-048-clip-during,"{""threshold"": null}",False,needs-binding
+level-048,level-048-discovery,key-prop-revealed,level-048-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-048,level-048-ending,level-completed,level-048-ending,True,level-048-clip-ending,{},False,needs-binding
+level-048,level-048-failure,level-failed,level-048-failure,True,,{},False,needs-binding
+level-049,level-049-opening,level-enter,level-049-opening,True,level-049-clip-opening,{},False,needs-binding
+level-049,level-049-during,collection-progress,level-049-during,True,level-049-clip-during,"{""threshold"": null}",False,needs-binding
+level-049,level-049-discovery,key-prop-revealed,level-049-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-049,level-049-ending,level-completed,level-049-ending,True,level-049-clip-ending,{},False,needs-binding
+level-049,level-049-failure,level-failed,level-049-failure,True,,{},False,needs-binding
+level-050,level-050-opening,level-enter,level-050-opening,True,level-050-clip-opening,{},False,needs-binding
+level-050,level-050-during,collection-progress,level-050-during,True,level-050-clip-during,"{""threshold"": null}",False,needs-binding
+level-050,level-050-discovery,key-prop-revealed,level-050-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-050,level-050-ending,level-completed,level-050-ending,True,level-050-clip-ending,{},False,needs-binding
+level-050,level-050-failure,level-failed,level-050-failure,True,,{},False,needs-binding
+level-051,level-051-opening,level-enter,level-051-opening,True,level-051-clip-opening,{},False,needs-binding
+level-051,level-051-during,collection-progress,level-051-during,True,level-051-clip-during,"{""threshold"": null}",False,needs-binding
+level-051,level-051-discovery,key-prop-revealed,level-051-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-051,level-051-ending,level-completed,level-051-ending,True,level-051-clip-ending,{},False,needs-binding
+level-051,level-051-failure,level-failed,level-051-failure,True,,{},False,needs-binding
+level-052,level-052-opening,level-enter,level-052-opening,True,level-052-clip-opening,{},False,needs-binding
+level-052,level-052-during,collection-progress,level-052-during,True,level-052-clip-during,"{""threshold"": null}",False,needs-binding
+level-052,level-052-discovery,key-prop-revealed,level-052-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-052,level-052-ending,level-completed,level-052-ending,True,level-052-clip-ending,{},False,needs-binding
+level-052,level-052-failure,level-failed,level-052-failure,True,,{},False,needs-binding
+level-053,level-053-opening,level-enter,level-053-opening,True,level-053-clip-opening,{},False,needs-binding
+level-053,level-053-during,collection-progress,level-053-during,True,level-053-clip-during,"{""threshold"": null}",False,needs-binding
+level-053,level-053-discovery,key-prop-revealed,level-053-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-053,level-053-ending,level-completed,level-053-ending,True,level-053-clip-ending,{},False,needs-binding
+level-053,level-053-failure,level-failed,level-053-failure,True,,{},False,needs-binding
+level-054,level-054-opening,level-enter,level-054-opening,True,level-054-clip-opening,{},False,needs-binding
+level-054,level-054-during,collection-progress,level-054-during,True,level-054-clip-during,"{""threshold"": null}",False,needs-binding
+level-054,level-054-discovery,key-prop-revealed,level-054-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-054,level-054-ending,level-completed,level-054-ending,True,level-054-clip-ending,{},False,needs-binding
+level-054,level-054-failure,level-failed,level-054-failure,True,,{},False,needs-binding
+level-055,level-055-opening,level-enter,level-055-opening,True,level-055-clip-opening,{},False,needs-binding
+level-055,level-055-during,collection-progress,level-055-during,True,level-055-clip-during,"{""threshold"": null}",False,needs-binding
+level-055,level-055-discovery,key-prop-revealed,level-055-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-055,level-055-ending,level-completed,level-055-ending,True,level-055-clip-ending,{},False,needs-binding
+level-055,level-055-failure,level-failed,level-055-failure,True,,{},False,needs-binding
+level-056,level-056-opening,level-enter,level-056-opening,True,level-056-clip-opening,{},False,needs-binding
+level-056,level-056-during,collection-progress,level-056-during,True,level-056-clip-during,"{""threshold"": null}",False,needs-binding
+level-056,level-056-discovery,key-prop-revealed,level-056-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-056,level-056-ending,level-completed,level-056-ending,True,level-056-clip-ending,{},False,needs-binding
+level-056,level-056-failure,level-failed,level-056-failure,True,,{},False,needs-binding
+level-057,level-057-opening,level-enter,level-057-opening,True,level-057-clip-opening,{},False,needs-binding
+level-057,level-057-during,collection-progress,level-057-during,True,level-057-clip-during,"{""threshold"": null}",False,needs-binding
+level-057,level-057-discovery,key-prop-revealed,level-057-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-057,level-057-ending,level-completed,level-057-ending,True,level-057-clip-ending,{},False,needs-binding
+level-057,level-057-failure,level-failed,level-057-failure,True,,{},False,needs-binding
+level-058,level-058-opening,level-enter,level-058-opening,True,level-058-clip-opening,{},False,needs-binding
+level-058,level-058-during,collection-progress,level-058-during,True,level-058-clip-during,"{""threshold"": null}",False,needs-binding
+level-058,level-058-discovery,key-prop-revealed,level-058-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-058,level-058-ending,level-completed,level-058-ending,True,level-058-clip-ending,{},False,needs-binding
+level-058,level-058-failure,level-failed,level-058-failure,True,,{},False,needs-binding
+level-059,level-059-opening,level-enter,level-059-opening,True,level-059-clip-opening,{},False,needs-binding
+level-059,level-059-during,collection-progress,level-059-during,True,level-059-clip-during,"{""threshold"": null}",False,needs-binding
+level-059,level-059-discovery,key-prop-revealed,level-059-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-059,level-059-ending,level-completed,level-059-ending,True,level-059-clip-ending,{},False,needs-binding
+level-059,level-059-failure,level-failed,level-059-failure,True,,{},False,needs-binding
+level-060,level-060-opening,level-enter,level-060-opening,True,level-060-clip-opening,{},False,needs-binding
+level-060,level-060-during,collection-progress,level-060-during,True,level-060-clip-during,"{""threshold"": null}",False,needs-binding
+level-060,level-060-discovery,key-prop-revealed,level-060-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-060,level-060-ending,level-completed,level-060-ending,True,level-060-clip-ending,{},False,needs-binding
+level-060,level-060-failure,level-failed,level-060-failure,True,,{},False,needs-binding
+level-061,level-061-opening,level-enter,level-061-opening,True,level-061-clip-opening,{},False,needs-binding
+level-061,level-061-during,collection-progress,level-061-during,True,level-061-clip-during,"{""threshold"": null}",False,needs-binding
+level-061,level-061-discovery,key-prop-revealed,level-061-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-061,level-061-ending,level-completed,level-061-ending,True,level-061-clip-ending,{},False,needs-binding
+level-061,level-061-failure,level-failed,level-061-failure,True,,{},False,needs-binding
+level-062,level-062-opening,level-enter,level-062-opening,True,level-062-clip-opening,{},False,needs-binding
+level-062,level-062-during,collection-progress,level-062-during,True,level-062-clip-during,"{""threshold"": null}",False,needs-binding
+level-062,level-062-discovery,key-prop-revealed,level-062-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-062,level-062-ending,level-completed,level-062-ending,True,level-062-clip-ending,{},False,needs-binding
+level-062,level-062-failure,level-failed,level-062-failure,True,,{},False,needs-binding
+level-063,level-063-opening,level-enter,level-063-opening,True,level-063-clip-opening,{},False,needs-binding
+level-063,level-063-during,collection-progress,level-063-during,True,level-063-clip-during,"{""threshold"": null}",False,needs-binding
+level-063,level-063-discovery,key-prop-revealed,level-063-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-063,level-063-ending,level-completed,level-063-ending,True,level-063-clip-ending,{},False,needs-binding
+level-063,level-063-failure,level-failed,level-063-failure,True,,{},False,needs-binding
+level-064,level-064-opening,level-enter,level-064-opening,True,level-064-clip-opening,{},False,needs-binding
+level-064,level-064-during,collection-progress,level-064-during,True,level-064-clip-during,"{""threshold"": null}",False,needs-binding
+level-064,level-064-discovery,key-prop-revealed,level-064-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-064,level-064-ending,level-completed,level-064-ending,True,level-064-clip-ending,{},False,needs-binding
+level-064,level-064-failure,level-failed,level-064-failure,True,,{},False,needs-binding
+level-065,level-065-opening,level-enter,level-065-opening,True,level-065-clip-opening,{},False,needs-binding
+level-065,level-065-during,collection-progress,level-065-during,True,level-065-clip-during,"{""threshold"": null}",False,needs-binding
+level-065,level-065-discovery,key-prop-revealed,level-065-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-065,level-065-ending,level-completed,level-065-ending,True,level-065-clip-ending,{},False,needs-binding
+level-065,level-065-failure,level-failed,level-065-failure,True,,{},False,needs-binding
+level-066,level-066-opening,level-enter,level-066-opening,True,level-066-clip-opening,{},False,needs-binding
+level-066,level-066-during,collection-progress,level-066-during,True,level-066-clip-during,"{""threshold"": null}",False,needs-binding
+level-066,level-066-discovery,key-prop-revealed,level-066-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-066,level-066-ending,level-completed,level-066-ending,True,level-066-clip-ending,{},False,needs-binding
+level-066,level-066-failure,level-failed,level-066-failure,True,,{},False,needs-binding
+level-067,level-067-opening,level-enter,level-067-opening,True,level-067-clip-opening,{},False,needs-binding
+level-067,level-067-during,collection-progress,level-067-during,True,level-067-clip-during,"{""threshold"": null}",False,needs-binding
+level-067,level-067-discovery,key-prop-revealed,level-067-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-067,level-067-ending,level-completed,level-067-ending,True,level-067-clip-ending,{},False,needs-binding
+level-067,level-067-failure,level-failed,level-067-failure,True,,{},False,needs-binding
+level-068,level-068-opening,level-enter,level-068-opening,True,level-068-clip-opening,{},False,needs-binding
+level-068,level-068-during,collection-progress,level-068-during,True,level-068-clip-during,"{""threshold"": null}",False,needs-binding
+level-068,level-068-discovery,key-prop-revealed,level-068-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-068,level-068-ending,level-completed,level-068-ending,True,level-068-clip-ending,{},False,needs-binding
+level-068,level-068-failure,level-failed,level-068-failure,True,,{},False,needs-binding
+level-069,level-069-opening,level-enter,level-069-opening,True,level-069-clip-opening,{},False,needs-binding
+level-069,level-069-during,collection-progress,level-069-during,True,level-069-clip-during,"{""threshold"": null}",False,needs-binding
+level-069,level-069-discovery,key-prop-revealed,level-069-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-069,level-069-ending,level-completed,level-069-ending,True,level-069-clip-ending,{},False,needs-binding
+level-069,level-069-failure,level-failed,level-069-failure,True,,{},False,needs-binding
+level-070,level-070-opening,level-enter,level-070-opening,True,level-070-clip-opening,{},False,needs-binding
+level-070,level-070-during,collection-progress,level-070-during,True,level-070-clip-during,"{""threshold"": null}",False,needs-binding
+level-070,level-070-discovery,key-prop-revealed,level-070-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-070,level-070-ending,level-completed,level-070-ending,True,level-070-clip-ending,{},False,needs-binding
+level-070,level-070-failure,level-failed,level-070-failure,True,,{},False,needs-binding
+level-071,level-071-opening,level-enter,level-071-opening,True,level-071-clip-opening,{},False,needs-binding
+level-071,level-071-during,collection-progress,level-071-during,True,level-071-clip-during,"{""threshold"": null}",False,needs-binding
+level-071,level-071-discovery,key-prop-revealed,level-071-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-071,level-071-ending,level-completed,level-071-ending,True,level-071-clip-ending,{},False,needs-binding
+level-071,level-071-failure,level-failed,level-071-failure,True,,{},False,needs-binding
+level-072,level-072-opening,level-enter,level-072-opening,True,level-072-clip-opening,{},False,needs-binding
+level-072,level-072-during,collection-progress,level-072-during,True,level-072-clip-during,"{""threshold"": null}",False,needs-binding
+level-072,level-072-discovery,key-prop-revealed,level-072-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-072,level-072-ending,level-completed,level-072-ending,True,level-072-clip-ending,{},False,needs-binding
+level-072,level-072-failure,level-failed,level-072-failure,True,,{},False,needs-binding
+level-073,level-073-opening,level-enter,level-073-opening,True,level-073-clip-opening,{},False,needs-binding
+level-073,level-073-during,collection-progress,level-073-during,True,level-073-clip-during,"{""threshold"": null}",False,needs-binding
+level-073,level-073-discovery,key-prop-revealed,level-073-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-073,level-073-ending,level-completed,level-073-ending,True,level-073-clip-ending,{},False,needs-binding
+level-073,level-073-failure,level-failed,level-073-failure,True,,{},False,needs-binding
+level-074,level-074-opening,level-enter,level-074-opening,True,level-074-clip-opening,{},False,needs-binding
+level-074,level-074-during,collection-progress,level-074-during,True,level-074-clip-during,"{""threshold"": null}",False,needs-binding
+level-074,level-074-discovery,key-prop-revealed,level-074-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-074,level-074-ending,level-completed,level-074-ending,True,level-074-clip-ending,{},False,needs-binding
+level-074,level-074-failure,level-failed,level-074-failure,True,,{},False,needs-binding
+level-075,level-075-opening,level-enter,level-075-opening,True,level-075-clip-opening,{},False,needs-binding
+level-075,level-075-during,collection-progress,level-075-during,True,level-075-clip-during,"{""threshold"": null}",False,needs-binding
+level-075,level-075-discovery,key-prop-revealed,level-075-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-075,level-075-ending,level-completed,level-075-ending,True,level-075-clip-ending,{},False,needs-binding
+level-075,level-075-failure,level-failed,level-075-failure,True,,{},False,needs-binding
+level-076,level-076-opening,level-enter,level-076-opening,True,level-076-clip-opening,{},False,needs-binding
+level-076,level-076-during,collection-progress,level-076-during,True,level-076-clip-during,"{""threshold"": null}",False,needs-binding
+level-076,level-076-discovery,key-prop-revealed,level-076-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-076,level-076-ending,level-completed,level-076-ending,True,level-076-clip-ending,{},False,needs-binding
+level-076,level-076-failure,level-failed,level-076-failure,True,,{},False,needs-binding
+level-077,level-077-opening,level-enter,level-077-opening,True,level-077-clip-opening,{},False,needs-binding
+level-077,level-077-during,collection-progress,level-077-during,True,level-077-clip-during,"{""threshold"": null}",False,needs-binding
+level-077,level-077-discovery,key-prop-revealed,level-077-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-077,level-077-ending,level-completed,level-077-ending,True,level-077-clip-ending,{},False,needs-binding
+level-077,level-077-failure,level-failed,level-077-failure,True,,{},False,needs-binding
+level-078,level-078-opening,level-enter,level-078-opening,True,level-078-clip-opening,{},False,needs-binding
+level-078,level-078-during,collection-progress,level-078-during,True,level-078-clip-during,"{""threshold"": null}",False,needs-binding
+level-078,level-078-discovery,key-prop-revealed,level-078-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-078,level-078-ending,level-completed,level-078-ending,True,level-078-clip-ending,{},False,needs-binding
+level-078,level-078-failure,level-failed,level-078-failure,True,,{},False,needs-binding
+level-079,level-079-opening,level-enter,level-079-opening,True,level-079-clip-opening,{},False,needs-binding
+level-079,level-079-during,collection-progress,level-079-during,True,level-079-clip-during,"{""threshold"": null}",False,needs-binding
+level-079,level-079-discovery,key-prop-revealed,level-079-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-079,level-079-ending,level-completed,level-079-ending,True,level-079-clip-ending,{},False,needs-binding
+level-079,level-079-failure,level-failed,level-079-failure,True,,{},False,needs-binding
+level-080,level-080-opening,level-enter,level-080-opening,True,level-080-clip-opening,{},False,needs-binding
+level-080,level-080-during,collection-progress,level-080-during,True,level-080-clip-during,"{""threshold"": null}",False,needs-binding
+level-080,level-080-discovery,key-prop-revealed,level-080-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-080,level-080-ending,level-completed,level-080-ending,True,level-080-clip-ending,{},False,needs-binding
+level-080,level-080-failure,level-failed,level-080-failure,True,,{},False,needs-binding
+level-081,level-081-opening,level-enter,level-081-opening,True,level-081-clip-opening,{},False,needs-binding
+level-081,level-081-during,collection-progress,level-081-during,True,level-081-clip-during,"{""threshold"": null}",False,needs-binding
+level-081,level-081-discovery,key-prop-revealed,level-081-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-081,level-081-ending,level-completed,level-081-ending,True,level-081-clip-ending,{},False,needs-binding
+level-081,level-081-failure,level-failed,level-081-failure,True,,{},False,needs-binding
+level-082,level-082-opening,level-enter,level-082-opening,True,level-082-clip-opening,{},False,needs-binding
+level-082,level-082-during,collection-progress,level-082-during,True,level-082-clip-during,"{""threshold"": null}",False,needs-binding
+level-082,level-082-discovery,key-prop-revealed,level-082-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-082,level-082-ending,level-completed,level-082-ending,True,level-082-clip-ending,{},False,needs-binding
+level-082,level-082-failure,level-failed,level-082-failure,True,,{},False,needs-binding
+level-083,level-083-opening,level-enter,level-083-opening,True,level-083-clip-opening,{},False,needs-binding
+level-083,level-083-during,collection-progress,level-083-during,True,level-083-clip-during,"{""threshold"": null}",False,needs-binding
+level-083,level-083-discovery,key-prop-revealed,level-083-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-083,level-083-ending,level-completed,level-083-ending,True,level-083-clip-ending,{},False,needs-binding
+level-083,level-083-failure,level-failed,level-083-failure,True,,{},False,needs-binding
+level-084,level-084-opening,level-enter,level-084-opening,True,level-084-clip-opening,{},False,needs-binding
+level-084,level-084-during,collection-progress,level-084-during,True,level-084-clip-during,"{""threshold"": null}",False,needs-binding
+level-084,level-084-discovery,key-prop-revealed,level-084-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-084,level-084-ending,level-completed,level-084-ending,True,level-084-clip-ending,{},False,needs-binding
+level-084,level-084-failure,level-failed,level-084-failure,True,,{},False,needs-binding
+level-085,level-085-opening,level-enter,level-085-opening,True,level-085-clip-opening,{},False,needs-binding
+level-085,level-085-during,collection-progress,level-085-during,True,level-085-clip-during,"{""threshold"": null}",False,needs-binding
+level-085,level-085-discovery,key-prop-revealed,level-085-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-085,level-085-ending,level-completed,level-085-ending,True,level-085-clip-ending,{},False,needs-binding
+level-085,level-085-failure,level-failed,level-085-failure,True,,{},False,needs-binding
+level-086,level-086-opening,level-enter,level-086-opening,True,level-086-clip-opening,{},False,needs-binding
+level-086,level-086-during,collection-progress,level-086-during,True,level-086-clip-during,"{""threshold"": null}",False,needs-binding
+level-086,level-086-discovery,key-prop-revealed,level-086-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-086,level-086-ending,level-completed,level-086-ending,True,level-086-clip-ending,{},False,needs-binding
+level-086,level-086-failure,level-failed,level-086-failure,True,,{},False,needs-binding
+level-087,level-087-opening,level-enter,level-087-opening,True,level-087-clip-opening,{},False,needs-binding
+level-087,level-087-during,collection-progress,level-087-during,True,level-087-clip-during,"{""threshold"": null}",False,needs-binding
+level-087,level-087-discovery,key-prop-revealed,level-087-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-087,level-087-ending,level-completed,level-087-ending,True,level-087-clip-ending,{},False,needs-binding
+level-087,level-087-failure,level-failed,level-087-failure,True,,{},False,needs-binding
+level-088,level-088-opening,level-enter,level-088-opening,True,level-088-clip-opening,{},False,needs-binding
+level-088,level-088-during,collection-progress,level-088-during,True,level-088-clip-during,"{""threshold"": null}",False,needs-binding
+level-088,level-088-discovery,key-prop-revealed,level-088-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-088,level-088-ending,level-completed,level-088-ending,True,level-088-clip-ending,{},False,needs-binding
+level-088,level-088-failure,level-failed,level-088-failure,True,,{},False,needs-binding
+level-089,level-089-opening,level-enter,level-089-opening,True,level-089-clip-opening,{},False,needs-binding
+level-089,level-089-during,collection-progress,level-089-during,True,level-089-clip-during,"{""threshold"": null}",False,needs-binding
+level-089,level-089-discovery,key-prop-revealed,level-089-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-089,level-089-ending,level-completed,level-089-ending,True,level-089-clip-ending,{},False,needs-binding
+level-089,level-089-failure,level-failed,level-089-failure,True,,{},False,needs-binding
+level-090,level-090-opening,level-enter,level-090-opening,True,level-090-clip-opening,{},False,needs-binding
+level-090,level-090-during,collection-progress,level-090-during,True,level-090-clip-during,"{""threshold"": null}",False,needs-binding
+level-090,level-090-discovery,key-prop-revealed,level-090-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-090,level-090-ending,level-completed,level-090-ending,True,level-090-clip-ending,{},False,needs-binding
+level-090,level-090-failure,level-failed,level-090-failure,True,,{},False,needs-binding
+level-091,level-091-opening,level-enter,level-091-opening,True,level-091-clip-opening,{},False,needs-binding
+level-091,level-091-during,collection-progress,level-091-during,True,level-091-clip-during,"{""threshold"": null}",False,needs-binding
+level-091,level-091-discovery,key-prop-revealed,level-091-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-091,level-091-ending,level-completed,level-091-ending,True,level-091-clip-ending,{},False,needs-binding
+level-091,level-091-failure,level-failed,level-091-failure,True,,{},False,needs-binding
+level-092,level-092-opening,level-enter,level-092-opening,True,level-092-clip-opening,{},False,needs-binding
+level-092,level-092-during,collection-progress,level-092-during,True,level-092-clip-during,"{""threshold"": null}",False,needs-binding
+level-092,level-092-discovery,key-prop-revealed,level-092-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-092,level-092-ending,level-completed,level-092-ending,True,level-092-clip-ending,{},False,needs-binding
+level-092,level-092-failure,level-failed,level-092-failure,True,,{},False,needs-binding
+level-093,level-093-opening,level-enter,level-093-opening,True,level-093-clip-opening,{},False,needs-binding
+level-093,level-093-during,collection-progress,level-093-during,True,level-093-clip-during,"{""threshold"": null}",False,needs-binding
+level-093,level-093-discovery,key-prop-revealed,level-093-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-093,level-093-ending,level-completed,level-093-ending,True,level-093-clip-ending,{},False,needs-binding
+level-093,level-093-failure,level-failed,level-093-failure,True,,{},False,needs-binding
+level-094,level-094-opening,level-enter,level-094-opening,True,level-094-clip-opening,{},False,needs-binding
+level-094,level-094-during,collection-progress,level-094-during,True,level-094-clip-during,"{""threshold"": null}",False,needs-binding
+level-094,level-094-discovery,key-prop-revealed,level-094-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-094,level-094-ending,level-completed,level-094-ending,True,level-094-clip-ending,{},False,needs-binding
+level-094,level-094-failure,level-failed,level-094-failure,True,,{},False,needs-binding
+level-095,level-095-opening,level-enter,level-095-opening,True,level-095-clip-opening,{},False,needs-binding
+level-095,level-095-during,collection-progress,level-095-during,True,level-095-clip-during,"{""threshold"": null}",False,needs-binding
+level-095,level-095-discovery,key-prop-revealed,level-095-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-095,level-095-ending,level-completed,level-095-ending,True,level-095-clip-ending,{},False,needs-binding
+level-095,level-095-failure,level-failed,level-095-failure,True,,{},False,needs-binding
+level-096,level-096-opening,level-enter,level-096-opening,True,level-096-clip-opening,{},False,needs-binding
+level-096,level-096-during,collection-progress,level-096-during,True,level-096-clip-during,"{""threshold"": null}",False,needs-binding
+level-096,level-096-discovery,key-prop-revealed,level-096-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-096,level-096-ending,level-completed,level-096-ending,True,level-096-clip-ending,{},False,needs-binding
+level-096,level-096-failure,level-failed,level-096-failure,True,,{},False,needs-binding
+level-097,level-097-opening,level-enter,level-097-opening,True,level-097-clip-opening,{},False,needs-binding
+level-097,level-097-during,collection-progress,level-097-during,True,level-097-clip-during,"{""threshold"": null}",False,needs-binding
+level-097,level-097-discovery,key-prop-revealed,level-097-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-097,level-097-ending,level-completed,level-097-ending,True,level-097-clip-ending,{},False,needs-binding
+level-097,level-097-failure,level-failed,level-097-failure,True,,{},False,needs-binding
+level-098,level-098-opening,level-enter,level-098-opening,True,level-098-clip-opening,{},False,needs-binding
+level-098,level-098-during,collection-progress,level-098-during,True,level-098-clip-during,"{""threshold"": null}",False,needs-binding
+level-098,level-098-discovery,key-prop-revealed,level-098-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-098,level-098-ending,level-completed,level-098-ending,True,level-098-clip-ending,{},False,needs-binding
+level-098,level-098-failure,level-failed,level-098-failure,True,,{},False,needs-binding
+level-099,level-099-opening,level-enter,level-099-opening,True,level-099-clip-opening,{},False,needs-binding
+level-099,level-099-during,collection-progress,level-099-during,True,level-099-clip-during,"{""threshold"": null}",False,needs-binding
+level-099,level-099-discovery,key-prop-revealed,level-099-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-099,level-099-ending,level-completed,level-099-ending,True,level-099-clip-ending,{},False,needs-binding
+level-099,level-099-failure,level-failed,level-099-failure,True,,{},False,needs-binding
+level-100,level-100-opening,level-enter,level-100-opening,True,level-100-clip-opening,{},False,needs-binding
+level-100,level-100-during,collection-progress,level-100-during,True,level-100-clip-during,"{""threshold"": null}",False,needs-binding
+level-100,level-100-discovery,key-prop-revealed,level-100-discovery,True,,"{""instanceId"": null}",False,needs-binding
+level-100,level-100-ending,level-completed,level-100-ending,True,level-100-clip-ending,{},False,needs-binding
+level-100,level-100-failure,level-failed,level-100-failure,True,,{},False,needs-binding

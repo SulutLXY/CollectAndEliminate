@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "levelId": "level-092",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "weasel",
+    "door-gods",
+    "unit-091-092-npc-9b0d2778ad01"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-092-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "前期角色回访第 2 关。 社区便民寄存室（主灵箱临时分流地，寄存柜、签收单与便民物资集中，需要按真实来源重新登记）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-092-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "居民愿意提供空间，但要求知道存什么、何时取走。一个大爷问能不能顺便寄存广场舞音响，被全体邻居拒绝。主角用明确清单换取信任，形成与总部“无主处理”完全不同的流程。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-092-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-092-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾",
+          "text": "最后一处分流点准备完毕，面馆老板儿子送来宵夜。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-092-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-092-quote-001",
+      "phase": "during",
+      "text": "无主处理",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "居民愿意提供空间，但要求知道存什么、何时取走。一个大爷问能不能顺便寄存广场舞音响，被全体邻居拒绝。主角用明确清单换取信任，形成与总部“无主处理”完全不同的流程。",
+    "收尾": "最后一处分流点准备完毕，面馆老板儿子送来宵夜。"
+  }
+}

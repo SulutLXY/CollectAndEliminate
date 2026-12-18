@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "levelId": "level-067",
+  "categories": [
+    {
+      "id": "category-41e50927bdcc",
+      "name": "灭火器",
+      "assetIds": [
+        "prop-41e50927bdcc"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-830b82cadcca",
+      "name": "门禁卡",
+      "assetIds": [
+        "prop-830b82cadcca"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-e885fcec48de",
+      "name": "应急灯",
+      "assetIds": [
+        "prop-e885fcec48de"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-e9cca25bac29",
+      "name": "私人纸箱",
+      "assetIds": [
+        "prop-e9cca25bac29"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-5ae57cd684d9",
+      "name": "消防用品",
+      "assetIds": [
+        "prop-5ae57cd684d9"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-6d132744a95c",
+      "name": "钥匙",
+      "assetIds": [
+        "prop-6d132744a95c"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-f8b0d11c8b7a",
+      "name": "电子设备",
+      "assetIds": [
+        "prop-f8b0d11c8b7a"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-d479fadf5c7f",
+      "name": "盆栽用品",
+      "assetIds": [
+        "prop-d479fadf5c7f"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-8362011f8e6d",
+      "name": "纸张",
+      "assetIds": [
+        "prop-8362011f8e6d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-b10cbce11a2a",
+      "name": "照明用品",
+      "assetIds": [
+        "prop-b10cbce11a2a"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    }
+  ],
+  "keyProps": [
+    {
+      "assetId": "level-067-key-prop-01",
+      "sourceField": "特别遗物与收尾",
+      "description": "给每盆绿植写好的领养说明。所有人员安全离开，公司正式解散，行政亡魂安心离开。",
+      "instanceId": null,
+      "revealTriggerId": "level-067-discovery",
+      "status": "outline"
+    }
+  ],
+  "instances": [],
+  "notes": "补实际数量、款式、绑定ID与归一化轮廓；坐标只放场景Prefab。"
+}

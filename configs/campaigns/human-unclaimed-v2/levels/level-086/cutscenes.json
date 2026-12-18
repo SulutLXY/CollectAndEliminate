@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-086",
+  "clips": [
+    {
+      "id": "level-086-clip-opening",
+      "phase": "opening",
+      "assetId": "level-086-video-opening",
+      "enabled": false,
+      "triggerId": "level-086-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-086-opening",
+      "fallback": "dialogue",
+      "brief": "每节车厢都是一段现代记忆：退租房间、关店柜台、空教室。马面差点在自己的遗憾车厢里留下，因为那里显示“所有订单均已结账”。司机真正想确认的是所有乘客都能继续往前。"
+    },
+    {
+      "id": "level-086-clip-during",
+      "phase": "during",
+      "assetId": "level-086-video-during",
+      "enabled": false,
+      "triggerId": "level-086-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-086-during",
+      "fallback": "dialogue",
+      "brief": "每节车厢都是一段现代记忆：退租房间、关店柜台、空教室。马面差点在自己的遗憾车厢里留下，因为那里显示“所有订单均已结账”。司机真正想确认的是所有乘客都能继续往前。"
+    },
+    {
+      "id": "level-086-clip-ending",
+      "phase": "ending",
+      "assetId": "level-086-video-ending",
+      "enabled": false,
+      "triggerId": "level-086-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-086-ending",
+      "fallback": "dialogue",
+      "brief": "司机手册最后一页写着“末班车不是让人回头，是让人回家”。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

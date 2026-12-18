@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-012",
+  "number": 12,
+  "title": "包裹里没有那件东西",
+  "chapterId": "chapter-02",
+  "type": "首个主线异常第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-011",
+  "nextLevelId": "level-013",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-011-013-npc-c4099ceb59af",
+    "unit-011-013-npc-ead1a7368760"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-012/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-012/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-012/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-012/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-012/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 12 关｜包裹里没有那件东西"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-f3f29eabeed3",
+      "category-48d73c6bd8a7",
+      "category-a5f841527ed4",
+      "category-9e8fd0acef97",
+      "category-a6186228ab3d",
+      "category-8362011f8e6d",
+      "category-b079305a424b",
+      "category-2b4004bf0e04",
+      "category-b8ec7636c178",
+      "category-0a6a3f78b5d1"
+    ],
+    "keyPropAssetIds": [
+      "level-012-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-011-013",
+  "unitStage": 2,
+  "unitStages": 3
+}

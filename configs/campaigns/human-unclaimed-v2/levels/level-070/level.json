@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-070",
+  "number": 70,
+  "title": "进入没有收件人的仓库",
+  "chapterId": "chapter-07",
+  "type": "能源库主线第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-069",
+  "nextLevelId": "level-071",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-070/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-070/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-070/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-070/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-070/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 70 关｜进入没有收件人的仓库"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-3fd8191a58ad",
+      "category-8bc253c533cd",
+      "category-a0d953c5e303",
+      "category-b8e09c6cd0e9",
+      "category-f8b0d11c8b7a",
+      "category-6a1db5c1a87d",
+      "category-bb247e684919",
+      "category-5341f01887a9",
+      "category-6d132744a95c",
+      "category-8362011f8e6d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-069-074",
+  "unitStage": 2,
+  "unitStages": 6
+}

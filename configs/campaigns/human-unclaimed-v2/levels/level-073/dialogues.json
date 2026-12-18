@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-073",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-073-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "能源库主线第 4 关／正面对话。 能源库系统控制室（轮回负载记录、异常订单和能源管线实物都在此，主角需要收集能反驳“唯一方案”的证据）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-073-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "陆衡展示真实负载：没有能源，普通轮回也会延误。主角不能只喊“情感无价”，而是指出系统从未公开异常、从未允许寄存和人工复核。陆衡关闭出口时，系统还询问“是否给本次谈判评分”，马面终于遇到比自己更不合时宜的客服。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-073-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-073-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "牛头抬起总闸门，其他人带样本突围。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-073-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-073-quote-001",
+      "phase": "during",
+      "text": "情感无价",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-073-quote-002",
+      "phase": "during",
+      "text": "是否给本次谈判评分",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "陆衡展示真实负载：没有能源，普通轮回也会延误。主角不能只喊“情感无价”，而是指出系统从未公开异常、从未允许寄存和人工复核。陆衡关闭出口时，系统还询问“是否给本次谈判评分”，马面终于遇到比自己更不合时宜的客服。",
+    "关尾": "牛头抬起总闸门，其他人带样本突围。"
+  }
+}

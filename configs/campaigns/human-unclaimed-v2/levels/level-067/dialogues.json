@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-067",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-065-067-npc-e4f942547b8c",
+    "unit-065-067-npc-7c6684cff8be"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-067-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 3 关／收集战斗。 办公室消防通道（行政反复示警的异常现场，灭火设备、门禁与员工待搬纸箱集中在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-067-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "纸张遮挡物品，年糕变成碎纸机开路，却因工作太投入差点把员工离职祝福也碎了。牛头搬走倒柜，马面边疏散边喊“先走人，再拿电脑”，创业团队居然真的有人犹豫。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-067-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "给每盆绿植写好的领养说明。所有人员安全离开，公司正式解散，行政亡魂安心离开。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-067-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-067-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-067-quote-001",
+      "phase": "during",
+      "text": "先走人，再拿电脑",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "纸张遮挡物品，年糕变成碎纸机开路，却因工作太投入差点把员工离职祝福也碎了。牛头搬走倒柜，马面边疏散边喊“先走人，再拿电脑”，创业团队居然真的有人犹豫。",
+    "特别遗物与收尾": "给每盆绿植写好的领养说明。所有人员安全离开，公司正式解散，行政亡魂安心离开。"
+  }
+}

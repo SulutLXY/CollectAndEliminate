@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-089",
+  "clips": [
+    {
+      "id": "level-089-clip-opening",
+      "phase": "opening",
+      "assetId": "level-089-video-opening",
+      "enabled": false,
+      "triggerId": "level-089-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-089-opening",
+      "fallback": "dialogue",
+      "brief": "物品不断消失又换类，一个电饭煲被系统标成“高浓度情绪容器”，马面说至少这次它没说错。陆衡公开真实负载数据，让普通外勤自行判断是否协助，而非靠主角演讲强行说服。"
+    },
+    {
+      "id": "level-089-clip-during",
+      "phase": "during",
+      "assetId": "level-089-video-during",
+      "enabled": false,
+      "triggerId": "level-089-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-089-during",
+      "fallback": "dialogue",
+      "brief": "物品不断消失又换类，一个电饭煲被系统标成“高浓度情绪容器”，马面说至少这次它没说错。陆衡公开真实负载数据，让普通外勤自行判断是否协助，而非靠主角演讲强行说服。"
+    },
+    {
+      "id": "level-089-clip-ending",
+      "phase": "ending",
+      "assetId": "level-089-video-ending",
+      "enabled": false,
+      "triggerId": "level-089-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-089-ending",
+      "fallback": "dialogue",
+      "brief": "清仓车队提前出发，目标是会直接打散主灵的格式化处理场。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

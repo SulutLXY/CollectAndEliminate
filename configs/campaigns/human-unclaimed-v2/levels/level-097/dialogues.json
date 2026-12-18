@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-097",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "weasel",
+    "door-gods"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-097-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "终局战斗第 2 阶段。 行驶中的搬家车货厢（道路变化仅通过车窗与导航演出，实际操作始终在货厢内，收集车辆维修、通讯和固定物资）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-097-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "道路被系统不断改写，画皮提供真实屏幕，黄皮子确认现实小路，马面必须与主角共同选路。马面喊“坐稳”，牛头问“车上哪有座位”，随后所有箱子一起滑向他。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-097-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-097-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "阶段收尾",
+          "text": "年糕变成巨型搬家公司招牌遮住扫描，落地后累成一只普通猫饼。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-097-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-097-quote-001",
+      "phase": "during",
+      "text": "坐稳",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-097-quote-002",
+      "phase": "during",
+      "text": "车上哪有座位",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "道路被系统不断改写，画皮提供真实屏幕，黄皮子确认现实小路，马面必须与主角共同选路。马面喊“坐稳”，牛头问“车上哪有座位”，随后所有箱子一起滑向他。",
+    "阶段收尾": "年糕变成巨型搬家公司招牌遮住扫描，落地后累成一只普通猫饼。"
+  }
+}

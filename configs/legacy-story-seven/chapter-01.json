@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "id": "chapter-01",
+  "items": [
+    {
+      "id": "c1-cup-0",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "泡面",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c1-cup-1",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "泡面",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c1-cup-2",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "泡面",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c1-hat-0",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "脏袜子",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c1-hat-1",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "脏袜子",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c1-hat-2",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "脏袜子",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "cup-all",
+      "kind": "cup",
+      "required": 3
+    },
+    {
+      "id": "hat-all",
+      "kind": "hat",
+      "required": 3
+    }
+  ],
+  "story": {
+    "id": 1,
+    "title": "收拾细软",
+    "room": "玩家的出租屋",
+    "atmosphere": "深夜",
+    "furniture": [
+      "床铺",
+      "书桌",
+      "待搬纸箱"
+    ],
+    "client": "玩家",
+    "remark": "上岗培训：收拾自己家",
+    "chain": null,
+    "phaseComplete": false,
+    "kindNames": {
+      "cup": "泡面",
+      "hat": "脏袜子"
+    },
+    "essentialId": null,
+    "essentialName": null,
+    "intro": [
+      {
+        "speaker": "马面",
+        "text": "呕——这就是你的窝？乱得很有层次啊，外卖盒都叠出考古地层了。",
+        "portrait": "horse-face:scratch_head",
+        "direction": "捏着鼻子进门"
+      },
+      {
+        "speaker": "玩家",
+        "text": "谢谢，这叫\"生活气息\"。所以上岗培训是给我自己当免费保洁？",
+        "portrait": "player:shrug"
+      },
+      {
+        "speaker": "牛头",
+        "text": "司规第三章第七条：自己的窝都收拾不明白，不许碰亡者遗物。我入行八百年，一条没违过。",
+        "portrait": "bull-head:read_rulebook",
+        "direction": "翻开手册"
+      },
+      {
+        "speaker": "马面",
+        "text": "他连孟婆汤都按说明书喝的，别理他。看单子——泡面三桶、袜子三双，点一下装箱，凑仨自动打包。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "玩家",
+        "text": "等等，这袜子怎么全是单只的？？",
+        "portrait": "player:surprised"
+      },
+      {
+        "speaker": "马面",
+        "text": "全宇宙未解之谜，判官查了五百年，查疯了。别贫了，箱子就五格，塞爆今晚睡楼道——哦对了，你房租明天到期。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "玩家",
+        "text": "你们怎么连这个都知道？！",
+        "portrait": "player:surprised"
+      },
+      {
+        "speaker": "马面",
+        "text": "你被\"毕业\"那天，系统就给你建档了，比你亲妈都快。床头那箱考研资料也装走吧，占地方。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "玩家",
+        "text": "别碰那箱！那是我逝去的青春。",
+        "portrait": "player:shrug"
+      },
+      {
+        "speaker": "牛头",
+        "text": "青春不归我们搬。干完结工资，阳间可花——加油新人，我看好你！（马面：我不看好。）",
+        "portrait": "bull-head:encourage"
+      }
+    ],
+    "awakening": [],
+    "ending": [
+      {
+        "speaker": "牛头",
+        "text": "验收合格，封箱。薪水已到账——冥币结算，阳间可花，别问汇率。",
+        "portrait": "bull-head:stamp"
+      },
+      {
+        "speaker": "玩家",
+        "text": "居然真给钱……这破公司，好像也没那么破。",
+        "portrait": "player:shrug"
+      },
+      {
+        "speaker": "马面",
+        "text": "别感动，培训结束了。（手机提示音）来真单了。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "牛头",
+        "text": "记住，从现在起，你搬的不是家——是一个人最后放不下的东西。",
+        "portrait": "bull-head:recite"
+      },
+      {
+        "speaker": "玩家",
+        "text": "……等等，\"最后放不下的\"，是什么意思？",
+        "portrait": "player:surprised"
+      }
+    ],
+    "relicId": null,
+    "provisionalInventory": false,
+    "specials": [
+      {
+        "id": "c1-exam",
+        "title": "考研资料箱",
+        "lines": [
+          {
+            "speaker": "马面",
+            "text": "你被\"毕业\"那天，系统就给你建档了，比你亲妈都快。床头那箱考研资料也装走吧，占地方。",
+            "portrait": "horse-face:scratch_head"
+          },
+          {
+            "speaker": "玩家",
+            "text": "别碰那箱！那是我逝去的青春。",
+            "portrait": "player:shrug"
+          }
+        ]
+      }
+    ]
+  }
+}

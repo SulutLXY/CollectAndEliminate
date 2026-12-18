@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-081",
+  "number": 81,
+  "title": "凶宅回访：报警器又响了",
+  "chapterId": "chapter-09",
+  "type": "回访单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-080",
+  "nextLevelId": "level-082",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-081-082-npc-86ec0f805c4c"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-081/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-081/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-081/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-081/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-081/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 81 关｜凶宅回访：报警器又响了"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-a89b4b32932d",
+      "category-135217b8dc3a",
+      "category-7c3785ca39a2",
+      "category-0971cb77ad40",
+      "category-8a2fd55b0118",
+      "category-1fb4c0592ac0",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-6a1db5c1a87d",
+      "category-126c07af6e92"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-081-082",
+  "unitStage": 1,
+  "unitStages": 2
+}

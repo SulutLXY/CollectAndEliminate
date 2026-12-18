@@ -1,0 +1,3451 @@
+{
+  "version": 1,
+  "campaign": "script-seven-v1",
+  "source": "docs/story/拾遗司-剧情设定与剧本.md",
+  "sourceSHA256": "86d361c75c87cd61ae6c2d0a8e03076d941b9c0afa804720380d62b791c613a1",
+  "failureLines": [
+    {
+      "speaker": "马面",
+      "text": "箱子爆了。没事，客户不催——TA 最不缺的，就是时间了。",
+      "portrait": "horse-face:scratch_head"
+    },
+    {
+      "speaker": "牛头",
+      "text": "司规第十二条：遗物轻拿轻放。你这手法，适合去阎王殿应聘拆迁。",
+      "portrait": "bull-head:read_rulebook"
+    },
+    {
+      "speaker": "马面",
+      "text": "重来。亡者等得起，你房租等不起。",
+      "portrait": "horse-face:scratch_head"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "收拾细软",
+      "room": "玩家的出租屋",
+      "atmosphere": "深夜",
+      "furniture": [
+        "床铺",
+        "书桌",
+        "待搬纸箱"
+      ],
+      "client": "玩家",
+      "remark": "上岗培训：收拾自己家",
+      "chain": null,
+      "phaseComplete": false,
+      "kindNames": {
+        "cup": "泡面",
+        "hat": "脏袜子"
+      },
+      "items": [
+        {
+          "id": "c1-cup-0",
+          "kind": "cup",
+          "name": "泡面",
+          "x": 126,
+          "y": 906,
+          "box": [
+            55,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 20,
+          "hitPolygons": [
+            [
+              {
+                "x": 55,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 957
+              },
+              {
+                "x": 55,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c1-cup-1",
+          "kind": "cup",
+          "name": "泡面",
+          "x": 139,
+          "y": 935,
+          "box": [
+            68,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 24,
+          "hitPolygons": [
+            [
+              {
+                "x": 68,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 986
+              },
+              {
+                "x": 68,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c1-cup-2",
+          "kind": "cup",
+          "name": "泡面",
+          "x": 152,
+          "y": 964,
+          "box": [
+            81,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 28,
+          "hitPolygons": [
+            [
+              {
+                "x": 81,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 1015
+              },
+              {
+                "x": 81,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c1-hat-0",
+          "kind": "hat",
+          "name": "脏袜子",
+          "x": 353,
+          "y": 1066,
+          "box": [
+            282,
+            1015,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 21,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1117
+              },
+              {
+                "x": 282,
+                "y": 1117
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c1-hat-1",
+          "kind": "hat",
+          "name": "脏袜子",
+          "x": 366,
+          "y": 1095,
+          "box": [
+            295,
+            1044,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 25,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1146
+              },
+              {
+                "x": 295,
+                "y": 1146
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c1-hat-2",
+          "kind": "hat",
+          "name": "脏袜子",
+          "x": 379,
+          "y": 1124,
+          "box": [
+            308,
+            1073,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 29,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1175
+              },
+              {
+                "x": 308,
+                "y": 1175
+              }
+            ]
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "id": "cup-all",
+          "kind": "cup",
+          "required": 3
+        },
+        {
+          "id": "hat-all",
+          "kind": "hat",
+          "required": 3
+        }
+      ],
+      "essentialId": null,
+      "essentialName": null,
+      "intro": [
+        {
+          "speaker": "马面",
+          "text": "呕——这就是你的窝？乱得很有层次啊，外卖盒都叠出考古地层了。",
+          "portrait": "horse-face:scratch_head",
+          "direction": "捏着鼻子进门"
+        },
+        {
+          "speaker": "玩家",
+          "text": "谢谢，这叫\"生活气息\"。所以上岗培训是给我自己当免费保洁？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "牛头",
+          "text": "司规第三章第七条：自己的窝都收拾不明白，不许碰亡者遗物。我入行八百年，一条没违过。",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "翻开手册"
+        },
+        {
+          "speaker": "马面",
+          "text": "他连孟婆汤都按说明书喝的，别理他。看单子——泡面三桶、袜子三双，点一下装箱，凑仨自动打包。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "玩家",
+          "text": "等等，这袜子怎么全是单只的？？",
+          "portrait": "player:surprised"
+        },
+        {
+          "speaker": "马面",
+          "text": "全宇宙未解之谜，判官查了五百年，查疯了。别贫了，箱子就五格，塞爆今晚睡楼道——哦对了，你房租明天到期。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "玩家",
+          "text": "你们怎么连这个都知道？！",
+          "portrait": "player:surprised"
+        },
+        {
+          "speaker": "马面",
+          "text": "你被\"毕业\"那天，系统就给你建档了，比你亲妈都快。床头那箱考研资料也装走吧，占地方。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "玩家",
+          "text": "别碰那箱！那是我逝去的青春。",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "牛头",
+          "text": "青春不归我们搬。干完结工资，阳间可花——加油新人，我看好你！（马面：我不看好。）",
+          "portrait": "bull-head:encourage"
+        }
+      ],
+      "awakening": [],
+      "ending": [
+        {
+          "speaker": "牛头",
+          "text": "验收合格，封箱。薪水已到账——冥币结算，阳间可花，别问汇率。",
+          "portrait": "bull-head:stamp"
+        },
+        {
+          "speaker": "玩家",
+          "text": "居然真给钱……这破公司，好像也没那么破。",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "马面",
+          "text": "别感动，培训结束了。（手机提示音）来真单了。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "牛头",
+          "text": "记住，从现在起，你搬的不是家——是一个人最后放不下的东西。",
+          "portrait": "bull-head:recite"
+        },
+        {
+          "speaker": "玩家",
+          "text": "……等等，\"最后放不下的\"，是什么意思？",
+          "portrait": "player:surprised"
+        }
+      ],
+      "specials": [
+        {
+          "id": "c1-exam",
+          "title": "考研资料箱",
+          "box": [
+            510,
+            1445,
+            170,
+            75
+          ],
+          "lines": [
+            {
+              "speaker": "马面",
+              "text": "你被\"毕业\"那天，系统就给你建档了，比你亲妈都快。床头那箱考研资料也装走吧，占地方。",
+              "portrait": "horse-face:scratch_head"
+            },
+            {
+              "speaker": "玩家",
+              "text": "别碰那箱！那是我逝去的青春。",
+              "portrait": "player:shrug"
+            }
+          ]
+        }
+      ],
+      "relicId": null,
+      "provisionalInventory": false
+    },
+    {
+      "id": 2,
+      "title": "需求改完了吗",
+      "room": "深夜写字楼 · 开放办公区",
+      "atmosphere": "惨白灯光",
+      "furniture": [
+        "加班工位",
+        "行军床",
+        "杂物柜"
+      ],
+      "client": "阿哲",
+      "remark": "赶上线，急",
+      "chain": null,
+      "phaseComplete": false,
+      "kindNames": {
+        "cup": "泡面",
+        "hat": "咖啡",
+        "book": "机械键盘",
+        "shoe": "自动喂食器"
+      },
+      "items": [
+        {
+          "id": "c2-essential",
+          "kind": "shoe",
+          "name": "自动喂食器",
+          "x": 377.5,
+          "y": 1057.5,
+          "box": [
+            40,
+            835,
+            675,
+            445
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 1,
+          "hitPolygons": [
+            [
+              {
+                "x": 40,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 1280
+              },
+              {
+                "x": 40,
+                "y": 1280
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c2-cup-0",
+          "kind": "cup",
+          "name": "泡面",
+          "x": 126,
+          "y": 906,
+          "box": [
+            55,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 20,
+          "hitPolygons": [
+            [
+              {
+                "x": 55,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 957
+              },
+              {
+                "x": 55,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c2-cup-1",
+          "kind": "cup",
+          "name": "泡面",
+          "x": 139,
+          "y": 935,
+          "box": [
+            68,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 24,
+          "hitPolygons": [
+            [
+              {
+                "x": 68,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 986
+              },
+              {
+                "x": 68,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c2-cup-2",
+          "kind": "cup",
+          "name": "泡面",
+          "x": 152,
+          "y": 964,
+          "box": [
+            81,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 28,
+          "hitPolygons": [
+            [
+              {
+                "x": 81,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 1015
+              },
+              {
+                "x": 81,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c2-hat-0",
+          "kind": "hat",
+          "name": "咖啡",
+          "x": 353,
+          "y": 1066,
+          "box": [
+            282,
+            1015,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 21,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1117
+              },
+              {
+                "x": 282,
+                "y": 1117
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c2-hat-1",
+          "kind": "hat",
+          "name": "咖啡",
+          "x": 366,
+          "y": 1095,
+          "box": [
+            295,
+            1044,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 25,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1146
+              },
+              {
+                "x": 295,
+                "y": 1146
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c2-hat-2",
+          "kind": "hat",
+          "name": "咖啡",
+          "x": 379,
+          "y": 1124,
+          "box": [
+            308,
+            1073,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 29,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1175
+              },
+              {
+                "x": 308,
+                "y": 1175
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c2-book-0",
+          "kind": "book",
+          "name": "机械键盘",
+          "x": 576,
+          "y": 906,
+          "box": [
+            505,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 22,
+          "hitPolygons": [
+            [
+              {
+                "x": 505,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 957
+              },
+              {
+                "x": 505,
+                "y": 957
+              }
+            ]
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "id": "cup-all",
+          "kind": "cup",
+          "required": 3
+        },
+        {
+          "id": "hat-all",
+          "kind": "hat",
+          "required": 3
+        },
+        {
+          "id": "book-all",
+          "kind": "book",
+          "required": 1
+        },
+        {
+          "id": "essential",
+          "kind": "shoe",
+          "required": 1
+        }
+      ],
+      "essentialId": "c2-essential",
+      "essentialName": "自动喂食器",
+      "intro": [
+        {
+          "speaker": "马面",
+          "text": "到了。客户在……嘶！死了七天还在加班，一天没休？！",
+          "portrait": "horse-face:shock",
+          "direction": "推门"
+        },
+        {
+          "speaker": "阿哲",
+          "text": "需求方又改了？行吧，我再优化优化……",
+          "portrait": "none",
+          "direction": "敲着黑屏"
+        },
+        {
+          "speaker": "玩家",
+          "text": "哥，你已经被优化了。物理意义上的。",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "牛头",
+          "text": "小声点。神智不清的亡者受了刺激会变成 Bug，地府在职程序员不够，很难修的。",
+          "portrait": "bull-head:recite"
+        },
+        {
+          "speaker": "阿哲",
+          "text": "新来的？哪个组的？WiFi 密码是\"ziyuanjiaban\"全拼。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "……自愿加班？这也太牛马了！——啊不是，没骂二位……虽然二位确实是。",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "马面",
+          "text": "骂得挺准，我俩干这行八百年了。你想当也行，包吃住。不过这客户人都烧成灰了还惦记上线，这就是福报吗？",
+          "portrait": "horse-face:stifled_laugh",
+          "direction": "坏笑"
+        },
+        {
+          "speaker": "牛头",
+          "text": "慎言。地府也有福报司，就在咱们楼下，天天加班。",
+          "portrait": "bull-head:recite"
+        },
+        {
+          "speaker": "牛头",
+          "text": "单子贴你脑门上了——泡面咖啡键盘。开始干活吧，牛马们！",
+          "portrait": "bull-head:recite"
+        }
+      ],
+      "awakening": [
+        {
+          "speaker": "旁白",
+          "text": "（找到自动喂食器的瞬间，办公室所有显示器的蓝光同时闪了一下，键盘声停了。）",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "自动喂食器？这哥们还养猫？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "阿哲",
+          "text": "年糕……对……我答应过它，这个版本上线就回家……",
+          "portrait": "none",
+          "direction": "愣住"
+        }
+      ],
+      "ending": [
+        {
+          "speaker": "阿哲",
+          "text": "我这个版本……是不是永远上不了线了？",
+          "portrait": "none",
+          "direction": "看着自己半透明的手"
+        },
+        {
+          "speaker": "马面",
+          "text": "上线了。阎王亲测，零 Bug，直接全量发布。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "阿哲",
+          "text": "谢谢。那年糕的饭……就拜托你们了……",
+          "portrait": "none"
+        },
+        {
+          "speaker": "牛头",
+          "text": "订单完成，执念已消。（盖章）准予离去。",
+          "portrait": "bull-head:stamp"
+        },
+        {
+          "speaker": "玩家",
+          "text": "等等，猫怎么办？真有人去喂吗？",
+          "portrait": "player:surprised"
+        },
+        {
+          "speaker": "马面",
+          "text": "我们是阴间生物，养不了阳间的活物。（拍你肩膀）但你，我亲爱的同事，恰好还是阳间的。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "牛头",
+          "text": "另外我查了那只猫——（亮出系统屏）查无此猫。已上报，批复是\"已知悉，排期中\"。",
+          "portrait": "bull-head:read_rulebook"
+        },
+        {
+          "speaker": "玩家",
+          "text": "……这熟悉的敷衍，你们地府果然也是大厂。等等——所以你们的意思是，猫归我养？！",
+          "portrait": "player:surprised"
+        }
+      ],
+      "specials": [],
+      "relicId": "feeder",
+      "provisionalInventory": false
+    },
+    {
+      "id": 3,
+      "title": "马上到",
+      "room": "阿飞的出租屋 · 客厅",
+      "atmosphere": "头七回魂夜",
+      "furniture": [
+        "保温箱",
+        "充电柜",
+        "便签墙"
+      ],
+      "client": "阿飞",
+      "remark": "平台催太急",
+      "chain": "rider",
+      "phaseComplete": true,
+      "kindNames": {
+        "cup": "餐盒",
+        "hat": "充电宝",
+        "book": "备注便签",
+        "shoe": "空钱包"
+      },
+      "items": [
+        {
+          "id": "c3-essential",
+          "kind": "shoe",
+          "name": "空钱包",
+          "x": 377.5,
+          "y": 1057.5,
+          "box": [
+            40,
+            835,
+            675,
+            445
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 1,
+          "hitPolygons": [
+            [
+              {
+                "x": 40,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 1280
+              },
+              {
+                "x": 40,
+                "y": 1280
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-cup-0",
+          "kind": "cup",
+          "name": "餐盒",
+          "x": 126,
+          "y": 906,
+          "box": [
+            55,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 20,
+          "hitPolygons": [
+            [
+              {
+                "x": 55,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 957
+              },
+              {
+                "x": 55,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-cup-1",
+          "kind": "cup",
+          "name": "餐盒",
+          "x": 139,
+          "y": 935,
+          "box": [
+            68,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 24,
+          "hitPolygons": [
+            [
+              {
+                "x": 68,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 986
+              },
+              {
+                "x": 68,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-cup-2",
+          "kind": "cup",
+          "name": "餐盒",
+          "x": 152,
+          "y": 964,
+          "box": [
+            81,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 28,
+          "hitPolygons": [
+            [
+              {
+                "x": 81,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 1015
+              },
+              {
+                "x": 81,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-hat-0",
+          "kind": "hat",
+          "name": "充电宝",
+          "x": 353,
+          "y": 1066,
+          "box": [
+            282,
+            1015,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 21,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1117
+              },
+              {
+                "x": 282,
+                "y": 1117
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-hat-1",
+          "kind": "hat",
+          "name": "充电宝",
+          "x": 366,
+          "y": 1095,
+          "box": [
+            295,
+            1044,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 25,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1146
+              },
+              {
+                "x": 295,
+                "y": 1146
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-hat-2",
+          "kind": "hat",
+          "name": "充电宝",
+          "x": 379,
+          "y": 1124,
+          "box": [
+            308,
+            1073,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 29,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1175
+              },
+              {
+                "x": 308,
+                "y": 1175
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-book-0",
+          "kind": "book",
+          "name": "备注便签",
+          "x": 576,
+          "y": 906,
+          "box": [
+            505,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 22,
+          "hitPolygons": [
+            [
+              {
+                "x": 505,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 957
+              },
+              {
+                "x": 505,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-book-1",
+          "kind": "book",
+          "name": "备注便签",
+          "x": 589,
+          "y": 935,
+          "box": [
+            518,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 26,
+          "hitPolygons": [
+            [
+              {
+                "x": 518,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 986
+              },
+              {
+                "x": 518,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c3-book-2",
+          "kind": "book",
+          "name": "备注便签",
+          "x": 602,
+          "y": 964,
+          "box": [
+            531,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 30,
+          "hitPolygons": [
+            [
+              {
+                "x": 531,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 1015
+              },
+              {
+                "x": 531,
+                "y": 1015
+              }
+            ]
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "id": "cup-all",
+          "kind": "cup",
+          "required": 3
+        },
+        {
+          "id": "hat-all",
+          "kind": "hat",
+          "required": 3
+        },
+        {
+          "id": "book-all",
+          "kind": "book",
+          "required": 3
+        },
+        {
+          "id": "essential",
+          "kind": "shoe",
+          "required": 1
+        }
+      ],
+      "essentialId": "c3-essential",
+      "essentialName": "空钱包",
+      "intro": [
+        {
+          "speaker": "马面",
+          "text": "到了。今日的客户是——外卖骑手！今儿是他头七，回魂夜，都轻点儿~",
+          "portrait": "horse-face:scratch_head",
+          "direction": "推门"
+        },
+        {
+          "speaker": "阿飞",
+          "text": "您好，祝您用餐愉快——别催！您的外卖马上到！",
+          "portrait": "none",
+          "direction": "戴着头盔，对着空气双手递餐，还鞠了个躬。"
+        },
+        {
+          "speaker": "玩家",
+          "text": "……这，职业病真可怕！我以后不会也这样吧？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "牛头",
+          "text": "日均六十遍。五年全勤，零投诉，零休假，乖乖考勤比我还漂亮？！",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "翻手册查数"
+        },
+        {
+          "speaker": "马面",
+          "text": "可惜死于超速车祸。看单子还是因为平台催太急了，道路千万条安全第一条~",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "玩家",
+          "text": "行车不注意，家人两行泪！行了都别贫了，你们俩干活，我负责监工。",
+          "portrait": "player:tear"
+        },
+        {
+          "speaker": "年糕",
+          "text": "喵！",
+          "portrait": "none"
+        }
+      ],
+      "awakening": [
+        {
+          "speaker": "玩家",
+          "text": "钱包！……空的，这是最后一个，能收工了吧？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "阿飞",
+          "text": "我的票……一直在这儿的……",
+          "portrait": "none",
+          "direction": "忽然停住，声音发飘"
+        },
+        {
+          "speaker": "牛头",
+          "text": "执念之物，登记状态——\"不在此厅\"。",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "查系统，皱眉"
+        },
+        {
+          "speaker": "马面",
+          "text": "坏了坏了，这下好了，BOSS还有第二阶段。",
+          "portrait": "horse-face:stifled_laugh",
+          "direction": "吹口哨"
+        }
+      ],
+      "ending": [],
+      "specials": [
+        {
+          "id": "c3-extra",
+          "title": "小鱼干",
+          "box": [
+            510,
+            1445,
+            170,
+            75
+          ],
+          "lines": [
+            {
+              "speaker": "玩家",
+              "text": "等等，地上有一根鱼干？这算干垃圾还是湿垃圾？",
+              "portrait": "player:surprised"
+            },
+            {
+              "speaker": "年糕",
+              "text": "喵！（年糕一个箭步咬住吃下，然后拖着搬家箱子加入搬家大队。）",
+              "portrait": "none"
+            },
+            {
+              "speaker": "马面",
+              "text": "好家伙，又多了一个可以吊路灯的主。",
+              "portrait": "horse-face:scratch_head"
+            }
+          ]
+        }
+      ],
+      "relicId": null,
+      "provisionalInventory": true
+    },
+    {
+      "id": 4,
+      "title": "到站",
+      "room": "阿飞的出租屋 · 卧室",
+      "atmosphere": "窗外铁轨",
+      "furniture": [
+        "窗台",
+        "单人床",
+        "未拆快递"
+      ],
+      "client": "阿飞",
+      "remark": "自己收",
+      "chain": "rider",
+      "phaseComplete": false,
+      "kindNames": {
+        "cup": "快递",
+        "hat": "旧衣",
+        "book": "车站手册",
+        "shoe": "单程火车票"
+      },
+      "items": [
+        {
+          "id": "c4-essential",
+          "kind": "shoe",
+          "name": "单程火车票",
+          "x": 377.5,
+          "y": 1057.5,
+          "box": [
+            40,
+            835,
+            675,
+            445
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 1,
+          "hitPolygons": [
+            [
+              {
+                "x": 40,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 1280
+              },
+              {
+                "x": 40,
+                "y": 1280
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-cup-0",
+          "kind": "cup",
+          "name": "快递",
+          "x": 126,
+          "y": 906,
+          "box": [
+            55,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 20,
+          "hitPolygons": [
+            [
+              {
+                "x": 55,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 957
+              },
+              {
+                "x": 55,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-cup-1",
+          "kind": "cup",
+          "name": "快递",
+          "x": 139,
+          "y": 935,
+          "box": [
+            68,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 24,
+          "hitPolygons": [
+            [
+              {
+                "x": 68,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 986
+              },
+              {
+                "x": 68,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-cup-2",
+          "kind": "cup",
+          "name": "快递",
+          "x": 152,
+          "y": 964,
+          "box": [
+            81,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 28,
+          "hitPolygons": [
+            [
+              {
+                "x": 81,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 1015
+              },
+              {
+                "x": 81,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-hat-0",
+          "kind": "hat",
+          "name": "旧衣",
+          "x": 353,
+          "y": 1066,
+          "box": [
+            282,
+            1015,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 21,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1117
+              },
+              {
+                "x": 282,
+                "y": 1117
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-hat-1",
+          "kind": "hat",
+          "name": "旧衣",
+          "x": 366,
+          "y": 1095,
+          "box": [
+            295,
+            1044,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 25,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1146
+              },
+              {
+                "x": 295,
+                "y": 1146
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-hat-2",
+          "kind": "hat",
+          "name": "旧衣",
+          "x": 379,
+          "y": 1124,
+          "box": [
+            308,
+            1073,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 29,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1175
+              },
+              {
+                "x": 308,
+                "y": 1175
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-book-0",
+          "kind": "book",
+          "name": "车站手册",
+          "x": 576,
+          "y": 906,
+          "box": [
+            505,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 22,
+          "hitPolygons": [
+            [
+              {
+                "x": 505,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 957
+              },
+              {
+                "x": 505,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-book-1",
+          "kind": "book",
+          "name": "车站手册",
+          "x": 589,
+          "y": 935,
+          "box": [
+            518,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 26,
+          "hitPolygons": [
+            [
+              {
+                "x": 518,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 986
+              },
+              {
+                "x": 518,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c4-book-2",
+          "kind": "book",
+          "name": "车站手册",
+          "x": 602,
+          "y": 964,
+          "box": [
+            531,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 30,
+          "hitPolygons": [
+            [
+              {
+                "x": 531,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 1015
+              },
+              {
+                "x": 531,
+                "y": 1015
+              }
+            ]
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "id": "cup-all",
+          "kind": "cup",
+          "required": 3
+        },
+        {
+          "id": "hat-all",
+          "kind": "hat",
+          "required": 3
+        },
+        {
+          "id": "book-all",
+          "kind": "book",
+          "required": 3
+        },
+        {
+          "id": "essential",
+          "kind": "shoe",
+          "required": 1
+        }
+      ],
+      "essentialId": "c4-essential",
+      "essentialName": "单程火车票",
+      "intro": [
+        {
+          "speaker": "马面",
+          "text": "欢迎来到BOSS 房第二阶段——卧室。客户先进来了，在窗边杵半小时了。",
+          "portrait": "horse-face:scratch_head",
+          "direction": "推卧室门"
+        },
+        {
+          "speaker": "阿飞",
+          "text": "（带着头盔立在窗边，楼下的火车灯河一样流过。）",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "他看的方向是……火车站？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "牛头",
+          "text": "火车站，正对铁轨——民俗上这叫\"望乡\"。活人望乡是念想，亡者望乡是执念。",
+          "portrait": "bull-head:recite"
+        },
+        {
+          "speaker": "马面",
+          "text": "可惜牛马没有故乡，来了就是地府人。",
+          "portrait": "horse-face:stifled_laugh",
+          "direction": "搭老牛肩膀"
+        },
+        {
+          "speaker": "玩家",
+          "text": "还有正宗的猪脚饭和钵钵鸡是吧？快干活，不然赶不上食堂的晚饭了。",
+          "portrait": "player:shrug"
+        }
+      ],
+      "awakening": [
+        {
+          "speaker": "玩家",
+          "text": "……来时候的票。单程的。",
+          "portrait": "player:check_order",
+          "direction": "捡起票"
+        },
+        {
+          "speaker": "阿飞",
+          "text": "阿妈送俺进站那天说，混不好就回家，票钱她来报。",
+          "portrait": "none",
+          "direction": "接过，手在抖"
+        },
+        {
+          "speaker": "阿飞",
+          "text": "可五年了，俺给几万人送过饭。却一直没能给阿妈送一次饭。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "旁白",
+          "text": "（楼下火车碾过铁轨，窗户嗡嗡地响。）",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "风大，迷眼了。",
+          "portrait": "player:tear",
+          "direction": "别过脸"
+        },
+        {
+          "speaker": "马面",
+          "text": "屋里没风。（顿了顿）……猫毛。嗯，猫毛。",
+          "portrait": "horse-face:helping"
+        }
+      ],
+      "ending": [
+        {
+          "speaker": "马面",
+          "text": "拾遗司赠送回家车票。（盖章）终点站：家。准予出发。",
+          "portrait": "horse-face:helping",
+          "direction": "掏出印章，郑重"
+        },
+        {
+          "speaker": "阿飞",
+          "text": "谢谢你们。以后要点外卖记得雇我。",
+          "portrait": "none",
+          "direction": "走向窗口，火车声响起"
+        },
+        {
+          "speaker": "玩家",
+          "text": "牛头，拾遗司还有送地缚灵回老家的业务？",
+          "portrait": "player:check_order",
+          "direction": "看着对方离去，小声问"
+        },
+        {
+          "speaker": "牛头",
+          "text": "没有，那个是回地府的通道，某种意义上说也算是老家，就是这个老家历史有点久。",
+          "portrait": "bull-head:recite"
+        },
+        {
+          "speaker": "阿飞",
+          "text": "妈，票钱……能报销了。",
+          "portrait": "none",
+          "direction": "他化作光点散去"
+        },
+        {
+          "speaker": "玩家",
+          "text": "合着都是从地府投胎的这个老家是吧？这算欺诈了吧？真不怕人回头找咱们？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "马面",
+          "text": "怎么会？哪有这么巧的事？",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "牛头",
+          "text": "等下——他手机里订单好像更新了一个订单任务，地址好像就是咱们司，是老马你点的孟婆奶茶。",
+          "portrait": "bull-head:recite"
+        },
+        {
+          "speaker": "玩家",
+          "text": "……这上工的是不是太快？这就是地府速度吗？",
+          "portrait": "player:shrug"
+        }
+      ],
+      "specials": [],
+      "relicId": "ticket",
+      "provisionalInventory": true
+    },
+    {
+      "id": 5,
+      "title": "给神搬家",
+      "room": "城隍庙 · 外院",
+      "atmosphere": "迁庙前夜",
+      "furniture": [
+        "香炉",
+        "功德箱",
+        "许愿墙"
+      ],
+      "client": "城隍",
+      "remark": "新办公室——解放路",
+      "chain": "temple",
+      "phaseComplete": true,
+      "kindNames": {
+        "cup": "香炉",
+        "hat": "许愿签",
+        "book": "锦旗"
+      },
+      "items": [
+        {
+          "id": "c5-cup-0",
+          "kind": "cup",
+          "name": "香炉",
+          "x": 126,
+          "y": 906,
+          "box": [
+            55,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 20,
+          "hitPolygons": [
+            [
+              {
+                "x": 55,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 957
+              },
+              {
+                "x": 55,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-cup-1",
+          "kind": "cup",
+          "name": "香炉",
+          "x": 139,
+          "y": 935,
+          "box": [
+            68,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 24,
+          "hitPolygons": [
+            [
+              {
+                "x": 68,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 986
+              },
+              {
+                "x": 68,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-cup-2",
+          "kind": "cup",
+          "name": "香炉",
+          "x": 152,
+          "y": 964,
+          "box": [
+            81,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 28,
+          "hitPolygons": [
+            [
+              {
+                "x": 81,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 1015
+              },
+              {
+                "x": 81,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-hat-0",
+          "kind": "hat",
+          "name": "许愿签",
+          "x": 353,
+          "y": 1066,
+          "box": [
+            282,
+            1015,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 21,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1117
+              },
+              {
+                "x": 282,
+                "y": 1117
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-hat-1",
+          "kind": "hat",
+          "name": "许愿签",
+          "x": 366,
+          "y": 1095,
+          "box": [
+            295,
+            1044,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 25,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1146
+              },
+              {
+                "x": 295,
+                "y": 1146
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-hat-2",
+          "kind": "hat",
+          "name": "许愿签",
+          "x": 379,
+          "y": 1124,
+          "box": [
+            308,
+            1073,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 29,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1175
+              },
+              {
+                "x": 308,
+                "y": 1175
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-book-0",
+          "kind": "book",
+          "name": "锦旗",
+          "x": 576,
+          "y": 906,
+          "box": [
+            505,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 22,
+          "hitPolygons": [
+            [
+              {
+                "x": 505,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 957
+              },
+              {
+                "x": 505,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-book-1",
+          "kind": "book",
+          "name": "锦旗",
+          "x": 589,
+          "y": 935,
+          "box": [
+            518,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 26,
+          "hitPolygons": [
+            [
+              {
+                "x": 518,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 986
+              },
+              {
+                "x": 518,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c5-book-2",
+          "kind": "book",
+          "name": "锦旗",
+          "x": 602,
+          "y": 964,
+          "box": [
+            531,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 30,
+          "hitPolygons": [
+            [
+              {
+                "x": 531,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 1015
+              },
+              {
+                "x": 531,
+                "y": 1015
+              }
+            ]
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "id": "cup-all",
+          "kind": "cup",
+          "required": 3
+        },
+        {
+          "id": "hat-all",
+          "kind": "hat",
+          "required": 3
+        },
+        {
+          "id": "book-all",
+          "kind": "book",
+          "required": 3
+        }
+      ],
+      "essentialId": null,
+      "essentialName": null,
+      "intro": [
+        {
+          "speaker": "马面",
+          "text": "城隍老爷，拾遗司，奉命迁庙——工号三八，这位四四。",
+          "portrait": "horse-face:scratch_head",
+          "direction": "递工牌"
+        },
+        {
+          "speaker": "城隍",
+          "text": "辛苦了，没想到城市改建我也要搬家了，只是新办公室在哪？",
+          "portrait": "none",
+          "direction": "验工牌"
+        },
+        {
+          "speaker": "牛头",
+          "text": "上面没说，只知道是解放路。（顿了顿）这个神像算大件，不好搬，得加钱。",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "翻手册"
+        },
+        {
+          "speaker": "城隍",
+          "text": "现钱没有，香火自取吧。（年糕跃上供桌卧下。城隍看了一眼，顺手抚了抚。）",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "这不是我年前求的\"事业有成\"吗？！求完就被裁了，***！退钱！",
+          "portrait": "player:surprised",
+          "direction": "翻许愿墙"
+        },
+        {
+          "speaker": "城隍",
+          "text": "愿望已成，概不退款。",
+          "portrait": "none",
+          "direction": "撸猫"
+        },
+        {
+          "speaker": "马面",
+          "text": "不是哥们，你现在都是司主了，可不就是事业有成吗？！",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "牛头",
+          "text": "造谣神祗，你的胆子真是肥嘟嘟的。",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "翻手册"
+        }
+      ],
+      "awakening": [],
+      "ending": [
+        {
+          "speaker": "马面",
+          "text": "外院打包完毕，系统结算——（看手机，愣住）嗯？\"执念未消，不予放行\"？",
+          "portrait": "horse-face:shock",
+          "direction": "拍拍手"
+        },
+        {
+          "speaker": "玩家",
+          "text": "神也有放不下的事？不是你那个破系统出BUG了吧？之前地府没有招聘阿哲去技术部门吗？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "城隍",
+          "text": "……",
+          "portrait": "none",
+          "direction": "似有感悟眉头紧锁"
+        },
+        {
+          "speaker": "牛头",
+          "text": "执念之物，在里面，先找，流程后补。",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "查系统，皱眉"
+        }
+      ],
+      "specials": [],
+      "relicId": null,
+      "provisionalInventory": true
+    },
+    {
+      "id": 6,
+      "title": "一百年的愿望",
+      "room": "城隍庙 · 内院",
+      "atmosphere": "百年许愿陈列馆",
+      "furniture": [
+        "抗战厅",
+        "建国厅",
+        "改开厅",
+        "当代厅"
+      ],
+      "client": "城隍",
+      "remark": "这些，拜托了",
+      "chain": "temple",
+      "phaseComplete": true,
+      "kindNames": {
+        "cup": "平安符",
+        "hat": "粮票",
+        "book": "存折",
+        "bag": "许愿签"
+      },
+      "items": [
+        {
+          "id": "c6-cup-0",
+          "kind": "cup",
+          "name": "平安符",
+          "x": 126,
+          "y": 906,
+          "box": [
+            55,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 20,
+          "hitPolygons": [
+            [
+              {
+                "x": 55,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 957
+              },
+              {
+                "x": 55,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-cup-1",
+          "kind": "cup",
+          "name": "平安符",
+          "x": 139,
+          "y": 935,
+          "box": [
+            68,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 24,
+          "hitPolygons": [
+            [
+              {
+                "x": 68,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 986
+              },
+              {
+                "x": 68,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-cup-2",
+          "kind": "cup",
+          "name": "平安符",
+          "x": 152,
+          "y": 964,
+          "box": [
+            81,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 28,
+          "hitPolygons": [
+            [
+              {
+                "x": 81,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 1015
+              },
+              {
+                "x": 81,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-hat-0",
+          "kind": "hat",
+          "name": "粮票",
+          "x": 353,
+          "y": 1066,
+          "box": [
+            282,
+            1015,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 21,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1117
+              },
+              {
+                "x": 282,
+                "y": 1117
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-hat-1",
+          "kind": "hat",
+          "name": "粮票",
+          "x": 366,
+          "y": 1095,
+          "box": [
+            295,
+            1044,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 25,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1146
+              },
+              {
+                "x": 295,
+                "y": 1146
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-hat-2",
+          "kind": "hat",
+          "name": "粮票",
+          "x": 379,
+          "y": 1124,
+          "box": [
+            308,
+            1073,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 29,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1175
+              },
+              {
+                "x": 308,
+                "y": 1175
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-book-0",
+          "kind": "book",
+          "name": "存折",
+          "x": 576,
+          "y": 906,
+          "box": [
+            505,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 22,
+          "hitPolygons": [
+            [
+              {
+                "x": 505,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 957
+              },
+              {
+                "x": 505,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-book-1",
+          "kind": "book",
+          "name": "存折",
+          "x": 589,
+          "y": 935,
+          "box": [
+            518,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 26,
+          "hitPolygons": [
+            [
+              {
+                "x": 518,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 986
+              },
+              {
+                "x": 518,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-book-2",
+          "kind": "book",
+          "name": "存折",
+          "x": 602,
+          "y": 964,
+          "box": [
+            531,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 30,
+          "hitPolygons": [
+            [
+              {
+                "x": 531,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 1015
+              },
+              {
+                "x": 531,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-book-3",
+          "kind": "book",
+          "name": "存折",
+          "x": 615,
+          "y": 993,
+          "box": [
+            544,
+            942,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 34,
+          "hitPolygons": [
+            [
+              {
+                "x": 544,
+                "y": 942
+              },
+              {
+                "x": 686,
+                "y": 942
+              },
+              {
+                "x": 686,
+                "y": 1044
+              },
+              {
+                "x": 544,
+                "y": 1044
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-bag-0",
+          "kind": "bag",
+          "name": "许愿签",
+          "x": 353,
+          "y": 1361,
+          "box": [
+            282,
+            1310,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 23,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1310
+              },
+              {
+                "x": 424,
+                "y": 1310
+              },
+              {
+                "x": 424,
+                "y": 1412
+              },
+              {
+                "x": 282,
+                "y": 1412
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-bag-1",
+          "kind": "bag",
+          "name": "许愿签",
+          "x": 366,
+          "y": 1390,
+          "box": [
+            295,
+            1339,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 27,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1339
+              },
+              {
+                "x": 437,
+                "y": 1339
+              },
+              {
+                "x": 437,
+                "y": 1441
+              },
+              {
+                "x": 295,
+                "y": 1441
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c6-bag-2",
+          "kind": "bag",
+          "name": "许愿签",
+          "x": 379,
+          "y": 1419,
+          "box": [
+            308,
+            1368,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 31,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1368
+              },
+              {
+                "x": 450,
+                "y": 1368
+              },
+              {
+                "x": 450,
+                "y": 1470
+              },
+              {
+                "x": 308,
+                "y": 1470
+              }
+            ]
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "id": "cup-all",
+          "kind": "cup",
+          "required": 3
+        },
+        {
+          "id": "hat-all",
+          "kind": "hat",
+          "required": 3
+        },
+        {
+          "id": "book-all",
+          "kind": "book",
+          "required": 4
+        },
+        {
+          "id": "bag-all",
+          "kind": "bag",
+          "required": 3
+        }
+      ],
+      "essentialId": null,
+      "essentialName": null,
+      "intro": [
+        {
+          "speaker": "马面",
+          "text": "各位游客，内院到了——百年许愿陈列馆。请按时间轴参观：抗战厅、建国厅、改开厅、当代厅。禁止投喂城隍。",
+          "portrait": "horse-face:scratch_head",
+          "direction": "推门，秒变导游腔"
+        },
+        {
+          "speaker": "玩家",
+          "text": "你还能兼职导游？",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "马面",
+          "text": "你马哥无所不能。我们先看第一站，抗战厅——\"求他活着回来\"。批注：已圆，人回来了。那年月，愿望就四个字：活着就好。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "牛头",
+          "text": "第二站，建国厅，\"求吃饱\"。批注：已圆，顿顿饱。讲解内容属实，予以放行。",
+          "portrait": "bull-head:recite",
+          "direction": "拿起粮票"
+        },
+        {
+          "speaker": "马面",
+          "text": "第三站，改开厅，\"求娃学费\"\"求娃进城\"——都圆了。第四站，当代厅……（凑近墙，忽然乐了）好家伙，这张是判官的——\"求今年不加班\"。批注：未圆。",
+          "portrait": "horse-face:stifled_laugh"
+        },
+        {
+          "speaker": "玩家",
+          "text": "地府也来这许愿？咦，还有阎王的——\"求别再掉头发\"，已圆。我记得……",
+          "portrait": "player:shrug"
+        },
+        {
+          "speaker": "马面",
+          "text": "嗯，阎王现在是光头，头上的头发其实是头套。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "城隍",
+          "text": "物理的圆也算是圆。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "好家伙这么玩也行？！",
+          "portrait": "player:surprised"
+        }
+      ],
+      "awakening": [],
+      "ending": [
+        {
+          "speaker": "马面",
+          "text": "内院清理完毕——（看手机）……还是\"执念未消\"。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "牛头",
+          "text": "最后一间——庙祝的小屋。",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "查系统"
+        },
+        {
+          "speaker": "玩家",
+          "text": "这庙祝小屋对联的字……怎么跟批注一模一样？",
+          "portrait": "player:surprised"
+        },
+        {
+          "speaker": "马面",
+          "text": "……来都来了，进去吧。（他看出来了，但他不说。）",
+          "portrait": "horse-face:stifled_laugh",
+          "direction": "收声，立绘收笑，顿两秒"
+        }
+      ],
+      "specials": [],
+      "relicId": null,
+      "provisionalInventory": true
+    },
+    {
+      "id": 7,
+      "title": "只有人力",
+      "room": "城隍庙 · 庙祝小屋",
+      "atmosphere": "最后一间",
+      "furniture": [
+        "单人床",
+        "油灯",
+        "城隍志"
+      ],
+      "client": "城隍",
+      "remark": "慢点搬",
+      "chain": "temple",
+      "phaseComplete": false,
+      "kindNames": {
+        "cup": "旧衣",
+        "hat": "账本",
+        "book": "灯盏",
+        "shoe": "城隍庙钥匙"
+      },
+      "items": [
+        {
+          "id": "c7-essential",
+          "kind": "shoe",
+          "name": "城隍庙钥匙",
+          "x": 377.5,
+          "y": 1057.5,
+          "box": [
+            40,
+            835,
+            675,
+            445
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 1,
+          "hitPolygons": [
+            [
+              {
+                "x": 40,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 835
+              },
+              {
+                "x": 715,
+                "y": 1280
+              },
+              {
+                "x": 40,
+                "y": 1280
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-cup-0",
+          "kind": "cup",
+          "name": "旧衣",
+          "x": 126,
+          "y": 906,
+          "box": [
+            55,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 20,
+          "hitPolygons": [
+            [
+              {
+                "x": 55,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 855
+              },
+              {
+                "x": 197,
+                "y": 957
+              },
+              {
+                "x": 55,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-cup-1",
+          "kind": "cup",
+          "name": "旧衣",
+          "x": 139,
+          "y": 935,
+          "box": [
+            68,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 24,
+          "hitPolygons": [
+            [
+              {
+                "x": 68,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 884
+              },
+              {
+                "x": 210,
+                "y": 986
+              },
+              {
+                "x": 68,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-cup-2",
+          "kind": "cup",
+          "name": "旧衣",
+          "x": 152,
+          "y": 964,
+          "box": [
+            81,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 28,
+          "hitPolygons": [
+            [
+              {
+                "x": 81,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 913
+              },
+              {
+                "x": 223,
+                "y": 1015
+              },
+              {
+                "x": 81,
+                "y": 1015
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-hat-0",
+          "kind": "hat",
+          "name": "账本",
+          "x": 353,
+          "y": 1066,
+          "box": [
+            282,
+            1015,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 21,
+          "hitPolygons": [
+            [
+              {
+                "x": 282,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1015
+              },
+              {
+                "x": 424,
+                "y": 1117
+              },
+              {
+                "x": 282,
+                "y": 1117
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-hat-1",
+          "kind": "hat",
+          "name": "账本",
+          "x": 366,
+          "y": 1095,
+          "box": [
+            295,
+            1044,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 25,
+          "hitPolygons": [
+            [
+              {
+                "x": 295,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1044
+              },
+              {
+                "x": 437,
+                "y": 1146
+              },
+              {
+                "x": 295,
+                "y": 1146
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-hat-2",
+          "kind": "hat",
+          "name": "账本",
+          "x": 379,
+          "y": 1124,
+          "box": [
+            308,
+            1073,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 29,
+          "hitPolygons": [
+            [
+              {
+                "x": 308,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1073
+              },
+              {
+                "x": 450,
+                "y": 1175
+              },
+              {
+                "x": 308,
+                "y": 1175
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-book-0",
+          "kind": "book",
+          "name": "灯盏",
+          "x": 576,
+          "y": 906,
+          "box": [
+            505,
+            855,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 22,
+          "hitPolygons": [
+            [
+              {
+                "x": 505,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 855
+              },
+              {
+                "x": 647,
+                "y": 957
+              },
+              {
+                "x": 505,
+                "y": 957
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-book-1",
+          "kind": "book",
+          "name": "灯盏",
+          "x": 589,
+          "y": 935,
+          "box": [
+            518,
+            884,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 26,
+          "hitPolygons": [
+            [
+              {
+                "x": 518,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 884
+              },
+              {
+                "x": 660,
+                "y": 986
+              },
+              {
+                "x": 518,
+                "y": 986
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c7-book-2",
+          "kind": "book",
+          "name": "灯盏",
+          "x": 602,
+          "y": 964,
+          "box": [
+            531,
+            913,
+            142,
+            102
+          ],
+          "scale": 1,
+          "angle": 0,
+          "order": 30,
+          "hitPolygons": [
+            [
+              {
+                "x": 531,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 913
+              },
+              {
+                "x": 673,
+                "y": 1015
+              },
+              {
+                "x": 531,
+                "y": 1015
+              }
+            ]
+          ]
+        }
+      ],
+      "orders": [
+        {
+          "id": "cup-all",
+          "kind": "cup",
+          "required": 3
+        },
+        {
+          "id": "hat-all",
+          "kind": "hat",
+          "required": 3
+        },
+        {
+          "id": "book-all",
+          "kind": "book",
+          "required": 3
+        },
+        {
+          "id": "essential",
+          "kind": "shoe",
+          "required": 1
+        }
+      ],
+      "essentialId": "c7-essential",
+      "essentialName": "城隍庙钥匙",
+      "intro": [
+        {
+          "speaker": "马面",
+          "text": "霍！这还有个城隍志。",
+          "portrait": "horse-face:scratch_head",
+          "direction": "推门"
+        },
+        {
+          "speaker": "玩家",
+          "text": "我看看啊，XX村城隍庙建于13XX年，由大明府及阴司提点建立，职责是护佑一方镇地脉，驱阴邪……首任城隍为XXX……14XX年第二任为XX……",
+          "portrait": "player:check_order"
+        },
+        {
+          "speaker": "玩家",
+          "text": "1938年城隍庙毁于战火，城隍香火燃尽，神位空悬。诶，怎么没记录之后继任的城隍？",
+          "portrait": "player:surprised"
+        },
+        {
+          "speaker": "旁白",
+          "text": "（城隍不答，在床边坐下，坐得很轻，像怕吵醒谁。）",
+          "portrait": "none"
+        },
+        {
+          "speaker": "牛头",
+          "text": "（闷头干活）",
+          "portrait": "bull-head:recite"
+        },
+        {
+          "speaker": "马面",
+          "text": "（自顾自不接话）干活干活，我是快乐的小牛马~",
+          "portrait": "horse-face:stifled_laugh"
+        }
+      ],
+      "awakening": [
+        {
+          "speaker": "旁白",
+          "text": "（钥匙入手的瞬间，官袍里的身形像水汽一样淡了，一个穿灰布褂的老人现出来——立绘切换：城隍 → 庙祝。）",
+          "portrait": "none"
+        },
+        {
+          "speaker": "牛头",
+          "text": "系统只对地缚灵的执念有反应。所以这里根本没有城隍老爷，只有您这位老庙祝。",
+          "portrait": "bull-head:read_rulebook",
+          "direction": "看向系统屏"
+        },
+        {
+          "speaker": "庙祝",
+          "text": "是啊，让你们失望了，但还是先收拾完再继续聊吧。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "庙祝",
+          "text": "八十八年了，每天开门迎人，锁门送神。这门锁的是庙，也是我这一辈子。",
+          "portrait": "none",
+          "direction": "摩挲钥匙"
+        },
+        {
+          "speaker": "年糕",
+          "text": "喵。",
+          "portrait": "none"
+        }
+      ],
+      "ending": [
+        {
+          "speaker": "庙祝",
+          "text": "城隍走后，为了守护村子，我组织了城隍庙的修复工作，并伪装成城隍实现愿望，增加百姓们的信心，给予他们希望。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "但这么多人的愿望你是怎么一个人实现的？",
+          "portrait": "player:surprised"
+        },
+        {
+          "speaker": "庙祝",
+          "text": "开始大家的愿望都很浅，好实现，后面确实变多变复杂起来让我束手无策。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "庙祝",
+          "text": "不过好在没多久就来一群人，在他们的帮助下，人民越过越好，当家做主，我也轻松了不少。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "玩家",
+          "text": "怎么还有党建课？那后来呢？你怎么还继续干这行？",
+          "portrait": "player:surprised"
+        },
+        {
+          "speaker": "庙祝",
+          "text": "毕竟是人就容易有念想，我就是负责帮忙解决照顾不到的地方，比如——\"事业有成\"。",
+          "portrait": "none"
+        },
+        {
+          "speaker": "庙祝",
+          "text": "替我，锁最后一次门。",
+          "portrait": "none",
+          "direction": "把钥匙放进玩家手里"
+        },
+        {
+          "speaker": "马面",
+          "text": "好了好了，进去再说吧。跟我们走吧。",
+          "portrait": "horse-face:scratch_head"
+        },
+        {
+          "speaker": "牛头",
+          "text": "执念已消——锁门，有人接了。那边已经建好了，恭迎城隍归位！",
+          "portrait": "bull-head:stamp",
+          "direction": "盖章"
+        },
+        {
+          "speaker": "玩家",
+          "text": "这都什么跟什么啊！把我留了一半的眼泪还给我！",
+          "portrait": "player:tear"
+        }
+      ],
+      "specials": [
+        {
+          "id": "c7-extra",
+          "title": "庙祝遗物",
+          "box": [
+            510,
+            1445,
+            170,
+            75
+          ],
+          "lines": [
+            {
+              "speaker": "玩家",
+              "text": "这房间内似乎都是老庙祝的遗物。",
+              "portrait": "player:shrug"
+            },
+            {
+              "speaker": "马面",
+              "text": "是啊是啊，对啊对啊！",
+              "portrait": "horse-face:scratch_head"
+            }
+          ]
+        }
+      ],
+      "relicId": "temple-key",
+      "provisionalInventory": true
+    }
+  ]
+}

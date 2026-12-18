@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "levelId": "level-100",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-100-100-npc-54217badcf32"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-100-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "结局／日常回收。 拾遗司新宿舍（主角与队友的新生活空间，开局纸箱、寝具和工作用品都已送到，本关通过收集与摆放完成最后一次“搬入”）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-100-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "订单收货人是主角，物品正是第一关的纸箱。系统备注“临时员工，随时退回”，牛头划掉改成“长期住宿，勿退”；马面补上“伙食费照扣”，立刻被主角追债。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-100-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-100-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "年糕结局",
+          "text": "档案提供“上古识灵官万相”和“拾遗司猫年糕”两个选项，它一爪按在后者，睡进刚整理好的纸箱。"
+        },
+        {
+          "sourceField": "最后画面",
+          "text": "新订单出现，众人不想动，年糕先把清单叼来。字幕落下——**“人间总有些东西，还没有签收。”**"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-100-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-100-quote-001",
+      "phase": "during",
+      "text": "临时员工，随时退回",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-100-quote-002",
+      "phase": "during",
+      "text": "长期住宿，勿退",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-100-quote-003",
+      "phase": "during",
+      "text": "伙食费照扣",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-100-quote-004",
+      "phase": "ending",
+      "text": "上古识灵官万相",
+      "speakerId": null,
+      "sourceField": "年糕结局",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-100-quote-005",
+      "phase": "ending",
+      "text": "拾遗司猫年糕",
+      "speakerId": null,
+      "sourceField": "年糕结局",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-100-quote-006",
+      "phase": "ending",
+      "text": "人间总有些东西，还没有签收。",
+      "speakerId": null,
+      "sourceField": "最后画面",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "订单收货人是主角，物品正是第一关的纸箱。系统备注“临时员工，随时退回”，牛头划掉改成“长期住宿，勿退”；马面补上“伙食费照扣”，立刻被主角追债。",
+    "年糕结局": "档案提供“上古识灵官万相”和“拾遗司猫年糕”两个选项，它一爪按在后者，睡进刚整理好的纸箱。",
+    "最后画面": "新订单出现，众人不想动，年糕先把清单叼来。字幕落下——**“人间总有些东西，还没有签收。”**"
+  }
+}

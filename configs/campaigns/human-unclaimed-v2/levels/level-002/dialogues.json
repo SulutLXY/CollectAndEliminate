@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-002",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-002-002-npc-1e2f8dc5c0b7"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-002-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "首次灵气收集／规则教学。 打烊的社区面馆（老板生前长期经营，也是其亡魂反复回来收拾的地方，桌椅、后厨与收银台形成自然遮挡）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-002-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "普通物品化为淡金色灵气，牛头解释“人用过的东西会沾灵气”，马面补充“系统知道类别，不知道人为什么舍不得”。老板一直跟在玩家后面擦桌子，马面差点顺手点单，被提醒这是收遗物，不是吃宵夜。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-002-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "年糕从外卖单下找出记满常客口味的点餐本。老板不强求儿子继承面馆，只希望老熟客别惦记。灯光逐盏熄灭，老板完整进入轮回。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-002-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-002-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-002-quote-001",
+      "phase": "during",
+      "text": "人用过的东西会沾灵气",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-002-quote-002",
+      "phase": "during",
+      "text": "系统知道类别，不知道人为什么舍不得",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "普通物品化为淡金色灵气，牛头解释“人用过的东西会沾灵气”，马面补充“系统知道类别，不知道人为什么舍不得”。老板一直跟在玩家后面擦桌子，马面差点顺手点单，被提醒这是收遗物，不是吃宵夜。",
+    "特别遗物与收尾": "年糕从外卖单下找出记满常客口味的点餐本。老板不强求儿子继承面馆，只希望老熟客别惦记。灯光逐盏熄灭，老板完整进入轮回。"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "levelId": "level-058",
+  "categories": [
+    {
+      "id": "category-26da7fd47fa0",
+      "name": "红线",
+      "assetIds": [
+        "prop-26da7fd47fa0"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-3163b71df08b",
+      "name": "直播用品",
+      "assetIds": [
+        "prop-3163b71df08b"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-4f506145140e",
+      "name": "相亲资料",
+      "assetIds": [
+        "prop-4f506145140e"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-bd2214d95e80",
+      "name": "礼物",
+      "assetIds": [
+        "prop-bd2214d95e80"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-b929b9443e6d",
+      "name": "鲜花",
+      "assetIds": [
+        "prop-b929b9443e6d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-8362011f8e6d",
+      "name": "纸张",
+      "assetIds": [
+        "prop-8362011f8e6d"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-f8b0d11c8b7a",
+      "name": "电子设备",
+      "assetIds": [
+        "prop-f8b0d11c8b7a"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-3d59e0ff431f",
+      "name": "灯具",
+      "assetIds": [
+        "prop-3d59e0ff431f"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-3b91c1d91db2",
+      "name": "首饰",
+      "assetIds": [
+        "prop-3b91c1d91db2"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    },
+    {
+      "id": "category-6ccd7ac70ee8",
+      "name": "印章",
+      "assetIds": [
+        "prop-6ccd7ac70ee8"
+      ],
+      "variants": [],
+      "instanceCount": null,
+      "orderQuantity": null,
+      "matchingPolicy": "primary-kind",
+      "layoutStatus": "pending",
+      "notes": "同类别可增不同造型；同款实例共用assetId，不复制PNG。"
+    }
+  ],
+  "keyProps": [
+    {
+      "assetId": "level-058-key-prop-01",
+      "sourceField": "关键物与收尾",
+      "description": "一轴打结的旧红线。月老改做情感沟通咨询，马面偷偷留下一根红线，嘴硬说是捆纸箱的。",
+      "instanceId": null,
+      "revealTriggerId": "level-058-discovery",
+      "status": "outline"
+    }
+  ],
+  "instances": [],
+  "notes": "补实际数量、款式、绑定ID与归一化轮廓；坐标只放场景Prefab。"
+}

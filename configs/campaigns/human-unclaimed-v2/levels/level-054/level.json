@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-054",
+  "number": 54,
+  "title": "不存在的快递柜",
+  "chapterId": "chapter-06",
+  "type": "常规单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-053",
+  "nextLevelId": "level-055",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-054-055-npc-9b0d2778ad01",
+    "unit-054-055-npc-ee8f87b55fcd"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-054/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-054/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-054/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-054/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-054/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 54 关｜不存在的快递柜"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-3cd783d60080",
+      "category-b4df9bd37a56",
+      "category-cf59994d3f89",
+      "category-ad6998a97e98",
+      "category-e382bf8374c9",
+      "category-897550227013",
+      "category-f8b0d11c8b7a",
+      "category-126c07af6e92",
+      "category-6a1db5c1a87d",
+      "category-1d0fd5f9336d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-054-055",
+  "unitStage": 1,
+  "unitStages": 2
+}

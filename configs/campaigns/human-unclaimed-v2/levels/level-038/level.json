@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-038",
+  "number": 38,
+  "title": "旧客服中心的最后一班车",
+  "chapterId": "chapter-04",
+  "type": "牛头主线第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-037",
+  "nextLevelId": "level-039",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-037-039-npc-b71ed3f78c72"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-038/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-038/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-038/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-038/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-038/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 38 关｜旧客服中心的最后一班车"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-20287547d9ad",
+      "category-91388a17117b",
+      "category-7beb35246416",
+      "category-63e7b26f4139",
+      "category-ccfae3f5d02d",
+      "category-f8b0d11c8b7a",
+      "category-8362011f8e6d",
+      "category-6ccd7ac70ee8",
+      "category-6d132744a95c",
+      "category-1013335e8733"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-037-039",
+  "unitStage": 2,
+  "unitStages": 3
+}

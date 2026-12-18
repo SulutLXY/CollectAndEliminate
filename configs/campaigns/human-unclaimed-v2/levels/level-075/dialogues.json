@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-075",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "city-god",
+    "unit-075-075-npc-9b0d2778ad01"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-075-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关缓冲／现代神明与庇护。 城隍庙社区快递站（城隍长期驻地，寄存柜、包裹与社区物品密集，可为主灵样本提供临时寄存）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-075-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "城隍说“以前管一城平安，现在先管一城别丢件”。马面想寄存罚款，城隍表示“本柜不存垃圾，也不存赖账”。主角从寄存柜得到启发：异常主灵可以先存、可追踪、可取回，而不是直接抽走。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-075-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-075-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收获",
+          "text": "城隍同意在终局作证，并提供第一个合法临时寄存点。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-075-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-075-quote-001",
+      "phase": "during",
+      "text": "以前管一城平安，现在先管一城别丢件",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-075-quote-002",
+      "phase": "during",
+      "text": "本柜不存垃圾，也不存赖账",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "城隍说“以前管一城平安，现在先管一城别丢件”。马面想寄存罚款，城隍表示“本柜不存垃圾，也不存赖账”。主角从寄存柜得到启发：异常主灵可以先存、可追踪、可取回，而不是直接抽走。",
+    "收获": "城隍同意在终局作证，并提供第一个合法临时寄存点。"
+  }
+}

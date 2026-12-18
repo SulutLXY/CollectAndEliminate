@@ -1,0 +1,1035 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "name": "拾遗司：人间未签收",
+  "sourceVersion": "V2.0",
+  "sourceSHA256": "8b3f52c9ff95bdfaa417411fcdaf8b846b7541e44310c805de71563baf717576",
+  "levels": [
+    {
+      "id": "level-001",
+      "number": 1,
+      "title": "包吃住，今天入职",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-001/level.json"
+    },
+    {
+      "id": "level-002",
+      "number": 2,
+      "title": "打烊以后的面馆",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-002/level.json"
+    },
+    {
+      "id": "level-003",
+      "number": 3,
+      "title": "凶宅直播间：身后有人",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-003/level.json"
+    },
+    {
+      "id": "level-004",
+      "number": 4,
+      "title": "凶宅直播间：别拿报警器当节目效果",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-004/level.json"
+    },
+    {
+      "id": "level-005",
+      "number": 5,
+      "title": "午夜网约车：尾号 0413",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-005/level.json"
+    },
+    {
+      "id": "level-006",
+      "number": 6,
+      "title": "午夜网约车：默认五星好评",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-006/level.json"
+    },
+    {
+      "id": "level-007",
+      "number": 7,
+      "title": "门神与智能门锁",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-007/level.json"
+    },
+    {
+      "id": "level-008",
+      "number": 8,
+      "title": "画皮正在直播：下播后的脸",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-008/level.json"
+    },
+    {
+      "id": "level-009",
+      "number": 9,
+      "title": "画皮正在直播：一千张标准脸",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-009/level.json"
+    },
+    {
+      "id": "level-010",
+      "number": 10,
+      "title": "画皮正在直播：今天想画成什么样",
+      "chapterId": "chapter-01",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-010/level.json"
+    },
+    {
+      "id": "level-011",
+      "number": 11,
+      "title": "无人签收的生日包裹",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-011/level.json"
+    },
+    {
+      "id": "level-012",
+      "number": 12,
+      "title": "包裹里没有那件东西",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-012/level.json"
+    },
+    {
+      "id": "level-013",
+      "number": 13,
+      "title": "第一次不按期交付",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-013/level.json"
+    },
+    {
+      "id": "level-014",
+      "number": 14,
+      "title": "工作群里有笔仙",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-014/level.json"
+    },
+    {
+      "id": "level-015",
+      "number": 15,
+      "title": "最后一条不发云端的语音",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-015/level.json"
+    },
+    {
+      "id": "level-016",
+      "number": 16,
+      "title": "纸扎店开通了闪送",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-016/level.json"
+    },
+    {
+      "id": "level-017",
+      "number": 17,
+      "title": "黄皮子今晚讨封",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-017/level.json"
+    },
+    {
+      "id": "level-018",
+      "number": 18,
+      "title": "是不是人都要来吃饭",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-018/level.json"
+    },
+    {
+      "id": "level-019",
+      "number": 19,
+      "title": "游泳馆不存在的第四泳道",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-019/level.json"
+    },
+    {
+      "id": "level-020",
+      "number": 20,
+      "title": "最后一名学员已经上岸",
+      "chapterId": "chapter-02",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-020/level.json"
+    },
+    {
+      "id": "level-021",
+      "number": 21,
+      "title": "纸人退货战",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-021/level.json"
+    },
+    {
+      "id": "level-022",
+      "number": 22,
+      "title": "红衣合租室友",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-022/level.json"
+    },
+    {
+      "id": "level-023",
+      "number": 23,
+      "title": "她不是来索命的，是来催尾款",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-023/level.json"
+    },
+    {
+      "id": "level-024",
+      "number": 24,
+      "title": "毕业演出迟到了很多年",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-024/level.json"
+    },
+    {
+      "id": "level-025",
+      "number": 25,
+      "title": "员工宿舍里少了一个人",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-025/level.json"
+    },
+    {
+      "id": "level-026",
+      "number": 26,
+      "title": "总部年检：请出示猫证",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-026/level.json"
+    },
+    {
+      "id": "level-027",
+      "number": 27,
+      "title": "这只猫没有出生记录",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-027/level.json"
+    },
+    {
+      "id": "level-028",
+      "number": 28,
+      "title": "上古大妖也被优化过",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-028/level.json"
+    },
+    {
+      "id": "level-029",
+      "number": 29,
+      "title": "狐仙相亲工作室",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-029/level.json"
+    },
+    {
+      "id": "level-030",
+      "number": 30,
+      "title": "给老伴找一个以后",
+      "chapterId": "chapter-03",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-030/level.json"
+    },
+    {
+      "id": "level-031",
+      "number": 31,
+      "title": "不是续弦，是请你跳最后一支舞",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-031/level.json"
+    },
+    {
+      "id": "level-032",
+      "number": 32,
+      "title": "赶尸改成同城急送",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-032/level.json"
+    },
+    {
+      "id": "level-033",
+      "number": 33,
+      "title": "最后一套课桌椅",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-033/level.json"
+    },
+    {
+      "id": "level-034",
+      "number": 34,
+      "title": "电梯里多出来的负四层",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-034/level.json"
+    },
+    {
+      "id": "level-035",
+      "number": 35,
+      "title": "他不是把电梯弄坏的人",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-035/level.json"
+    },
+    {
+      "id": "level-036",
+      "number": 36,
+      "title": "深夜宠物医院还有最后一位病人",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-036/level.json"
+    },
+    {
+      "id": "level-037",
+      "number": 37,
+      "title": "牛头的纸质旧账",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-037/level.json"
+    },
+    {
+      "id": "level-038",
+      "number": 38,
+      "title": "旧客服中心的最后一班车",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-038/level.json"
+    },
+    {
+      "id": "level-039",
+      "number": 39,
+      "title": "照章办事也会欠下东西",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-039/level.json"
+    },
+    {
+      "id": "level-040",
+      "number": 40,
+      "title": "钟馗直播反诈被封号",
+      "chapterId": "chapter-04",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-040/level.json"
+    },
+    {
+      "id": "level-041",
+      "number": 41,
+      "title": "假声音背后的真亡者",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-041/level.json"
+    },
+    {
+      "id": "level-042",
+      "number": 42,
+      "title": "反诈证据收集战",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-042/level.json"
+    },
+    {
+      "id": "level-043",
+      "number": 43,
+      "title": "纸扎店第二次爆单",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-043/level.json"
+    },
+    {
+      "id": "level-044",
+      "number": 44,
+      "title": "不能上架的旧纸箱",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-044/level.json"
+    },
+    {
+      "id": "level-045",
+      "number": 45,
+      "title": "河神与共享单车站",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-045/level.json"
+    },
+    {
+      "id": "level-046",
+      "number": 46,
+      "title": "总部复审：只能保一个班组",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-046/level.json"
+    },
+    {
+      "id": "level-047",
+      "number": 47,
+      "title": "马面的举报信",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-047/level.json"
+    },
+    {
+      "id": "level-048",
+      "number": 48,
+      "title": "停业，猫被带走",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-048/level.json"
+    },
+    {
+      "id": "level-049",
+      "number": 49,
+      "title": "失业以后，还是住在车里",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-049/level.json"
+    },
+    {
+      "id": "level-050",
+      "number": 50,
+      "title": "没有工资的最后一单",
+      "chapterId": "chapter-05",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-050/level.json"
+    },
+    {
+      "id": "level-051",
+      "number": 51,
+      "title": "没有权限的搬家公司",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-051/level.json"
+    },
+    {
+      "id": "level-052",
+      "number": 52,
+      "title": "大妖拆分机没有拆机说明",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-052/level.json"
+    },
+    {
+      "id": "level-053",
+      "number": 53,
+      "title": "把猫装回纸箱里",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-053/level.json"
+    },
+    {
+      "id": "level-054",
+      "number": 54,
+      "title": "不存在的快递柜",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-054/level.json"
+    },
+    {
+      "id": "level-055",
+      "number": 55,
+      "title": "最后一件不需要本人签收",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-055/level.json"
+    },
+    {
+      "id": "level-056",
+      "number": 56,
+      "title": "孟婆汤奶茶店：三分忘还是全忘",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-056/level.json"
+    },
+    {
+      "id": "level-057",
+      "number": 57,
+      "title": "忘不忘，应该先问本人",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-057/level.json"
+    },
+    {
+      "id": "level-058",
+      "number": 58,
+      "title": "月老直播间没人敢连麦",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-058/level.json"
+    },
+    {
+      "id": "level-059",
+      "number": 59,
+      "title": "猫牌背后的旧路线",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-059/level.json"
+    },
+    {
+      "id": "level-060",
+      "number": 60,
+      "title": "四个人才能打开的搬家单",
+      "chapterId": "chapter-06",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-060/level.json"
+    },
+    {
+      "id": "level-061",
+      "number": 61,
+      "title": "马面不是回来道歉就算完事",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-061/level.json"
+    },
+    {
+      "id": "level-062",
+      "number": 62,
+      "title": "重新分工，不谈官复原职",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-062/level.json"
+    },
+    {
+      "id": "level-063",
+      "number": 63,
+      "title": "AI 祠堂里的奶奶不对味",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-063/level.json"
+    },
+    {
+      "id": "level-064",
+      "number": 64,
+      "title": "没有上传过的菜谱",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-064/level.json"
+    },
+    {
+      "id": "level-065",
+      "number": 65,
+      "title": "凌晨三点的共享办公室",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-065/level.json"
+    },
+    {
+      "id": "level-066",
+      "number": 66,
+      "title": "她不是催人加班，是催人下班",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-066/level.json"
+    },
+    {
+      "id": "level-067",
+      "number": 67,
+      "title": "办公室大撤退收集战",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-067/level.json"
+    },
+    {
+      "id": "level-068",
+      "number": 68,
+      "title": "旧手机回收站的主人",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-068/level.json"
+    },
+    {
+      "id": "level-069",
+      "number": 69,
+      "title": "旧运输站还在运行",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-069/level.json"
+    },
+    {
+      "id": "level-070",
+      "number": 70,
+      "title": "进入没有收件人的仓库",
+      "chapterId": "chapter-07",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-070/level.json"
+    },
+    {
+      "id": "level-071",
+      "number": 71,
+      "title": "无主灵气库：第一件物品",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-071/level.json"
+    },
+    {
+      "id": "level-072",
+      "number": 72,
+      "title": "无主灵气库：账上的人还在这里",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-072/level.json"
+    },
+    {
+      "id": "level-073",
+      "number": 73,
+      "title": "陆衡的交换条件",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-073/level.json"
+    },
+    {
+      "id": "level-074",
+      "number": 74,
+      "title": "能源库突围收集战",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-074/level.json"
+    },
+    {
+      "id": "level-075",
+      "number": 75,
+      "title": "城隍庙改成了快递站",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-075/level.json"
+    },
+    {
+      "id": "level-076",
+      "number": 76,
+      "title": "土地公的共享充电宝",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-076/level.json"
+    },
+    {
+      "id": "level-077",
+      "number": 77,
+      "title": "最后百分之一的电",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-077/level.json"
+    },
+    {
+      "id": "level-078",
+      "number": 78,
+      "title": "第一件被正式寄存的主灵",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-078/level.json"
+    },
+    {
+      "id": "level-079",
+      "number": 79,
+      "title": "不是必须烧掉执念才能轮回",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-079/level.json"
+    },
+    {
+      "id": "level-080",
+      "number": 80,
+      "title": "清仓倒计时",
+      "chapterId": "chapter-08",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-080/level.json"
+    },
+    {
+      "id": "level-081",
+      "number": 81,
+      "title": "凶宅回访：报警器又响了",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-081/level.json"
+    },
+    {
+      "id": "level-082",
+      "number": 82,
+      "title": "全直播间都是搬运工",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-082/level.json"
+    },
+    {
+      "id": "level-083",
+      "number": 83,
+      "title": "画皮回访：假消息比鬼跑得快",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-083/level.json"
+    },
+    {
+      "id": "level-084",
+      "number": 84,
+      "title": "让所有假脸同时下播",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-084/level.json"
+    },
+    {
+      "id": "level-085",
+      "number": 85,
+      "title": "末班地铁多了一站",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-085/level.json"
+    },
+    {
+      "id": "level-086",
+      "number": 86,
+      "title": "回头路站不下车",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-086/level.json"
+    },
+    {
+      "id": "level-087",
+      "number": 87,
+      "title": "末班车路线收集战",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-087/level.json"
+    },
+    {
+      "id": "level-088",
+      "number": 88,
+      "title": "没有鬼的搬家订单",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-088/level.json"
+    },
+    {
+      "id": "level-089",
+      "number": 89,
+      "title": "轮回云全面清仓",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-089/level.json"
+    },
+    {
+      "id": "level-090",
+      "number": 90,
+      "title": "抢在车队之前装车",
+      "chapterId": "chapter-09",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-090/level.json"
+    },
+    {
+      "id": "level-091",
+      "number": 91,
+      "title": "黄皮子带路，门神看门",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-091/level.json"
+    },
+    {
+      "id": "level-092",
+      "number": 92,
+      "title": "社区不是仓库，也能临时收件",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-092/level.json"
+    },
+    {
+      "id": "level-093",
+      "number": 93,
+      "title": "面馆没有重开，但面还是热的",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-093/level.json"
+    },
+    {
+      "id": "level-094",
+      "number": 94,
+      "title": "最后一趟车的分工",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-094/level.json"
+    },
+    {
+      "id": "level-095",
+      "number": 95,
+      "title": "不能丢一只箱子",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-095/level.json"
+    },
+    {
+      "id": "level-096",
+      "number": 96,
+      "title": "搬家车守卫战：装车区",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-096/level.json"
+    },
+    {
+      "id": "level-097",
+      "number": 97,
+      "title": "搬家车守卫战：城市路线",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-097/level.json"
+    },
+    {
+      "id": "level-098",
+      "number": 98,
+      "title": "搬家车守卫战：轮回大厅门前",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-098/level.json"
+    },
+    {
+      "id": "level-099",
+      "number": 99,
+      "title": "阎王面前，不搬道理只搬证据",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-099/level.json"
+    },
+    {
+      "id": "level-100",
+      "number": 100,
+      "title": "最后一单：不用搬了",
+      "chapterId": "chapter-10",
+      "config": "configs/campaigns/human-unclaimed-v2/levels/level-100/level.json"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "name": "第1—10关资源组",
+      "plannedBundle": "level-campaign-01",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-01",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-02",
+      "name": "第11—20关资源组",
+      "plannedBundle": "level-campaign-02",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-02",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-03",
+      "name": "第21—30关资源组",
+      "plannedBundle": "level-campaign-03",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-03",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-04",
+      "name": "第31—40关资源组",
+      "plannedBundle": "level-campaign-04",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-04",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-05",
+      "name": "第41—50关资源组",
+      "plannedBundle": "level-campaign-05",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-05",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-06",
+      "name": "第51—60关资源组",
+      "plannedBundle": "level-campaign-06",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-06",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-07",
+      "name": "第61—70关资源组",
+      "plannedBundle": "level-campaign-07",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-07",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-08",
+      "name": "第71—80关资源组",
+      "plannedBundle": "level-campaign-08",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-08",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-09",
+      "name": "第81—90关资源组",
+      "plannedBundle": "level-campaign-09",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-09",
+      "runtimeEnabled": false
+    },
+    {
+      "id": "chapter-10",
+      "name": "第91—100关资源组",
+      "plannedBundle": "level-campaign-10",
+      "editorRoot": "assets/production/human-unclaimed-v2/chapters/chapter-10",
+      "runtimeEnabled": false
+    }
+  ],
+  "characters": "configs/campaigns/human-unclaimed-v2/characters.json",
+  "assetLedger": "configs/campaigns/human-unclaimed-v2/assets.json",
+  "units": [
+    {
+      "id": "unit-001-001",
+      "firstLevel": 1,
+      "lastLevel": 1
+    },
+    {
+      "id": "unit-002-002",
+      "firstLevel": 2,
+      "lastLevel": 2
+    },
+    {
+      "id": "unit-003-004",
+      "firstLevel": 3,
+      "lastLevel": 4
+    },
+    {
+      "id": "unit-005-006",
+      "firstLevel": 5,
+      "lastLevel": 6
+    },
+    {
+      "id": "unit-007-007",
+      "firstLevel": 7,
+      "lastLevel": 7
+    },
+    {
+      "id": "unit-008-010",
+      "firstLevel": 8,
+      "lastLevel": 10
+    },
+    {
+      "id": "unit-011-013",
+      "firstLevel": 11,
+      "lastLevel": 13
+    },
+    {
+      "id": "unit-014-015",
+      "firstLevel": 14,
+      "lastLevel": 15
+    },
+    {
+      "id": "unit-016-016",
+      "firstLevel": 16,
+      "lastLevel": 16
+    },
+    {
+      "id": "unit-017-018",
+      "firstLevel": 17,
+      "lastLevel": 18
+    },
+    {
+      "id": "unit-019-020",
+      "firstLevel": 19,
+      "lastLevel": 20
+    },
+    {
+      "id": "unit-021-021",
+      "firstLevel": 21,
+      "lastLevel": 21
+    },
+    {
+      "id": "unit-022-024",
+      "firstLevel": 22,
+      "lastLevel": 24
+    },
+    {
+      "id": "unit-025-025",
+      "firstLevel": 25,
+      "lastLevel": 25
+    },
+    {
+      "id": "unit-026-028",
+      "firstLevel": 26,
+      "lastLevel": 28
+    },
+    {
+      "id": "unit-029-031",
+      "firstLevel": 29,
+      "lastLevel": 31
+    },
+    {
+      "id": "unit-032-033",
+      "firstLevel": 32,
+      "lastLevel": 33
+    },
+    {
+      "id": "unit-034-035",
+      "firstLevel": 34,
+      "lastLevel": 35
+    },
+    {
+      "id": "unit-036-036",
+      "firstLevel": 36,
+      "lastLevel": 36
+    },
+    {
+      "id": "unit-037-039",
+      "firstLevel": 37,
+      "lastLevel": 39
+    },
+    {
+      "id": "unit-040-042",
+      "firstLevel": 40,
+      "lastLevel": 42
+    },
+    {
+      "id": "unit-043-044",
+      "firstLevel": 43,
+      "lastLevel": 44
+    },
+    {
+      "id": "unit-045-045",
+      "firstLevel": 45,
+      "lastLevel": 45
+    },
+    {
+      "id": "unit-046-048",
+      "firstLevel": 46,
+      "lastLevel": 48
+    },
+    {
+      "id": "unit-049-049",
+      "firstLevel": 49,
+      "lastLevel": 49
+    },
+    {
+      "id": "unit-050-050",
+      "firstLevel": 50,
+      "lastLevel": 50
+    },
+    {
+      "id": "unit-051-053",
+      "firstLevel": 51,
+      "lastLevel": 53
+    },
+    {
+      "id": "unit-054-055",
+      "firstLevel": 54,
+      "lastLevel": 55
+    },
+    {
+      "id": "unit-056-057",
+      "firstLevel": 56,
+      "lastLevel": 57
+    },
+    {
+      "id": "unit-058-058",
+      "firstLevel": 58,
+      "lastLevel": 58
+    },
+    {
+      "id": "unit-059-060",
+      "firstLevel": 59,
+      "lastLevel": 60
+    },
+    {
+      "id": "unit-061-062",
+      "firstLevel": 61,
+      "lastLevel": 62
+    },
+    {
+      "id": "unit-063-064",
+      "firstLevel": 63,
+      "lastLevel": 64
+    },
+    {
+      "id": "unit-065-067",
+      "firstLevel": 65,
+      "lastLevel": 67
+    },
+    {
+      "id": "unit-068-068",
+      "firstLevel": 68,
+      "lastLevel": 68
+    },
+    {
+      "id": "unit-069-074",
+      "firstLevel": 69,
+      "lastLevel": 74
+    },
+    {
+      "id": "unit-075-075",
+      "firstLevel": 75,
+      "lastLevel": 75
+    },
+    {
+      "id": "unit-076-077",
+      "firstLevel": 76,
+      "lastLevel": 77
+    },
+    {
+      "id": "unit-078-080",
+      "firstLevel": 78,
+      "lastLevel": 80
+    },
+    {
+      "id": "unit-081-082",
+      "firstLevel": 81,
+      "lastLevel": 82
+    },
+    {
+      "id": "unit-083-084",
+      "firstLevel": 83,
+      "lastLevel": 84
+    },
+    {
+      "id": "unit-085-087",
+      "firstLevel": 85,
+      "lastLevel": 87
+    },
+    {
+      "id": "unit-088-088",
+      "firstLevel": 88,
+      "lastLevel": 88
+    },
+    {
+      "id": "unit-089-090",
+      "firstLevel": 89,
+      "lastLevel": 90
+    },
+    {
+      "id": "unit-091-092",
+      "firstLevel": 91,
+      "lastLevel": 92
+    },
+    {
+      "id": "unit-093-093",
+      "firstLevel": 93,
+      "lastLevel": 93
+    },
+    {
+      "id": "unit-094-095",
+      "firstLevel": 94,
+      "lastLevel": 95
+    },
+    {
+      "id": "unit-096-098",
+      "firstLevel": 96,
+      "lastLevel": 98
+    },
+    {
+      "id": "unit-099-099",
+      "firstLevel": 99,
+      "lastLevel": 99
+    },
+    {
+      "id": "unit-100-100",
+      "firstLevel": 100,
+      "lastLevel": 100
+    }
+  ]
+}

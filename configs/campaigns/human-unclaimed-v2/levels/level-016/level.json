@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-016",
+  "number": 16,
+  "title": "纸扎店开通了闪送",
+  "chapterId": "chapter-02",
+  "type": "一关单元／纸扎现代梗。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-015",
+  "nextLevelId": "level-017",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "paper-son",
+    "unit-016-016-npc-7dbb7d25423d",
+    "unit-016-016-npc-f3441c991356"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-016/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-016/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-016/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-016/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-016/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 16 关｜纸扎店开通了闪送"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-c041e62dd37b",
+      "category-601323a5c983",
+      "category-ef1cd5fb2a96",
+      "category-4294f276f62b",
+      "category-5a5591cbf3e3",
+      "category-f8b0d11c8b7a",
+      "category-126c07af6e92",
+      "category-7b50017ae47e",
+      "category-97786ddcf110",
+      "category-e1b2a4d4e13e"
+    ],
+    "keyPropAssetIds": [
+      "level-016-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-016-016",
+  "unitStage": 1,
+  "unitStages": 1
+}

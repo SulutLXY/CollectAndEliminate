@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-077",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "earth-god",
+    "unit-076-077-npc-56cfdcd7686d",
+    "unit-076-077-npc-50105889dba0"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-077-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇／寄存案例。 老人旧居卧室（老人长期生活、分段录制语音的地方，旧手机与家属共同记忆都留在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-077-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "老人怕打扰外地工作的孩子，把想说的话分成几十段，最短一段只有“忙就算了”。马面听完准备替他群发，被主角阻止：哪些语音公开，应由本人和家属决定。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-077-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "只有 1% 电量却一直被保留的旧电池。老人完成语音后离开，手机由家属自愿寄存，形成“可存、可取、有签收人”的现实参照。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-077-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-077-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-077-quote-001",
+      "phase": "during",
+      "text": "忙就算了",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-077-quote-002",
+      "phase": "discovery",
+      "text": "可存、可取、有签收人",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "老人怕打扰外地工作的孩子，把想说的话分成几十段，最短一段只有“忙就算了”。马面听完准备替他群发，被主角阻止：哪些语音公开，应由本人和家属决定。",
+    "特别遗物与收尾": "只有 1% 电量却一直被保留的旧电池。老人完成语音后离开，手机由家属自愿寄存，形成“可存、可取、有签收人”的现实参照。"
+  }
+}

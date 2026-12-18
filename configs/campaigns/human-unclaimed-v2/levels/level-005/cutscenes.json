@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-005",
+  "clips": [
+    {
+      "id": "level-005-clip-opening",
+      "phase": "opening",
+      "assetId": "level-005-video-opening",
+      "enabled": false,
+      "triggerId": "level-005-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-005-opening",
+      "fallback": "dialogue",
+      "brief": "后排女子没有倒影，却一直提醒“开稳一点，孩子在睡觉”。马面让她系安全带，她反问“我都死了，还有必要吗”。马面嘴硬说这是平台扣分习惯，牛头则悄悄把自己安全带又拉紧了一次。"
+    },
+    {
+      "id": "level-005-clip-during",
+      "phase": "during",
+      "assetId": "level-005-video-during",
+      "enabled": false,
+      "triggerId": "level-005-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-005-during",
+      "fallback": "dialogue",
+      "brief": "后排女子没有倒影，却一直提醒“开稳一点，孩子在睡觉”。马面让她系安全带，她反问“我都死了，还有必要吗”。马面嘴硬说这是平台扣分习惯，牛头则悄悄把自己安全带又拉紧了一次。"
+    },
+    {
+      "id": "level-005-clip-ending",
+      "phase": "ending",
+      "assetId": "level-005-video-ending",
+      "enabled": false,
+      "triggerId": "level-005-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-005-ending",
+      "fallback": "dialogue",
+      "brief": "导航自动跳成三年前的医院订单，车内儿童用品开始发出微弱灵气。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

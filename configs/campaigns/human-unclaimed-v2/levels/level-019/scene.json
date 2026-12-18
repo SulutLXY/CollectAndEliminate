@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-019",
+  "name": "闭馆后的游泳馆泳池",
+  "brief": "闭馆后的游泳馆泳池（救生员最后救人和反复训练之地，灵气随水线、救生设备与更衣柜物品聚集）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-019-scene-prefab",
+  "backgroundAssetId": "scene-a27cfc2a1022",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-a27cfc2a1022/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

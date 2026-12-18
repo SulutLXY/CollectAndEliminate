@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "levelId": "level-055",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-054-055-npc-ee8f87b55fcd",
+    "unit-054-055-npc-88c3e879ed50",
+    "unit-054-055-npc-22aed2fc142d"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-055-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 社区快递站（快递员生前长期工作之处，最后一盒药、送货便签与剩余包裹都保存在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-055-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "快递员生前总替行动不便的老人送药上楼，去世后仍机械派件。驿站老板和居民一起送完包裹，马面发现“本人签收”最难解决的不是本人不在，而是本人总让放门口。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-055-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "写着“这户不方便下楼，送上去”的磨旧便签。亡者离开，快递柜改成便民物资格，年糕获得专用“猫件暂存格”。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-055-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-055-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-055-quote-001",
+      "phase": "during",
+      "text": "本人签收",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-055-quote-002",
+      "phase": "discovery",
+      "text": "这户不方便下楼，送上去",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-055-quote-003",
+      "phase": "discovery",
+      "text": "猫件暂存格",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "快递员生前总替行动不便的老人送药上楼，去世后仍机械派件。驿站老板和居民一起送完包裹，马面发现“本人签收”最难解决的不是本人不在，而是本人总让放门口。",
+    "特别遗物与收尾": "写着“这户不方便下楼，送上去”的磨旧便签。亡者离开，快递柜改成便民物资格，年糕获得专用“猫件暂存格”。"
+  }
+}

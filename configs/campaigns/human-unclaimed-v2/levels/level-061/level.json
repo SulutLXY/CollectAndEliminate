@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-061",
+  "number": 61,
+  "title": "马面不是回来道歉就算完事",
+  "chapterId": "chapter-07",
+  "type": "角色主线第 1 关／信任修复。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-060",
+  "nextLevelId": "level-062",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-061/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-061/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-061/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-061/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-061/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 61 关｜马面不是回来道歉就算完事"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-0e089749ace2",
+      "category-d8d3b7726803",
+      "category-e58196528dca",
+      "category-ab2775f0d353",
+      "category-43f5334fc3ea",
+      "category-3d59e0ff431f",
+      "category-bb247e684919",
+      "category-f47ecaf6654b",
+      "category-f8b0d11c8b7a",
+      "category-b163da16a6c7"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-061-062",
+  "unitStage": 1,
+  "unitStages": 2
+}

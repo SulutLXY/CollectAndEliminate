@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-079",
+  "clips": [
+    {
+      "id": "level-079-clip-opening",
+      "phase": "opening",
+      "assetId": "level-079-video-opening",
+      "enabled": false,
+      "triggerId": "level-079-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-079-opening",
+      "fallback": "dialogue",
+      "brief": "牛头旧账证明早期外勤会回收正常订单完成后的普通余灵，能量低却不含执念。马面问能否把面馆剩的饭也当能源，老板说儿子“那是你们午饭，别什么都能源化”。恢复回收网可以逐步替代主灵，不必一夜关停轮回。"
+    },
+    {
+      "id": "level-079-clip-during",
+      "phase": "during",
+      "assetId": "level-079-video-during",
+      "enabled": false,
+      "triggerId": "level-079-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-079-during",
+      "fallback": "dialogue",
+      "brief": "牛头旧账证明早期外勤会回收正常订单完成后的普通余灵，能量低却不含执念。马面问能否把面馆剩的饭也当能源，老板说儿子“那是你们午饭，别什么都能源化”。恢复回收网可以逐步替代主灵，不必一夜关停轮回。"
+    },
+    {
+      "id": "level-079-clip-ending",
+      "phase": "ending",
+      "assetId": "level-079-video-ending",
+      "enabled": false,
+      "triggerId": "level-079-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-079-ending",
+      "fallback": "dialogue",
+      "brief": "陆衡承认“不是没有办法，是我当年选了最快的办法”，同时警告清仓预案已启动。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

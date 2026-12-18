@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-033",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-032-033-npc-c0543bd16cb2",
+    "unit-032-033-npc-12e58f3484d1",
+    "unit-032-033-npc-7057a5c98c35"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-033-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 乡村小学图书角（木匠生前最后工作地点，未装好的木牌和工具灵气都留在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-033-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "木匠不断找凿子，是想完成最后一个榫卯。赶尸匠和马面临时合作，把其他“货物”送完再回来交货。牛头拿起锤子的姿势过于专业，被木匠当场安排为临时工，还不包饭。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-033-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "刻着孩子们名字的小木牌。教师把木牌装上，木匠安心离开，赶尸匠把口号改成“生人死人，都准时送达”。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-033-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-033-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-033-quote-001",
+      "phase": "during",
+      "text": "货物",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-033-quote-002",
+      "phase": "discovery",
+      "text": "生人死人，都准时送达",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "木匠不断找凿子，是想完成最后一个榫卯。赶尸匠和马面临时合作，把其他“货物”送完再回来交货。牛头拿起锤子的姿势过于专业，被木匠当场安排为临时工，还不包饭。",
+    "特别遗物与收尾": "刻着孩子们名字的小木牌。教师把木牌装上，木匠安心离开，赶尸匠把口号改成“生人死人，都准时送达”。"
+  }
+}

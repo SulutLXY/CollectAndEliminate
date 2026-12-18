@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-061",
+  "clips": [
+    {
+      "id": "level-061-clip-opening",
+      "phase": "opening",
+      "assetId": "level-061-video-opening",
+      "enabled": false,
+      "triggerId": "level-061-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-061-opening",
+      "fallback": "dialogue",
+      "brief": "马面用一大段油滑的话道歉，被牛头打断，要求别再说“为了你们好”。他承认自己既想保人也怕失去工作。年糕占走他的座位，表示“猫暂时不批准”。马面最后交出唯一能直接进入能源库的通行卡。"
+    },
+    {
+      "id": "level-061-clip-during",
+      "phase": "during",
+      "assetId": "level-061-video-during",
+      "enabled": false,
+      "triggerId": "level-061-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-061-during",
+      "fallback": "dialogue",
+      "brief": "马面用一大段油滑的话道歉，被牛头打断，要求别再说“为了你们好”。他承认自己既想保人也怕失去工作。年糕占走他的座位，表示“猫暂时不批准”。马面最后交出唯一能直接进入能源库的通行卡。"
+    },
+    {
+      "id": "level-061-clip-ending",
+      "phase": "ending",
+      "assetId": "level-061-video-ending",
+      "enabled": false,
+      "triggerId": "level-061-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-061-ending",
+      "fallback": "dialogue",
+      "brief": "主角没有立刻说原谅，只让他以后不准替全队做决定。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "levelId": "level-049",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-049-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "主线缓冲／团队日常。 旧搬家车货厢（停业后的临时住所，三人的寝具、工具和年糕用品全堆在这里，本关任务是整理住处和修车）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-049-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主角发现自己又回到失业状态，只是这次多了两个抢被子的同事。马面提议卖车救年糕，牛头说可以先卖马面的直播会员。三人为谁付晚饭吵架，最后一致决定先吃居民订单可能送的便当。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-049-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-049-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "一张没有系统编号的订单被塞到车门上。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-049-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [],
+  "sourceStory": {
+    "剧情与梗": "主角发现自己又回到失业状态，只是这次多了两个抢被子的同事。马面提议卖车救年糕，牛头说可以先卖马面的直播会员。三人为谁付晚饭吵架，最后一致决定先吃居民订单可能送的便当。",
+    "关尾": "一张没有系统编号的订单被塞到车门上。"
+  }
+}

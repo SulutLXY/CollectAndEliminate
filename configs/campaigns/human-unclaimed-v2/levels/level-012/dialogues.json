@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "levelId": "level-012",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-011-013-npc-c4099ceb59af",
+    "unit-011-013-npc-ead1a7368760"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-012-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "首个主线异常第 2 关。 母亲生前旧居卧室（其长期生活、修理音乐盒之地，家具与旧物保存完整）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-012-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "女儿小时候怕打雷，母亲每年生日都修同一只旧音乐盒。女儿嘴上说早就不需要，却连空盒都搬了三次家。马面感慨“嘴硬也会遗传”，被母女同时瞪了一眼。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-012-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物线索",
+          "text": "能播放摇篮曲的机芯被系统判为“无经济价值、无轮回必要”。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-012-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "牛头第一次主动压下办结按钮：“这单先别结。”"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-012-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-012-quote-001",
+      "phase": "during",
+      "text": "嘴硬也会遗传",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-012-quote-002",
+      "phase": "discovery",
+      "text": "无经济价值、无轮回必要",
+      "speakerId": null,
+      "sourceField": "特别遗物线索",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-012-quote-003",
+      "phase": "ending",
+      "text": "这单先别结。",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "女儿小时候怕打雷，母亲每年生日都修同一只旧音乐盒。女儿嘴上说早就不需要，却连空盒都搬了三次家。马面感慨“嘴硬也会遗传”，被母女同时瞪了一眼。",
+    "特别遗物线索": "能播放摇篮曲的机芯被系统判为“无经济价值、无轮回必要”。",
+    "关尾": "牛头第一次主动压下办结按钮：“这单先别结。”"
+  }
+}

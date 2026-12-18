@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "engine": "3.8.8",
+  "entry": "assets/scenes/Boot.scene",
+  "source": "6 PSD documents; raster masks applied; indexed PNG with transparency",
+  "visiblePngLayers": 308,
+  "pngSourceBytes": 3881663,
+  "prefabs": 8,
+  "bundles": 8,
+  "logicChecks": 20,
+  "typecheck": "passed",
+  "assetReferenceCheck": "passed",
+  "webBuild": {
+    "platform": "web-mobile",
+    "creatorExitCode": 36,
+    "result": "passed"
+  },
+  "douyinBuild": {
+    "platform": "bytedance-mini-game",
+    "creatorExitCode": 36,
+    "subpackageNames": [
+      "ui-common",
+      "ui-collection",
+      "ui-home",
+      "ui-levels",
+      "ui-message",
+      "ui-signin",
+      "ui-subscribe",
+      "gameplay"
+    ],
+    "mainBytes": 1768554,
+    "totalBytes": 6121152,
+    "mainLimitBytes": 4194304,
+    "totalLimitBytes": 20971520,
+    "result": "passed",
+    "appidConfigured": false,
+    "uploaded": false
+  },
+  "browser": {
+    "result": "passed",
+    "checks": [
+      "home lazy bundle",
+      "daily once and persisted",
+      "unsupported subscription does not reward",
+      "collection category filtering",
+      "levels to existing gameplay",
+      "all 18 actual canvas picks",
+      "first-clear reward and relic",
+      "result to collection",
+      "reload restores progress"
+    ],
+    "consoleErrors": [],
+    "evidenceDirectory": ".tmp/ui-smoke"
+  },
+  "limitations": [
+    "Only level 1 is authored and playable; it reuses the existing vector gameplay Demo.",
+    "Subscription template IDs and real AppID not configured; no live subscription/ads/backend or device approval claimed.",
+    "Save and reward ledger are local prototypes; trusted server date and rewards are not connected."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-043",
+  "number": 43,
+  "title": "纸扎店第二次爆单",
+  "chapterId": "chapter-05",
+  "type": "常规单元上篇／轻松回访。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-042",
+  "nextLevelId": "level-044",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "paper-son",
+    "unit-043-044-npc-7769be2aaaf0"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-043/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-043/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-043/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-043/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-043/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 43 关｜纸扎店第二次爆单"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-ef1cd5fb2a96",
+      "category-601323a5c983",
+      "category-d4d51c5c506d",
+      "category-7981b6179b5e",
+      "category-f9f48ee27513",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d",
+      "category-f8b0d11c8b7a",
+      "category-126c07af6e92"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-043-044",
+  "unitStage": 1,
+  "unitStages": 2
+}

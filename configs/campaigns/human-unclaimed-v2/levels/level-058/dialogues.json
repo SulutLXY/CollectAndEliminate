@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-058",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "matchmaker",
+    "unit-058-058-npc-d71a9113432b"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-058-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关短单元／神明现代梗。 月老直播间（月老长期牵线之地，红线妖力和错误资料导致全房间红线自动打结）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-058-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "观众纷纷要求“只牵财，不牵缘”。所有红线却自动绑到马面身上，因为他把职业填成“负责见面”。牛头被问择偶标准，只说“按时下班”，直播间瞬间爆满。月老发现自动匹配比鬼还容易产生孽缘。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-058-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关键物与收尾",
+          "text": "一轴打结的旧红线。月老改做情感沟通咨询，马面偷偷留下一根红线，嘴硬说是捆纸箱的。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-058-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-058-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-058-quote-001",
+      "phase": "during",
+      "text": "只牵财，不牵缘",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-058-quote-002",
+      "phase": "during",
+      "text": "负责见面",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-058-quote-003",
+      "phase": "during",
+      "text": "按时下班",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "观众纷纷要求“只牵财，不牵缘”。所有红线却自动绑到马面身上，因为他把职业填成“负责见面”。牛头被问择偶标准，只说“按时下班”，直播间瞬间爆满。月老发现自动匹配比鬼还容易产生孽缘。",
+    "关键物与收尾": "一轴打结的旧红线。月老改做情感沟通咨询，马面偷偷留下一根红线，嘴硬说是捆纸箱的。"
+  }
+}

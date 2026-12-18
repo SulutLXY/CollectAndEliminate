@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "3c99ea77-1e9f-59b8-ba96-75646e4d557e",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "level-stories",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

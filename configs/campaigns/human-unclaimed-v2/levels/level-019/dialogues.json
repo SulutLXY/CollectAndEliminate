@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-019",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-019-020-npc-a39084bd6388",
+    "unit-019-020-npc-62a2f31bcec7"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-019-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 闭馆后的游泳馆泳池（救生员最后救人和反复训练之地，灵气随水线、救生设备与更衣柜物品聚集）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-019-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "只有三条泳道的泳池总多出第四条，水花里有人喊“再坚持一下”。马面先问闹鬼能不能退卡，牛头穿救生衣进场却被亡魂嫌弃动作不标准。年糕拒绝碰水，坐在高处像真正的场馆主管。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-019-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-019-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "第四条泳道尽头浮出旧救生哨，水面重复一场没有结束的训练。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-019-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-019-quote-001",
+      "phase": "during",
+      "text": "再坚持一下",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "只有三条泳道的泳池总多出第四条，水花里有人喊“再坚持一下”。马面先问闹鬼能不能退卡，牛头穿救生衣进场却被亡魂嫌弃动作不标准。年糕拒绝碰水，坐在高处像真正的场馆主管。",
+    "关尾": "第四条泳道尽头浮出旧救生哨，水面重复一场没有结束的训练。"
+  }
+}

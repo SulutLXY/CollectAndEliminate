@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-072",
+  "number": 72,
+  "title": "无主灵气库：账上的人还在这里",
+  "chapterId": "chapter-08",
+  "type": "能源库主线第 3 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-071",
+  "nextLevelId": "level-073",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-069-074-npc-dc6852401d9c"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-072/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-072/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-072/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-072/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-072/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 72 关｜无主灵气库：账上的人还在这里"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-51890c77ad7f",
+      "category-1c4506c04f22",
+      "category-a591f3465d25",
+      "category-074a494d7fe5",
+      "category-a0d953c5e303",
+      "category-ccfae3f5d02d",
+      "category-6d132744a95c",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-6a1db5c1a87d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-069-074",
+  "unitStage": 4,
+  "unitStages": 6
+}

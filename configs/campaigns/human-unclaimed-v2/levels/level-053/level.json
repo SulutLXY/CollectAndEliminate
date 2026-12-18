@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-053",
+  "number": 53,
+  "title": "把猫装回纸箱里",
+  "chapterId": "chapter-06",
+  "type": "营救年糕第 3 关／收集战斗。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-052",
+  "nextLevelId": "level-054",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-051-053-npc-22f8f7073dee",
+    "system-guard"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-053/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-053/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-053/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-053/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-053/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 53 关｜把猫装回纸箱里"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-0bfa7e2cc34f",
+      "category-bb247e684919",
+      "category-4ce245bce9c0",
+      "category-1cc1e8ecaeb3",
+      "category-74c6afa1a969",
+      "category-419471a3d9ee",
+      "category-e8a2a76a52ff",
+      "category-f8b0d11c8b7a",
+      "category-5341f01887a9",
+      "category-b10cbce11a2a"
+    ],
+    "keyPropAssetIds": [
+      "story-carton"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-051-053",
+  "unitStage": 3,
+  "unitStages": 3
+}

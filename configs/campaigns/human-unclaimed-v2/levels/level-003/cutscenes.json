@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-003",
+  "clips": [
+    {
+      "id": "level-003-clip-opening",
+      "phase": "opening",
+      "assetId": "level-003-video-opening",
+      "enabled": false,
+      "triggerId": "level-003-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-003-opening",
+      "fallback": "dialogue",
+      "brief": "弹幕不断提醒主播“身后有人”，镜头里一只半透明的手却只在敲厨房方向。主播把牛头当平台演员，让他“妆效很好但别挡主机位”。年糕入镜后，直播间礼物全变成猫粮，主播第一次主动要求鬼晚点再来。"
+    },
+    {
+      "id": "level-003-clip-during",
+      "phase": "during",
+      "assetId": "level-003-video-during",
+      "enabled": false,
+      "triggerId": "level-003-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-003-during",
+      "fallback": "dialogue",
+      "brief": "弹幕不断提醒主播“身后有人”，镜头里一只半透明的手却只在敲厨房方向。主播把牛头当平台演员，让他“妆效很好但别挡主机位”。年糕入镜后，直播间礼物全变成猫粮，主播第一次主动要求鬼晚点再来。"
+    },
+    {
+      "id": "level-003-clip-ending",
+      "phase": "ending",
+      "assetId": "level-003-video-ending",
+      "enabled": false,
+      "triggerId": "level-003-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-003-ending",
+      "fallback": "dialogue",
+      "brief": "收集到的维修工具全带有燃气味，玩家发现亡者一直在示警，而不是吓人。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,1497 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "player",
+      "name": "主角",
+      "portraitAssetIds": [
+        "existing-character-ea2cb87f3209"
+      ],
+      "expressionAssetIds": [
+        "existing-character-8a8745996ce2",
+        "existing-character-63fb59556c09",
+        "existing-character-51acc96aab59",
+        "existing-character-78d8c940a469",
+        "existing-character-3e57c048a71d",
+        "existing-character-c8c93ac76aa7",
+        "existing-character-7cddcb5c7a2a",
+        "existing-character-8c96f56bcdcc"
+      ],
+      "status": "existing-reference",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "bull-head",
+      "name": "牛头",
+      "portraitAssetIds": [],
+      "expressionAssetIds": [
+        "existing-character-ebd89ac952ab",
+        "existing-character-e7d7862cf3a2",
+        "existing-character-972ca9f65312",
+        "existing-character-43270ea80c43",
+        "existing-character-fbf59fcfd013",
+        "existing-character-7c2415d81084",
+        "existing-character-7dcc52681b80",
+        "existing-character-3108f0089856"
+      ],
+      "status": "existing-reference",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "horse-face",
+      "name": "马面",
+      "portraitAssetIds": [],
+      "expressionAssetIds": [
+        "existing-character-6aa2267a8ace",
+        "existing-character-f06bf688bb2a",
+        "existing-character-ca708433fe02",
+        "existing-character-6a6128a4fb69",
+        "existing-character-bf5a0739a0bf",
+        "existing-character-5633ed49c317",
+        "existing-character-12f8d57b55bf",
+        "existing-character-2c7e9d47c2f5"
+      ],
+      "status": "existing-reference",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "niangao",
+      "name": "年糕",
+      "portraitAssetIds": [
+        "portrait-niangao"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "streamer",
+      "name": "探灵主播",
+      "portraitAssetIds": [
+        "portrait-streamer"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "door-gods",
+      "name": "两位门神",
+      "portraitAssetIds": [
+        "portrait-door-gods"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "painted-skin",
+      "name": "画皮妖",
+      "portraitAssetIds": [
+        "portrait-painted-skin"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "makeup-artist",
+      "name": "特效化妆师女孩",
+      "portraitAssetIds": [
+        "portrait-makeup-artist"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "weasel",
+      "name": "黄皮子",
+      "portraitAssetIds": [
+        "portrait-weasel"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "fox-matchmaker",
+      "name": "狐仙红娘",
+      "portraitAssetIds": [
+        "portrait-fox-matchmaker"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "zhong-kui",
+      "name": "钟馗",
+      "portraitAssetIds": [
+        "portrait-zhong-kui"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "lu-heng",
+      "name": "陆衡",
+      "portraitAssetIds": [
+        "portrait-lu-heng"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "meng-po",
+      "name": "孟婆",
+      "portraitAssetIds": [
+        "portrait-meng-po"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "matchmaker",
+      "name": "月老",
+      "portraitAssetIds": [
+        "portrait-matchmaker"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "old-carrier",
+      "name": "旧运输员",
+      "portraitAssetIds": [
+        "portrait-old-carrier"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "city-god",
+      "name": "城隍",
+      "portraitAssetIds": [
+        "portrait-city-god"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "earth-god",
+      "name": "土地公",
+      "portraitAssetIds": [
+        "portrait-earth-god"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-002-002-npc-1e2f8dc5c0b7",
+      "name": "面馆老板亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-002-002-npc-1e2f8dc5c0b7"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-003-004-npc-5dfe9ad15465",
+      "name": "屋主亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-003-004-npc-5dfe9ad15465"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "woman-0413",
+      "name": "年轻女子亡魂",
+      "portraitAssetIds": [
+        "portrait-woman-0413"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-005-006-npc-180edf94a620",
+      "name": "女子妹妹",
+      "portraitAssetIds": [
+        "portrait-unit-005-006-npc-180edf94a620"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-007-007-npc-ebcfddd741c9",
+      "name": "外卖员",
+      "portraitAssetIds": [
+        "portrait-unit-007-007-npc-ebcfddd741c9"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-007-007-npc-b5a3f9bb2764",
+      "name": "年轻住户",
+      "portraitAssetIds": [
+        "portrait-unit-007-007-npc-b5a3f9bb2764"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-008-010-npc-96705952f9dc",
+      "name": "直播运营",
+      "portraitAssetIds": [
+        "portrait-unit-008-010-npc-96705952f9dc"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-008-010-npc-4bb7b8a9013d",
+      "name": "平台主管",
+      "portraitAssetIds": [
+        "portrait-unit-008-010-npc-4bb7b8a9013d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-011-013-npc-c4099ceb59af",
+      "name": "母亲亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-011-013-npc-c4099ceb59af"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-011-013-npc-88c3e879ed50",
+      "name": "驿站老板",
+      "portraitAssetIds": [
+        "portrait-unit-011-013-npc-88c3e879ed50"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-011-013-npc-ead1a7368760",
+      "name": "成年女儿",
+      "portraitAssetIds": [
+        "portrait-unit-011-013-npc-ead1a7368760"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-011-013-npc-2b1894dec92a",
+      "name": "系统扫描员",
+      "portraitAssetIds": [
+        "portrait-unit-011-013-npc-2b1894dec92a"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-014-015-npc-28361056bfcb",
+      "name": "加班员工",
+      "portraitAssetIds": [
+        "portrait-unit-014-015-npc-28361056bfcb"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-014-015-npc-c9d1f9dd37ad",
+      "name": "前同事亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-014-015-npc-c9d1f9dd37ad"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-014-015-npc-568f6dca9137",
+      "name": "母亲",
+      "portraitAssetIds": [
+        "portrait-unit-014-015-npc-568f6dca9137"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "paper-son",
+      "name": "纸扎店儿子",
+      "portraitAssetIds": [
+        "portrait-paper-son"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-016-016-npc-7dbb7d25423d",
+      "name": "店主亡父",
+      "portraitAssetIds": [
+        "portrait-unit-016-016-npc-7dbb7d25423d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-016-016-npc-f3441c991356",
+      "name": "纸人",
+      "portraitAssetIds": [
+        "portrait-unit-016-016-npc-f3441c991356"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "sanitation-granny",
+      "name": "环卫奶奶",
+      "portraitAssetIds": [
+        "portrait-sanitation-granny"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-019-020-npc-a39084bd6388",
+      "name": "救生员亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-019-020-npc-a39084bd6388"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-019-020-npc-62a2f31bcec7",
+      "name": "夜泳会员",
+      "portraitAssetIds": [
+        "portrait-unit-019-020-npc-62a2f31bcec7"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-019-020-npc-e918068db0d7",
+      "name": "他的徒弟",
+      "portraitAssetIds": [
+        "portrait-unit-019-020-npc-e918068db0d7"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-021-021-npc-0dc8dcae3ed5",
+      "name": "失控纸人",
+      "portraitAssetIds": [
+        "portrait-unit-021-021-npc-0dc8dcae3ed5"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-022-024-npc-88476e523fb6",
+      "name": "年轻租客",
+      "portraitAssetIds": [
+        "portrait-unit-022-024-npc-88476e523fb6"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-022-024-npc-b6668de8ccc2",
+      "name": "红衣女魂",
+      "portraitAssetIds": [
+        "portrait-unit-022-024-npc-b6668de8ccc2"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-022-024-npc-f620176bbd92",
+      "name": "二房东",
+      "portraitAssetIds": [
+        "portrait-unit-022-024-npc-f620176bbd92"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-022-024-npc-28a7de379fb2",
+      "name": "服装学员",
+      "portraitAssetIds": [
+        "portrait-unit-022-024-npc-28a7de379fb2"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-022-024-npc-d60207ca8cc0",
+      "name": "学员",
+      "portraitAssetIds": [
+        "portrait-unit-022-024-npc-d60207ca8cc0"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-026-028-npc-a2c89833f019",
+      "name": "总部审计员",
+      "portraitAssetIds": [
+        "portrait-unit-026-028-npc-a2c89833f019"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-026-028-npc-4746eb96b44d",
+      "name": "审计员",
+      "portraitAssetIds": [
+        "portrait-unit-026-028-npc-4746eb96b44d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "system-guard",
+      "name": "系统守卫",
+      "portraitAssetIds": [
+        "portrait-system-guard"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-029-031-npc-9d804e3a0f59",
+      "name": "老先生亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-029-031-npc-9d804e3a0f59"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-029-031-npc-bb1adff50edb",
+      "name": "老奶奶",
+      "portraitAssetIds": [
+        "portrait-unit-029-031-npc-bb1adff50edb"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-029-031-npc-c3275b129260",
+      "name": "两位老人",
+      "portraitAssetIds": [
+        "portrait-unit-029-031-npc-c3275b129260"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-032-033-npc-96fbaf8840b6",
+      "name": "年轻赶尸匠",
+      "portraitAssetIds": [
+        "portrait-unit-032-033-npc-96fbaf8840b6"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-032-033-npc-12e58f3484d1",
+      "name": "木匠亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-032-033-npc-12e58f3484d1"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-032-033-npc-c0543bd16cb2",
+      "name": "赶尸匠",
+      "portraitAssetIds": [
+        "portrait-unit-032-033-npc-c0543bd16cb2"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-032-033-npc-7057a5c98c35",
+      "name": "年轻教师",
+      "portraitAssetIds": [
+        "portrait-unit-032-033-npc-7057a5c98c35"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-034-035-npc-42943d9de985",
+      "name": "加班白领",
+      "portraitAssetIds": [
+        "portrait-unit-034-035-npc-42943d9de985"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-034-035-npc-ca645a2013b1",
+      "name": "电梯维修工亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-034-035-npc-ca645a2013b1"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-034-035-npc-8fbc4964b9b4",
+      "name": "维修工亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-034-035-npc-8fbc4964b9b4"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-034-035-npc-6278c2259922",
+      "name": "物业负责人",
+      "portraitAssetIds": [
+        "portrait-unit-034-035-npc-6278c2259922"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-036-036-npc-4e26f20d8513",
+      "name": "兽医亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-036-036-npc-4e26f20d8513"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-036-036-npc-fec110038b2f",
+      "name": "年轻护士",
+      "portraitAssetIds": [
+        "portrait-unit-036-036-npc-fec110038b2f"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-036-036-npc-c2a6cab999e9",
+      "name": "流浪小猫",
+      "portraitAssetIds": [
+        "portrait-unit-036-036-npc-c2a6cab999e9"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-037-039-npc-b71ed3f78c72",
+      "name": "退休扫描员",
+      "portraitAssetIds": [
+        "portrait-unit-037-039-npc-b71ed3f78c72"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-040-042-npc-bff530711a4b",
+      "name": "受骗老人",
+      "portraitAssetIds": [
+        "portrait-unit-040-042-npc-bff530711a4b"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-040-042-npc-67f5dc06884a",
+      "name": "被利用的亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-040-042-npc-67f5dc06884a"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-040-042-npc-73c62136732e",
+      "name": "亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-040-042-npc-73c62136732e"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-043-044-npc-7769be2aaaf0",
+      "name": "纸人客服",
+      "portraitAssetIds": [
+        "portrait-unit-043-044-npc-7769be2aaaf0"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-043-044-npc-c0f57b492148",
+      "name": "无名亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-043-044-npc-c0f57b492148"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-045-045-npc-7e52fae1a1af",
+      "name": "河神",
+      "portraitAssetIds": [
+        "portrait-unit-045-045-npc-7e52fae1a1af"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-045-045-npc-58098ae103b1",
+      "name": "失物少年",
+      "portraitAssetIds": [
+        "portrait-unit-045-045-npc-58098ae103b1"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-046-048-npc-4746eb96b44d",
+      "name": "审计员",
+      "portraitAssetIds": [
+        "portrait-unit-046-048-npc-4746eb96b44d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-050-050-npc-a6666f714e30",
+      "name": "老保安亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-050-050-npc-a6666f714e30"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-050-050-npc-b152a04061b6",
+      "name": "年轻保安",
+      "portraitAssetIds": [
+        "portrait-unit-050-050-npc-b152a04061b6"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-051-053-npc-8d01b64509f9",
+      "name": "运输员",
+      "portraitAssetIds": [
+        "portrait-unit-051-053-npc-8d01b64509f9"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-051-053-npc-22f8f7073dee",
+      "name": "机房主管",
+      "portraitAssetIds": [
+        "portrait-unit-051-053-npc-22f8f7073dee"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-054-055-npc-9b0d2778ad01",
+      "name": "社区居民",
+      "portraitAssetIds": [
+        "portrait-unit-054-055-npc-9b0d2778ad01"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-054-055-npc-ee8f87b55fcd",
+      "name": "快递员亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-054-055-npc-ee8f87b55fcd"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-054-055-npc-88c3e879ed50",
+      "name": "驿站老板",
+      "portraitAssetIds": [
+        "portrait-unit-054-055-npc-88c3e879ed50"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-054-055-npc-22aed2fc142d",
+      "name": "居民",
+      "portraitAssetIds": [
+        "portrait-unit-054-055-npc-22aed2fc142d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-056-057-npc-ba555b56a9dc",
+      "name": "年轻店员",
+      "portraitAssetIds": [
+        "portrait-unit-056-057-npc-ba555b56a9dc"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-056-057-npc-a43f37a8f932",
+      "name": "排队亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-056-057-npc-a43f37a8f932"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-056-057-npc-5b88ad381737",
+      "name": "拒喝亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-056-057-npc-5b88ad381737"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-056-057-npc-73b9be6d5062",
+      "name": "其老友",
+      "portraitAssetIds": [
+        "portrait-unit-056-057-npc-73b9be6d5062"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-058-058-npc-d71a9113432b",
+      "name": "连麦观众",
+      "portraitAssetIds": [
+        "portrait-unit-058-058-npc-d71a9113432b"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-063-064-npc-c00635cf5423",
+      "name": "程序员孙子",
+      "portraitAssetIds": [
+        "portrait-unit-063-064-npc-c00635cf5423"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-063-064-npc-39f9c6e4739f",
+      "name": "奶奶亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-063-064-npc-39f9c6e4739f"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-063-064-npc-14c04424049d",
+      "name": "数字形象",
+      "portraitAssetIds": [
+        "portrait-unit-063-064-npc-14c04424049d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-065-067-npc-e4f942547b8c",
+      "name": "创业团队",
+      "portraitAssetIds": [
+        "portrait-unit-065-067-npc-e4f942547b8c"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-065-067-npc-7c6684cff8be",
+      "name": "行政亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-065-067-npc-7c6684cff8be"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-068-068-npc-0b1be78a79a2",
+      "name": "维修师亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-068-068-npc-0b1be78a79a2"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-068-068-npc-ba34a8dcfa68",
+      "name": "回收站老板",
+      "portraitAssetIds": [
+        "portrait-unit-068-068-npc-ba34a8dcfa68"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-069-074-npc-dc6852401d9c",
+      "name": "残缺亡魂投影",
+      "portraitAssetIds": [
+        "portrait-unit-069-074-npc-dc6852401d9c"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-075-075-npc-9b0d2778ad01",
+      "name": "社区居民",
+      "portraitAssetIds": [
+        "portrait-unit-075-075-npc-9b0d2778ad01"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-076-077-npc-b6d804cb68d1",
+      "name": "手机维修少年",
+      "portraitAssetIds": [
+        "portrait-unit-076-077-npc-b6d804cb68d1"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-076-077-npc-56cfdcd7686d",
+      "name": "老人亡魂",
+      "portraitAssetIds": [
+        "portrait-unit-076-077-npc-56cfdcd7686d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-076-077-npc-50105889dba0",
+      "name": "社区志愿者",
+      "portraitAssetIds": [
+        "portrait-unit-076-077-npc-50105889dba0"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-078-080-npc-c59ca9621f26",
+      "name": "残缺亡魂样本",
+      "portraitAssetIds": [
+        "portrait-unit-078-080-npc-c59ca9621f26"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "noodle-son",
+      "name": "面馆老板儿子",
+      "portraitAssetIds": [
+        "portrait-noodle-son"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-078-080-npc-12f62d9785d5",
+      "name": "总部系统广播",
+      "portraitAssetIds": [
+        "portrait-unit-078-080-npc-12f62d9785d5"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-081-082-npc-86ec0f805c4c",
+      "name": "维修人员",
+      "portraitAssetIds": [
+        "portrait-unit-081-082-npc-86ec0f805c4c"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-081-082-npc-9b0d2778ad01",
+      "name": "社区居民",
+      "portraitAssetIds": [
+        "portrait-unit-081-082-npc-9b0d2778ad01"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "metro-driver",
+      "name": "地铁司机亡魂",
+      "portraitAssetIds": [
+        "portrait-metro-driver"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-085-087-npc-029688bf564d",
+      "name": "末班乘客",
+      "portraitAssetIds": [
+        "portrait-unit-085-087-npc-029688bf564d"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-085-087-npc-54df03d3989f",
+      "name": "乘客",
+      "portraitAssetIds": [
+        "portrait-unit-085-087-npc-54df03d3989f"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-088-088-npc-a8fea62e2571",
+      "name": "一对年轻夫妻",
+      "portraitAssetIds": [
+        "portrait-unit-088-088-npc-a8fea62e2571"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "field-worker",
+      "name": "普通外勤",
+      "portraitAssetIds": [
+        "portrait-field-worker"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-091-092-npc-9b0d2778ad01",
+      "name": "社区居民",
+      "portraitAssetIds": [
+        "portrait-unit-091-092-npc-9b0d2778ad01"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-093-093-npc-01b6d8de9733",
+      "name": "老熟客",
+      "portraitAssetIds": [
+        "portrait-unit-093-093-npc-01b6d8de9733"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-094-095-npc-12b603bb0dbe",
+      "name": "回访角色群像",
+      "portraitAssetIds": [
+        "portrait-unit-094-095-npc-12b603bb0dbe"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-096-098-npc-2f40d1392f7a",
+      "name": "回访协助者",
+      "portraitAssetIds": [
+        "portrait-unit-096-098-npc-2f40d1392f7a"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-099-099-npc-cf4c36214579",
+      "name": "阎王",
+      "portraitAssetIds": [
+        "portrait-unit-099-099-npc-cf4c36214579"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-099-099-npc-e639d0ac5211",
+      "name": "亡者与外勤代表",
+      "portraitAssetIds": [
+        "portrait-unit-099-099-npc-e639d0ac5211"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "unit-100-100-npc-54217badcf32",
+      "name": "回访角色",
+      "portraitAssetIds": [
+        "portrait-unit-100-100-npc-54217badcf32"
+      ],
+      "expressionAssetIds": [],
+      "status": "planned",
+      "maxTextureSize": [
+        512,
+        512
+      ]
+    }
+  ]
+}

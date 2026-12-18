@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-005",
+  "number": 5,
+  "title": "午夜网约车：尾号 0413",
+  "chapterId": "chapter-01",
+  "type": "常规单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-004",
+  "nextLevelId": "level-006",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "woman-0413"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-005/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-005/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-005/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-005/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-005/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 5 关｜午夜网约车：尾号 0413"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-e58196528dca",
+      "category-ad6998a97e98",
+      "category-b8ec7636c178",
+      "category-60200a2b93ad",
+      "category-126c07af6e92",
+      "category-a348ca4bfa8c",
+      "category-f7f2b555881a",
+      "category-97786ddcf110",
+      "category-83f55aeee44c"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-005-006",
+  "unitStage": 1,
+  "unitStages": 2
+}

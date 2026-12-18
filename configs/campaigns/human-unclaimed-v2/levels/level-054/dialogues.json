@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-054",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-054-055-npc-9b0d2778ad01",
+    "unit-054-055-npc-ee8f87b55fcd"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-054-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 老小区快递柜间（快递员亡魂反复投放包裹之地，0 号柜与大量滞留件形成主要堆叠）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-054-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "快递柜多出 0 号柜，每晚吐出无人认领的包裹。马面扫码后，柜机提示“您有一件人生遗憾已滞留超期”。居民都想来薅免费快递，打开后却发现全是自己多年前没取的的东西。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-054-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-054-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "所有包裹属于同一位已故快递员，0 号柜里还留着最后一盒药。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-054-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-054-quote-001",
+      "phase": "during",
+      "text": "您有一件人生遗憾已滞留超期",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "快递柜多出 0 号柜，每晚吐出无人认领的包裹。马面扫码后，柜机提示“您有一件人生遗憾已滞留超期”。居民都想来薅免费快递，打开后却发现全是自己多年前没取的的东西。",
+    "关尾": "所有包裹属于同一位已故快递员，0 号柜里还留着最后一盒药。"
+  }
+}

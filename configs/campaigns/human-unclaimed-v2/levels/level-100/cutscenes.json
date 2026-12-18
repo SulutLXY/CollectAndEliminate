@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-100",
+  "clips": [
+    {
+      "id": "level-100-clip-opening",
+      "phase": "opening",
+      "assetId": "level-100-video-opening",
+      "enabled": false,
+      "triggerId": "level-100-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-100-opening",
+      "fallback": "dialogue",
+      "brief": "订单收货人是主角，物品正是第一关的纸箱。系统备注“临时员工，随时退回”，牛头划掉改成“长期住宿，勿退”；马面补上“伙食费照扣”，立刻被主角追债。"
+    },
+    {
+      "id": "level-100-clip-during",
+      "phase": "during",
+      "assetId": "level-100-video-during",
+      "enabled": false,
+      "triggerId": "level-100-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-100-during",
+      "fallback": "dialogue",
+      "brief": "订单收货人是主角，物品正是第一关的纸箱。系统备注“临时员工，随时退回”，牛头划掉改成“长期住宿，勿退”；马面补上“伙食费照扣”，立刻被主角追债。"
+    },
+    {
+      "id": "level-100-clip-ending",
+      "phase": "ending",
+      "assetId": "level-100-video-ending",
+      "enabled": false,
+      "triggerId": "level-100-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-100-ending",
+      "fallback": "dialogue",
+      "brief": "档案提供“上古识灵官万相”和“拾遗司猫年糕”两个选项，它一爪按在后者，睡进刚整理好的纸箱。\n新订单出现，众人不想动，年糕先把清单叼来。字幕落下——**“人间总有些东西，还没有签收。”**"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

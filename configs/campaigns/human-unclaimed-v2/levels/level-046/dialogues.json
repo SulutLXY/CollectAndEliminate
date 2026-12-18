@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-046",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "unit-046-048-npc-4746eb96b44d"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-046-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "马面主线第 1 关。 拾遗司异常证物审计室（主角团收集的异常标签、旧账和档案被暂扣于此，本关任务是按审计要求重新分类证物）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-046-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "陆衡提出交出证据和年糕，就保留班组。他不威胁命，只准确说出主角会失去工资、宿舍和刚稳定的生活。马面查看复职条件，发现“包吃住”被写成“按实际库存分配”，第一次觉得总部比鬼还懂吓人。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-046-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-046-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "马面独自拿走举报表，试图利用正式扣押流程追查年糕去向。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-046-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-046-quote-001",
+      "phase": "during",
+      "text": "包吃住",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-046-quote-002",
+      "phase": "during",
+      "text": "按实际库存分配",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "陆衡提出交出证据和年糕，就保留班组。他不威胁命，只准确说出主角会失去工资、宿舍和刚稳定的生活。马面查看复职条件，发现“包吃住”被写成“按实际库存分配”，第一次觉得总部比鬼还懂吓人。",
+    "关尾": "马面独自拿走举报表，试图利用正式扣押流程追查年糕去向。"
+  }
+}

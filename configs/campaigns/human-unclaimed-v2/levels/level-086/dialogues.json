@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-086",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "metro-driver",
+    "unit-085-087-npc-54df03d3989f"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-086-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 2 关。 末班地铁记忆车厢（乘客与司机的遗憾共同形成异常空间，退租纸箱、关店物品和旧工作记录堆满车厢）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-086-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "每节车厢都是一段现代记忆：退租房间、关店柜台、空教室。马面差点在自己的遗憾车厢里留下，因为那里显示“所有订单均已结账”。司机真正想确认的是所有乘客都能继续往前。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-086-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物线索",
+          "text": "司机手册最后一页写着“末班车不是让人回头，是让人回家”。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-086-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-086-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-086-quote-001",
+      "phase": "during",
+      "text": "所有订单均已结账",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-086-quote-002",
+      "phase": "discovery",
+      "text": "末班车不是让人回头，是让人回家",
+      "speakerId": null,
+      "sourceField": "特别遗物线索",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "每节车厢都是一段现代记忆：退租房间、关店柜台、空教室。马面差点在自己的遗憾车厢里留下，因为那里显示“所有订单均已结账”。司机真正想确认的是所有乘客都能继续往前。",
+    "特别遗物线索": "司机手册最后一页写着“末班车不是让人回头，是让人回家”。"
+  }
+}

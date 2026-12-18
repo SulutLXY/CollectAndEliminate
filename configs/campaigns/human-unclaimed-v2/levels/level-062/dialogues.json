@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "levelId": "level-062",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-062-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "角色主线第 2 关。 旧搬家车货厢（重新出发前的装备整理地，本关任务是按四人新分工打包工具、通讯设备和主灵标签）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-062-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主角管现场，牛头管安全，马面管路线但不得擅自改道，年糕管识灵。马面问谁管财务，三人一致回答“所以你不能管财务”。没有隆重和解，牛头只是把副驾驶还给他，年糕继续坐他头上。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-062-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-062-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "众人先做几笔正常委托，稳定状态后再进入能源库。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-062-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-062-quote-001",
+      "phase": "during",
+      "text": "所以你不能管财务",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主角管现场，牛头管安全，马面管路线但不得擅自改道，年糕管识灵。马面问谁管财务，三人一致回答“所以你不能管财务”。没有隆重和解，牛头只是把副驾驶还给他，年糕继续坐他头上。",
+    "关尾": "众人先做几笔正常委托，稳定状态后再进入能源库。"
+  }
+}

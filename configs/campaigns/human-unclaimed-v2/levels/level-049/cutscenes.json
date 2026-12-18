@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-049",
+  "clips": [
+    {
+      "id": "level-049-clip-opening",
+      "phase": "opening",
+      "assetId": "level-049-video-opening",
+      "enabled": false,
+      "triggerId": "level-049-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-049-opening",
+      "fallback": "dialogue",
+      "brief": "主角发现自己又回到失业状态，只是这次多了两个抢被子的同事。马面提议卖车救年糕，牛头说可以先卖马面的直播会员。三人为谁付晚饭吵架，最后一致决定先吃居民订单可能送的便当。"
+    },
+    {
+      "id": "level-049-clip-during",
+      "phase": "during",
+      "assetId": "level-049-video-during",
+      "enabled": false,
+      "triggerId": "level-049-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-049-during",
+      "fallback": "dialogue",
+      "brief": "主角发现自己又回到失业状态，只是这次多了两个抢被子的同事。马面提议卖车救年糕，牛头说可以先卖马面的直播会员。三人为谁付晚饭吵架，最后一致决定先吃居民订单可能送的便当。"
+    },
+    {
+      "id": "level-049-clip-ending",
+      "phase": "ending",
+      "assetId": "level-049-video-ending",
+      "enabled": false,
+      "triggerId": "level-049-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-049-ending",
+      "fallback": "dialogue",
+      "brief": "一张没有系统编号的订单被塞到车门上。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

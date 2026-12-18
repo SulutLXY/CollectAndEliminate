@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-017",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "weasel",
+    "sanitation-granny"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-017-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 环卫休息站（黄皮子长期被奶奶投喂之处，其妖力和“变成人签合同”的执念都聚在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-017-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "黄皮子人立而起问“你看我像不像人”，马面答“像甲方”，它立刻要求全车改方案。它认真研究劳动合同，是因为听说人才能签长期合同照顾奶奶。牛头被问包吃住算不算福利，差点成为劳动仲裁证人。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-017-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-017-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "黄皮子拿出被撕坏的志愿证，发现不变成人似乎也有别的办法留下。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-017-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-017-quote-001",
+      "phase": "during",
+      "text": "你看我像不像人",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-017-quote-002",
+      "phase": "during",
+      "text": "像甲方",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "黄皮子人立而起问“你看我像不像人”，马面答“像甲方”，它立刻要求全车改方案。它认真研究劳动合同，是因为听说人才能签长期合同照顾奶奶。牛头被问包吃住算不算福利，差点成为劳动仲裁证人。",
+    "关尾": "黄皮子拿出被撕坏的志愿证，发现不变成人似乎也有别的办法留下。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-057",
+  "name": "孟婆汤奶茶铺后厨",
+  "brief": "孟婆汤奶茶铺后厨（拒喝亡魂生前与老友共同做糖之处，旧糖果和信件被孟婆替他保存在这里）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-057-scene-prefab",
+  "backgroundAssetId": "scene-eb43eaecb5ad",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-eb43eaecb5ad/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

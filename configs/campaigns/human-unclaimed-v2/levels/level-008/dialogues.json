@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-008",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "unit-008-010-npc-96705952f9dc"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-008-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 1 关。 美妆直播间（画皮妖长期工作、脸模妖力最集中的地方，化妆品与直播器材可大量堆叠）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-008-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主播下播后，屏幕里的“她”仍在微笑，并逐张换成观众的脸。画皮妖实际正在同时运营八个账号，抱怨“每张脸只签了一份劳动合同”。年糕跳上主播椅试播，因猫脸无法通过人脸识别，被判“非本人开播”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-008-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-008-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "画皮妖承认追查盗脸平台，但她真正要找的旧面谱已经被送进素材报废区。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-008-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-008-quote-001",
+      "phase": "during",
+      "text": "她",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-008-quote-002",
+      "phase": "during",
+      "text": "每张脸只签了一份劳动合同",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-008-quote-003",
+      "phase": "during",
+      "text": "非本人开播",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主播下播后，屏幕里的“她”仍在微笑，并逐张换成观众的脸。画皮妖实际正在同时运营八个账号，抱怨“每张脸只签了一份劳动合同”。年糕跳上主播椅试播，因猫脸无法通过人脸识别，被判“非本人开播”。",
+    "关尾": "画皮妖承认追查盗脸平台，但她真正要找的旧面谱已经被送进素材报废区。"
+  }
+}

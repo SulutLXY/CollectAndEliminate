@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-085",
+  "name": "午夜末班地铁站台",
+  "brief": "午夜末班地铁站台（司机亡魂反复出现之处，旧站牌、失物与司机用品在清站后集中堆叠）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-085-scene-prefab",
+  "backgroundAssetId": "scene-08f5e44b523e",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-08f5e44b523e/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

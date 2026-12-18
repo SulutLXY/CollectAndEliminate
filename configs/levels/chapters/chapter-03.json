@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "id": "chapter-03",
+  "items": [
+    {
+      "id": "c3-essential",
+      "assetKey": "prototype/shoe",
+      "kind": "shoe",
+      "name": "空钱包",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-cup-0",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "餐盒",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-cup-1",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "餐盒",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-cup-2",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "餐盒",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-hat-0",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "充电宝",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-hat-1",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "充电宝",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-hat-2",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "充电宝",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-book-0",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "备注便签",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-book-1",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "备注便签",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c3-book-2",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "备注便签",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "cup-all",
+      "kind": "cup",
+      "required": 3
+    },
+    {
+      "id": "hat-all",
+      "kind": "hat",
+      "required": 3
+    },
+    {
+      "id": "book-all",
+      "kind": "book",
+      "required": 3
+    },
+    {
+      "id": "essential",
+      "kind": "shoe",
+      "required": 1
+    }
+  ],
+  "story": {
+    "id": 3,
+    "title": "马上到",
+    "room": "阿飞的出租屋 · 客厅",
+    "atmosphere": "头七回魂夜",
+    "furniture": [
+      "保温箱",
+      "充电柜",
+      "便签墙"
+    ],
+    "client": "阿飞",
+    "remark": "平台催太急",
+    "chain": "rider",
+    "phaseComplete": true,
+    "kindNames": {
+      "cup": "餐盒",
+      "hat": "充电宝",
+      "book": "备注便签",
+      "shoe": "空钱包"
+    },
+    "essentialId": "c3-essential",
+    "essentialName": "空钱包",
+    "intro": [
+      {
+        "speaker": "马面",
+        "text": "到了。今日的客户是——外卖骑手！今儿是他头七，回魂夜，都轻点儿~",
+        "portrait": "horse-face:scratch_head",
+        "direction": "推门"
+      },
+      {
+        "speaker": "阿飞",
+        "text": "您好，祝您用餐愉快——别催！您的外卖马上到！",
+        "portrait": "none",
+        "direction": "戴着头盔，对着空气双手递餐，还鞠了个躬。"
+      },
+      {
+        "speaker": "玩家",
+        "text": "……这，职业病真可怕！我以后不会也这样吧？",
+        "portrait": "player:shrug"
+      },
+      {
+        "speaker": "牛头",
+        "text": "日均六十遍。五年全勤，零投诉，零休假，乖乖考勤比我还漂亮？！",
+        "portrait": "bull-head:read_rulebook",
+        "direction": "翻手册查数"
+      },
+      {
+        "speaker": "马面",
+        "text": "可惜死于超速车祸。看单子还是因为平台催太急了，道路千万条安全第一条~",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "玩家",
+        "text": "行车不注意，家人两行泪！行了都别贫了，你们俩干活，我负责监工。",
+        "portrait": "player:tear"
+      },
+      {
+        "speaker": "年糕",
+        "text": "喵！",
+        "portrait": "none"
+      }
+    ],
+    "awakening": [
+      {
+        "speaker": "玩家",
+        "text": "钱包！……空的，这是最后一个，能收工了吧？",
+        "portrait": "player:shrug"
+      },
+      {
+        "speaker": "阿飞",
+        "text": "我的票……一直在这儿的……",
+        "portrait": "none",
+        "direction": "忽然停住，声音发飘"
+      },
+      {
+        "speaker": "牛头",
+        "text": "执念之物，登记状态——\"不在此厅\"。",
+        "portrait": "bull-head:read_rulebook",
+        "direction": "查系统，皱眉"
+      },
+      {
+        "speaker": "马面",
+        "text": "坏了坏了，这下好了，BOSS还有第二阶段。",
+        "portrait": "horse-face:stifled_laugh",
+        "direction": "吹口哨"
+      }
+    ],
+    "ending": [],
+    "relicId": null,
+    "provisionalInventory": true,
+    "specials": [
+      {
+        "id": "c3-extra",
+        "title": "小鱼干",
+        "lines": [
+          {
+            "speaker": "玩家",
+            "text": "等等，地上有一根鱼干？这算干垃圾还是湿垃圾？",
+            "portrait": "player:surprised"
+          },
+          {
+            "speaker": "年糕",
+            "text": "喵！（年糕一个箭步咬住吃下，然后拖着搬家箱子加入搬家大队。）",
+            "portrait": "none"
+          },
+          {
+            "speaker": "马面",
+            "text": "好家伙，又多了一个可以吊路灯的主。",
+            "portrait": "horse-face:scratch_head"
+          }
+        ]
+      }
+    ]
+  }
+}

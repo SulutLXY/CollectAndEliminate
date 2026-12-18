@@ -1,0 +1,20 @@
+{
+  "bundle": "level-dorm",
+  "uniquePngCount": 46,
+  "previousPngCount": 297,
+  "textureBytes": 872240,
+  "originalLayers": 1,
+  "completeLayers": 151,
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "displaySize": [
+    750,
+    750
+  ],
+  "uniformScale": 0.5980861244019139,
+  "nativeLogicalBoundsRetained": true,
+  "sharedMasterAssets": 46,
+  "maxInstancesPerAsset": 24
+}

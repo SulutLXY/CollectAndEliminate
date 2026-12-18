@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-010",
+  "number": 10,
+  "title": "画皮正在直播：今天想画成什么样",
+  "chapterId": "chapter-01",
+  "type": "重点单元第 3 关／收集战斗。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-009",
+  "nextLevelId": "level-011",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "makeup-artist"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-010/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-010/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-010/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-010/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-010/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 10 关｜画皮正在直播：今天想画成什么样"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-e1a4f5479f90",
+      "category-15c6d45e0516",
+      "category-3a4975adefa5",
+      "category-9849a1ca652d",
+      "category-d72d62221c4c",
+      "category-e87c6679d235",
+      "category-daf86b19dd36",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-be24524d45a7",
+      "category-ed243f986553"
+    ],
+    "keyPropAssetIds": [
+      "level-010-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-008-010",
+  "unitStage": 3,
+  "unitStages": 3
+}

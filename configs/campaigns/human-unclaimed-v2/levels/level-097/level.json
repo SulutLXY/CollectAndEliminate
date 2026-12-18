@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-097",
+  "number": 97,
+  "title": "搬家车守卫战：城市路线",
+  "chapterId": "chapter-10",
+  "type": "终局战斗第 2 阶段。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-096",
+  "nextLevelId": "level-098",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "weasel",
+    "door-gods"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-097/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-097/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-097/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-097/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-097/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 97 关｜搬家车守卫战：城市路线"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-36610fdba417",
+      "category-fcf6bb6ccef5",
+      "category-9b4ee2af37b9",
+      "category-ff462082af96",
+      "category-4a2ca4695c26",
+      "category-1fb4c0592ac0",
+      "category-f8b0d11c8b7a",
+      "category-b10cbce11a2a",
+      "category-4476bc039bce",
+      "category-1d0fd5f9336d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-096-098",
+  "unitStage": 2,
+  "unitStages": 3
+}

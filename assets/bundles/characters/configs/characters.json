@@ -1,0 +1,635 @@
+{
+  "version": 1,
+  "bundle": "characters",
+  "maxTextureSize": [
+    512,
+    512
+  ],
+  "alignment": "保留原始每格画布，不裁掉透明留白，中心锚点",
+  "characters": {
+    "player": {
+      "name": "玩家",
+      "aliases": [],
+      "expressions": {
+        "shrug": {
+          "path": "textures/player/expressions/01_shrug",
+          "spriteFramePath": "textures/player/expressions/01_shrug/spriteFrame",
+          "spriteFrame": "a8f4257d-e480-5f97-9c38-3069b582d5c2@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "e8f12996d9525f37bd2d296056f2147c7fc6759858c4487bb2a0fdff65bd755c",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            0,
+            0,
+            1254,
+            1254
+          ],
+          "sourceName": "无语吐槽，摊手反问-1.png",
+          "row": 1,
+          "column": 1
+        },
+        "tear": {
+          "path": "textures/player/expressions/02_tear",
+          "spriteFramePath": "textures/player/expressions/02_tear/spriteFrame",
+          "spriteFrame": "60d803f4-be2f-5d26-9341-4c140d3eef7d@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "5b202654bb00e2e892513fa1ec061b3d99abf6acc377c069533d8beddb2c04d8",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            1254,
+            0,
+            2508,
+            1254
+          ],
+          "sourceName": "轻拭泪光的丧系同事-2.png",
+          "row": 1,
+          "column": 2
+        },
+        "check_order": {
+          "path": "textures/player/expressions/03_check_order",
+          "spriteFramePath": "textures/player/expressions/03_check_order/spriteFrame",
+          "spriteFrame": "faa9da4f-69a0-58c2-90a9-25367308e207@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "9e1690c7147086e04526f880a273c789bbc06c215c34acc53cc2fe66c1ed6213",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            0,
+            1254,
+            1254,
+            2508
+          ],
+          "sourceName": "专注核对工单-3.png",
+          "row": 2,
+          "column": 1
+        },
+        "point_self": {
+          "path": "textures/player/expressions/04_point_self",
+          "spriteFramePath": "textures/player/expressions/04_point_self/spriteFrame",
+          "spriteFrame": "ed7d3792-e4f9-5549-a36e-255844076459@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "076e6ddaf1f192b99652d8c0ea32b9b20672134d6ca69f07aee077014413c330",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            1254,
+            1254,
+            2508,
+            2508
+          ],
+          "sourceName": "被叫到后的自指愣神-4.png",
+          "row": 2,
+          "column": 2
+        },
+        "awkward": {
+          "path": "textures/player/expressions/05_awkward",
+          "spriteFramePath": "textures/player/expressions/05_awkward/spriteFrame",
+          "spriteFrame": "d6d647f7-961b-5a10-9f0a-42891126b38b@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "ec4e84e2fcf8d0cfde8bcb7b34d53c3f6aabd6d5bd83a8de6c1355680793c2bf",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            0,
+            2508,
+            1254,
+            3762
+          ],
+          "sourceName": "被问糗事时的尴尬笑-5.png",
+          "row": 3,
+          "column": 1
+        },
+        "surprised": {
+          "path": "textures/player/expressions/06_surprised",
+          "spriteFramePath": "textures/player/expressions/06_surprised/spriteFrame",
+          "spriteFrame": "25f60c62-4573-5a7e-aad6-0335d849baa7@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "4eab00d58fa6c84e080b28e8153b0cbd7df80d7f0d40f1dd7d77ae8562a5e2b8",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            1254,
+            2508,
+            2508,
+            3762
+          ],
+          "sourceName": "惊见异常，护住工牌-6.png",
+          "row": 3,
+          "column": 2
+        },
+        "happy": {
+          "path": "textures/player/expressions/07_happy",
+          "spriteFramePath": "textures/player/expressions/07_happy/spriteFrame",
+          "spriteFrame": "135f1abc-4965-5af3-b94a-1d7af2c0d218@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "bf8beae2ff14ccef8e528ed497ca5a75051bafa22028c6d96c939122c2c9edb9",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            0,
+            3762,
+            1254,
+            5016
+          ],
+          "sourceName": "领到钱后的轻松一笑-7.png",
+          "row": 4,
+          "column": 1
+        },
+        "ready": {
+          "path": "textures/player/expressions/08_ready",
+          "spriteFramePath": "textures/player/expressions/08_ready/spriteFrame",
+          "spriteFrame": "f93f2a4c-e7e8-50fa-9a56-05e713da2d05@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "b0db9fa16fb5df272d51beba2caf7dd9f4e14987eb6cdab35d19b883baa7b9c9",
+          "sourceSheet": "outputs/表情包拼合_2列4行/玩家_2列4行.png",
+          "sourceRect": [
+            1254,
+            3762,
+            2508,
+            5016
+          ],
+          "sourceName": "整理袖口，准备寻找遗物-8.png",
+          "row": 4,
+          "column": 2
+        }
+      },
+      "portraits": {
+        "default": {
+          "path": "textures/player/portraits/default",
+          "spriteFramePath": "textures/player/portraits/default/spriteFrame",
+          "spriteFrame": "5caa008c-348f-5ba8-ac40-677c21a306d9@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "2416644b9aa9fc6be3997e0e0a5075e821169e7a4de0c7f8774b763496bac029",
+          "sourceImage": "outputs/表情包拼合_2列4行/附加原始立绘/玩家.png"
+        }
+      },
+      "defaultSpriteFramePath": "textures/player/portraits/default/spriteFrame",
+      "prefab": "prefabs/player/PlayerPortrait"
+    },
+    "bull-head": {
+      "name": "牛头",
+      "aliases": [],
+      "expressions": {
+        "recite": {
+          "path": "textures/bull-head/expressions/01_recite",
+          "spriteFramePath": "textures/bull-head/expressions/01_recite/spriteFrame",
+          "spriteFrame": "1d3405fe-427b-5fd9-95e0-f37c388cd3ff@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "a93e99405a91318c58a7b8522193064a25b1cc0959269ce0b4738c4c0331b7a9",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            0,
+            0,
+            1254,
+            1254
+          ],
+          "sourceName": "牛头同事宣读第一条-1.png",
+          "row": 1,
+          "column": 1
+        },
+        "confused": {
+          "path": "textures/bull-head/expressions/02_confused",
+          "spriteFramePath": "textures/bull-head/expressions/02_confused/spriteFrame",
+          "spriteFrame": "606d61eb-fac4-5b81-9d13-b975813bd055@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "0c98ead8cc195b88f760dd6e5b1983b3d42a9cc8e40602e1be446eed39b8ce75",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            1254,
+            0,
+            2508,
+            1254
+          ],
+          "sourceName": "困惑的牛头同事-2.png",
+          "row": 1,
+          "column": 2
+        },
+        "stop": {
+          "path": "textures/bull-head/expressions/03_stop",
+          "spriteFramePath": "textures/bull-head/expressions/03_stop/spriteFrame",
+          "spriteFrame": "5cc1b56f-b5ad-5894-97c4-2e8cc22e19ec@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "3ee5e1c0cf8b05cc64c1c8c76a8564bd1223111e02b74cc3e687c4d49c5f5ce2",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            0,
+            1254,
+            1254,
+            2508
+          ],
+          "sourceName": "牛头同事举手喊停-3.png",
+          "row": 2,
+          "column": 1
+        },
+        "read_rulebook": {
+          "path": "textures/bull-head/expressions/04_read_rulebook",
+          "spriteFramePath": "textures/bull-head/expressions/04_read_rulebook/spriteFrame",
+          "spriteFrame": "430b81d2-36d8-5d50-b932-ddaed285ba22@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "e62c1af7e64c628ac6f304044dbac7bbc059624f0f9aeeca8813ab8e049c6dd8",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            1254,
+            1254,
+            2508,
+            2508
+          ],
+          "sourceName": "牛头同事翻阅司规手册-4.png",
+          "row": 2,
+          "column": 2
+        },
+        "panic": {
+          "path": "textures/bull-head/expressions/05_panic",
+          "spriteFramePath": "textures/bull-head/expressions/05_panic/spriteFrame",
+          "spriteFrame": "7fc507c4-8c55-524c-bb3a-a40ad9918c5a@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "c5b20b0cafd666faaa56785949405656798c3a9f8664ff180ee2b2729142a95f",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            0,
+            2508,
+            1254,
+            3762
+          ],
+          "sourceName": "牛头同事惊抱司规手册-5.png",
+          "row": 3,
+          "column": 1
+        },
+        "tissue": {
+          "path": "textures/bull-head/expressions/06_tissue",
+          "spriteFramePath": "textures/bull-head/expressions/06_tissue/spriteFrame",
+          "spriteFrame": "5ea8e5b5-ada5-5d1a-8136-72811fe76a49@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "d7b6363c0c3949b8d03d9c770c9977c5e2b13c29224d02b1f8708162ce81cb9f",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            1254,
+            2508,
+            2508,
+            3762
+          ],
+          "sourceName": "牛头同事递上纸巾-6.png",
+          "row": 3,
+          "column": 2
+        },
+        "encourage": {
+          "path": "textures/bull-head/expressions/07_encourage",
+          "spriteFramePath": "textures/bull-head/expressions/07_encourage/spriteFrame",
+          "spriteFrame": "c1fcf6a4-f0b7-5fb4-90f7-8a1f34071e5b@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "3e562c88a44db0cba6a6bd8db3ca5dcaca8b2053923b079efe0be7060c3a7a43",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            0,
+            3762,
+            1254,
+            5016
+          ],
+          "sourceName": "牛头前辈点头鼓劲-7.png",
+          "row": 4,
+          "column": 1
+        },
+        "stamp": {
+          "path": "textures/bull-head/expressions/08_stamp",
+          "spriteFramePath": "textures/bull-head/expressions/08_stamp/spriteFrame",
+          "spriteFrame": "c792bb67-4f59-564b-9868-4031bebbea2d@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "a3e24645f922a86eadb920f476ec9d6b42e7c1347ebe9323a3266b9a137f8b13",
+          "sourceSheet": "outputs/表情包拼合_2列4行/牛头_2列4行.png",
+          "sourceRect": [
+            1254,
+            3762,
+            2508,
+            5016
+          ],
+          "sourceName": "牛头前辈认真盖章-8.png",
+          "row": 4,
+          "column": 2
+        }
+      },
+      "portraits": {},
+      "defaultSpriteFramePath": "textures/bull-head/expressions/01_recite/spriteFrame",
+      "prefab": "prefabs/bull-head/BullHeadPortrait"
+    },
+    "horse-face": {
+      "name": "马面",
+      "aliases": [],
+      "expressions": {
+        "helping": {
+          "path": "textures/horse-face/expressions/01_helping",
+          "spriteFramePath": "textures/horse-face/expressions/01_helping/spriteFrame",
+          "spriteFrame": "8eb44d59-e72d-5aa7-a2d2-6d2b8bb287e3@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "dc22ae1b8e656251934911d273dbccf4bea97f3d1191745881d9b8a35b95a9ff",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            0,
+            0,
+            1254,
+            1254
+          ],
+          "sourceName": "伸手相助的马面.png",
+          "row": 1,
+          "column": 1
+        },
+        "fist": {
+          "path": "textures/horse-face/expressions/02_fist",
+          "spriteFramePath": "textures/horse-face/expressions/02_fist/spriteFrame",
+          "spriteFrame": "7a15be99-1bb0-5e1f-b693-42b15ea122fe@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "d774bf965bad5fce39991149a8fd22769ff368c728276b89feb1aaaaf7d34c22",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            1254,
+            0,
+            2508,
+            1254
+          ],
+          "sourceName": "冷紫马面专注攥拳.png",
+          "row": 1,
+          "column": 2
+        },
+        "scratch_head": {
+          "path": "textures/horse-face/expressions/03_scratch_head",
+          "spriteFramePath": "textures/horse-face/expressions/03_scratch_head/spriteFrame",
+          "spriteFrame": "7a523c42-de53-58c3-9fe7-182b127b70d2@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "4cfa542e1f89ba41db759e31a95077b7ac8f3ef04a0f111e5f456af8ea313d34",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            0,
+            1254,
+            1254,
+            2508
+          ],
+          "sourceName": "冷紫马面心虚挠头.png",
+          "row": 2,
+          "column": 1
+        },
+        "stifled_laugh": {
+          "path": "textures/horse-face/expressions/04_stifled_laugh",
+          "spriteFramePath": "textures/horse-face/expressions/04_stifled_laugh/spriteFrame",
+          "spriteFrame": "088cd541-a474-5f81-926f-6f1db4d9bd0b@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "1c7a3f00652baaedc9e44b697588971710d2720dbd82026aec9d8e1706bbc97c",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            1254,
+            1254,
+            2508,
+            2508
+          ],
+          "sourceName": "冷紫马面掩嘴憋笑.png",
+          "row": 2,
+          "column": 2
+        },
+        "shock": {
+          "path": "textures/horse-face/expressions/05_shock",
+          "spriteFramePath": "textures/horse-face/expressions/05_shock/spriteFrame",
+          "spriteFrame": "58e7a1b8-dc06-539f-9786-7df76d9037f4@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "0204834fa7e9c19e440b8657615b239533012a9a8c5bbae2e7a086a746de68f2",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            0,
+            2508,
+            1254,
+            3762
+          ],
+          "sourceName": "冷紫马面震惊举手.png",
+          "row": 3,
+          "column": 1
+        },
+        "thumbs_up": {
+          "path": "textures/horse-face/expressions/06_thumbs_up",
+          "spriteFramePath": "textures/horse-face/expressions/06_thumbs_up/spriteFrame",
+          "spriteFrame": "1f17d600-9277-535f-917d-3da19bef5950@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "3c1b90fe023e76b18c793c1b3d10ecf7b56c7dd26cb936576e9ef7726e44399b",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            1254,
+            2508,
+            2508,
+            3762
+          ],
+          "sourceName": "冷蓝紫马面眨眼比赞.png",
+          "row": 3,
+          "column": 2
+        },
+        "eavesdrop": {
+          "path": "textures/horse-face/expressions/07_eavesdrop",
+          "spriteFramePath": "textures/horse-face/expressions/07_eavesdrop/spriteFrame",
+          "spriteFrame": "68767534-e19e-5546-8203-3d9ec04f234e@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "d28551ed13e20383759059ac5cbe671a22bea633bcdb021b13df82f2a2845352",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            0,
+            3762,
+            1254,
+            5016
+          ],
+          "sourceName": "拢耳听八卦的马面.png",
+          "row": 4,
+          "column": 1
+        },
+        "facepalm": {
+          "path": "textures/horse-face/expressions/08_facepalm",
+          "spriteFramePath": "textures/horse-face/expressions/08_facepalm/spriteFrame",
+          "spriteFrame": "fd33a148-1b89-59c6-9dec-737196367a6b@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "ab6907b48195efd30e166ace8b2fe63aaf2a94e6fe3fde1342e5659914f0e3c9",
+          "sourceSheet": "outputs/表情包拼合_2列4行/马面_2列4行.png",
+          "sourceRect": [
+            1254,
+            3762,
+            2508,
+            5016
+          ],
+          "sourceName": "马面扶额翻白眼.png",
+          "row": 4,
+          "column": 2
+        }
+      },
+      "portraits": {},
+      "defaultSpriteFramePath": "textures/horse-face/expressions/01_helping/spriteFrame",
+      "prefab": "prefabs/horse-face/HorseFacePortrait"
+    },
+    "ghost-service": {
+      "name": "幽灵客服",
+      "aliases": [
+        "年糕"
+      ],
+      "expressions": {
+        "hungry": {
+          "path": "textures/ghost-service/expressions/01_hungry",
+          "spriteFramePath": "textures/ghost-service/expressions/01_hungry/spriteFrame",
+          "spriteFrame": "d948a45b-ddc6-5e58-866c-7dcad5b6264f@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "f632c8b44bfa9000917b7d80385fcb27cc11050e70914e5da5f2fb6b05fc7c63",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            0,
+            0,
+            1254,
+            1254
+          ],
+          "sourceName": "年糕捧碗馋笑-1.png",
+          "row": 1,
+          "column": 1
+        },
+        "wave": {
+          "path": "textures/ghost-service/expressions/02_wave",
+          "spriteFramePath": "textures/ghost-service/expressions/02_wave/spriteFrame",
+          "spriteFrame": "b507a01b-60a5-5e81-aa0b-50e41fe93dfa@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "8c93328bcaa06509e44471dce0a5a0a44da52bedf35155a73dbab873f1948012",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            1254,
+            0,
+            2508,
+            1254
+          ],
+          "sourceName": "年糕开心挥手-2.png",
+          "row": 1,
+          "column": 2
+        },
+        "scolded": {
+          "path": "textures/ghost-service/expressions/03_scolded",
+          "spriteFramePath": "textures/ghost-service/expressions/03_scolded/spriteFrame",
+          "spriteFrame": "378855d5-3d84-5eba-847b-dfbad93f0517@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "a6f6f09b024e15858c77b2dbbe1a061d254408b1d01e06c043d9e337c78c83ac",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            0,
+            1254,
+            1254,
+            2508
+          ],
+          "sourceName": "被训后的年糕幽灵-3.png",
+          "row": 2,
+          "column": 1
+        },
+        "sleepy": {
+          "path": "textures/ghost-service/expressions/04_sleepy",
+          "spriteFramePath": "textures/ghost-service/expressions/04_sleepy/spriteFrame",
+          "spriteFrame": "1d7eeab6-938e-5a37-ad70-f4891cc1d4ec@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "872339a2860400bfd6cf69e021e71c7bef466f0d33b7ac4de6f75b7c2f1bbeb0",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            1254,
+            1254,
+            2508,
+            2508
+          ],
+          "sourceName": "年糕的困倦小憩-4.png",
+          "row": 2,
+          "column": 2
+        },
+        "smug": {
+          "path": "textures/ghost-service/expressions/05_smug",
+          "spriteFramePath": "textures/ghost-service/expressions/05_smug/spriteFrame",
+          "spriteFrame": "760c32c3-1f5c-5de9-bbf5-080304a35661@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "e207bf7360c0164424f4fe48c0bc5190a6cc2f21b1964804c24d66cc40d612d0",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            0,
+            2508,
+            1254,
+            3762
+          ],
+          "sourceName": "年糕压帽得意偷笑-5.png",
+          "row": 3,
+          "column": 1
+        },
+        "disdain": {
+          "path": "textures/ghost-service/expressions/06_disdain",
+          "spriteFramePath": "textures/ghost-service/expressions/06_disdain/spriteFrame",
+          "spriteFrame": "09da4739-970f-57b8-91a9-f3a68cf998a5@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "b448172654bfc0f21a3422a17ec94e21140395953210fcd0b930b9fedb462810",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            1254,
+            2508,
+            2508,
+            3762
+          ],
+          "sourceName": "年糕嫌弃侧目-6.png",
+          "row": 3,
+          "column": 2
+        },
+        "peek_box": {
+          "path": "textures/ghost-service/expressions/07_peek_box",
+          "spriteFramePath": "textures/ghost-service/expressions/07_peek_box/spriteFrame",
+          "spriteFrame": "b5d3d9d6-e4ac-5d79-b64d-3304a0b5b6af@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "2460a9576829fa31f8033eb3ef4c4b296396b11efdd7c370c72a106dc1b84fef",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            0,
+            3762,
+            1254,
+            5016
+          ],
+          "sourceName": "年糕扒箱探看-7.png",
+          "row": 4,
+          "column": 1
+        },
+        "scared": {
+          "path": "textures/ghost-service/expressions/08_scared",
+          "spriteFramePath": "textures/ghost-service/expressions/08_scared/spriteFrame",
+          "spriteFrame": "4f5a7a33-463a-5699-8535-39b8e0ebd424@f9941",
+          "width": 512,
+          "height": 512,
+          "sha256": "40f70295d2bc44ea41e3f41aff0574fb2c58a5a91e447353024f7a1ab6462681",
+          "sourceSheet": "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png",
+          "sourceRect": [
+            1254,
+            3762,
+            2508,
+            5016
+          ],
+          "sourceName": "受惊小幽灵护帽-8.png",
+          "row": 4,
+          "column": 2
+        }
+      },
+      "portraits": {},
+      "defaultSpriteFramePath": "textures/ghost-service/expressions/01_hungry/spriteFrame",
+      "prefab": "prefabs/ghost-service/GhostServicePortrait"
+    }
+  }
+}

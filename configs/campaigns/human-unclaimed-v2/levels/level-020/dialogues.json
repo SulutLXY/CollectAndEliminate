@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-020",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-019-020-npc-a39084bd6388",
+    "unit-019-020-npc-e918068db0d7"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-020-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 游泳馆救生员休息区（救生员生前值班、保存训练记录与特别遗物的位置）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-020-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "当年被救的孩子已成为救生员，亡者却一直以为还有学员没上岸。徒弟带来完整结业名单，马面才发现这位鬼不是在追人，是在逐个点名。牛头被点到时本能答“到”，被正式列入补考。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-020-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "刻着“先保证自己安全”的旧救生哨。水面恢复三条泳道，徒弟给新学员讲的第一课仍是这句话。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-020-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-020-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-020-quote-001",
+      "phase": "during",
+      "text": "到",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-020-quote-002",
+      "phase": "discovery",
+      "text": "先保证自己安全",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "当年被救的孩子已成为救生员，亡者却一直以为还有学员没上岸。徒弟带来完整结业名单，马面才发现这位鬼不是在追人，是在逐个点名。牛头被点到时本能答“到”，被正式列入补考。",
+    "特别遗物与收尾": "刻着“先保证自己安全”的旧救生哨。水面恢复三条泳道，徒弟给新学员讲的第一课仍是这句话。"
+  }
+}

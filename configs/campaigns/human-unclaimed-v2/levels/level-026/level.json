@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-026",
+  "number": 26,
+  "title": "总部年检：请出示猫证",
+  "chapterId": "chapter-03",
+  "type": "年糕主线第 1 关／公司喜剧。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-025",
+  "nextLevelId": "level-027",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-026-028-npc-a2c89833f019"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-026/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-026/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-026/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-026/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-026/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 26 关｜总部年检：请出示猫证"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-d347c92074a4",
+      "category-a61c7d0b397a",
+      "category-0cfe3c3f2613",
+      "category-38b7b146e535",
+      "category-ccfae3f5d02d",
+      "category-f8b0d11c8b7a",
+      "category-6ccd7ac70ee8",
+      "category-bb247e684919",
+      "category-e8a2a76a52ff",
+      "category-8362011f8e6d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-026-028",
+  "unitStage": 1,
+  "unitStages": 3
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-042",
+  "number": 42,
+  "title": "反诈证据收集战",
+  "chapterId": "chapter-05",
+  "type": "重点单元第 3 关／收集战斗。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-041",
+  "nextLevelId": "level-043",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "zhong-kui",
+    "unit-040-042-npc-bff530711a4b",
+    "unit-040-042-npc-73c62136732e"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-042/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-042/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-042/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-042/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-042/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 42 关｜反诈证据收集战"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-2e07333c8c74",
+      "category-242485fbeb77",
+      "category-8888bd564ea5",
+      "category-de40a3a7e95b",
+      "category-63e7b26f4139",
+      "category-4f153b189439",
+      "category-aef0eb27f2c8",
+      "category-379bf89233bc",
+      "category-22083d4c3246",
+      "category-cf63cd9de4fb"
+    ],
+    "keyPropAssetIds": [
+      "level-042-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-040-042",
+  "unitStage": 3,
+  "unitStages": 3
+}

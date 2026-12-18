@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-052",
+  "clips": [
+    {
+      "id": "level-052-clip-opening",
+      "phase": "opening",
+      "assetId": "level-052-video-opening",
+      "enabled": false,
+      "triggerId": "level-052-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-052-opening",
+      "fallback": "dialogue",
+      "brief": "机房准备抽取年糕的识灵能力升级系统。主管只按“旧设备再利用”操作，还问马面是否需要拆机回执。马面假装验收，挑剔设备没有七天无理由，主管居然真的开始翻售后条款。"
+    },
+    {
+      "id": "level-052-clip-during",
+      "phase": "during",
+      "assetId": "level-052-video-during",
+      "enabled": false,
+      "triggerId": "level-052-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-052-during",
+      "fallback": "dialogue",
+      "brief": "机房准备抽取年糕的识灵能力升级系统。主管只按“旧设备再利用”操作，还问马面是否需要拆机回执。马面假装验收，挑剔设备没有七天无理由，主管居然真的开始翻售后条款。"
+    },
+    {
+      "id": "level-052-clip-ending",
+      "phase": "ending",
+      "assetId": "level-052-video-ending",
+      "enabled": false,
+      "triggerId": "level-052-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-052-ending",
+      "fallback": "dialogue",
+      "brief": "机器提前启动，年糕猫形开始透明，必须收齐断电与稳定妖力的物品。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-010",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "makeup-artist"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-010-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 3 关／收集战斗。 画皮妖的原始素材摄影棚（旧面谱与最初舞台照片所在，假脸妖力在此形成外观替换异常）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-010-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "画皮不断替换物品外观，年糕跳上反射台拨动镜面，猫牌映出真实轮廓。平台生成的完美脸被迫下线前，还自动弹出“是否给本次换脸五星好评”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-010-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "没有固定五官、只写着“今天想画成什么样？”的旧面谱。女孩为画皮妖设计一张属于自己的脸，她第一次不用别人的脸下播。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-010-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-010-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-010-quote-001",
+      "phase": "during",
+      "text": "是否给本次换脸五星好评",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-010-quote-002",
+      "phase": "discovery",
+      "text": "今天想画成什么样？",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "画皮不断替换物品外观，年糕跳上反射台拨动镜面，猫牌映出真实轮廓。平台生成的完美脸被迫下线前，还自动弹出“是否给本次换脸五星好评”。",
+    "特别遗物与收尾": "没有固定五官、只写着“今天想画成什么样？”的旧面谱。女孩为画皮妖设计一张属于自己的脸，她第一次不用别人的脸下播。"
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "id": "chapter-07",
+  "items": [
+    {
+      "id": "c7-essential",
+      "assetKey": "prototype/shoe",
+      "kind": "shoe",
+      "name": "城隍庙钥匙",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-cup-0",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "旧衣",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-cup-1",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "旧衣",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-cup-2",
+      "assetKey": "prototype/cup",
+      "kind": "cup",
+      "name": "旧衣",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-hat-0",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "账本",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-hat-1",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "账本",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-hat-2",
+      "assetKey": "prototype/hat",
+      "kind": "hat",
+      "name": "账本",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-book-0",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "灯盏",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-book-1",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "灯盏",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "c7-book-2",
+      "assetKey": "prototype/book",
+      "kind": "book",
+      "name": "灯盏",
+      "shape": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "cup-all",
+      "kind": "cup",
+      "required": 3
+    },
+    {
+      "id": "hat-all",
+      "kind": "hat",
+      "required": 3
+    },
+    {
+      "id": "book-all",
+      "kind": "book",
+      "required": 3
+    },
+    {
+      "id": "essential",
+      "kind": "shoe",
+      "required": 1
+    }
+  ],
+  "story": {
+    "id": 7,
+    "title": "只有人力",
+    "room": "城隍庙 · 庙祝小屋",
+    "atmosphere": "最后一间",
+    "furniture": [
+      "单人床",
+      "油灯",
+      "城隍志"
+    ],
+    "client": "城隍",
+    "remark": "慢点搬",
+    "chain": "temple",
+    "phaseComplete": false,
+    "kindNames": {
+      "cup": "旧衣",
+      "hat": "账本",
+      "book": "灯盏",
+      "shoe": "城隍庙钥匙"
+    },
+    "essentialId": "c7-essential",
+    "essentialName": "城隍庙钥匙",
+    "intro": [
+      {
+        "speaker": "马面",
+        "text": "霍！这还有个城隍志。",
+        "portrait": "horse-face:scratch_head",
+        "direction": "推门"
+      },
+      {
+        "speaker": "玩家",
+        "text": "我看看啊，XX村城隍庙建于13XX年，由大明府及阴司提点建立，职责是护佑一方镇地脉，驱阴邪……首任城隍为XXX……14XX年第二任为XX……",
+        "portrait": "player:check_order"
+      },
+      {
+        "speaker": "玩家",
+        "text": "1938年城隍庙毁于战火，城隍香火燃尽，神位空悬。诶，怎么没记录之后继任的城隍？",
+        "portrait": "player:surprised"
+      },
+      {
+        "speaker": "旁白",
+        "text": "（城隍不答，在床边坐下，坐得很轻，像怕吵醒谁。）",
+        "portrait": "none"
+      },
+      {
+        "speaker": "牛头",
+        "text": "（闷头干活）",
+        "portrait": "bull-head:recite"
+      },
+      {
+        "speaker": "马面",
+        "text": "（自顾自不接话）干活干活，我是快乐的小牛马~",
+        "portrait": "horse-face:stifled_laugh"
+      }
+    ],
+    "awakening": [
+      {
+        "speaker": "旁白",
+        "text": "（钥匙入手的瞬间，官袍里的身形像水汽一样淡了，一个穿灰布褂的老人现出来——立绘切换：城隍 → 庙祝。）",
+        "portrait": "none"
+      },
+      {
+        "speaker": "牛头",
+        "text": "系统只对地缚灵的执念有反应。所以这里根本没有城隍老爷，只有您这位老庙祝。",
+        "portrait": "bull-head:read_rulebook",
+        "direction": "看向系统屏"
+      },
+      {
+        "speaker": "庙祝",
+        "text": "是啊，让你们失望了，但还是先收拾完再继续聊吧。",
+        "portrait": "none"
+      },
+      {
+        "speaker": "庙祝",
+        "text": "八十八年了，每天开门迎人，锁门送神。这门锁的是庙，也是我这一辈子。",
+        "portrait": "none",
+        "direction": "摩挲钥匙"
+      },
+      {
+        "speaker": "年糕",
+        "text": "喵。",
+        "portrait": "none"
+      }
+    ],
+    "ending": [
+      {
+        "speaker": "庙祝",
+        "text": "城隍走后，为了守护村子，我组织了城隍庙的修复工作，并伪装成城隍实现愿望，增加百姓们的信心，给予他们希望。",
+        "portrait": "none"
+      },
+      {
+        "speaker": "玩家",
+        "text": "但这么多人的愿望你是怎么一个人实现的？",
+        "portrait": "player:surprised"
+      },
+      {
+        "speaker": "庙祝",
+        "text": "开始大家的愿望都很浅，好实现，后面确实变多变复杂起来让我束手无策。",
+        "portrait": "none"
+      },
+      {
+        "speaker": "庙祝",
+        "text": "不过好在没多久就来一群人，在他们的帮助下，人民越过越好，当家做主，我也轻松了不少。",
+        "portrait": "none"
+      },
+      {
+        "speaker": "玩家",
+        "text": "怎么还有党建课？那后来呢？你怎么还继续干这行？",
+        "portrait": "player:surprised"
+      },
+      {
+        "speaker": "庙祝",
+        "text": "毕竟是人就容易有念想，我就是负责帮忙解决照顾不到的地方，比如——\"事业有成\"。",
+        "portrait": "none"
+      },
+      {
+        "speaker": "庙祝",
+        "text": "替我，锁最后一次门。",
+        "portrait": "none",
+        "direction": "把钥匙放进玩家手里"
+      },
+      {
+        "speaker": "马面",
+        "text": "好了好了，进去再说吧。跟我们走吧。",
+        "portrait": "horse-face:scratch_head"
+      },
+      {
+        "speaker": "牛头",
+        "text": "执念已消——锁门，有人接了。那边已经建好了，恭迎城隍归位！",
+        "portrait": "bull-head:stamp",
+        "direction": "盖章"
+      },
+      {
+        "speaker": "玩家",
+        "text": "这都什么跟什么啊！把我留了一半的眼泪还给我！",
+        "portrait": "player:tear"
+      }
+    ],
+    "relicId": "temple-key",
+    "provisionalInventory": true,
+    "specials": [
+      {
+        "id": "c7-extra",
+        "title": "庙祝遗物",
+        "lines": [
+          {
+            "speaker": "玩家",
+            "text": "这房间内似乎都是老庙祝的遗物。",
+            "portrait": "player:shrug"
+          },
+          {
+            "speaker": "马面",
+            "text": "是啊是啊，对啊对啊！",
+            "portrait": "horse-face:scratch_head"
+          }
+        ]
+      }
+    ],
+    "revealLabel": {
+      "id": "customer",
+      "text": "委托人：庙祝"
+    }
+  }
+}

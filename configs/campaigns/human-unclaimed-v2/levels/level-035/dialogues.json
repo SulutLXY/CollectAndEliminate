@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "levelId": "level-035",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-034-035-npc-8fbc4964b9b4",
+    "unit-034-035-npc-6278c2259922"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-035-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 电梯设备控制室（维修工生前值班和提交报修之地，被压下的记录与旧扳手构成执念）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-035-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "维修工生前发现制动隐患，报告被物业压下。去世后他制造负四层，只为逼电梯停用。物业负责人一开始问能不能先恢复再写检讨，牛头把厚厚一沓报修单放到他面前，纸张比电梯零件还重。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-035-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "贴满检修日期的旧扳手。电梯正式检修，亡者离开；新检修表第一次有负责人实名签字。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-035-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-035-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [],
+  "sourceStory": {
+    "剧情与梗": "维修工生前发现制动隐患，报告被物业压下。去世后他制造负四层，只为逼电梯停用。物业负责人一开始问能不能先恢复再写检讨，牛头把厚厚一沓报修单放到他面前，纸张比电梯零件还重。",
+    "特别遗物与收尾": "贴满检修日期的旧扳手。电梯正式检修，亡者离开；新检修表第一次有负责人实名签字。"
+  }
+}

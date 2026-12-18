@@ -1,0 +1,63 @@
+{
+  "designSize": [
+    750,
+    1668
+  ],
+  "totalPngBytes": 3881663,
+  "modules": [
+    {
+      "module": "home",
+      "bundle": "ui-home",
+      "sourcePSD": "outputs/UI_主页拆分_20261209/主页_UI分层拼接.psd",
+      "sourceSHA256": "c1e70ce4021939166dd32611d64aa0d6f6ea81f0cee1f0d6b369c4b87f2b75fa",
+      "prefab": "prefabs/home/HomePage",
+      "layers": 34,
+      "pngBytes": 912063
+    },
+    {
+      "module": "collection",
+      "bundle": "ui-collection",
+      "sourcePSD": "outputs/UI_五页面拆分_20261209/道具收集/道具收集_UI分层拼接.psd",
+      "sourceSHA256": "18897953c59a487a0065ca4ba441cad77c487af0f8ea00af5fa32907d140056d",
+      "prefab": "prefabs/collection/CollectionPage",
+      "layers": 82,
+      "pngBytes": 1163437
+    },
+    {
+      "module": "message",
+      "bundle": "ui-message",
+      "sourcePSD": "outputs/UI_五页面拆分_20261209/提示消息/提示消息_UI分层拼接.psd",
+      "sourceSHA256": "5aec5ab713080b4317add93b7a55ca2e655856eebe42e56156e59707490f189c",
+      "prefab": "prefabs/message/MessageDialog",
+      "layers": 10,
+      "pngBytes": 92448
+    },
+    {
+      "module": "signin",
+      "bundle": "ui-signin",
+      "sourcePSD": "outputs/UI_五页面拆分_20261209/七日签到/七日签到_UI分层拼接.psd",
+      "sourceSHA256": "b2f1f12e65dd7a88c92ad030a1290e0a00542449dcc9aca1c590d5b226e43f5d",
+      "prefab": "prefabs/signin/SignInDialog",
+      "layers": 50,
+      "pngBytes": 207489
+    },
+    {
+      "module": "subscribe",
+      "bundle": "ui-subscribe",
+      "sourcePSD": "outputs/UI_五页面拆分_20261209/订阅弹窗/订阅弹窗_UI分层拼接.psd",
+      "sourceSHA256": "f9edc898105a527767a1b2a9d3a778c8b2253361ec1b51c1e1960fdb613dccbd",
+      "prefab": "prefabs/subscribe/SubscribeDialog",
+      "layers": 20,
+      "pngBytes": 150607
+    },
+    {
+      "module": "levels",
+      "bundle": "ui-levels",
+      "sourcePSD": "outputs/UI_五页面拆分_20261209/关卡选择/关卡选择_UI分层拼接.psd",
+      "sourceSHA256": "64fd8049b894776aab9661a6951d3f695468a7a180d5942b864aaf3ff6fe6ed5",
+      "prefab": "prefabs/levels/LevelsPage",
+      "layers": 112,
+      "pngBytes": 1355619
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "levelId": "level-041",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "zhong-kui",
+    "unit-040-042-npc-67f5dc06884a",
+    "unit-040-042-npc-bff530711a4b"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-041-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 2 关。 旧手机回收仓（诈骗团伙提取灵气之处，大量旧手机、录音与家庭资料成为亡者声音被困的载体）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-041-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "亡者被困在循环话术里，每天重复“我是你亲人，请转账”。真正的亲人声音恢复后只说“别转钱，先吃饭”。钟馗听完后顺手把自己直播间打赏功能也关了，马面评价“这才是反诈的决绝”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-041-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-041-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "回收仓启动自毁，证据与话术纸鹤同时飞散。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-041-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-041-quote-001",
+      "phase": "during",
+      "text": "我是你亲人，请转账",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-041-quote-002",
+      "phase": "during",
+      "text": "别转钱，先吃饭",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-041-quote-003",
+      "phase": "during",
+      "text": "这才是反诈的决绝",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "亡者被困在循环话术里，每天重复“我是你亲人，请转账”。真正的亲人声音恢复后只说“别转钱，先吃饭”。钟馗听完后顺手把自己直播间打赏功能也关了，马面评价“这才是反诈的决绝”。",
+    "关尾": "回收仓启动自毁，证据与话术纸鹤同时飞散。"
+  }
+}

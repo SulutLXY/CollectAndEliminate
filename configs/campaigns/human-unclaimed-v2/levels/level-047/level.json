@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-047",
+  "number": 47,
+  "title": "马面的举报信",
+  "chapterId": "chapter-05",
+  "type": "马面主线第 2 关／队伍破裂。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-046",
+  "nextLevelId": "level-048",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-046-048-npc-4746eb96b44d"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-047/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-047/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-047/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-047/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-047/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 47 关｜马面的举报信"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-820615854a04",
+      "category-cb0ed2b06fa3",
+      "category-898c29a1240a",
+      "category-f05e9a416715",
+      "category-90de4156f9f0",
+      "category-bb247e684919",
+      "category-6d132744a95c",
+      "category-f47ecaf6654b",
+      "category-8362011f8e6d",
+      "category-27810b4f0d99"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-046-048",
+  "unitStage": 2,
+  "unitStages": 3
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-035",
+  "clips": [
+    {
+      "id": "level-035-clip-opening",
+      "phase": "opening",
+      "assetId": "level-035-video-opening",
+      "enabled": false,
+      "triggerId": "level-035-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-035-opening",
+      "fallback": "dialogue",
+      "brief": "维修工生前发现制动隐患，报告被物业压下。去世后他制造负四层，只为逼电梯停用。物业负责人一开始问能不能先恢复再写检讨，牛头把厚厚一沓报修单放到他面前，纸张比电梯零件还重。"
+    },
+    {
+      "id": "level-035-clip-during",
+      "phase": "during",
+      "assetId": "level-035-video-during",
+      "enabled": false,
+      "triggerId": "level-035-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-035-during",
+      "fallback": "dialogue",
+      "brief": "维修工生前发现制动隐患，报告被物业压下。去世后他制造负四层，只为逼电梯停用。物业负责人一开始问能不能先恢复再写检讨，牛头把厚厚一沓报修单放到他面前，纸张比电梯零件还重。"
+    },
+    {
+      "id": "level-035-clip-ending",
+      "phase": "ending",
+      "assetId": "level-035-video-ending",
+      "enabled": false,
+      "triggerId": "level-035-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-035-ending",
+      "fallback": "dialogue",
+      "brief": "贴满检修日期的旧扳手。电梯正式检修，亡者离开；新检修表第一次有负责人实名签字。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

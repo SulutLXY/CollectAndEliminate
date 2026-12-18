@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-020",
+  "clips": [
+    {
+      "id": "level-020-clip-opening",
+      "phase": "opening",
+      "assetId": "level-020-video-opening",
+      "enabled": false,
+      "triggerId": "level-020-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-020-opening",
+      "fallback": "dialogue",
+      "brief": "当年被救的孩子已成为救生员，亡者却一直以为还有学员没上岸。徒弟带来完整结业名单，马面才发现这位鬼不是在追人，是在逐个点名。牛头被点到时本能答“到”，被正式列入补考。"
+    },
+    {
+      "id": "level-020-clip-during",
+      "phase": "during",
+      "assetId": "level-020-video-during",
+      "enabled": false,
+      "triggerId": "level-020-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-020-during",
+      "fallback": "dialogue",
+      "brief": "当年被救的孩子已成为救生员，亡者却一直以为还有学员没上岸。徒弟带来完整结业名单，马面才发现这位鬼不是在追人，是在逐个点名。牛头被点到时本能答“到”，被正式列入补考。"
+    },
+    {
+      "id": "level-020-clip-ending",
+      "phase": "ending",
+      "assetId": "level-020-video-ending",
+      "enabled": false,
+      "triggerId": "level-020-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-020-ending",
+      "fallback": "dialogue",
+      "brief": "刻着“先保证自己安全”的旧救生哨。水面恢复三条泳道，徒弟给新学员讲的第一课仍是这句话。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

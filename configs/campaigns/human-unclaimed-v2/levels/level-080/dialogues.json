@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-080",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "unit-078-080-npc-12f62d9785d5"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-080-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "解决方案主线第 3 关。 轮回云异常订单集散厅（被统一抽回的异常遗物和清仓终端集中地，本关需整理主灵运输箱并找出可保留的订单）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-080-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "总部决定提前销毁无主灵气库。系统一边倒计时，一边询问“是否预约下一次清仓”，马面评价它至少很懂复盘。阳间遗物开始错位，普通订单类别也频繁混乱。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-080-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-080-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "主角团必须通过后续回访和正常委托恢复民间运输路线，证明替代方案能实际运行。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-080-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-080-quote-001",
+      "phase": "during",
+      "text": "是否预约下一次清仓",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "总部决定提前销毁无主灵气库。系统一边倒计时，一边询问“是否预约下一次清仓”，马面评价它至少很懂复盘。阳间遗物开始错位，普通订单类别也频繁混乱。",
+    "关尾": "主角团必须通过后续回访和正常委托恢复民间运输路线，证明替代方案能实际运行。"
+  }
+}

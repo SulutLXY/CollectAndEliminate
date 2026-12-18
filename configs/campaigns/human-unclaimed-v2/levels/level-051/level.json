@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-051",
+  "number": 51,
+  "title": "没有权限的搬家公司",
+  "chapterId": "chapter-06",
+  "type": "营救年糕第 1 关／潜入收集。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-050",
+  "nextLevelId": "level-052",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-051-053-npc-8d01b64509f9"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-051/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-051/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-051/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-051/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-051/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 51 关｜没有权限的搬家公司"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-6da7cdeb9ac9",
+      "category-e4e400095059",
+      "category-c83c6eec2bdd",
+      "category-fcf6bb6ccef5",
+      "category-bb247e684919",
+      "category-5341f01887a9",
+      "category-f8b0d11c8b7a",
+      "category-e8a2a76a52ff",
+      "category-f2bcfbb4c9dc",
+      "category-f47ecaf6654b"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-051-053",
+  "unitStage": 1,
+  "unitStages": 3
+}

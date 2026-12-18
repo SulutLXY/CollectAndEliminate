@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-097",
+  "name": "行驶中的搬家车货厢",
+  "brief": "行驶中的搬家车货厢（道路变化仅通过车窗与导航演出，实际操作始终在货厢内，收集车辆维修、通讯和固定物资）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-097-scene-prefab",
+  "backgroundAssetId": "scene-66727f5a8e77",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-66727f5a8e77/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

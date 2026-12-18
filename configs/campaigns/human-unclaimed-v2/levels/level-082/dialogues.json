@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-082",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-081-082-npc-9b0d2778ad01"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-082-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "回访单元下篇／群众协助。 安全主播的示范直播间（用于演示家庭遗物分类，样品、打包物资和运输箱集中，观众连线只用画面背景呈现）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-082-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主播把寻灵直播改成“家庭遗物安全整理”，观众不断问前男友送的礼物算什么类别、能否到付给孟婆。主角按实物回答，逐渐整理出可复制的分类方法。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-082-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-082-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "作用与收尾",
+          "text": "证明普通余灵能靠大量小订单汇聚。直播间改名“人间未签收临时服务站”，年糕成为永久封面。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-082-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-082-quote-001",
+      "phase": "during",
+      "text": "家庭遗物安全整理",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-082-quote-002",
+      "phase": "ending",
+      "text": "人间未签收临时服务站",
+      "speakerId": null,
+      "sourceField": "作用与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主播把寻灵直播改成“家庭遗物安全整理”，观众不断问前男友送的礼物算什么类别、能否到付给孟婆。主角按实物回答，逐渐整理出可复制的分类方法。",
+    "作用与收尾": "证明普通余灵能靠大量小订单汇聚。直播间改名“人间未签收临时服务站”，年糕成为永久封面。"
+  }
+}

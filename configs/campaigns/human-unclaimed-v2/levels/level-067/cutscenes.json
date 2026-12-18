@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-067",
+  "clips": [
+    {
+      "id": "level-067-clip-opening",
+      "phase": "opening",
+      "assetId": "level-067-video-opening",
+      "enabled": false,
+      "triggerId": "level-067-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-067-opening",
+      "fallback": "dialogue",
+      "brief": "纸张遮挡物品，年糕变成碎纸机开路，却因工作太投入差点把员工离职祝福也碎了。牛头搬走倒柜，马面边疏散边喊“先走人，再拿电脑”，创业团队居然真的有人犹豫。"
+    },
+    {
+      "id": "level-067-clip-during",
+      "phase": "during",
+      "assetId": "level-067-video-during",
+      "enabled": false,
+      "triggerId": "level-067-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-067-during",
+      "fallback": "dialogue",
+      "brief": "纸张遮挡物品，年糕变成碎纸机开路，却因工作太投入差点把员工离职祝福也碎了。牛头搬走倒柜，马面边疏散边喊“先走人，再拿电脑”，创业团队居然真的有人犹豫。"
+    },
+    {
+      "id": "level-067-clip-ending",
+      "phase": "ending",
+      "assetId": "level-067-video-ending",
+      "enabled": false,
+      "triggerId": "level-067-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-067-ending",
+      "fallback": "dialogue",
+      "brief": "给每盆绿植写好的领养说明。所有人员安全离开，公司正式解散，行政亡魂安心离开。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

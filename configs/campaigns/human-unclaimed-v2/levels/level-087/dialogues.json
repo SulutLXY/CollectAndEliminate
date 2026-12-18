@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-087",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "metro-driver"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-087-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 3 关／收集战斗。 末班地铁司机室（司机手册与信号设备所在，清仓异常在这里改写路线和站名）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-087-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "年糕变成线路牌稳定方向，马面辨认真实路线。系统不断把终点改成“本次服务已结束”，马面一路改回“还有一站”。列车抵达终点后，司机灵气完整，完成最后一班。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-087-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-087-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "路线奖励",
+          "text": "地铁维修通道加入民间运输线，终局可避开总部扫描。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-087-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-087-quote-001",
+      "phase": "during",
+      "text": "本次服务已结束",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-087-quote-002",
+      "phase": "during",
+      "text": "还有一站",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "年糕变成线路牌稳定方向，马面辨认真实路线。系统不断把终点改成“本次服务已结束”，马面一路改回“还有一站”。列车抵达终点后，司机灵气完整，完成最后一班。",
+    "路线奖励": "地铁维修通道加入民间运输线，终局可避开总部扫描。"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "verifiedAt": "2026-12-15T18:45:18",
+  "status": "passed",
+  "domainChecks": 28,
+  "typecheck": "passed",
+  "sourceAndCompiledConfigMatch": true,
+  "registeredLevels": 8,
+  "campaignChapterPrefabs": 7,
+  "featureBundles": 13,
+  "prefabs": 24,
+  "sharedDormMasters": 46,
+  "dormSceneInstances": 151,
+  "webBuild": "passed",
+  "browserUi": "passed",
+  "browserStory": "passed",
+  "canvasPickups": 66,
+  "douyinLocalBuild": "passed",
+  "mainBytes": 1806112,
+  "totalBytes": 20955103,
+  "budgetBytes": 20971520,
+  "headroomBytes": 16417,
+  "realDeviceVerified": false
+}

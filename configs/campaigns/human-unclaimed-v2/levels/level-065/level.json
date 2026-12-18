@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-065",
+  "number": 65,
+  "title": "凌晨三点的共享办公室",
+  "chapterId": "chapter-07",
+  "type": "重点单元第 1 关／职场微恐。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-064",
+  "nextLevelId": "level-066",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-065-067-npc-e4f942547b8c",
+    "unit-065-067-npc-7c6684cff8be"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-065/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-065/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-065/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-065/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-065/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 65 关｜凌晨三点的共享办公室"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-f341ac285c71",
+      "category-d479fadf5c7f",
+      "category-830b82cadcca",
+      "category-c6f413f175a1",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-95f9e8e79208",
+      "category-6d132744a95c",
+      "category-3d59e0ff431f",
+      "category-161972d81bb3"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-065-067",
+  "unitStage": 1,
+  "unitStages": 3
+}

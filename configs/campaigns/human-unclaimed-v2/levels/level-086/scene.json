@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-086",
+  "name": "末班地铁记忆车厢",
+  "brief": "末班地铁记忆车厢（乘客与司机的遗憾共同形成异常空间，退租纸箱、关店物品和旧工作记录堆满车厢）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-086-scene-prefab",
+  "backgroundAssetId": "scene-eeb856b3314d",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-eeb856b3314d/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

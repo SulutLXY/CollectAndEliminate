@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-029",
+  "number": 29,
+  "title": "狐仙相亲工作室",
+  "chapterId": "chapter-03",
+  "type": "常规单元第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-028",
+  "nextLevelId": "level-030",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "fox-matchmaker",
+    "unit-029-031-npc-9d804e3a0f59"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-029/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-029/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-029/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-029/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-029/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 29 关｜狐仙相亲工作室"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-4f506145140e",
+      "category-3163b71df08b",
+      "category-56821e182fcb",
+      "category-3d7774ef7da0",
+      "category-619c941c97b0",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-3b91c1d91db2",
+      "category-0aae905ecea0"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-029-031",
+  "unitStage": 1,
+  "unitStages": 3
+}

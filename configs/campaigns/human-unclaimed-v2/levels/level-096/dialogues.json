@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-096",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "system-guard",
+    "unit-096-098-npc-2f40d1392f7a"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-096-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "终局战斗第 1 阶段。 社区临时装车区（最后一批主灵箱和固定物资集中，系统干扰使货架与打包台不断错位）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-096-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "玩家必须保持分类准确，误收普通杂物只会增加重量。牛头被不断提示“货物超载”，他指着箱子说“超的是我，不是车”。最后一块货厢门由他和旧运输员共同关上。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-096-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-096-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "阶段收尾",
+          "text": "车辆出发，所有箱子都有来源与去处。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-096-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-096-quote-001",
+      "phase": "during",
+      "text": "货物超载",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-096-quote-002",
+      "phase": "during",
+      "text": "超的是我，不是车",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "玩家必须保持分类准确，误收普通杂物只会增加重量。牛头被不断提示“货物超载”，他指着箱子说“超的是我，不是车”。最后一块货厢门由他和旧运输员共同关上。",
+    "阶段收尾": "车辆出发，所有箱子都有来源与去处。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-002",
+  "name": "打烊的社区面馆",
+  "brief": "打烊的社区面馆（老板生前长期经营，也是其亡魂反复回来收拾的地方，桌椅、后厨与收银台形成自然遮挡）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    1600,
+    1600
+  ],
+  "designSizeStatus": "confirmed",
+  "prefabAssetId": "level-002-scene-prefab",
+  "backgroundAssetId": "restaurant-7f22e3e2-ca0",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+  "layoutAuthority": "scene-prefab"
+}

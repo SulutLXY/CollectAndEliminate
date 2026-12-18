@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-071",
+  "clips": [
+    {
+      "id": "level-071-clip-opening",
+      "phase": "opening",
+      "assetId": "level-071-video-opening",
+      "enabled": false,
+      "triggerId": "level-071-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-071-opening",
+      "fallback": "dialogue",
+      "brief": "亡魂无法完整说话，只能重复做饭、补衣、关灯等动作。一个投影仍对着马面做“催付款”，他立刻说自己只是司机。年糕承认旧时代曾参与最初分类，因此记得其中一些物品。"
+    },
+    {
+      "id": "level-071-clip-during",
+      "phase": "during",
+      "assetId": "level-071-video-during",
+      "enabled": false,
+      "triggerId": "level-071-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-071-during",
+      "fallback": "dialogue",
+      "brief": "亡魂无法完整说话，只能重复做饭、补衣、关灯等动作。一个投影仍对着马面做“催付款”，他立刻说自己只是司机。年糕承认旧时代曾参与最初分类，因此记得其中一些物品。"
+    },
+    {
+      "id": "level-071-clip-ending",
+      "phase": "ending",
+      "assetId": "level-071-video-ending",
+      "enabled": false,
+      "triggerId": "level-071-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-071-ending",
+      "fallback": "dialogue",
+      "brief": "一个投影认出牛头，重复当年请他搬东西的动作。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

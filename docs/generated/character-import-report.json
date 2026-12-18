@@ -1,0 +1,30 @@
+{
+  "sourceDirectory": "outputs/表情包拼合_2列4行",
+  "sourceHashes": {
+    "outputs/表情包拼合_2列4行/玩家_2列4行.png": "d00e24f6f2b4205ecc39890b2dfc3c443afa736da411d0ec7931aefe387c776d",
+    "outputs/表情包拼合_2列4行/附加原始立绘/玩家.png": "db18b40cb29846ddf8f4f7753c32f198630f1027ce1bf39bfa602cbd1f1100b0",
+    "outputs/表情包拼合_2列4行/牛头_2列4行.png": "011b5b91e2fbda9d63330ce35dfd94b8f905926932ae0697c8d40c0c067d4f44",
+    "outputs/表情包拼合_2列4行/马面_2列4行.png": "5c1fc67a6a24c1a7e3da052231e5fd92170daffb952774ae1c128cd3eea2005d",
+    "outputs/表情包拼合_2列4行/幽灵客服_2列4行.png": "fdfdcb5deddc599326b79c9d16d98ac8c802bda140b7aed9e9177615f4d2cb3e"
+  },
+  "bundle": "characters",
+  "expressionCount": 32,
+  "additionalPortraitCount": 1,
+  "pngCount": 33,
+  "prefabCount": 4,
+  "allWithin512": true,
+  "alphaPreserved": true,
+  "sourceUnchanged": true,
+  "pngBytes": 7223331,
+  "catalog": "assets/bundles/characters/configs/characters.json",
+  "cocosVerification": {
+    "creatorVersion": "3.8.8",
+    "creatorExitCode": 36,
+    "platform": "bytedance-mini-game",
+    "subpackage": "characters",
+    "builtPngCount": 33,
+    "builtSizes": "all 512x512",
+    "builtAlphaPreserved": true,
+    "totalSubpackages": 9
+  }
+}

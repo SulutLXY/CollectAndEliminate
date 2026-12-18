@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "levelId": "level-063",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-063-064-npc-c00635cf5423",
+    "unit-063-064-npc-39f9c6e4739f",
+    "unit-063-064-npc-14c04424049d"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-063-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇／数字纪念。 奶奶旧居的数字纪念室（孙子在其生前住所布置数字形象，照片、电子设备和奶奶灵气混在同一空间）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-063-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "数字奶奶起初十分温馨，后来自动推销会员和保健品。真正的奶奶站在屏幕后一直纠正“我不会这么说”。数字形象问马面是否办理转世至尊卡，他差点问价格，被牛头捂住嘴。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-063-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-063-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "普通灵气已齐，奶奶仍不完整，因为全家最熟悉的声音根本不在云端。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-063-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-063-quote-001",
+      "phase": "during",
+      "text": "我不会这么说",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "数字奶奶起初十分温馨，后来自动推销会员和保健品。真正的奶奶站在屏幕后一直纠正“我不会这么说”。数字形象问马面是否办理转世至尊卡，他差点问价格，被牛头捂住嘴。",
+    "关尾": "普通灵气已齐，奶奶仍不完整，因为全家最熟悉的声音根本不在云端。"
+  }
+}

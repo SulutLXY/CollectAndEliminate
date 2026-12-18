@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-001",
+  "number": 1,
+  "title": "包吃住，今天入职",
+  "chapterId": "chapter-01",
+  "type": "新手教学／开场。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": null,
+  "nextLevelId": "level-002",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-001/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-001/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-001/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-001/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-001/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 1 关｜包吃住，今天入职"
+  },
+  "runtimeBinding": {
+    "registryId": "chapter-01",
+    "bundle": "level-warehouse",
+    "scene": "prefabs/chapters/Level001",
+    "scenePresentation": "native-pan"
+  },
+  "orderWaves": [
+    {
+      "id": "staggered-schedule",
+      "orders": [
+        {
+          "id": "warehouse-badge-1",
+          "kind": "badge",
+          "required": 3
+        },
+        {
+          "id": "warehouse-glove-1",
+          "kind": "glove",
+          "required": 5
+        },
+        {
+          "id": "warehouse-carton-1",
+          "kind": "carton",
+          "required": 6
+        },
+        {
+          "id": "warehouse-marker-1",
+          "kind": "marker",
+          "required": 6
+        },
+        {
+          "id": "warehouse-tape-1",
+          "kind": "tape",
+          "required": 4
+        },
+        {
+          "id": "warehouse-misc-1",
+          "kind": "misc",
+          "required": 3
+        },
+        {
+          "id": "warehouse-carton-2",
+          "kind": "carton",
+          "required": 6
+        },
+        {
+          "id": "warehouse-key-1",
+          "kind": "key",
+          "required": 3
+        },
+        {
+          "id": "warehouse-badge-2",
+          "kind": "badge",
+          "required": 4
+        },
+        {
+          "id": "warehouse-marker-2",
+          "kind": "marker",
+          "required": 6
+        },
+        {
+          "id": "warehouse-carton-3",
+          "kind": "carton",
+          "required": 6
+        },
+        {
+          "id": "warehouse-glove-2",
+          "kind": "glove",
+          "required": 6
+        },
+        {
+          "id": "warehouse-tape-2",
+          "kind": "tape",
+          "required": 4
+        },
+        {
+          "id": "warehouse-carton-4",
+          "kind": "carton",
+          "required": 6
+        },
+        {
+          "id": "warehouse-misc-2",
+          "kind": "misc",
+          "required": 4
+        },
+        {
+          "id": "warehouse-marker-3",
+          "kind": "marker",
+          "required": 5
+        },
+        {
+          "id": "warehouse-carton-5",
+          "kind": "carton",
+          "required": 5
+        },
+        {
+          "id": "warehouse-key-2",
+          "kind": "key",
+          "required": 4
+        }
+      ]
+    }
+  ],
+  "trayCapacity": 7,
+  "completion": {
+    "type": "all-orders",
+    "requiredCategories": [
+      "category-8a833efe93a0",
+      "category-d3db5e560619",
+      "category-2d225ee85022",
+      "category-bb247e684919",
+      "category-5a1ae3a7232a",
+      "category-6f72c17228e3",
+      "category-53737b7a7fb2"
+    ],
+    "keyPropAssetIds": [
+      "story-carton"
+    ],
+    "collectibleCount": 86
+  },
+  "production": {
+    "scene": "assembled",
+    "props": "configured",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-001-001",
+  "unitStage": 1,
+  "unitStages": 1
+}

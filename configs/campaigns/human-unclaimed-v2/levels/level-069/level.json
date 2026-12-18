@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-069",
+  "number": 69,
+  "title": "旧运输站还在运行",
+  "chapterId": "chapter-07",
+  "type": "能源库主线前置。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-068",
+  "nextLevelId": "level-070",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "old-carrier"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-069/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-069/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-069/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-069/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-069/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 69 关｜旧运输站还在运行"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-88f1f4e4c670",
+      "category-8bbd92731663",
+      "category-21ddf78302f5",
+      "category-8cdedc399e6f",
+      "category-a0d953c5e303",
+      "category-1d0fd5f9336d",
+      "category-f74215a64ecd",
+      "category-f8b0d11c8b7a",
+      "category-bb247e684919",
+      "category-4476bc039bce"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-069-074",
+  "unitStage": 1,
+  "unitStages": 6
+}

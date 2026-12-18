@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "nativeSceneScale": 1,
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "collectibleInstances": 86,
+  "markerPickAndUndoChecks": [
+    "new-warehouse-032",
+    "new-warehouse-033",
+    "new-warehouse-034",
+    "new-warehouse-035",
+    "new-warehouse-036",
+    "new-warehouse-037",
+    "new-warehouse-038",
+    "new-warehouse-039",
+    "new-warehouse-040",
+    "new-warehouse-041",
+    "new-warehouse-042",
+    "new-warehouse-043",
+    "new-warehouse-044",
+    "new-warehouse-045",
+    "new-warehouse-046",
+    "new-warehouse-047",
+    "new-warehouse-048"
+  ],
+  "pickups": 86,
+  "remaining": 0,
+  "peakTray": 0,
+  "miscCollectibles": 7,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "firstClearUnlock": 2,
+  "errors": []
+}

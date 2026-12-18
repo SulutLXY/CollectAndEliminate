@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-098",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "system-guard"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-098-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "终局战斗第 3 阶段。 轮回大厅卸货区（主灵箱最终卸货与分类之地，自动分拣设备、人工标签和卸货工具集中）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-098-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "系统不断把箱子重新归为“能源”，玩家用人工标签覆盖。陆衡无法直接取消自动命令，只能按新流程逐箱登记。系统问“是否确认保留不可量化价值”，主角选择“是，且不再询问”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-098-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-098-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "阶段收尾",
+          "text": "替代能源网开始承担负载，轮回大厅大门打开。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-098-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-098-quote-001",
+      "phase": "during",
+      "text": "能源",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-098-quote-002",
+      "phase": "during",
+      "text": "是否确认保留不可量化价值",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-098-quote-003",
+      "phase": "during",
+      "text": "是，且不再询问",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "系统不断把箱子重新归为“能源”，玩家用人工标签覆盖。陆衡无法直接取消自动命令，只能按新流程逐箱登记。系统问“是否确认保留不可量化价值”，主角选择“是，且不再询问”。",
+    "阶段收尾": "替代能源网开始承担负载，轮回大厅大门打开。"
+  }
+}

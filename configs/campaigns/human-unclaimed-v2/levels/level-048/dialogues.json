@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-048",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-046-048-npc-4746eb96b44d"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-048-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "马面主线第 3 关。 拾遗司封条仓库（年糕被装箱之处，员工物资、异常证物和搬运工具集中，停业封存与搜救都发生在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-048-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "年糕被装入抑制变化的运输箱，临走只留下猫牌。马面承认举报，也发现总部准备直接拆解妖力。牛头第一次对他发火：“你想保我们，怎么不先问我们愿不愿意？”审计系统还在旁边提示“离职物品不得超过一箱”，被主角直接关机。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-048-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-048-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "主角抱着纸箱离开，猫牌在箱内发热，指向已经离开的运输车。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-048-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-048-quote-001",
+      "phase": "during",
+      "text": "你想保我们，怎么不先问我们愿不愿意？",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-048-quote-002",
+      "phase": "during",
+      "text": "离职物品不得超过一箱",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "年糕被装入抑制变化的运输箱，临走只留下猫牌。马面承认举报，也发现总部准备直接拆解妖力。牛头第一次对他发火：“你想保我们，怎么不先问我们愿不愿意？”审计系统还在旁边提示“离职物品不得超过一箱”，被主角直接关机。",
+    "关尾": "主角抱着纸箱离开，猫牌在箱内发热，指向已经离开的运输车。"
+  }
+}

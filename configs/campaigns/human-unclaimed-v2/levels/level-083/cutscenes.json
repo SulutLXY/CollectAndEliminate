@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-083",
+  "clips": [
+    {
+      "id": "level-083-clip-opening",
+      "phase": "opening",
+      "assetId": "level-083-video-opening",
+      "enabled": false,
+      "triggerId": "level-083-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-083-opening",
+      "fallback": "dialogue",
+      "brief": "谣言称收集遗物会让人失去记忆，居民开始焚烧旧物。马面开官方账号辟谣，粉丝只有七个，其中三个是牛头、年糕和钟馗小号。画皮妖发现假公告连她的直播水印都没去，盗脸者比她本人还懂流量。"
+    },
+    {
+      "id": "level-083-clip-during",
+      "phase": "during",
+      "assetId": "level-083-video-during",
+      "enabled": false,
+      "triggerId": "level-083-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-083-during",
+      "fallback": "dialogue",
+      "brief": "谣言称收集遗物会让人失去记忆，居民开始焚烧旧物。马面开官方账号辟谣，粉丝只有七个，其中三个是牛头、年糕和钟馗小号。画皮妖发现假公告连她的直播水印都没去，盗脸者比她本人还懂流量。"
+    },
+    {
+      "id": "level-083-clip-ending",
+      "phase": "ending",
+      "assetId": "level-083-video-ending",
+      "enabled": false,
+      "triggerId": "level-083-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-083-ending",
+      "fallback": "dialogue",
+      "brief": "她决定用真实主灵样本和系统记录做一场无法再换脸的直播。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

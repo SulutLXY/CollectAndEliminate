@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "levelId": "level-022",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-022-024-npc-88476e523fb6",
+    "unit-022-024-npc-b6668de8ccc2",
+    "unit-022-024-npc-f620176bbd92"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-022-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 1 关。 合租房共用客厅（红衣女魂生前租住并持续缝衣之处，合租杂物与服装材料遍布）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-022-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "女鬼每晚坐客厅缝衣服，还提醒现租客“别动我的针”。马面先吐槽凶宅也得押一付三，随后发现二房东拿她当涨租工具。女鬼每吓走一任租客，二房东就给她换一张更差的水电费表。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-022-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-022-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "她收起未完成的演出服，说自己只是在等一个人来试衣服。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-022-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-022-quote-001",
+      "phase": "during",
+      "text": "别动我的针",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "女鬼每晚坐客厅缝衣服，还提醒现租客“别动我的针”。马面先吐槽凶宅也得押一付三，随后发现二房东拿她当涨租工具。女鬼每吓走一任租客，二房东就给她换一张更差的水电费表。",
+    "关尾": "她收起未完成的演出服，说自己只是在等一个人来试衣服。"
+  }
+}

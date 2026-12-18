@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-087",
+  "clips": [
+    {
+      "id": "level-087-clip-opening",
+      "phase": "opening",
+      "assetId": "level-087-video-opening",
+      "enabled": false,
+      "triggerId": "level-087-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-087-opening",
+      "fallback": "dialogue",
+      "brief": "年糕变成线路牌稳定方向，马面辨认真实路线。系统不断把终点改成“本次服务已结束”，马面一路改回“还有一站”。列车抵达终点后，司机灵气完整，完成最后一班。"
+    },
+    {
+      "id": "level-087-clip-during",
+      "phase": "during",
+      "assetId": "level-087-video-during",
+      "enabled": false,
+      "triggerId": "level-087-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-087-during",
+      "fallback": "dialogue",
+      "brief": "年糕变成线路牌稳定方向，马面辨认真实路线。系统不断把终点改成“本次服务已结束”，马面一路改回“还有一站”。列车抵达终点后，司机灵气完整，完成最后一班。"
+    },
+    {
+      "id": "level-087-clip-ending",
+      "phase": "ending",
+      "assetId": "level-087-video-ending",
+      "enabled": false,
+      "triggerId": "level-087-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-087-ending",
+      "fallback": "dialogue",
+      "brief": "地铁维修通道加入民间运输线，终局可避开总部扫描。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

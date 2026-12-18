@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-027",
+  "number": 27,
+  "title": "这只猫没有出生记录",
+  "chapterId": "chapter-03",
+  "type": "年糕主线第 2 关／能力揭示。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-026",
+  "nextLevelId": "level-028",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-026-028-npc-4746eb96b44d",
+    "system-guard"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-027/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-027/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-027/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-027/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-027/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 27 关｜这只猫没有出生记录"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-6b88d5fa223e",
+      "category-df87a2849d86",
+      "category-0ac74e6fdf1c",
+      "category-4ce245bce9c0",
+      "category-f69988e9d511",
+      "category-56435c31936b",
+      "category-f8b0d11c8b7a",
+      "category-f59916012a85",
+      "category-1013335e8733",
+      "category-bb247e684919"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-026-028",
+  "unitStage": 2,
+  "unitStages": 3
+}

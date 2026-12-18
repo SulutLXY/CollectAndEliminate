@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-075",
+  "name": "城隍庙社区快递站",
+  "brief": "城隍庙社区快递站（城隍长期驻地，寄存柜、包裹与社区物品密集，可为主灵样本提供临时寄存）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-075-scene-prefab",
+  "backgroundAssetId": "scene-68fbe8eec795",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-68fbe8eec795/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

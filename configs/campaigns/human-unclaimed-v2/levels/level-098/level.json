@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-098",
+  "number": 98,
+  "title": "搬家车守卫战：轮回大厅门前",
+  "chapterId": "chapter-10",
+  "type": "终局战斗第 3 阶段。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-097",
+  "nextLevelId": "level-099",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "system-guard"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-098/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-098/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-098/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-098/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-098/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 98 关｜搬家车守卫战：轮回大厅门前"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-1244e3503c20",
+      "category-02c538883bbc",
+      "category-bd2fa5e337a7",
+      "category-e0f8264cbaf3",
+      "category-9439cde5a557",
+      "category-5341f01887a9",
+      "category-f8b0d11c8b7a",
+      "category-6a1db5c1a87d",
+      "category-8362011f8e6d",
+      "category-6d132744a95c"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-096-098",
+  "unitStage": 3,
+  "unitStages": 3
+}

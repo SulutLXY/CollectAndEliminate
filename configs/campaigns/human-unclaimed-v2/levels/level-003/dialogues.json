@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-003",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-003-004-npc-5dfe9ad15465"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-003-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 凶宅公寓客厅（屋主生前常住，也是亡魂游荡处；直播设备、旧家具与杂物构成主要堆叠）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-003-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "弹幕不断提醒主播“身后有人”，镜头里一只半透明的手却只在敲厨房方向。主播把牛头当平台演员，让他“妆效很好但别挡主机位”。年糕入镜后，直播间礼物全变成猫粮，主播第一次主动要求鬼晚点再来。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-003-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-003-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "收集到的维修工具全带有燃气味，玩家发现亡者一直在示警，而不是吓人。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-003-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-003-quote-001",
+      "phase": "during",
+      "text": "身后有人",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-003-quote-002",
+      "phase": "during",
+      "text": "妆效很好但别挡主机位",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "弹幕不断提醒主播“身后有人”，镜头里一只半透明的手却只在敲厨房方向。主播把牛头当平台演员，让他“妆效很好但别挡主机位”。年糕入镜后，直播间礼物全变成猫粮，主播第一次主动要求鬼晚点再来。",
+    "关尾": "收集到的维修工具全带有燃气味，玩家发现亡者一直在示警，而不是吓人。"
+  }
+}

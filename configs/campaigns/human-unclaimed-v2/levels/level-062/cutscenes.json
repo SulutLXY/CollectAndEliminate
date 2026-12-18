@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-062",
+  "clips": [
+    {
+      "id": "level-062-clip-opening",
+      "phase": "opening",
+      "assetId": "level-062-video-opening",
+      "enabled": false,
+      "triggerId": "level-062-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-062-opening",
+      "fallback": "dialogue",
+      "brief": "主角管现场，牛头管安全，马面管路线但不得擅自改道，年糕管识灵。马面问谁管财务，三人一致回答“所以你不能管财务”。没有隆重和解，牛头只是把副驾驶还给他，年糕继续坐他头上。"
+    },
+    {
+      "id": "level-062-clip-during",
+      "phase": "during",
+      "assetId": "level-062-video-during",
+      "enabled": false,
+      "triggerId": "level-062-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-062-during",
+      "fallback": "dialogue",
+      "brief": "主角管现场，牛头管安全，马面管路线但不得擅自改道，年糕管识灵。马面问谁管财务，三人一致回答“所以你不能管财务”。没有隆重和解，牛头只是把副驾驶还给他，年糕继续坐他头上。"
+    },
+    {
+      "id": "level-062-clip-ending",
+      "phase": "ending",
+      "assetId": "level-062-video-ending",
+      "enabled": false,
+      "triggerId": "level-062-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-062-ending",
+      "fallback": "dialogue",
+      "brief": "众人先做几笔正常委托，稳定状态后再进入能源库。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

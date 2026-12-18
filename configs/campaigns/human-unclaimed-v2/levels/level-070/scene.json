@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-070",
+  "name": "无主灵气库外廊分拣区",
+  "brief": "无主灵气库外廊分拣区（异常遗物进入库内的第一站，分拣货架和密封箱密集，物品会被系统自动改类）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-070-scene-prefab",
+  "backgroundAssetId": "scene-257362d8920d",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-257362d8920d/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

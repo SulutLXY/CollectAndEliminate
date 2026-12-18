@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "levelId": "level-052",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-051-053-npc-22f8f7073dee"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-052-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "营救年糕第 2 关。 动力机房旧设备回收间（年糕被扣押在拆分机旁，旧识灵设备与机房工具堆积，是其妖力异常中心）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-052-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "机房准备抽取年糕的识灵能力升级系统。主管只按“旧设备再利用”操作，还问马面是否需要拆机回执。马面假装验收，挑剔设备没有七天无理由，主管居然真的开始翻售后条款。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-052-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-052-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "机器提前启动，年糕猫形开始透明，必须收齐断电与稳定妖力的物品。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-052-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-052-quote-001",
+      "phase": "during",
+      "text": "旧设备再利用",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "机房准备抽取年糕的识灵能力升级系统。主管只按“旧设备再利用”操作，还问马面是否需要拆机回执。马面假装验收，挑剔设备没有七天无理由，主管居然真的开始翻售后条款。",
+    "关尾": "机器提前启动，年糕猫形开始透明，必须收齐断电与稳定妖力的物品。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-078",
+  "name": "城隍快递站人工复核台",
+  "brief": "城隍快递站人工复核台（从能源库带出的主灵样本与特别遗物都在此，本关任务是修复遗物并建立寄存记录）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-078-scene-prefab",
+  "backgroundAssetId": "scene-74a0b518353a",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-74a0b518353a/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

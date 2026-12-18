@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-010",
+  "clips": [
+    {
+      "id": "level-010-clip-opening",
+      "phase": "opening",
+      "assetId": "level-010-video-opening",
+      "enabled": false,
+      "triggerId": "level-010-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-010-opening",
+      "fallback": "dialogue",
+      "brief": "画皮不断替换物品外观，年糕跳上反射台拨动镜面，猫牌映出真实轮廓。平台生成的完美脸被迫下线前，还自动弹出“是否给本次换脸五星好评”。"
+    },
+    {
+      "id": "level-010-clip-during",
+      "phase": "during",
+      "assetId": "level-010-video-during",
+      "enabled": false,
+      "triggerId": "level-010-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-010-during",
+      "fallback": "dialogue",
+      "brief": "画皮不断替换物品外观，年糕跳上反射台拨动镜面，猫牌映出真实轮廓。平台生成的完美脸被迫下线前，还自动弹出“是否给本次换脸五星好评”。"
+    },
+    {
+      "id": "level-010-clip-ending",
+      "phase": "ending",
+      "assetId": "level-010-video-ending",
+      "enabled": false,
+      "triggerId": "level-010-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-010-ending",
+      "fallback": "dialogue",
+      "brief": "没有固定五官、只写着“今天想画成什么样？”的旧面谱。女孩为画皮妖设计一张属于自己的脸，她第一次不用别人的脸下播。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

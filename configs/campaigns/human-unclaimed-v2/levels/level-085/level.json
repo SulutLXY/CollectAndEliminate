@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-085",
+  "number": 85,
+  "title": "末班地铁多了一站",
+  "chapterId": "chapter-09",
+  "type": "重点单元第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-084",
+  "nextLevelId": "level-086",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "metro-driver",
+    "unit-085-087-npc-029688bf564d"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-085/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-085/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-085/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-085/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-085/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 85 关｜末班地铁多了一站"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-536be9b372bb",
+      "category-6337a4cd936c",
+      "category-bbad1cff2da5",
+      "category-b2ff5dc90265",
+      "category-bed7a6689c02",
+      "category-b10cbce11a2a",
+      "category-6a1db5c1a87d",
+      "category-f8b0d11c8b7a",
+      "category-8362011f8e6d",
+      "category-ad6998a97e98"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-085-087",
+  "unitStage": 1,
+  "unitStages": 3
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "levelId": "level-088",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-088-088-npc-a8fea62e2571"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-088-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关日常／回归搬家本质。 年轻夫妻的旧出租屋（正常搬家现场，纸箱、家具和生活杂物足够丰富，本关不需要异常灵气）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-088-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "没有鬼也没有妖，主角团反而因找不到异常疑神疑鬼。夫妻问马面能否提供“前世姻缘打包”，牛头认真回答只负责易碎品。年糕躲进锅里，被四个人当成最终 Boss 找了半小时。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-088-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-088-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾",
+          "text": "普通搬家同样包含告别与新生活，夫妻留下热水和五星好评。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-088-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-088-quote-001",
+      "phase": "during",
+      "text": "前世姻缘打包",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "没有鬼也没有妖，主角团反而因找不到异常疑神疑鬼。夫妻问马面能否提供“前世姻缘打包”，牛头认真回答只负责易碎品。年糕躲进锅里，被四个人当成最终 Boss 找了半小时。",
+    "收尾": "普通搬家同样包含告别与新生活，夫妻留下热水和五星好评。"
+  }
+}

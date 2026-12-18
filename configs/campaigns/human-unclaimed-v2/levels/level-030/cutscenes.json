@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-030",
+  "clips": [
+    {
+      "id": "level-030-clip-opening",
+      "phase": "opening",
+      "assetId": "level-030-video-opening",
+      "enabled": false,
+      "triggerId": "level-030-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-030-opening",
+      "fallback": "dialogue",
+      "brief": "老先生担心自己走后老伴没人照顾，固执替她找对象。老奶奶拒绝后，两人隔着主角团吵架，狐仙第一次发现“匹配成功”不等于“本人同意”。马面试图当感情顾问，被两位老人同时批评“没成家的少插嘴”。"
+    },
+    {
+      "id": "level-030-clip-during",
+      "phase": "during",
+      "assetId": "level-030-video-during",
+      "enabled": false,
+      "triggerId": "level-030-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-030-during",
+      "fallback": "dialogue",
+      "brief": "老先生担心自己走后老伴没人照顾，固执替她找对象。老奶奶拒绝后，两人隔着主角团吵架，狐仙第一次发现“匹配成功”不等于“本人同意”。马面试图当感情顾问，被两位老人同时批评“没成家的少插嘴”。"
+    },
+    {
+      "id": "level-030-clip-ending",
+      "phase": "ending",
+      "assetId": "level-030-video-ending",
+      "enabled": false,
+      "triggerId": "level-030-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-030-ending",
+      "fallback": "dialogue",
+      "brief": "老奶奶不要新对象，只要求他陪自己最后去一次社区舞会。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

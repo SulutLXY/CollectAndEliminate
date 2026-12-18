@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "8309b420-59e9-5d05-9377-738727e1fa72",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "ui-signin",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

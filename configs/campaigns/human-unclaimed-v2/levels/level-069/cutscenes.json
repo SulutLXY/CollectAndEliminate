@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-069",
+  "clips": [
+    {
+      "id": "level-069-clip-opening",
+      "phase": "opening",
+      "assetId": "level-069-video-opening",
+      "enabled": false,
+      "triggerId": "level-069-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-069-opening",
+      "fallback": "dialogue",
+      "brief": "旧运输员一直以为自己送的是报废设备。马面旧账号余额还在，却提示“冻结五十年，利息照旧”，他第一次认真考虑活得久是否有收益。主角打开箱内余温，运输员才看见里面反复做出生活动作的亡者投影。"
+    },
+    {
+      "id": "level-069-clip-during",
+      "phase": "during",
+      "assetId": "level-069-video-during",
+      "enabled": false,
+      "triggerId": "level-069-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-069-during",
+      "fallback": "dialogue",
+      "brief": "旧运输员一直以为自己送的是报废设备。马面旧账号余额还在，却提示“冻结五十年，利息照旧”，他第一次认真考虑活得久是否有收益。主角打开箱内余温，运输员才看见里面反复做出生活动作的亡者投影。"
+    },
+    {
+      "id": "level-069-clip-ending",
+      "phase": "ending",
+      "assetId": "level-069-video-ending",
+      "enabled": false,
+      "triggerId": "level-069-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-069-ending",
+      "fallback": "dialogue",
+      "brief": "运输员愿意开门，但警告库内会自动整理“人”。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

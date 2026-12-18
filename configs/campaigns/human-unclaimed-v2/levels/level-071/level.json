@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-071",
+  "number": 71,
+  "title": "无主灵气库：第一件物品",
+  "chapterId": "chapter-08",
+  "type": "能源库主线第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-070",
+  "nextLevelId": "level-072",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-069-074-npc-dc6852401d9c"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-071/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-071/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-071/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-071/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-071/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 71 关｜无主灵气库：第一件物品"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-f3f29eabeed3",
+      "category-8472e5a48c94",
+      "category-5a926433b6a2",
+      "category-7adc7877a78f",
+      "category-bb247e684919",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d",
+      "category-126c07af6e92",
+      "category-fde0277e041d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-069-074",
+  "unitStage": 3,
+  "unitStages": 6
+}

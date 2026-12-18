@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-077",
+  "name": "老人旧居卧室",
+  "brief": "老人旧居卧室（老人长期生活、分段录制语音的地方，旧手机与家属共同记忆都留在这里）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-077-scene-prefab",
+  "backgroundAssetId": "scene-3a2f3e51da0e",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-3a2f3e51da0e/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "levelId": "level-047",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-046-048-npc-4746eb96b44d"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-047-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "马面主线第 2 关／队伍破裂。 拾遗司员工宿舍（举报当夜，主角团被要求立即收拾私人物品，年糕运输时间与举报回执混在宿舍杂物中）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-047-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "举报人是马面，主角和牛头都认为他出卖了队伍。马面不解释，只催他们交猫。年糕反而先把举报信叼出来，因为背面那串运输时间比正面那堆官话更像线索。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-047-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-047-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "总部临时改变扣押路线，马面的计划也失控。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-047-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [],
+  "sourceStory": {
+    "剧情与梗": "举报人是马面，主角和牛头都认为他出卖了队伍。马面不解释，只催他们交猫。年糕反而先把举报信叼出来，因为背面那串运输时间比正面那堆官话更像线索。",
+    "关尾": "总部临时改变扣押路线，马面的计划也失控。"
+  }
+}

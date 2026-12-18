@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-036",
+  "clips": [
+    {
+      "id": "level-036-clip-opening",
+      "phase": "opening",
+      "assetId": "level-036-video-opening",
+      "enabled": false,
+      "triggerId": "level-036-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-036-opening",
+      "fallback": "dialogue",
+      "brief": "空笼子轮流传出叫声，监控里只有去世兽医巡房。护士以为他舍不得医院，实际他守着最后一只没人收养的小猫。年糕把罐头推过去，又假装只是罐头滚了。马面问小猫会不会给五星好评，兽医说“不挠你就不错了”。"
+    },
+    {
+      "id": "level-036-clip-during",
+      "phase": "during",
+      "assetId": "level-036-video-during",
+      "enabled": false,
+      "triggerId": "level-036-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-036-during",
+      "fallback": "dialogue",
+      "brief": "空笼子轮流传出叫声，监控里只有去世兽医巡房。护士以为他舍不得医院，实际他守着最后一只没人收养的小猫。年糕把罐头推过去，又假装只是罐头滚了。马面问小猫会不会给五星好评，兽医说“不挠你就不错了”。"
+    },
+    {
+      "id": "level-036-clip-ending",
+      "phase": "ending",
+      "assetId": "level-036-video-ending",
+      "enabled": false,
+      "triggerId": "level-036-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-036-ending",
+      "fallback": "dialogue",
+      "brief": "住院牌背后写着“找到家再划掉名字”的登记卡。护士收养小猫，兽医灵气完整离开。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

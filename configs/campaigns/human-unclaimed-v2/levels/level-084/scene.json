@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-084",
+  "name": "画皮原始素材库",
+  "brief": "画皮原始素材库（真实证据与被盗脸模同时存放，假公告利用素材库不断生成新外观）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-084-scene-prefab",
+  "backgroundAssetId": "scene-87f1b0a7f602",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-87f1b0a7f602/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

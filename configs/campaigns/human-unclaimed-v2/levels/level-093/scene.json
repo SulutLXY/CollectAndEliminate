@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-093",
+  "name": "原面馆门口的临时早餐窗口",
+  "brief": "原面馆门口的临时早餐窗口（老板儿子与老熟客共同准备食物之处，旧点餐单和餐具形成回访收集场景）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-093-scene-prefab",
+  "backgroundAssetId": "scene-74b5fad43152",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-74b5fad43152/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

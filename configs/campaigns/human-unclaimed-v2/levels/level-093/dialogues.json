@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-093",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "noodle-son",
+    "unit-093-093-npc-01b6d8de9733"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-093-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "情感回访单关。 原面馆门口的临时早餐窗口（老板儿子与老熟客共同准备食物之处，旧点餐单和餐具形成回访收集场景）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-093-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "老板儿子没有继承面馆，只短期开早餐窗口，请父亲照顾过的熟客帮忙。有人仍少辣，有人仍不要葱。马面试图按原价付三年前的面钱，老板儿子说“你再算，面就真凉了”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-093-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-093-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾",
+          "text": "父亲留下的执念已解除，善意由活人自愿继续。众人吃完上车，点餐本复印件只提醒他们别忘吃饭。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-093-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-093-quote-001",
+      "phase": "during",
+      "text": "你再算，面就真凉了",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "老板儿子没有继承面馆，只短期开早餐窗口，请父亲照顾过的熟客帮忙。有人仍少辣，有人仍不要葱。马面试图按原价付三年前的面钱，老板儿子说“你再算，面就真凉了”。",
+    "收尾": "父亲留下的执念已解除，善意由活人自愿继续。众人吃完上车，点餐本复印件只提醒他们别忘吃饭。"
+  }
+}

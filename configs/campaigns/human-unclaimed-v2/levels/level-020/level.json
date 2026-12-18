@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-020",
+  "number": 20,
+  "title": "最后一名学员已经上岸",
+  "chapterId": "chapter-02",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-019",
+  "nextLevelId": "level-021",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-019-020-npc-a39084bd6388",
+    "unit-019-020-npc-e918068db0d7"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-020/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-020/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-020/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-020/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-020/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 20 关｜最后一名学员已经上岸"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-3f5e1ba790a3",
+      "category-378eae9942df",
+      "category-c1f56183c5f9",
+      "category-f1e59bfd96ea",
+      "category-29ad5c2c75e3",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d",
+      "category-126c07af6e92",
+      "category-fde0277e041d",
+      "category-f8b0d11c8b7a"
+    ],
+    "keyPropAssetIds": [
+      "level-020-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-019-020",
+  "unitStage": 2,
+  "unitStages": 2
+}

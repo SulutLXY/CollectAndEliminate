@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-068",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-068-068-npc-0b1be78a79a2",
+    "unit-068-068-npc-ba34a8dcfa68"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-068-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关单元／数据与遗物。 旧手机回收站数据清除间（维修师生前长期工作之地，未归还存储卡与旧设备灵气集中）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-068-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "维修师每晚把已清除的手机重新开机，回收站老板以为他在反抗数据清除。实际他只是还有一张存储卡没还。马面交出自己的旧手机，却死活不肯说里面有什么，年糕一爪按下“公开预览”，他立刻抢回。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-068-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "存着一家小店从摆摊到开店全部照片的存储卡。卡片归还后，维修师灵气完整离开。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-068-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-068-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-068-quote-001",
+      "phase": "during",
+      "text": "公开预览",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "维修师每晚把已清除的手机重新开机，回收站老板以为他在反抗数据清除。实际他只是还有一张存储卡没还。马面交出自己的旧手机，却死活不肯说里面有什么，年糕一爪按下“公开预览”，他立刻抢回。",
+    "特别遗物与收尾": "存着一家小店从摆摊到开店全部照片的存储卡。卡片归还后，维修师灵气完整离开。"
+  }
+}

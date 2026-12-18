@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-042",
+  "clips": [
+    {
+      "id": "level-042-clip-opening",
+      "phase": "opening",
+      "assetId": "level-042-video-opening",
+      "enabled": false,
+      "triggerId": "level-042-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-042-opening",
+      "fallback": "dialogue",
+      "brief": "钟馗阻挡纸鹤，年糕变成读卡器识别真设备。假客服不断问“是否转接高级诈骗专员”，马面直接回答“转你们负责人，我谈收购”。证据收齐后，诈骗团伙被控制，亡者声音恢复。"
+    },
+    {
+      "id": "level-042-clip-during",
+      "phase": "during",
+      "assetId": "level-042-video-during",
+      "enabled": false,
+      "triggerId": "level-042-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-042-during",
+      "fallback": "dialogue",
+      "brief": "钟馗阻挡纸鹤，年糕变成读卡器识别真设备。假客服不断问“是否转接高级诈骗专员”，马面直接回答“转你们负责人，我谈收购”。证据收齐后，诈骗团伙被控制，亡者声音恢复。"
+    },
+    {
+      "id": "level-042-clip-ending",
+      "phase": "ending",
+      "assetId": "level-042-video-ending",
+      "enabled": false,
+      "triggerId": "level-042-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-042-ending",
+      "fallback": "dialogue",
+      "brief": "老人家只接家人电话的旧座机。钟馗临走提醒：“能偷灵气的地方，不止阳间这一处。”"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

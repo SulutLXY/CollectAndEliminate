@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-051",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-051-053-npc-8d01b64509f9"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-051-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "营救年糕第 1 关／潜入收集。 轮回云转运中心卸货区（年糕运输箱和能源支线货物都在这里卸货，本关需从运输杂物中找出对应箱号与开启工具）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-051-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "三人没有权限，只能让牛头装成大型货物。牛头标签写“易碎”，运输员因此轻拿轻放，他反而觉得有损威严。马面拿过期单据吵架，成功让所有人默认他是“最难缠的那类供应商”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-051-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-051-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "猫牌热量指向能源支线，年糕要被送去的不是档案库，而是动力机房。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-051-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-051-quote-001",
+      "phase": "during",
+      "text": "易碎",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-051-quote-002",
+      "phase": "during",
+      "text": "最难缠的那类供应商",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "三人没有权限，只能让牛头装成大型货物。牛头标签写“易碎”，运输员因此轻拿轻放，他反而觉得有损威严。马面拿过期单据吵架，成功让所有人默认他是“最难缠的那类供应商”。",
+    "关尾": "猫牌热量指向能源支线，年糕要被送去的不是档案库，而是动力机房。"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-007",
+  "number": 7,
+  "title": "门神与智能门锁",
+  "chapterId": "chapter-01",
+  "type": "一关短单元／民俗现代梗。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-006",
+  "nextLevelId": "level-008",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "door-gods",
+    "unit-007-007-npc-ebcfddd741c9",
+    "unit-007-007-npc-b5a3f9bb2764"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-007/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-007/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-007/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-007/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-007/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 7 关｜门神与智能门锁"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-76fae5570fab",
+      "category-8a2fd55b0118",
+      "category-6935483d86bf",
+      "category-619c941c97b0",
+      "category-731413058aaa",
+      "category-53b1e49a4bc8",
+      "category-4a63d78703ed",
+      "category-6d132744a95c",
+      "category-b10cbce11a2a",
+      "category-c33c397030d1"
+    ],
+    "keyPropAssetIds": [
+      "level-007-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-007-007",
+  "unitStage": 1,
+  "unitStages": 1
+}

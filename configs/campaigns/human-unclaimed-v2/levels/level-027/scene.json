@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-027",
+  "name": "拾遗司旧档案封闭仓",
+  "brief": "拾遗司旧档案封闭仓（年糕旧档案和早期识灵物品存放处，也是系统试图扣押它的异常现场）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-027-scene-prefab",
+  "backgroundAssetId": "scene-2a88093c6108",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-2a88093c6108/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

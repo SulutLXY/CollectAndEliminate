@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-050",
+  "clips": [
+    {
+      "id": "level-050-clip-opening",
+      "phase": "opening",
+      "assetId": "level-050-video-opening",
+      "enabled": false,
+      "triggerId": "level-050-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-050-opening",
+      "fallback": "dialogue",
+      "brief": "老保安放不下的是新保安总忘记检查独居老人较多的楼。年轻保安以为鬼在查岗，进门就先解释自己没有睡觉。老保安却只是把巡楼顺序重新排好。马面发现居民凑的搬运费全用硬币装在饭盒里，饭盒比钱更像遗物。"
+    },
+    {
+      "id": "level-050-clip-during",
+      "phase": "during",
+      "assetId": "level-050-video-during",
+      "enabled": false,
+      "triggerId": "level-050-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-050-during",
+      "fallback": "dialogue",
+      "brief": "老保安放不下的是新保安总忘记检查独居老人较多的楼。年轻保安以为鬼在查岗，进门就先解释自己没有睡觉。老保安却只是把巡楼顺序重新排好。马面发现居民凑的搬运费全用硬币装在饭盒里，饭盒比钱更像遗物。"
+    },
+    {
+      "id": "level-050-clip-ending",
+      "phase": "ending",
+      "assetId": "level-050-video-ending",
+      "enabled": false,
+      "triggerId": "level-050-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-050-ending",
+      "fallback": "dialogue",
+      "brief": "贴满紧急联系人的旧手电。年轻保安接手巡楼，老保安完整离开；三人收下便当，决定去把年糕搬回来。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-096",
+  "number": 96,
+  "title": "搬家车守卫战：装车区",
+  "chapterId": "chapter-10",
+  "type": "终局战斗第 1 阶段。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-095",
+  "nextLevelId": "level-097",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "system-guard",
+    "unit-096-098-npc-2f40d1392f7a"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-096/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-096/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-096/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-096/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-096/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 96 关｜搬家车守卫战：装车区"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-9439cde5a557",
+      "category-4a2ca4695c26",
+      "category-074a494d7fe5",
+      "category-57f6341bf129",
+      "category-f2bcfbb4c9dc",
+      "category-4476bc039bce",
+      "category-1d0fd5f9336d",
+      "category-6a1db5c1a87d",
+      "category-b10cbce11a2a",
+      "category-8362011f8e6d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-096-098",
+  "unitStage": 1,
+  "unitStages": 3
+}

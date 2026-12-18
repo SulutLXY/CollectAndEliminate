@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-089",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "field-worker"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-089-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "终局主线第 1 关。 城市异常遗物集散仓（总部统一抽回遗物的第一站，异常标签、主灵箱与普通余灵容器集中堆放）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-089-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "物品不断消失又换类，一个电饭煲被系统标成“高浓度情绪容器”，马面说至少这次它没说错。陆衡公开真实负载数据，让普通外勤自行判断是否协助，而非靠主角演讲强行说服。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-089-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-089-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "清仓车队提前出发，目标是会直接打散主灵的格式化处理场。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-089-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-089-quote-001",
+      "phase": "during",
+      "text": "高浓度情绪容器",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "物品不断消失又换类，一个电饭煲被系统标成“高浓度情绪容器”，马面说至少这次它没说错。陆衡公开真实负载数据，让普通外勤自行判断是否协助，而非靠主角演讲强行说服。",
+    "关尾": "清仓车队提前出发，目标是会直接打散主灵的格式化处理场。"
+  }
+}

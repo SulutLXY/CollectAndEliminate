@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "levelId": "level-083",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "makeup-artist"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-083-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "回访单元上篇。 画皮特效工作室（假公告盗用其旧脸模，妖力、原始视频和辟谣素材都集中在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-083-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "谣言称收集遗物会让人失去记忆，居民开始焚烧旧物。马面开官方账号辟谣，粉丝只有七个，其中三个是牛头、年糕和钟馗小号。画皮妖发现假公告连她的直播水印都没去，盗脸者比她本人还懂流量。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-083-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-083-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "她决定用真实主灵样本和系统记录做一场无法再换脸的直播。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-083-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [],
+  "sourceStory": {
+    "剧情与梗": "谣言称收集遗物会让人失去记忆，居民开始焚烧旧物。马面开官方账号辟谣，粉丝只有七个，其中三个是牛头、年糕和钟馗小号。画皮妖发现假公告连她的直播水印都没去，盗脸者比她本人还懂流量。",
+    "关尾": "她决定用真实主灵样本和系统记录做一场无法再换脸的直播。"
+  }
+}

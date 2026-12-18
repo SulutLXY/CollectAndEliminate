@@ -1,0 +1,526 @@
+{
+  "passed": true,
+  "stock": {
+    "dish": 25,
+    "package": 15,
+    "cookware": 15,
+    "cleaning": 18,
+    "condiment": 10,
+    "document": 16
+  },
+  "demand": {
+    "dish": 25,
+    "package": 15,
+    "cleaning": 18,
+    "cookware": 15,
+    "condiment": 10,
+    "document": 16
+  },
+  "collectibles": 99,
+  "status": "won",
+  "collected": 99,
+  "remaining": 0,
+  "peakTray": 2,
+  "steps": [
+    {
+      "id": "restaurant-043",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-009",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-078",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-008",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-041",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-048",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-077",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-088",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-018",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-016",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-049",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-055",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-065",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-012",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-003",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-040",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-042",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-047",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-045",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-091",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-002",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-007",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-020",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-034",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-032",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-059",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-029",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-033",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-071",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-070",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-069",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-026",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-025",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-027",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-024",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-022",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-023",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-021",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-039",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-038",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-011",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-017",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-015",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-052",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-064",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-101",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-054",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-095",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-019",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-044",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-062",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-063",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-037",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-036",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-031",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-030",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-028",
+      "kind": "condiment",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-100",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-058",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-068",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-067",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-094",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-098",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-006",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-096",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-092",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-086",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-057",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-001",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-004",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-046",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-010",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-013",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-014",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-050",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-053",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-056",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-082",
+      "kind": "cookware",
+      "destination": "tray"
+    },
+    {
+      "id": "restaurant-081",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-074",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-085",
+      "kind": "cookware",
+      "destination": "tray"
+    },
+    {
+      "id": "restaurant-084",
+      "kind": "cleaning",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-005",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-083",
+      "kind": "document",
+      "destination": "tray"
+    },
+    {
+      "id": "restaurant-072",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-099",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-097",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-060",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-061",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-066",
+      "kind": "document",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-090",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-080",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-093",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-089",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-079",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-051",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-075",
+      "kind": "dish",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-076",
+      "kind": "cookware",
+      "destination": "order"
+    },
+    {
+      "id": "restaurant-087",
+      "kind": "dish",
+      "destination": "order"
+    }
+  ],
+  "sceneSize": [
+    1600,
+    1600
+  ],
+  "nativeScale": 1
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-068",
+  "clips": [
+    {
+      "id": "level-068-clip-opening",
+      "phase": "opening",
+      "assetId": "level-068-video-opening",
+      "enabled": false,
+      "triggerId": "level-068-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-068-opening",
+      "fallback": "dialogue",
+      "brief": "维修师每晚把已清除的手机重新开机，回收站老板以为他在反抗数据清除。实际他只是还有一张存储卡没还。马面交出自己的旧手机，却死活不肯说里面有什么，年糕一爪按下“公开预览”，他立刻抢回。"
+    },
+    {
+      "id": "level-068-clip-during",
+      "phase": "during",
+      "assetId": "level-068-video-during",
+      "enabled": false,
+      "triggerId": "level-068-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-068-during",
+      "fallback": "dialogue",
+      "brief": "维修师每晚把已清除的手机重新开机，回收站老板以为他在反抗数据清除。实际他只是还有一张存储卡没还。马面交出自己的旧手机，却死活不肯说里面有什么，年糕一爪按下“公开预览”，他立刻抢回。"
+    },
+    {
+      "id": "level-068-clip-ending",
+      "phase": "ending",
+      "assetId": "level-068-video-ending",
+      "enabled": false,
+      "triggerId": "level-068-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-068-ending",
+      "fallback": "dialogue",
+      "brief": "存着一家小店从摆摊到开店全部照片的存储卡。卡片归还后，维修师灵气完整离开。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

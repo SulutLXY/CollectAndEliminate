@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-017",
+  "name": "环卫休息站",
+  "brief": "环卫休息站（黄皮子长期被奶奶投喂之处，其妖力和“变成人签合同”的执念都聚在这里）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-017-scene-prefab",
+  "backgroundAssetId": "scene-66091b927e84",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-66091b927e84/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-033",
+  "number": 33,
+  "title": "最后一套课桌椅",
+  "chapterId": "chapter-04",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-032",
+  "nextLevelId": "level-034",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-032-033-npc-c0543bd16cb2",
+    "unit-032-033-npc-12e58f3484d1",
+    "unit-032-033-npc-7057a5c98c35"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-033/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-033/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-033/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-033/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-033/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 33 关｜最后一套课桌椅"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-e79cb3ee839b",
+      "category-5182adbeaf72",
+      "category-3652ee0cd6ff",
+      "category-7af9bfdfd427",
+      "category-89d4f194b9cd",
+      "category-91b2b9211451",
+      "category-161972d81bb3",
+      "category-86da9fdaa71d",
+      "category-3d59e0ff431f",
+      "category-b163da16a6c7"
+    ],
+    "keyPropAssetIds": [
+      "level-033-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-032-033",
+  "unitStage": 2,
+  "unitStages": 2
+}

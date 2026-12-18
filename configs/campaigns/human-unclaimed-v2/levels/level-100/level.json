@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-100",
+  "number": 100,
+  "title": "最后一单：不用搬了",
+  "chapterId": "chapter-10",
+  "type": "结局／日常回收。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-099",
+  "nextLevelId": null,
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-100-100-npc-54217badcf32"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-100/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-100/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-100/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-100/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-100/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 100 关｜最后一单：不用搬了"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-c9501cc15005",
+      "category-90de4156f9f0",
+      "category-fa3ab12d8b2c",
+      "category-28eed20eb757",
+      "category-27810b4f0d99",
+      "category-fde0277e041d",
+      "category-1ee4e22b2e6e",
+      "category-b163da16a6c7",
+      "category-b10cbce11a2a",
+      "category-b5045300f8cd"
+    ],
+    "keyPropAssetIds": [
+      "story-carton"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-100-100",
+  "unitStage": 1,
+  "unitStages": 1
+}

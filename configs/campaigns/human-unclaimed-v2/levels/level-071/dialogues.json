@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "levelId": "level-071",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-069-074-npc-dc6852401d9c"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-071-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "能源库主线第 2 关。 无主灵气库生活物品区（被抽走核心灵气的特别遗物原物集中储存，残缺亡魂只能在箱旁重复生前动作）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-071-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "亡魂无法完整说话，只能重复做饭、补衣、关灯等动作。一个投影仍对着马面做“催付款”，他立刻说自己只是司机。年糕承认旧时代曾参与最初分类，因此记得其中一些物品。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-071-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-071-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "一个投影认出牛头，重复当年请他搬东西的动作。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-071-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-071-quote-001",
+      "phase": "during",
+      "text": "催付款",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "亡魂无法完整说话，只能重复做饭、补衣、关灯等动作。一个投影仍对着马面做“催付款”，他立刻说自己只是司机。年糕承认旧时代曾参与最初分类，因此记得其中一些物品。",
+    "关尾": "一个投影认出牛头，重复当年请他搬东西的动作。"
+  }
+}

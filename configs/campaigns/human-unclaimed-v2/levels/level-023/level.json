@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-023",
+  "number": 23,
+  "title": "她不是来索命的，是来催尾款",
+  "chapterId": "chapter-03",
+  "type": "重点单元第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-022",
+  "nextLevelId": "level-024",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-022-024-npc-b6668de8ccc2",
+    "unit-022-024-npc-28a7de379fb2",
+    "unit-022-024-npc-f620176bbd92"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-023/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-023/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-023/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-023/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-023/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 23 关｜她不是来索命的，是来催尾款"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-739d7fd1d142",
+      "category-ea919eee0be5",
+      "category-8a2d3aa27716",
+      "category-07d509775a88",
+      "category-be24524d45a7",
+      "category-7b50017ae47e",
+      "category-e8a2a76a52ff",
+      "category-8362011f8e6d",
+      "category-126c07af6e92",
+      "category-3b91c1d91db2"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-022-024",
+  "unitStage": 2,
+  "unitStages": 3
+}

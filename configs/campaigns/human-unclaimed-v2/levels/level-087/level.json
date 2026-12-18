@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-087",
+  "number": 87,
+  "title": "末班车路线收集战",
+  "chapterId": "chapter-09",
+  "type": "重点单元第 3 关／收集战斗。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-086",
+  "nextLevelId": "level-088",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "metro-driver"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-087/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-087/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-087/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-087/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-087/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 87 关｜末班车路线收集战"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-b687f0fe0782",
+      "category-95c723c0498a",
+      "category-5404f9858f89",
+      "category-e885fcec48de",
+      "category-bbad1cff2da5",
+      "category-e894c7ac3243",
+      "category-f8b0d11c8b7a",
+      "category-e8a2a76a52ff",
+      "category-8362011f8e6d",
+      "category-6d132744a95c"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-085-087",
+  "unitStage": 3,
+  "unitStages": 3
+}

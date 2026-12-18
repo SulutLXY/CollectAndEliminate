@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-082",
+  "number": 82,
+  "title": "全直播间都是搬运工",
+  "chapterId": "chapter-09",
+  "type": "回访单元下篇／群众协助。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-081",
+  "nextLevelId": "level-083",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-081-082-npc-9b0d2778ad01"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-082/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-082/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-082/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-082/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-082/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 82 关｜全直播间都是搬运工"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-a8ed203e8927",
+      "category-2ef7e7a9ab4e",
+      "category-08ce685bf234",
+      "category-e03b31794a11",
+      "category-a89b4b32932d",
+      "category-8362011f8e6d",
+      "category-126c07af6e92",
+      "category-6a1db5c1a87d",
+      "category-f8b0d11c8b7a",
+      "category-2d225ee85022"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-081-082",
+  "unitStage": 2,
+  "unitStages": 2
+}

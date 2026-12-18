@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-039",
+  "clips": [
+    {
+      "id": "level-039-clip-opening",
+      "phase": "opening",
+      "assetId": "level-039-video-opening",
+      "enabled": false,
+      "triggerId": "level-039-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-039-opening",
+      "fallback": "dialogue",
+      "brief": "牛头想独自承担旧账，主角告诉他真正要做的是把东西搬回来。马面按票据还原路线，发现自己当年也送过其中一箱，只是箱上写“办公耗材”，他至今记得自己还嫌特别沉。"
+    },
+    {
+      "id": "level-039-clip-during",
+      "phase": "during",
+      "assetId": "level-039-video-during",
+      "enabled": false,
+      "triggerId": "level-039-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-039-during",
+      "fallback": "dialogue",
+      "brief": "牛头想独自承担旧账，主角告诉他真正要做的是把东西搬回来。马面按票据还原路线，发现自己当年也送过其中一箱，只是箱上写“办公耗材”，他至今记得自己还嫌特别沉。"
+    },
+    {
+      "id": "level-039-clip-ending",
+      "phase": "ending",
+      "assetId": "level-039-video-ending",
+      "enabled": false,
+      "triggerId": "level-039-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-039-ending",
+      "fallback": "dialogue",
+      "brief": "旧录音、蓝色标签和纸账形成证据链，总部审计车也抵达站台。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

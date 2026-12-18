@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "levelId": "level-053",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-051-053-npc-22f8f7073dee",
+    "system-guard"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-053-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "营救年糕第 3 关／收集战斗。 失控的旧设备拆分机房（同一妖力异常中心，本关通过分类收集关闭抽取管线，不切换空间）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-053-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "年糕无法维持猫形，不断变成工具帮助玩家。主角最后用它在第一关睡过的普通纸箱把它“装回来”。系统提示“容器规格不符”，年糕探出脑袋后，马面补写“规格不符，但猫同意”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-053-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-053-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾与暗线",
+          "text": "主管发现目标有自我意识，暗中放行。拆机记录显示“主灵能源库”真实存在。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-053-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-053-quote-001",
+      "phase": "during",
+      "text": "装回来",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-053-quote-002",
+      "phase": "during",
+      "text": "容器规格不符",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-053-quote-003",
+      "phase": "during",
+      "text": "规格不符，但猫同意",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-053-quote-004",
+      "phase": "ending",
+      "text": "主灵能源库",
+      "speakerId": null,
+      "sourceField": "收尾与暗线",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "年糕无法维持猫形，不断变成工具帮助玩家。主角最后用它在第一关睡过的普通纸箱把它“装回来”。系统提示“容器规格不符”，年糕探出脑袋后，马面补写“规格不符，但猫同意”。",
+    "收尾与暗线": "主管发现目标有自我意识，暗中放行。拆机记录显示“主灵能源库”真实存在。"
+  }
+}

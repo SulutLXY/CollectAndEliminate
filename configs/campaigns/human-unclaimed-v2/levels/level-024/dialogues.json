@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "levelId": "level-024",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-022-024-npc-b6668de8ccc2",
+    "unit-022-024-npc-d60207ca8cc0"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-024-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 3 关／温馨收尾。 旧剧院后台（演出服原定交付地，特别遗物与女魂最后的舞台执念都随衣服回到这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-024-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "学员已成为普通上班族，女魂不要求她重新追梦，只希望作品真正被穿过一次。马面把空后台当正式首演，牛头坐在唯一观众席，鼓掌声音大得像设备故障。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-024-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "缝在衣摆内侧、写着学员名字的布标。学员走完短短一段台步，女魂完整离开。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-024-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-024-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [],
+  "sourceStory": {
+    "剧情与梗": "学员已成为普通上班族，女魂不要求她重新追梦，只希望作品真正被穿过一次。马面把空后台当正式首演，牛头坐在唯一观众席，鼓掌声音大得像设备故障。",
+    "特别遗物与收尾": "缝在衣摆内侧、写着学员名字的布标。学员走完短短一段台步，女魂完整离开。"
+  }
+}

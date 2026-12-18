@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "levelId": "level-028",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-028-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "年糕主线第 3 关／身份说明。 拾遗司员工宿舍（年糕长期猫窝和私藏旧图纸所在，身份揭示后需要整理其遗留物品并准备撤离）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-028-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "年糕用文字投影承认自己是“万相”，曾负责辨认万物灵气，后来因为“无法量化、无法复核、无法纳入绩效”被除名。马面看完淘汰理由，说这比他上份工作的离职证明还客气。主角发现它和自己一样，不是没能力，只是能力填不进表格。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-028-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-028-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "总部把年糕标为“待回收旧设备”，牛头开始收拾纸质旧账。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-028-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-028-quote-001",
+      "phase": "during",
+      "text": "万相",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-028-quote-002",
+      "phase": "during",
+      "text": "无法量化、无法复核、无法纳入绩效",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-028-quote-003",
+      "phase": "ending",
+      "text": "待回收旧设备",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "年糕用文字投影承认自己是“万相”，曾负责辨认万物灵气，后来因为“无法量化、无法复核、无法纳入绩效”被除名。马面看完淘汰理由，说这比他上份工作的离职证明还客气。主角发现它和自己一样，不是没能力，只是能力填不进表格。",
+    "关尾": "总部把年糕标为“待回收旧设备”，牛头开始收拾纸质旧账。"
+  }
+}

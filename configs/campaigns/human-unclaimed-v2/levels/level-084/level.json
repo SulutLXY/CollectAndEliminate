@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-084",
+  "number": 84,
+  "title": "让所有假脸同时下播",
+  "chapterId": "chapter-09",
+  "type": "回访单元下篇／证据传播。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-083",
+  "nextLevelId": "level-085",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "zhong-kui",
+    "streamer"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-084/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-084/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-084/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-084/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-084/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 84 关｜让所有假脸同时下播"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-15c6d45e0516",
+      "category-671d88e923db",
+      "category-3a4975adefa5",
+      "category-76a6f85752b0",
+      "category-daf86b19dd36",
+      "category-6d93fe2a3f58",
+      "category-8362011f8e6d",
+      "category-e1a4f5479f90",
+      "category-f8b0d11c8b7a",
+      "category-fb48923cab72"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-083-084",
+  "unitStage": 2,
+  "unitStages": 2
+}

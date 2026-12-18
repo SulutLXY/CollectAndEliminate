@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-057",
+  "number": 57,
+  "title": "忘不忘，应该先问本人",
+  "chapterId": "chapter-06",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-056",
+  "nextLevelId": "level-058",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "meng-po",
+    "unit-056-057-npc-5b88ad381737",
+    "unit-056-057-npc-73b9be6d5062"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-057/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-057/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-057/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-057/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-057/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 57 关｜忘不忘，应该先问本人"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-97e7141015fb",
+      "category-fc14807bf2c0",
+      "category-7b50017ae47e",
+      "category-374a1f80e35b",
+      "category-c8e5eb22305c",
+      "category-7aea651853f6",
+      "category-42c75c104b48",
+      "category-ef8c41b30e23",
+      "category-4df113a36289",
+      "category-8362011f8e6d"
+    ],
+    "keyPropAssetIds": [
+      "level-057-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-056-057",
+  "unitStage": 2,
+  "unitStages": 2
+}

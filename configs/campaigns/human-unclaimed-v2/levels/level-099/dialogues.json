@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "levelId": "level-099",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-099-099-npc-cf4c36214579",
+    "lu-heng",
+    "unit-099-099-npc-e639d0ac5211"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-099-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "主线收束／制度解决。 轮回大厅人工复核台（异常订单原件、寄存签收单、能源记录和特别遗物样本集中展示，本关完成最终证物分类）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-099-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主角依次展示异常订单、长期库存、寄存试验和替代能源数据。阎王不是等哭诉就改制的工具人，陆衡也说明负载不能靠口号消失。最终停止自动抽离，建立人工复核、寄存与普通余灵回收制度。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-099-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-099-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾",
+          "text": "亡者按本人选择离开或寄存。主角只要求恢复工资和宿舍，“另外猫得有编制”。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-099-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-099-quote-001",
+      "phase": "ending",
+      "text": "另外猫得有编制",
+      "speakerId": null,
+      "sourceField": "收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主角依次展示异常订单、长期库存、寄存试验和替代能源数据。阎王不是等哭诉就改制的工具人，陆衡也说明负载不能靠口号消失。最终停止自动抽离，建立人工复核、寄存与普通余灵回收制度。",
+    "收尾": "亡者按本人选择离开或寄存。主角只要求恢复工资和宿舍，“另外猫得有编制”。"
+  }
+}

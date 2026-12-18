@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "levelId": "level-070",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-070-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "能源库主线第 1 关。 无主灵气库外廊分拣区（异常遗物进入库内的第一站，分拣货架和密封箱密集，物品会被系统自动改类）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-070-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "系统试图把主角也标成“无主”，马面立刻出示身份证明，结果被标成“争议资产”。牛头被归为“重型搬运设备”，他已经懒得反驳。年糕被识别为“万相”后，最深层大门主动打开。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-070-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-070-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "仓库像早就等年糕回来，四人意识到旧识灵系统与这里关系更深。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-070-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-070-quote-001",
+      "phase": "during",
+      "text": "无主",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-070-quote-002",
+      "phase": "during",
+      "text": "争议资产",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-070-quote-003",
+      "phase": "during",
+      "text": "重型搬运设备",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-070-quote-004",
+      "phase": "during",
+      "text": "万相",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "系统试图把主角也标成“无主”，马面立刻出示身份证明，结果被标成“争议资产”。牛头被归为“重型搬运设备”，他已经懒得反驳。年糕被识别为“万相”后，最深层大门主动打开。",
+    "关尾": "仓库像早就等年糕回来，四人意识到旧识灵系统与这里关系更深。"
+  }
+}

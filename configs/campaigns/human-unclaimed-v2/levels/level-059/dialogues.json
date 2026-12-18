@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "levelId": "level-059",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-059-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "主线线索第 1 关。 拾遗司废弃地图档案室（年糕旧猫牌、人工复核路线与马面运输回执集中保存之地）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-059-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "猫牌在旧地图上投出被删除的路线。马面发现旧账号还能开门，系统先提示“路线会员已过期”，续费页面倒是一直能用。他早年不知道车里是主灵，却保留了运输回执。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-059-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-059-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "旧地图要求外勤、路线、识灵、余温四项同时在场，正好对应四名成员。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-059-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-059-quote-001",
+      "phase": "during",
+      "text": "路线会员已过期",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "猫牌在旧地图上投出被删除的路线。马面发现旧账号还能开门，系统先提示“路线会员已过期”，续费页面倒是一直能用。他早年不知道车里是主灵，却保留了运输回执。",
+    "关尾": "旧地图要求外勤、路线、识灵、余温四项同时在场，正好对应四名成员。"
+  }
+}

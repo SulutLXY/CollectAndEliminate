@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-026",
+  "name": "拾遗司年检证物间",
+  "brief": "拾遗司年检证物间（员工档案、异常证物与扫描设备集中地，本关任务是完成年检物品分类并找出年糕档案）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-026-scene-prefab",
+  "backgroundAssetId": "scene-dc20e32af818",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-dc20e32af818/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

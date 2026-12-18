@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-066",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-065-067-npc-e4f942547b8c",
+    "unit-065-067-npc-7c6684cff8be"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-066-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 2 关。 办公室行政储物间（行政生前保管员工私物、消防记录和离职祝福之地，也是其核心执念所在）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-066-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "行政生前发现电路隐患，去世后一直引人从安全通道离开。创始人却以为她嫌大家效率低。她替每个人保存离职祝福，马面翻到自己的空白模板，发现上面写“别只祝大家暴富，也祝大家下班”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-066-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-066-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "异常电路起火，打印机疯狂吐出“别走”，消防通道被纸张堵住。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-066-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-066-quote-001",
+      "phase": "during",
+      "text": "别只祝大家暴富，也祝大家下班",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-066-quote-002",
+      "phase": "ending",
+      "text": "别走",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "行政生前发现电路隐患，去世后一直引人从安全通道离开。创始人却以为她嫌大家效率低。她替每个人保存离职祝福，马面翻到自己的空白模板，发现上面写“别只祝大家暴富，也祝大家下班”。",
+    "关尾": "异常电路起火，打印机疯狂吐出“别走”，消防通道被纸张堵住。"
+  }
+}

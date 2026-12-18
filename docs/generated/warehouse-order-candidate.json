@@ -1,0 +1,84 @@
+{
+  "priority": [
+    "badge",
+    "glove",
+    "tape",
+    "carton",
+    "misc",
+    "key",
+    "marker"
+  ],
+  "orders": [
+    {
+      "id": "warehouse-badge-1",
+      "kind": "badge",
+      "required": 2
+    },
+    {
+      "id": "warehouse-glove-1",
+      "kind": "glove",
+      "required": 2
+    },
+    {
+      "id": "warehouse-tape-1",
+      "kind": "tape",
+      "required": 2
+    },
+    {
+      "id": "warehouse-carton-1",
+      "kind": "carton",
+      "required": 2
+    },
+    {
+      "id": "warehouse-misc-1",
+      "kind": "misc",
+      "required": 2
+    },
+    {
+      "id": "warehouse-key-1",
+      "kind": "key",
+      "required": 2
+    },
+    {
+      "id": "warehouse-marker-1",
+      "kind": "marker",
+      "required": 2
+    },
+    {
+      "id": "warehouse-badge-2",
+      "kind": "badge",
+      "required": 5
+    },
+    {
+      "id": "warehouse-glove-2",
+      "kind": "glove",
+      "required": 7
+    },
+    {
+      "id": "warehouse-tape-2",
+      "kind": "tape",
+      "required": 9
+    },
+    {
+      "id": "warehouse-carton-2",
+      "kind": "carton",
+      "required": 7
+    },
+    {
+      "id": "warehouse-misc-2",
+      "kind": "misc",
+      "required": 6
+    },
+    {
+      "id": "warehouse-key-2",
+      "kind": "key",
+      "required": 5
+    },
+    {
+      "id": "warehouse-marker-2",
+      "kind": "marker",
+      "required": 5
+    }
+  ],
+  "peakTray": 3
+}

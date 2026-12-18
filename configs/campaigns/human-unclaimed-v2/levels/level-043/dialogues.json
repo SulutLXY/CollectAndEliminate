@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "levelId": "level-043",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "paper-son",
+    "unit-043-044-npc-7769be2aaaf0"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-043-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇／轻松回访。 纸扎店改成的旧物寄卖店（无名亡者纸箱混入库存，纸人客服与旧物灵气造成持续错单）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-043-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "纸人把“烧给先人”理解成“烧掉库存”，一边直播一边准备点火。马面要求按大小分类，纸人把牛头归入“大型闲置家具”。无人下单的旧纸箱却连续冲上销量第一，因为每个用户都收到“只差一人拼单”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-043-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-043-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "箱内传出轮回云客服提示音，证明它不是普通旧物。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-043-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-043-quote-001",
+      "phase": "during",
+      "text": "烧给先人",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-043-quote-002",
+      "phase": "during",
+      "text": "烧掉库存",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-043-quote-003",
+      "phase": "during",
+      "text": "大型闲置家具",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-043-quote-004",
+      "phase": "during",
+      "text": "只差一人拼单",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "纸人把“烧给先人”理解成“烧掉库存”，一边直播一边准备点火。马面要求按大小分类，纸人把牛头归入“大型闲置家具”。无人下单的旧纸箱却连续冲上销量第一，因为每个用户都收到“只差一人拼单”。",
+    "关尾": "箱内传出轮回云客服提示音，证明它不是普通旧物。"
+  }
+}

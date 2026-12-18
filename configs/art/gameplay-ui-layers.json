@@ -1,0 +1,664 @@
+{
+  "layers": [
+    {
+      "name": "牛头_订单员立绘",
+      "category": "hud",
+      "box": [
+        25.862,
+        127.553,
+        225.624,
+        255.998
+      ],
+      "spriteFrame": "03a54e62-ebcf-52d1-9ebc-27310ad823f5@f9941",
+      "path": "textures/hud/牛头_订单员立绘"
+    },
+    {
+      "name": "马面_订单员立绘",
+      "category": "hud",
+      "box": [
+        283.591,
+        122.201,
+        213.139,
+        254.214
+      ],
+      "spriteFrame": "487d616d-4ed5-5fda-bce2-9c48254358f4@f9941",
+      "path": "textures/hud/马面_订单员立绘"
+    },
+    {
+      "name": "幽灵客服_订单员立绘",
+      "category": "hud",
+      "box": [
+        522.592,
+        148.068,
+        196.195,
+        212.291
+      ],
+      "spriteFrame": "39f73c04-2666-538f-b5b6-156619ee7082@f9941",
+      "path": "textures/hud/幽灵客服_订单员立绘"
+    },
+    {
+      "name": "设置_齿轮",
+      "category": "hud",
+      "box": [
+        30.321,
+        50.843,
+        53.508,
+        55.303
+      ],
+      "spriteFrame": "f755bca3-f160-5dd3-8ad5-d28883fbfc3b@f9941",
+      "path": "textures/hud/设置_齿轮"
+    },
+    {
+      "name": "金币_顶部",
+      "category": "hud",
+      "box": [
+        104.34,
+        52.627,
+        48.157,
+        49.059
+      ],
+      "spriteFrame": "3eb41958-9489-52d0-9e66-c5fcd6dc3827@f9941",
+      "path": "textures/hud/金币_顶部"
+    },
+    {
+      "name": "金币_数值底板",
+      "category": "hud",
+      "box": [
+        147.146,
+        57.087,
+        109.691,
+        46.383
+      ],
+      "spriteFrame": "d9c488e5-5659-5215-afff-d3cb47734627@f9941",
+      "path": "textures/hud/金币_数值底板"
+    },
+    {
+      "name": "金币_数值加0",
+      "category": "hud",
+      "box": [
+        169.441,
+        63.33,
+        38.347,
+        26.759
+      ],
+      "spriteFrame": "8159413d-025b-537b-aa44-34f5032c629b@f9941",
+      "path": "textures/hud/金币_数值加0"
+    },
+    {
+      "name": "关卡名_无字刷纹",
+      "category": "hud",
+      "box": [
+        522.592,
+        17.84,
+        225.624,
+        65.114
+      ],
+      "spriteFrame": "fd82c1f3-72b1-5f38-b0fc-5430fa24a2f4@f9941",
+      "path": "textures/hud/关卡名_无字刷纹"
+    },
+    {
+      "name": "关卡名_盗墓古棺",
+      "category": "hud",
+      "box": [
+        552.913,
+        26.759,
+        164.09,
+        41.031
+      ],
+      "spriteFrame": "b7bc9547-0395-58f3-a844-ded603cfdcd8@f9941",
+      "path": "textures/hud/关卡名_盗墓古棺"
+    },
+    {
+      "name": "装满_左_红色底板",
+      "category": "hud",
+      "box": [
+        15.161,
+        295.245,
+        123.96,
+        50.843
+      ],
+      "spriteFrame": "a5422459-544a-5497-bb07-ba5232f41d3d@f9941",
+      "path": "textures/hud/装满_左_红色底板"
+    },
+    {
+      "name": "装满_左_文字",
+      "category": "hud",
+      "box": [
+        33.888,
+        305.057,
+        54.4,
+        29.435
+      ],
+      "spriteFrame": "f2dbe270-8b58-5257-bf5c-ba04e4e14613@f9941",
+      "path": "textures/hud/装满_左_文字"
+    },
+    {
+      "name": "装满_左_视频图标",
+      "category": "hud",
+      "box": [
+        95.422,
+        310.409,
+        25.862,
+        19.624
+      ],
+      "spriteFrame": "43f6b248-4a7e-5470-8e04-d06a72bd4c2a@f9941",
+      "path": "textures/hud/装满_左_视频图标"
+    },
+    {
+      "name": "金币加成_左_空白底板",
+      "category": "hud",
+      "box": [
+        135.553,
+        304.165,
+        106.124,
+        39.247
+      ],
+      "spriteFrame": "04509288-d2de-5156-b234-a51aff7bff30@f9941",
+      "path": "textures/hud/金币加成_左_空白底板"
+    },
+    {
+      "name": "金币加成_左_金币图标",
+      "category": "hud",
+      "box": [
+        144.471,
+        305.057,
+        39.239,
+        37.463
+      ],
+      "spriteFrame": "2beaa7aa-287a-5f2e-a2f0-2083468ee115@f9941",
+      "path": "textures/hud/金币加成_左_金币图标"
+    },
+    {
+      "name": "金币加成_左_数量加7",
+      "category": "hud",
+      "box": [
+        188.169,
+        308.625,
+        33.888,
+        24.975
+      ],
+      "spriteFrame": "98e763d9-bf27-5b7b-a406-aa789d55fdf5@f9941",
+      "path": "textures/hud/金币加成_左_数量加7"
+    },
+    {
+      "name": "装满_中_红色底板",
+      "category": "hud",
+      "box": [
+        259.512,
+        295.245,
+        123.96,
+        50.843
+      ],
+      "spriteFrame": "c2d733a2-c6e0-5e45-bd68-9fea0ab42db5@f9941",
+      "path": "textures/hud/装满_中_红色底板"
+    },
+    {
+      "name": "装满_中_文字",
+      "category": "hud",
+      "box": [
+        280.024,
+        305.057,
+        52.616,
+        29.435
+      ],
+      "spriteFrame": "310c878a-83cd-560a-81ee-95c777725327@f9941",
+      "path": "textures/hud/装满_中_文字"
+    },
+    {
+      "name": "装满_中_视频图标",
+      "category": "hud",
+      "box": [
+        341.558,
+        310.409,
+        26.754,
+        19.624
+      ],
+      "spriteFrame": "a7840910-562b-5c6d-8cb8-ae1c715924b1@f9941",
+      "path": "textures/hud/装满_中_视频图标"
+    },
+    {
+      "name": "金币加成_中_空白底板",
+      "category": "hud",
+      "box": [
+        379.905,
+        304.165,
+        106.124,
+        39.247
+      ],
+      "spriteFrame": "34a13532-5a1d-5e58-ba43-0e6e1dfaf2b9@f9941",
+      "path": "textures/hud/金币加成_中_空白底板"
+    },
+    {
+      "name": "金币加成_中_金币图标",
+      "category": "hud",
+      "box": [
+        388.823,
+        305.057,
+        39.239,
+        37.463
+      ],
+      "spriteFrame": "ab114744-d8e6-5279-a981-1681208623fd@f9941",
+      "path": "textures/hud/金币加成_中_金币图标"
+    },
+    {
+      "name": "金币加成_中_数量加9",
+      "category": "hud",
+      "box": [
+        434.304,
+        308.625,
+        33.888,
+        25.867
+      ],
+      "spriteFrame": "e98c47c0-ffe4-50e2-b65a-fcc94e0047c8@f9941",
+      "path": "textures/hud/金币加成_中_数量加9"
+    },
+    {
+      "name": "订单_左_无字纸板",
+      "category": "hud",
+      "box": [
+        9.81,
+        348.764,
+        239.893,
+        86.522
+      ],
+      "spriteFrame": "74206d4e-f801-511c-920d-2710dfca90ae@f9941",
+      "path": "textures/hud/订单_左_无字纸板"
+    },
+    {
+      "name": "订单_中_无字纸板",
+      "category": "hud",
+      "box": [
+        256.837,
+        348.764,
+        240.785,
+        86.522
+      ],
+      "spriteFrame": "c8e8f096-3e0a-5d4f-a71f-ca2a12ef8f33@f9941",
+      "path": "textures/hud/订单_中_无字纸板"
+    },
+    {
+      "name": "订单_右_锁定灰纸板",
+      "category": "hud",
+      "box": [
+        505.648,
+        348.764,
+        236.326,
+        86.522
+      ],
+      "spriteFrame": "282f8610-d859-59f7-ad8f-b1d8b16870e0@f9941",
+      "path": "textures/hud/订单_右_锁定灰纸板"
+    },
+    {
+      "name": "订单_铜镜文字",
+      "category": "hud",
+      "box": [
+        60.642,
+        373.739,
+        76.694,
+        37.463
+      ],
+      "spriteFrame": "ffb14b46-fbd3-52f8-8bc5-ebfc7e01c60c@f9941",
+      "path": "textures/hud/订单_铜镜文字"
+    },
+    {
+      "name": "订单_铜镜进度0比4",
+      "category": "hud",
+      "box": [
+        148.93,
+        377.307,
+        57.967,
+        33.003
+      ],
+      "spriteFrame": "c2fc9a80-6be0-50c0-b0a1-d1ca235d4cc9@f9941",
+      "path": "textures/hud/订单_铜镜进度0比4"
+    },
+    {
+      "name": "订单_玉佩文字",
+      "category": "hud",
+      "box": [
+        308.561,
+        372.847,
+        74.911,
+        37.463
+      ],
+      "spriteFrame": "723340a8-71e5-5be3-b258-961446120d37@f9941",
+      "path": "textures/hud/订单_玉佩文字"
+    },
+    {
+      "name": "订单_玉佩进度0比5",
+      "category": "hud",
+      "box": [
+        396.849,
+        377.307,
+        57.967,
+        33.895
+      ],
+      "spriteFrame": "86119eee-2038-5a1f-b9ea-918c69869aa7@f9941",
+      "path": "textures/hud/订单_玉佩进度0比5"
+    },
+    {
+      "name": "第三订单_视频图标",
+      "category": "hud",
+      "box": [
+        538.644,
+        377.307,
+        39.239,
+        29.435
+      ],
+      "spriteFrame": "c6b66f7a-4f29-593c-8918-4011cb60be68@f9941",
+      "path": "textures/hud/第三订单_视频图标"
+    },
+    {
+      "name": "第三订单_广告解锁文字",
+      "category": "hud",
+      "box": [
+        595.719,
+        374.631,
+        117.717,
+        31.219
+      ],
+      "spriteFrame": "983a9b25-50ec-5c91-b97e-56c55eaa6e87@f9941",
+      "path": "textures/hud/第三订单_广告解锁文字"
+    },
+    {
+      "name": "暂存栏_无格子纸底",
+      "category": "hud",
+      "box": [
+        6.243,
+        443.313,
+        739.298,
+        138.257
+      ],
+      "spriteFrame": "c979f887-2edc-50dc-bbdd-c6f3cd9d3d7e@f9941",
+      "path": "textures/hud/暂存栏_无格子纸底"
+    },
+    {
+      "name": "暂存格_01_空白",
+      "category": "hud",
+      "box": [
+        32.996,
+        466.505,
+        89.18,
+        92.766
+      ],
+      "spriteFrame": "1412c767-f3c8-5137-ac92-677755581e8e@f9941",
+      "path": "textures/hud/暂存格_01_空白"
+    },
+    {
+      "name": "暂存格_02_空白",
+      "category": "hud",
+      "box": [
+        131.986,
+        466.505,
+        89.18,
+        92.766
+      ],
+      "spriteFrame": "9a86b248-46c6-559c-8f10-a7a09b971a3f@f9941",
+      "path": "textures/hud/暂存格_02_空白"
+    },
+    {
+      "name": "暂存格_03_空白",
+      "category": "hud",
+      "box": [
+        230.975,
+        466.505,
+        89.18,
+        92.766
+      ],
+      "spriteFrame": "c5bb91a7-58bc-5729-b75a-c94a4ffb26ac@f9941",
+      "path": "textures/hud/暂存格_03_空白"
+    },
+    {
+      "name": "暂存格_04_空白",
+      "category": "hud",
+      "box": [
+        329.964,
+        466.505,
+        89.18,
+        92.766
+      ],
+      "spriteFrame": "90fa182a-bdfc-5023-bc25-2916adeb2658@f9941",
+      "path": "textures/hud/暂存格_04_空白"
+    },
+    {
+      "name": "暂存格_05_空白",
+      "category": "hud",
+      "box": [
+        428.954,
+        466.505,
+        89.18,
+        92.766
+      ],
+      "spriteFrame": "c78231bb-75f2-5468-b16e-bf0bd827e7ac@f9941",
+      "path": "textures/hud/暂存格_05_空白"
+    },
+    {
+      "name": "暂存格_06_空白",
+      "category": "hud",
+      "box": [
+        527.943,
+        466.505,
+        89.18,
+        92.766
+      ],
+      "spriteFrame": "bac54c97-ec60-57fe-b83b-35e2c75a5554@f9941",
+      "path": "textures/hud/暂存格_06_空白"
+    },
+    {
+      "name": "暂存格_07_空白",
+      "category": "hud",
+      "box": [
+        626.932,
+        466.505,
+        89.18,
+        92.766
+      ],
+      "spriteFrame": "28e062ff-b4f7-5490-bb42-a574c3791c07@f9941",
+      "path": "textures/hud/暂存格_07_空白"
+    },
+    {
+      "name": "暂存格06_锁头",
+      "category": "hud",
+      "box": [
+        543.103,
+        483.452,
+        61.534,
+        62.439
+      ],
+      "spriteFrame": "8a8efadb-3a06-5c95-9cca-3e227cd148b3@f9941",
+      "path": "textures/hud/暂存格06_锁头"
+    },
+    {
+      "name": "暂存格06_扩容次数红底",
+      "category": "hud",
+      "box": [
+        569.857,
+        455.801,
+        50.832,
+        31.219
+      ],
+      "spriteFrame": "895bb027-b079-5662-8980-459eb33fe824@f9941",
+      "path": "textures/hud/暂存格06_扩容次数红底"
+    },
+    {
+      "name": "暂存格06_扩容次数乘1",
+      "category": "hud",
+      "box": [
+        576.992,
+        457.585,
+        33.888,
+        23.191
+      ],
+      "spriteFrame": "b4cbbcff-160b-5533-9c24-13171c9e1e68@f9941",
+      "path": "textures/hud/暂存格06_扩容次数乘1"
+    },
+    {
+      "name": "暂存格07_视频解锁图标",
+      "category": "hud",
+      "box": [
+        654.578,
+        494.156,
+        42.806,
+        34.787
+      ],
+      "spriteFrame": "da447cfb-3b7c-5f0d-a6e2-40f777721099@f9941",
+      "path": "textures/hud/暂存格07_视频解锁图标"
+    },
+    {
+      "name": "免广告_无字纸牌",
+      "category": "hud",
+      "box": [
+        650.119,
+        305.057,
+        95.422,
+        46.383
+      ],
+      "spriteFrame": "c11b7312-df6b-5733-ab75-ffc7e09380e7@f9941",
+      "path": "textures/hud/免广告_无字纸牌"
+    },
+    {
+      "name": "免广告_文字",
+      "category": "hud",
+      "box": [
+        666.171,
+        314.868,
+        63.317,
+        24.083
+      ],
+      "spriteFrame": "88ae2872-f062-52dd-b8be-ec74f1fc1f40@f9941",
+      "path": "textures/hud/免广告_文字"
+    },
+    {
+      "name": "免广告_悬挂木牌",
+      "category": "hud",
+      "box": [
+        671.522,
+        286.325,
+        57.075,
+        24.975
+      ],
+      "spriteFrame": "580f5645-dac6-546a-a0c5-640eaeafc66d@f9941",
+      "path": "textures/hud/免广告_悬挂木牌"
+    },
+    {
+      "name": "免广告_关闭圆叉",
+      "category": "hud",
+      "box": [
+        713.436,
+        266.702,
+        31.213,
+        32.111
+      ],
+      "spriteFrame": "d96647d5-de8c-520b-bbbe-dc4f25e15d20@f9941",
+      "path": "textures/hud/免广告_关闭圆叉"
+    },
+    {
+      "name": "对话_全屏轻透暗层",
+      "category": "dialogue",
+      "box": [
+        0.0,
+        0.0,
+        750.0,
+        1668.0
+      ],
+      "spriteFrame": "9d174465-3507-5449-b1ce-ba827704f7ec@f9941",
+      "path": "textures/dialogue/对话_全屏轻透暗层"
+    },
+    {
+      "name": "对话_牛头独立立绘",
+      "category": "dialogue",
+      "box": [
+        8.026,
+        1015.072,
+        441.439,
+        414.77
+      ],
+      "spriteFrame": "cf235cb5-ae4d-5711-87df-1e7372d36876@f9941",
+      "path": "textures/dialogue/对话_牛头独立立绘"
+    },
+    {
+      "name": "对白框_空白纸底",
+      "category": "dialogue",
+      "box": [
+        11.593,
+        1412.894,
+        724.138,
+        227.455
+      ],
+      "spriteFrame": "6fd9b323-a96a-52bb-9f0e-0c7147010af3@f9941",
+      "path": "textures/dialogue/对白框_空白纸底"
+    },
+    {
+      "name": "说话人_无字红刷牌",
+      "category": "dialogue",
+      "box": [
+        30.321,
+        1382.567,
+        241.677,
+        57.087
+      ],
+      "spriteFrame": "fbd695d9-8c65-529f-a7cf-f403dfc6e350@f9941",
+      "path": "textures/dialogue/说话人_无字红刷牌"
+    },
+    {
+      "name": "说话人_牛头搬运员",
+      "category": "dialogue",
+      "box": [
+        59.75,
+        1392.379,
+        176.576,
+        35.679
+      ],
+      "spriteFrame": "e34718b7-ba12-50ab-8787-3e675cbbf0d3@f9941",
+      "path": "textures/dialogue/说话人_牛头搬运员"
+    },
+    {
+      "name": "对白_第一行",
+      "category": "dialogue",
+      "box": [
+        70.452,
+        1459.277,
+        469.084,
+        43.707
+      ],
+      "spriteFrame": "3a12f4ed-9646-5ab1-8b70-e3d656b4b280@f9941",
+      "path": "textures/dialogue/对白_第一行"
+    },
+    {
+      "name": "对白_第二行",
+      "category": "dialogue",
+      "box": [
+        69.56,
+        1513.688,
+        389.715,
+        40.139
+      ],
+      "spriteFrame": "7180951d-200e-5e1e-9c9e-af28716b4f59@f9941",
+      "path": "textures/dialogue/对白_第二行"
+    },
+    {
+      "name": "继续_红色倒三角",
+      "category": "dialogue",
+      "box": [
+        574.316,
+        1584.154,
+        24.078,
+        16.948
+      ],
+      "spriteFrame": "cc292835-3b8c-5ea9-83a9-1f8db6572839@f9941",
+      "path": "textures/dialogue/继续_红色倒三角"
+    },
+    {
+      "name": "继续_点击继续文字",
+      "category": "dialogue",
+      "box": [
+        607.313,
+        1578.802,
+        97.206,
+        24.083
+      ],
+      "spriteFrame": "d931d173-1646-5f67-95c9-879aeccb3107@f9941",
+      "path": "textures/dialogue/继续_点击继续文字"
+    }
+  ]
+}

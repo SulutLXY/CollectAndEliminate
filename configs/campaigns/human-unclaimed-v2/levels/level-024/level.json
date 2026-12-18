@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-024",
+  "number": 24,
+  "title": "毕业演出迟到了很多年",
+  "chapterId": "chapter-03",
+  "type": "重点单元第 3 关／温馨收尾。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-023",
+  "nextLevelId": "level-025",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-022-024-npc-b6668de8ccc2",
+    "unit-022-024-npc-d60207ca8cc0"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-024/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-024/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-024/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-024/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-024/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 24 关｜毕业演出迟到了很多年"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-b33275a76754",
+      "category-fb48923cab72",
+      "category-5b7e485171b6",
+      "category-909504143742",
+      "category-739d7fd1d142",
+      "category-04ef39339cd2",
+      "category-e87c6679d235",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d",
+      "category-126c07af6e92"
+    ],
+    "keyPropAssetIds": [
+      "level-024-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-022-024",
+  "unitStage": 3,
+  "unitStages": 3
+}

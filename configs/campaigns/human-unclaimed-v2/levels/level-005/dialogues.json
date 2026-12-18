@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-005",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "woman-0413"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-005-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 雨夜网约车车厢（女子亡魂随儿童安全座椅滞留于此，车厢内堆有乘客失物、儿童用品和马面接单杂物）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-005-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "后排女子没有倒影，却一直提醒“开稳一点，孩子在睡觉”。马面让她系安全带，她反问“我都死了，还有必要吗”。马面嘴硬说这是平台扣分习惯，牛头则悄悄把自己安全带又拉紧了一次。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-005-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-005-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "导航自动跳成三年前的医院订单，车内儿童用品开始发出微弱灵气。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-005-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-005-quote-001",
+      "phase": "during",
+      "text": "开稳一点，孩子在睡觉",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-005-quote-002",
+      "phase": "during",
+      "text": "我都死了，还有必要吗",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "后排女子没有倒影，却一直提醒“开稳一点，孩子在睡觉”。马面让她系安全带，她反问“我都死了，还有必要吗”。马面嘴硬说这是平台扣分习惯，牛头则悄悄把自己安全带又拉紧了一次。",
+    "关尾": "导航自动跳成三年前的医院订单，车内儿童用品开始发出微弱灵气。"
+  }
+}

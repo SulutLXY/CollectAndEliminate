@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-014",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-014-015-npc-28361056bfcb",
+    "unit-014-015-npc-c9d1f9dd37ad"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-014-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 共享办公室夜班区（前同学生前工位与旧手机所在，亡者灵气随电子设备反复上线）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-014-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "已解散的工作群凌晨重新邀请成员：“还差一个人。”马面先问笔仙能不能写周报，牛头入群后认真做自我介绍，立刻被设为群主。所有手机自动回复“收到”，只有旧手机始终显示语音未发送。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-014-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-014-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "最后一名被邀请者不是员工，而是前同事的母亲。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-014-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-014-quote-001",
+      "phase": "during",
+      "text": "还差一个人。",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-014-quote-002",
+      "phase": "during",
+      "text": "收到",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "已解散的工作群凌晨重新邀请成员：“还差一个人。”马面先问笔仙能不能写周报，牛头入群后认真做自我介绍，立刻被设为群主。所有手机自动回复“收到”，只有旧手机始终显示语音未发送。",
+    "关尾": "最后一名被邀请者不是员工，而是前同事的母亲。"
+  }
+}

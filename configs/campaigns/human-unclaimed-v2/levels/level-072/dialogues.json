@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-072",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-069-074-npc-dc6852401d9c"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-072-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "能源库主线第 3 关。 无主灵气库核心储存区（牛头账页对应的主灵容器与原始遗物集中地，可逐箱核对名单）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-072-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "牛头发现当年运来的亡者没有被销毁，而是被长期抽取主灵。陆衡保留他们既是储备能源，也是在等一个不断延后的“以后”。马面看着巨大库存，第一次不用“暂存”开玩笑。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-072-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-072-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "陆衡接通广播，只允许他们带走一人的主灵，条件是停止开其他箱子。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-072-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-072-quote-001",
+      "phase": "during",
+      "text": "以后",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-072-quote-002",
+      "phase": "during",
+      "text": "暂存",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "牛头发现当年运来的亡者没有被销毁，而是被长期抽取主灵。陆衡保留他们既是储备能源，也是在等一个不断延后的“以后”。马面看着巨大库存，第一次不用“暂存”开玩笑。",
+    "关尾": "陆衡接通广播，只允许他们带走一人的主灵，条件是停止开其他箱子。"
+  }
+}

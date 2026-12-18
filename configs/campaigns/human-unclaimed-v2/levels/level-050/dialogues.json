@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "levelId": "level-050",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "unit-050-050-npc-a6666f714e30",
+    "unit-050-050-npc-b152a04061b6"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-050-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "主线中的独立委托／主角价值转变。 社区门卫室（老保安生前长期值班，亡魂仍在整理手电、记录和居民便签）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-050-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "老保安放不下的是新保安总忘记检查独居老人较多的楼。年轻保安以为鬼在查岗，进门就先解释自己没有睡觉。老保安却只是把巡楼顺序重新排好。马面发现居民凑的搬运费全用硬币装在饭盒里，饭盒比钱更像遗物。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-050-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "贴满紧急联系人的旧手电。年轻保安接手巡楼，老保安完整离开；三人收下便当，决定去把年糕搬回来。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-050-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-050-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [],
+  "sourceStory": {
+    "剧情与梗": "老保安放不下的是新保安总忘记检查独居老人较多的楼。年轻保安以为鬼在查岗，进门就先解释自己没有睡觉。老保安却只是把巡楼顺序重新排好。马面发现居民凑的搬运费全用硬币装在饭盒里，饭盒比钱更像遗物。",
+    "特别遗物与收尾": "贴满紧急联系人的旧手电。年轻保安接手巡楼，老保安完整离开；三人收下便当，决定去把年糕搬回来。"
+  }
+}

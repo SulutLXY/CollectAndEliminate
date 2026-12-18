@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-078",
+  "number": 78,
+  "title": "第一件被正式寄存的主灵",
+  "chapterId": "chapter-08",
+  "type": "解决方案主线第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-077",
+  "nextLevelId": "level-079",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "city-god",
+    "unit-078-080-npc-c59ca9621f26"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-078/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-078/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-078/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-078/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-078/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 78 关｜第一件被正式寄存的主灵"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-087cee6fed50",
+      "category-1c4506c04f22",
+      "category-a4b055612b03",
+      "category-9d156aa40723",
+      "category-bb247e684919",
+      "category-6ccd7ac70ee8",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-6d132744a95c",
+      "category-f8b0d11c8b7a"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-078-080",
+  "unitStage": 1,
+  "unitStages": 3
+}

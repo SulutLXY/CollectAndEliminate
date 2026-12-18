@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-035",
+  "number": 35,
+  "title": "他不是把电梯弄坏的人",
+  "chapterId": "chapter-04",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-034",
+  "nextLevelId": "level-036",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-034-035-npc-8fbc4964b9b4",
+    "unit-034-035-npc-6278c2259922"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-035/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-035/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-035/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-035/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-035/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 35 关｜他不是把电梯弄坏的人"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-0e9b792d43b7",
+      "category-59d6939b09de",
+      "category-0e300a108584",
+      "category-aa562aad25b0",
+      "category-f8b0d11c8b7a",
+      "category-e8a2a76a52ff",
+      "category-aef0eb27f2c8",
+      "category-e14a5acc835d",
+      "category-b10cbce11a2a",
+      "category-7beb35246416"
+    ],
+    "keyPropAssetIds": [
+      "level-035-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-034-035",
+  "unitStage": 2,
+  "unitStages": 2
+}

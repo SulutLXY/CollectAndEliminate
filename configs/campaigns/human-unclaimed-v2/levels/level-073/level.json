@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-073",
+  "number": 73,
+  "title": "陆衡的交换条件",
+  "chapterId": "chapter-08",
+  "type": "能源库主线第 4 关／正面对话。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-072",
+  "nextLevelId": "level-074",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-073/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-073/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-073/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-073/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-073/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 73 关｜陆衡的交换条件"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-56081ad2a166",
+      "category-4b5d4ff44d72",
+      "category-2333f764502d",
+      "category-cc399ca18d45",
+      "category-f8b0d11c8b7a",
+      "category-8362011f8e6d",
+      "category-ccfae3f5d02d",
+      "category-9ba327f16fed",
+      "category-6d132744a95c",
+      "category-e8a2a76a52ff"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-069-074",
+  "unitStage": 5,
+  "unitStages": 6
+}

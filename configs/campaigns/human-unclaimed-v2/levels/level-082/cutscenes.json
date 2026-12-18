@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-082",
+  "clips": [
+    {
+      "id": "level-082-clip-opening",
+      "phase": "opening",
+      "assetId": "level-082-video-opening",
+      "enabled": false,
+      "triggerId": "level-082-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-082-opening",
+      "fallback": "dialogue",
+      "brief": "主播把寻灵直播改成“家庭遗物安全整理”，观众不断问前男友送的礼物算什么类别、能否到付给孟婆。主角按实物回答，逐渐整理出可复制的分类方法。"
+    },
+    {
+      "id": "level-082-clip-during",
+      "phase": "during",
+      "assetId": "level-082-video-during",
+      "enabled": false,
+      "triggerId": "level-082-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-082-during",
+      "fallback": "dialogue",
+      "brief": "主播把寻灵直播改成“家庭遗物安全整理”，观众不断问前男友送的礼物算什么类别、能否到付给孟婆。主角按实物回答，逐渐整理出可复制的分类方法。"
+    },
+    {
+      "id": "level-082-clip-ending",
+      "phase": "ending",
+      "assetId": "level-082-video-ending",
+      "enabled": false,
+      "triggerId": "level-082-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-082-ending",
+      "fallback": "dialogue",
+      "brief": "证明普通余灵能靠大量小订单汇聚。直播间改名“人间未签收临时服务站”，年糕成为永久封面。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

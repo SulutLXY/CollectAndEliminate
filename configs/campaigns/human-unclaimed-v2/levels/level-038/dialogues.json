@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "levelId": "level-038",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-037-039-npc-b71ed3f78c72"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-038-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "牛头主线第 2 关。 停用的轮回客服中心票据库（旧能源支线运输记录集中地，退休扫描员一直在此保存原始录音和票据）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-038-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "退休扫描员记得当年系统无法判断特别遗物价值，陆衡下令先转为“临时能源”。马面问临时多久，扫描员查完单据说“按阴间流程，临时一般先按几十年算”。所谓临时能源实际被长期储备。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-038-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-038-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "旧录音里，陆衡说“先保系统，名字以后再补”。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-038-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-038-quote-001",
+      "phase": "during",
+      "text": "临时能源",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-038-quote-002",
+      "phase": "during",
+      "text": "按阴间流程，临时一般先按几十年算",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-038-quote-003",
+      "phase": "ending",
+      "text": "先保系统，名字以后再补",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "退休扫描员记得当年系统无法判断特别遗物价值，陆衡下令先转为“临时能源”。马面问临时多久，扫描员查完单据说“按阴间流程，临时一般先按几十年算”。所谓临时能源实际被长期储备。",
+    "关尾": "旧录音里，陆衡说“先保系统，名字以后再补”。"
+  }
+}

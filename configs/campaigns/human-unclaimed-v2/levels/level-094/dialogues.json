@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-094",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "unit-094-095-npc-12b603bb0dbe"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-094-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "终局准备第 1 关。 城隍快递站临时调度台（民间路线、主灵名单和运输物资集中于此，本关任务是根据分工整理出发装备）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-094-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主角管清单，牛头管安全，马面管路线但改道必须共同确认，年糕管识灵。马面问谁负责喊口号，牛头说“你负责闭嘴也是重要贡献”。陆衡留在系统开放接口，其他角色按原能力协助。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-094-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-094-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "阎王只回应：“东西带到，孤当面看。”"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-094-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-094-quote-001",
+      "phase": "during",
+      "text": "你负责闭嘴也是重要贡献",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-094-quote-002",
+      "phase": "ending",
+      "text": "东西带到，孤当面看。",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主角管清单，牛头管安全，马面管路线但改道必须共同确认，年糕管识灵。马面问谁负责喊口号，牛头说“你负责闭嘴也是重要贡献”。陆衡留在系统开放接口，其他角色按原能力协助。",
+    "关尾": "阎王只回应：“东西带到，孤当面看。”"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-008",
+  "number": 8,
+  "title": "画皮正在直播：下播后的脸",
+  "chapterId": "chapter-01",
+  "type": "重点单元第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-007",
+  "nextLevelId": "level-009",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "unit-008-010-npc-96705952f9dc"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-008/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-008/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-008/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-008/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-008/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 8 关｜画皮正在直播：下播后的脸"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-e87c6679d235",
+      "category-a89b4b32932d",
+      "category-daf86b19dd36",
+      "category-e1a4f5479f90",
+      "category-3b91c1d91db2",
+      "category-8022c7f24d91",
+      "category-fb48923cab72",
+      "category-28bcd1c0978b",
+      "category-be24524d45a7",
+      "category-bb247e684919"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-008-010",
+  "unitStage": 1,
+  "unitStages": 3
+}

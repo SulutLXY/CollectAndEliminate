@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-052",
+  "number": 52,
+  "title": "大妖拆分机没有拆机说明",
+  "chapterId": "chapter-06",
+  "type": "营救年糕第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-051",
+  "nextLevelId": "level-053",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-051-053-npc-22f8f7073dee"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-052/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-052/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-052/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-052/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-052/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 52 关｜大妖拆分机没有拆机说明"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-bac15daf8eb9",
+      "category-74c6afa1a969",
+      "category-11e45e4b2f92",
+      "category-4ce245bce9c0",
+      "category-379bf89233bc",
+      "category-f1a0e8daf3d9",
+      "category-e8a2a76a52ff",
+      "category-5567478c956d",
+      "category-419471a3d9ee",
+      "category-bb247e684919"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-051-053",
+  "unitStage": 2,
+  "unitStages": 3
+}

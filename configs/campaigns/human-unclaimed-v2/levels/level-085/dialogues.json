@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-085",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "metro-driver",
+    "unit-085-087-npc-029688bf564d"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-085-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 1 关。 午夜末班地铁站台（司机亡魂反复出现之处，旧站牌、失物与司机用品在清站后集中堆叠）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-085-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "末班车每晚多停“回头路站”，下车的人会回到最遗憾的一天。马面刷搬家车卡进站，闸机提示“大型车辆请走货运通道”；牛头跟着通过，又被判为货物。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-085-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-085-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "司机不是困住乘客，而是在逐个提醒“可以回头看，不能留在过去”。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-085-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-085-quote-001",
+      "phase": "during",
+      "text": "回头路站",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-085-quote-002",
+      "phase": "during",
+      "text": "大型车辆请走货运通道",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-085-quote-003",
+      "phase": "ending",
+      "text": "可以回头看，不能留在过去",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "末班车每晚多停“回头路站”，下车的人会回到最遗憾的一天。马面刷搬家车卡进站，闸机提示“大型车辆请走货运通道”；牛头跟着通过，又被判为货物。",
+    "关尾": "司机不是困住乘客，而是在逐个提醒“可以回头看，不能留在过去”。"
+  }
+}

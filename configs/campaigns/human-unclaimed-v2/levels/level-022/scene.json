@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-022",
+  "name": "合租房共用客厅",
+  "brief": "合租房共用客厅（红衣女魂生前租住并持续缝衣之处，合租杂物与服装材料遍布）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-022-scene-prefab",
+  "backgroundAssetId": "scene-36664c344bf7",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-36664c344bf7/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-037",
+  "number": 37,
+  "title": "牛头的纸质旧账",
+  "chapterId": "chapter-04",
+  "type": "牛头主线第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-036",
+  "nextLevelId": "level-038",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-037/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-037/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-037/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-037/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-037/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 37 关｜牛头的纸质旧账"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-c52a72241f95",
+      "category-73f7ad713d0f",
+      "category-e4e400095059",
+      "category-f77e30ee1aed",
+      "category-6ccd7ac70ee8",
+      "category-1013335e8733",
+      "category-4476bc039bce",
+      "category-e8a2a76a52ff",
+      "category-e18b7e0a337a",
+      "category-8362011f8e6d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-037-039",
+  "unitStage": 1,
+  "unitStages": 3
+}

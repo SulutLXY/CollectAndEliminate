@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-028",
+  "clips": [
+    {
+      "id": "level-028-clip-opening",
+      "phase": "opening",
+      "assetId": "level-028-video-opening",
+      "enabled": false,
+      "triggerId": "level-028-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-028-opening",
+      "fallback": "dialogue",
+      "brief": "年糕用文字投影承认自己是“万相”，曾负责辨认万物灵气，后来因为“无法量化、无法复核、无法纳入绩效”被除名。马面看完淘汰理由，说这比他上份工作的离职证明还客气。主角发现它和自己一样，不是没能力，只是能力填不进表格。"
+    },
+    {
+      "id": "level-028-clip-during",
+      "phase": "during",
+      "assetId": "level-028-video-during",
+      "enabled": false,
+      "triggerId": "level-028-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-028-during",
+      "fallback": "dialogue",
+      "brief": "年糕用文字投影承认自己是“万相”，曾负责辨认万物灵气，后来因为“无法量化、无法复核、无法纳入绩效”被除名。马面看完淘汰理由，说这比他上份工作的离职证明还客气。主角发现它和自己一样，不是没能力，只是能力填不进表格。"
+    },
+    {
+      "id": "level-028-clip-ending",
+      "phase": "ending",
+      "assetId": "level-028-video-ending",
+      "enabled": false,
+      "triggerId": "level-028-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-028-ending",
+      "fallback": "dialogue",
+      "brief": "总部把年糕标为“待回收旧设备”，牛头开始收拾纸质旧账。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

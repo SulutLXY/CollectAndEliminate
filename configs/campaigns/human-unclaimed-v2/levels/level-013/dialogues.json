@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-013",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-011-013-npc-c4099ceb59af",
+    "unit-011-013-npc-2b1894dec92a"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-013-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "首个主线异常第 3 关／小型追查。 驿站夜班扫描装车区（机芯随退货进入此处，是主灵被抽离和重新装车的异常现场）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-013-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "扫描员不断提醒超时会扣绩效，马面用投诉流程拖住系统，投诉理由写“我的母亲包裹被平台私自投胎”。牛头扛着自动关闭的闸门，主角与年糕找回机芯。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-013-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-013-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾与暗线",
+          "text": "音乐盒响起，母亲灵气完整离开。主角留下“主灵回收／轮回云能源支线”标签，第一次不按期交付却真正完成了订单。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-013-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-013-quote-001",
+      "phase": "during",
+      "text": "我的母亲包裹被平台私自投胎",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-013-quote-002",
+      "phase": "ending",
+      "text": "主灵回收／轮回云能源支线",
+      "speakerId": null,
+      "sourceField": "收尾与暗线",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "扫描员不断提醒超时会扣绩效，马面用投诉流程拖住系统，投诉理由写“我的母亲包裹被平台私自投胎”。牛头扛着自动关闭的闸门，主角与年糕找回机芯。",
+    "收尾与暗线": "音乐盒响起，母亲灵气完整离开。主角留下“主灵回收／轮回云能源支线”标签，第一次不按期交付却真正完成了订单。"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-067",
+  "number": 67,
+  "title": "办公室大撤退收集战",
+  "chapterId": "chapter-07",
+  "type": "重点单元第 3 关／收集战斗。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-066",
+  "nextLevelId": "level-068",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-065-067-npc-e4f942547b8c",
+    "unit-065-067-npc-7c6684cff8be"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-067/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-067/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-067/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-067/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-067/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 67 关｜办公室大撤退收集战"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-41e50927bdcc",
+      "category-830b82cadcca",
+      "category-e885fcec48de",
+      "category-e9cca25bac29",
+      "category-5ae57cd684d9",
+      "category-6d132744a95c",
+      "category-f8b0d11c8b7a",
+      "category-d479fadf5c7f",
+      "category-8362011f8e6d",
+      "category-b10cbce11a2a"
+    ],
+    "keyPropAssetIds": [
+      "level-067-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-065-067",
+  "unitStage": 3,
+  "unitStages": 3
+}

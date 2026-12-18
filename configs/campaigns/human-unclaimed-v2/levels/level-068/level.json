@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-068",
+  "number": 68,
+  "title": "旧手机回收站的主人",
+  "chapterId": "chapter-07",
+  "type": "一关单元／数据与遗物。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-067",
+  "nextLevelId": "level-069",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-068-068-npc-0b1be78a79a2",
+    "unit-068-068-npc-ba34a8dcfa68"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-068/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-068/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-068/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-068/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-068/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 68 关｜旧手机回收站的主人"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-4e9623d125a4",
+      "category-1fb4c0592ac0",
+      "category-4f153b189439",
+      "category-8d112ac9b899",
+      "category-cf63cd9de4fb",
+      "category-379bf89233bc",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-0d1018990c73",
+      "category-6a1db5c1a87d"
+    ],
+    "keyPropAssetIds": [
+      "level-068-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-068-068",
+  "unitStage": 1,
+  "unitStages": 1
+}

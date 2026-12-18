@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-026",
+  "clips": [
+    {
+      "id": "level-026-clip-opening",
+      "phase": "opening",
+      "assetId": "level-026-video-opening",
+      "enabled": false,
+      "triggerId": "level-026-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-026-opening",
+      "fallback": "dialogue",
+      "brief": "总部要求所有员工和“辅助工具”扫码。年糕的猫牌让扫描仪连续死机，审计员先要求补猫证，又准备把它登记成固定资产。年糕为躲扫描变成纸箱、拖把和牛头，三个牛头同时到场，审计员在表格上写“疑似批量复制老员工”。"
+    },
+    {
+      "id": "level-026-clip-during",
+      "phase": "during",
+      "assetId": "level-026-video-during",
+      "enabled": false,
+      "triggerId": "level-026-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-026-during",
+      "fallback": "dialogue",
+      "brief": "总部要求所有员工和“辅助工具”扫码。年糕的猫牌让扫描仪连续死机，审计员先要求补猫证，又准备把它登记成固定资产。年糕为躲扫描变成纸箱、拖把和牛头，三个牛头同时到场，审计员在表格上写“疑似批量复制老员工”。"
+    },
+    {
+      "id": "level-026-clip-ending",
+      "phase": "ending",
+      "assetId": "level-026-video-ending",
+      "enabled": false,
+      "triggerId": "level-026-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-026-ending",
+      "fallback": "dialogue",
+      "brief": "年糕本体扫描结果为“档案不存在／权限不足”。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-076",
+  "number": 76,
+  "title": "土地公的共享充电宝",
+  "chapterId": "chapter-08",
+  "type": "常规单元上篇／轻喜剧。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-075",
+  "nextLevelId": "level-077",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "earth-god",
+    "unit-076-077-npc-b6d804cb68d1"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-076/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-076/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-076/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-076/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-076/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 76 关｜土地公的共享充电宝"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-cf63cd9de4fb",
+      "category-acfa88dc5118",
+      "category-25672cd9d31f",
+      "category-3bb62685379b",
+      "category-8d112ac9b899",
+      "category-8a2fd55b0118",
+      "category-8362011f8e6d",
+      "category-0d1018990c73",
+      "category-6a1db5c1a87d",
+      "category-6d132744a95c"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-076-077",
+  "unitStage": 1,
+  "unitStages": 2
+}

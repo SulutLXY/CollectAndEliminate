@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-006",
+  "number": 6,
+  "title": "午夜网约车：默认五星好评",
+  "chapterId": "chapter-01",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-005",
+  "nextLevelId": "level-007",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "woman-0413",
+    "unit-005-006-npc-180edf94a620"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-006/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-006/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-006/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-006/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-006/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 6 关｜午夜网约车：默认五星好评"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-025cce38080e",
+      "category-86da9fdaa71d",
+      "category-403d2823f2f3",
+      "category-59ec2f5152d8",
+      "category-115933ce31a1",
+      "category-0d1018990c73",
+      "category-63dd6318714a",
+      "category-60200a2b93ad",
+      "category-bd2214d95e80",
+      "category-c33c397030d1"
+    ],
+    "keyPropAssetIds": [
+      "level-006-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-005-006",
+  "unitStage": 2,
+  "unitStages": 2
+}

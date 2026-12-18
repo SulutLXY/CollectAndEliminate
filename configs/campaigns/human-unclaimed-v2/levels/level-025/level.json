@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-025",
+  "number": 25,
+  "title": "员工宿舍里少了一个人",
+  "chapterId": "chapter-03",
+  "type": "一关日常／团队关系。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-024",
+  "nextLevelId": "level-026",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-025/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-025/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-025/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-025/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-025/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 25 关｜员工宿舍里少了一个人"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-90de4156f9f0",
+      "category-fa3ab12d8b2c",
+      "category-c2c3edf71b0f",
+      "category-27810b4f0d99",
+      "category-bb247e684919",
+      "category-5bd56b437a1f",
+      "category-fde0277e041d",
+      "category-b10cbce11a2a",
+      "category-b163da16a6c7",
+      "category-6c1a8d14bd61"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-025-025",
+  "unitStage": 1,
+  "unitStages": 1
+}

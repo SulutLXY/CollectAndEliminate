@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-003",
+  "number": 3,
+  "title": "凶宅直播间：身后有人",
+  "chapterId": "chapter-01",
+  "type": "常规单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-002",
+  "nextLevelId": "level-004",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-003-004-npc-5dfe9ad15465"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-003/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-003/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-003/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-003/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-003/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 3 关｜凶宅直播间：身后有人"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-a89b4b32932d",
+      "category-f55106548967",
+      "category-1fb4c0592ac0",
+      "category-aef0eb27f2c8",
+      "category-126c07af6e92",
+      "category-83f55aeee44c",
+      "category-e1b2a4d4e13e",
+      "category-494eb4f6ece9",
+      "category-ed243f986553"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-003-004",
+  "unitStage": 1,
+  "unitStages": 2
+}

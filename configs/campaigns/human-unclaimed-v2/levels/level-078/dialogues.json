@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-078",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "city-god",
+    "unit-078-080-npc-c59ca9621f26"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-078-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "解决方案主线第 1 关。 城隍快递站人工复核台（从能源库带出的主灵样本与特别遗物都在此，本关任务是修复遗物并建立寄存记录）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-078-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主角先修复遗物、补全亡魂表达，再让他决定现在离开还是等待签收。城隍给每个柜子贴上“存可以，扔不行”，马面问能不能存自己的坏运气，被提示“请先证明那不是个人经营问题”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-078-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-078-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "意义与关尾",
+          "text": "异常主灵可以寄存，但陆衡指出：这解决不了轮回云眼前的能源缺口。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-078-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-078-quote-001",
+      "phase": "during",
+      "text": "存可以，扔不行",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-078-quote-002",
+      "phase": "during",
+      "text": "请先证明那不是个人经营问题",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主角先修复遗物、补全亡魂表达，再让他决定现在离开还是等待签收。城隍给每个柜子贴上“存可以，扔不行”，马面问能不能存自己的坏运气，被提示“请先证明那不是个人经营问题”。",
+    "意义与关尾": "异常主灵可以寄存，但陆衡指出：这解决不了轮回云眼前的能源缺口。"
+  }
+}

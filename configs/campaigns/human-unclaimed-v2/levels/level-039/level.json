@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-039",
+  "number": 39,
+  "title": "照章办事也会欠下东西",
+  "chapterId": "chapter-04",
+  "type": "牛头主线第 3 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-038",
+  "nextLevelId": "level-040",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-039/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-039/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-039/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-039/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-039/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 39 关｜照章办事也会欠下东西"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-0c06ed6bd54e",
+      "category-51890c77ad7f",
+      "category-e18b7e0a337a",
+      "category-1013335e8733",
+      "category-e03b31794a11",
+      "category-5341f01887a9",
+      "category-f74215a64ecd",
+      "category-8362011f8e6d",
+      "category-8bbd92731663",
+      "category-6ccd7ac70ee8"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-037-039",
+  "unitStage": 3,
+  "unitStages": 3
+}

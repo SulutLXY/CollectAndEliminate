@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-086",
+  "number": 86,
+  "title": "回头路站不下车",
+  "chapterId": "chapter-09",
+  "type": "重点单元第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-085",
+  "nextLevelId": "level-087",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "metro-driver",
+    "unit-085-087-npc-54df03d3989f"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-086/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-086/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-086/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-086/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-086/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 86 关｜回头路站不下车"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-58ed6f4cbea3",
+      "category-95c723c0498a",
+      "category-e894c7ac3243",
+      "category-6e66950e23b8",
+      "category-bed7a6689c02",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d",
+      "category-f8b0d11c8b7a",
+      "category-b10cbce11a2a"
+    ],
+    "keyPropAssetIds": [
+      "level-086-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-085-087",
+  "unitStage": 2,
+  "unitStages": 3
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "levelId": "level-064",
+  "triggers": [
+    {
+      "id": "level-064-opening",
+      "event": "level-enter",
+      "sequenceId": "level-064-opening",
+      "oncePerAttempt": true,
+      "videoClipId": "level-064-clip-opening",
+      "condition": {},
+      "enabled": false,
+      "status": "needs-binding"
+    },
+    {
+      "id": "level-064-during",
+      "event": "collection-progress",
+      "sequenceId": "level-064-during",
+      "oncePerAttempt": true,
+      "videoClipId": "level-064-clip-during",
+      "condition": {
+        "threshold": null
+      },
+      "enabled": false,
+      "status": "needs-binding"
+    },
+    {
+      "id": "level-064-discovery",
+      "event": "key-prop-revealed",
+      "sequenceId": "level-064-discovery",
+      "oncePerAttempt": true,
+      "videoClipId": null,
+      "condition": {
+        "instanceId": null
+      },
+      "enabled": false,
+      "status": "needs-binding"
+    },
+    {
+      "id": "level-064-ending",
+      "event": "level-completed",
+      "sequenceId": "level-064-ending",
+      "oncePerAttempt": true,
+      "videoClipId": "level-064-clip-ending",
+      "condition": {},
+      "enabled": false,
+      "status": "needs-binding"
+    },
+    {
+      "id": "level-064-failure",
+      "event": "level-failed",
+      "sequenceId": "level-064-failure",
+      "oncePerAttempt": true,
+      "videoClipId": null,
+      "condition": {},
+      "enabled": false,
+      "status": "needs-binding"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "levelId": "level-042",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "zhong-kui",
+    "unit-040-042-npc-bff530711a4b",
+    "unit-040-042-npc-73c62136732e"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-042-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 3 关／收集战斗。 旧手机回收仓证据区（同一异常现场，本关集中回收可证明诈骗和灵气来源的实物，不切换地点）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-042-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "钟馗阻挡纸鹤，年糕变成读卡器识别真设备。假客服不断问“是否转接高级诈骗专员”，马面直接回答“转你们负责人，我谈收购”。证据收齐后，诈骗团伙被控制，亡者声音恢复。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-042-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "老人家只接家人电话的旧座机。钟馗临走提醒：“能偷灵气的地方，不止阳间这一处。”"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-042-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-042-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-042-quote-001",
+      "phase": "during",
+      "text": "是否转接高级诈骗专员",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-042-quote-002",
+      "phase": "during",
+      "text": "转你们负责人，我谈收购",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-042-quote-003",
+      "phase": "discovery",
+      "text": "能偷灵气的地方，不止阳间这一处。",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "钟馗阻挡纸鹤，年糕变成读卡器识别真设备。假客服不断问“是否转接高级诈骗专员”，马面直接回答“转你们负责人，我谈收购”。证据收齐后，诈骗团伙被控制，亡者声音恢复。",
+    "特别遗物与收尾": "老人家只接家人电话的旧座机。钟馗临走提醒：“能偷灵气的地方，不止阳间这一处。”"
+  }
+}

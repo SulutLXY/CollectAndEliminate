@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-040",
+  "number": 40,
+  "title": "钟馗直播反诈被封号",
+  "chapterId": "chapter-04",
+  "type": "重点单元第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-039",
+  "nextLevelId": "level-041",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "zhong-kui",
+    "unit-040-042-npc-bff530711a4b"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-040/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-040/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-040/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-040/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-040/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 40 关｜钟馗直播反诈被封号"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-a89b4b32932d",
+      "category-2e07333c8c74",
+      "category-ac77260753cd",
+      "category-b790c050c004",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-3d59e0ff431f",
+      "category-6ccd7ac70ee8",
+      "category-97786ddcf110",
+      "category-e1b2a4d4e13e"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-040-042",
+  "unitStage": 1,
+  "unitStages": 3
+}

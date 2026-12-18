@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-045",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-045-045-npc-7e52fae1a1af",
+    "unit-045-045-npc-58098ae103b1"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-045-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关短单元／民俗现代梗。 河神失物寄存站（河道打捞物、共享单车零件与河神妖力集中处，少年书包也在此等待认领）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-045-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "河神分别捞起金书包、银书包和一堆共享单车。马面问是否业务扩张，河神叹气说现在最常被许愿的是“别再往河里扔车”。金书包和银书包都贴着“展示样品，禁止许愿”，因为之前认错书包的人实在太多。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-045-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关键物与收尾",
+          "text": "书包里的海洋馆志愿者报名表。少年取回旧书包并报名清理河道，河神收回金银书包：“真给他，他也不敢背去上学。”"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-045-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-045-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-045-quote-001",
+      "phase": "during",
+      "text": "别再往河里扔车",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-045-quote-002",
+      "phase": "during",
+      "text": "展示样品，禁止许愿",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-045-quote-003",
+      "phase": "discovery",
+      "text": "真给他，他也不敢背去上学。",
+      "speakerId": null,
+      "sourceField": "关键物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "河神分别捞起金书包、银书包和一堆共享单车。马面问是否业务扩张，河神叹气说现在最常被许愿的是“别再往河里扔车”。金书包和银书包都贴着“展示样品，禁止许愿”，因为之前认错书包的人实在太多。",
+    "关键物与收尾": "书包里的海洋馆志愿者报名表。少年取回旧书包并报名清理河道，河神收回金银书包：“真给他，他也不敢背去上学。”"
+  }
+}

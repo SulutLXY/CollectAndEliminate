@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-034",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-034-035-npc-42943d9de985",
+    "unit-034-035-npc-ca645a2013b1"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-034-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 写字楼负四层维修间（现实中被封闭的故障空间，维修工亡魂在此游荡，旧零件与监控杂物密集）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-034-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "写字楼没有负四层，电梯却每天凌晨开门。白领以为鬼要拉人下去，亡魂却一直喊“别关门”。牛头用身体挡门，门因检测到超大货物不断重开，反而破解循环。马面感叹“第一次靠体型通过安全测试”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-034-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-034-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "监控显示亡魂每次都出现在电梯骤停之前，他是在示警。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-034-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-034-quote-001",
+      "phase": "during",
+      "text": "别关门",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-034-quote-002",
+      "phase": "during",
+      "text": "第一次靠体型通过安全测试",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "写字楼没有负四层，电梯却每天凌晨开门。白领以为鬼要拉人下去，亡魂却一直喊“别关门”。牛头用身体挡门，门因检测到超大货物不断重开，反而破解循环。马面感叹“第一次靠体型通过安全测试”。",
+    "关尾": "监控显示亡魂每次都出现在电梯骤停之前，他是在示警。"
+  }
+}

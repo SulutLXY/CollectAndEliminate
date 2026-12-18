@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "levelId": "level-030",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "fox-matchmaker",
+    "unit-029-031-npc-9d804e3a0f59",
+    "unit-029-031-npc-bb1adff50edb"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-030-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元第 2 关。 老先生生前旧居（两位老人长期共同生活之处，老先生的担心、照片和未完成安排都留在家里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-030-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "老先生担心自己走后老伴没人照顾，固执替她找对象。老奶奶拒绝后，两人隔着主角团吵架，狐仙第一次发现“匹配成功”不等于“本人同意”。马面试图当感情顾问，被两位老人同时批评“没成家的少插嘴”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-030-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-030-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "老奶奶不要新对象，只要求他陪自己最后去一次社区舞会。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-030-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-030-quote-001",
+      "phase": "during",
+      "text": "匹配成功",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-030-quote-002",
+      "phase": "during",
+      "text": "本人同意",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-030-quote-003",
+      "phase": "during",
+      "text": "没成家的少插嘴",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "老先生担心自己走后老伴没人照顾，固执替她找对象。老奶奶拒绝后，两人隔着主角团吵架，狐仙第一次发现“匹配成功”不等于“本人同意”。马面试图当感情顾问，被两位老人同时批评“没成家的少插嘴”。",
+    "关尾": "老奶奶不要新对象，只要求他陪自己最后去一次社区舞会。"
+  }
+}

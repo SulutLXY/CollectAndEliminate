@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "levelId": "level-025",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-025-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关日常／团队关系。 拾遗司员工宿舍（主角团长期生活处，本关任务是整理宿舍和给主角增加床位，不需要亡者灵气理由）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-025-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "系统只登记三张床，牛头和马面都争着把最差的位置让给别人。年糕却每晚轮流占领三个人的枕头，被系统识别为“多处固定资产”。马面给新床贴标签“纸箱，非床”，成功绕开固定资产审查。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-025-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-025-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾",
+          "text": "主角第一次觉得，这里不只是临时包吃住。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-025-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-025-quote-001",
+      "phase": "during",
+      "text": "多处固定资产",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-025-quote-002",
+      "phase": "during",
+      "text": "纸箱，非床",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "系统只登记三张床，牛头和马面都争着把最差的位置让给别人。年糕却每晚轮流占领三个人的枕头，被系统识别为“多处固定资产”。马面给新床贴标签“纸箱，非床”，成功绕开固定资产审查。",
+    "收尾": "主角第一次觉得，这里不只是临时包吃住。"
+  }
+}

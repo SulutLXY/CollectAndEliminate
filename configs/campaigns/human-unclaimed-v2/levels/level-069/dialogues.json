@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-069",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "old-carrier"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-069-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "能源库主线前置。 废弃运输站装卸区（异常主灵箱长期自动发车之地，运输单据、旧制服与密封箱保存完整）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-069-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "旧运输员一直以为自己送的是报废设备。马面旧账号余额还在，却提示“冻结五十年，利息照旧”，他第一次认真考虑活得久是否有收益。主角打开箱内余温，运输员才看见里面反复做出生活动作的亡者投影。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-069-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-069-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "运输员愿意开门，但警告库内会自动整理“人”。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-069-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-069-quote-001",
+      "phase": "during",
+      "text": "冻结五十年，利息照旧",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-069-quote-002",
+      "phase": "ending",
+      "text": "人",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "旧运输员一直以为自己送的是报废设备。马面旧账号余额还在，却提示“冻结五十年，利息照旧”，他第一次认真考虑活得久是否有收益。主角打开箱内余温，运输员才看见里面反复做出生活动作的亡者投影。",
+    "关尾": "运输员愿意开门，但警告库内会自动整理“人”。"
+  }
+}

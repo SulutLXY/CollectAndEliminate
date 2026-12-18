@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-046",
+  "number": 46,
+  "title": "总部复审：只能保一个班组",
+  "chapterId": "chapter-05",
+  "type": "马面主线第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-045",
+  "nextLevelId": "level-047",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "unit-046-048-npc-4746eb96b44d"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-046/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-046/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-046/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-046/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-046/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 46 关｜总部复审：只能保一个班组"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-35967ca6d7fc",
+      "category-f60282c6d689",
+      "category-2333f764502d",
+      "category-67d67e3ff4fe",
+      "category-6ccd7ac70ee8",
+      "category-0afe2a77fb88",
+      "category-f8b0d11c8b7a",
+      "category-8362011f8e6d",
+      "category-626ec4b80dad",
+      "category-ccfae3f5d02d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-046-048",
+  "unitStage": 1,
+  "unitStages": 3
+}

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "levelId": "level-037",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-037-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "牛头主线第 1 关。 旧搬家车货厢（牛头多年私人物品和纸质旧账藏匿处，本关任务是整理夹层、抢救被潮气损坏的账页）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-037-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "账里既有异常订单，也有牛头多年记的“谁欠我一顿饭”。马面翻到自己的名字比异常亡者还多，立刻说这是伪证。牛头承认当年按命令运走一批异常主灵，以为照做至少能保住其他人。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-037-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-037-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "最后一页写着“万相识别结果：不可删除”，旁边盖着陆衡私章。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-037-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-037-quote-001",
+      "phase": "during",
+      "text": "谁欠我一顿饭",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-037-quote-002",
+      "phase": "ending",
+      "text": "万相识别结果：不可删除",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "账里既有异常订单，也有牛头多年记的“谁欠我一顿饭”。马面翻到自己的名字比异常亡者还多，立刻说这是伪证。牛头承认当年按命令运走一批异常主灵，以为照做至少能保住其他人。",
+    "关尾": "最后一页写着“万相识别结果：不可删除”，旁边盖着陆衡私章。"
+  }
+}

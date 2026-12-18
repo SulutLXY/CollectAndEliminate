@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-022",
+  "clips": [
+    {
+      "id": "level-022-clip-opening",
+      "phase": "opening",
+      "assetId": "level-022-video-opening",
+      "enabled": false,
+      "triggerId": "level-022-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-022-opening",
+      "fallback": "dialogue",
+      "brief": "女鬼每晚坐客厅缝衣服，还提醒现租客“别动我的针”。马面先吐槽凶宅也得押一付三，随后发现二房东拿她当涨租工具。女鬼每吓走一任租客，二房东就给她换一张更差的水电费表。"
+    },
+    {
+      "id": "level-022-clip-during",
+      "phase": "during",
+      "assetId": "level-022-video-during",
+      "enabled": false,
+      "triggerId": "level-022-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-022-during",
+      "fallback": "dialogue",
+      "brief": "女鬼每晚坐客厅缝衣服，还提醒现租客“别动我的针”。马面先吐槽凶宅也得押一付三，随后发现二房东拿她当涨租工具。女鬼每吓走一任租客，二房东就给她换一张更差的水电费表。"
+    },
+    {
+      "id": "level-022-clip-ending",
+      "phase": "ending",
+      "assetId": "level-022-video-ending",
+      "enabled": false,
+      "triggerId": "level-022-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-022-ending",
+      "fallback": "dialogue",
+      "brief": "她收起未完成的演出服，说自己只是在等一个人来试衣服。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

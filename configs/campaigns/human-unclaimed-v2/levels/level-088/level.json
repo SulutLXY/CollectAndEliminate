@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-088",
+  "number": 88,
+  "title": "没有鬼的搬家订单",
+  "chapterId": "chapter-09",
+  "type": "一关日常／回归搬家本质。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-087",
+  "nextLevelId": "level-089",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-088-088-npc-a8fea62e2571"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-088/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-088/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-088/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-088/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-088/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 88 关｜没有鬼的搬家订单"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-bb247e684919",
+      "category-aeddb2012914",
+      "category-f55106548967",
+      "category-a2bfbd5ce09d",
+      "category-fde0277e041d",
+      "category-1ee4e22b2e6e",
+      "category-b163da16a6c7",
+      "category-126c07af6e92",
+      "category-6a1db5c1a87d",
+      "category-3d59e0ff431f"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-088-088",
+  "unitStage": 1,
+  "unitStages": 1
+}

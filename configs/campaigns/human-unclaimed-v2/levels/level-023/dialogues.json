@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-023",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-022-024-npc-b6668de8ccc2",
+    "unit-022-024-npc-28a7de379fb2",
+    "unit-022-024-npc-f620176bbd92"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-023-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 2 关。 合租房缝纫工作间（女魂生前制作演出服之处，核心灵气随布料、订单和工具聚集）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-023-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "系统把“未完成订单”写成唯一可识别执念，她因此不断重复“尾款”。马面以为终于遇到同行，认真拿出计算器，结果发现她想结清的不是钱。二房东偷偷直播女鬼，被她用一根线缝住了美颜开关。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-023-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-023-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "真正的学员出现，却因多年放弃舞台而不敢穿那件衣服。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-023-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-023-quote-001",
+      "phase": "during",
+      "text": "未完成订单",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-023-quote-002",
+      "phase": "during",
+      "text": "尾款",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "系统把“未完成订单”写成唯一可识别执念，她因此不断重复“尾款”。马面以为终于遇到同行，认真拿出计算器，结果发现她想结清的不是钱。二房东偷偷直播女鬼，被她用一根线缝住了美颜开关。",
+    "关尾": "真正的学员出现，却因多年放弃舞台而不敢穿那件衣服。"
+  }
+}

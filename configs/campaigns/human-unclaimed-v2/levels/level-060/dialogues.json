@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "levelId": "level-060",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-060-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "主线线索第 2 关／团队配合。 人工复核旧档案库（四锁门后的原始档案存放地，四人必须在此找齐各自印章、回执和门锁零件）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-060-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "年糕能变成任何人的样子，却无法伪造长期工作留下的痕迹。马面问能不能变四个自己提高效率，牛头让他先保证一个自己别添乱。四锁打开后，获得能源库旧坐标与未完全解码的名单。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-060-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-060-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾",
+          "text": "马面交出私藏回执，为正式道歉和修复信任提供实质证据。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-060-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [],
+  "sourceStory": {
+    "剧情与梗": "年糕能变成任何人的样子，却无法伪造长期工作留下的痕迹。马面问能不能变四个自己提高效率，牛头让他先保证一个自己别添乱。四锁打开后，获得能源库旧坐标与未完全解码的名单。",
+    "收尾": "马面交出私藏回执，为正式道歉和修复信任提供实质证据。"
+  }
+}

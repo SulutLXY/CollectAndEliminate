@@ -1,0 +1,2031 @@
+{
+  "policy": "同款/近似同类采用显式母版映射；独有文字、不同造型不合并；场景实例仅保存变换和层级。",
+  "assets": [
+    {
+      "assetKey": "backgrounds/墙面窗帘地面_去家具去散物",
+      "path": "textures/shared/backgrounds/墙面窗帘地面_去家具去散物",
+      "spriteFrame": "f260d6ee-092e-56ad-a4da-445a498043b3@f9941",
+      "textureSize": [
+        375,
+        375
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "墙面窗帘地面_去家具去散物",
+          "box": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/上下铺床架",
+      "path": "textures/shared/furniture/上下铺床架",
+      "spriteFrame": "529d8f20-9b14-58b3-a45b-891f1438a256@f9941",
+      "textureSize": [
+        316,
+        435
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "上下铺_空床架床梯及床垫",
+          "box": [
+            188,
+            82,
+            513,
+            727
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/书桌",
+      "path": "textures/shared/furniture/书桌",
+      "spriteFrame": "8a4605ee-0a43-5d27-b178-d37bf6eedfd1@f9941",
+      "textureSize": [
+        300,
+        321
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "右侧空书桌",
+          "box": [
+            748,
+            526,
+            500,
+            421
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/储物箱",
+      "path": "textures/shared/furniture/储物箱",
+      "spriteFrame": "61f65da2-06e5-5baa-ab7f-890b8cad0b4b@f9941",
+      "textureSize": [
+        131,
+        107
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "左侧收纳矮箱",
+          "box": [
+            8,
+            824,
+            209,
+            178
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "床下储物箱_左",
+          "box": [
+            360,
+            739,
+            134,
+            72
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "床下储物箱_右",
+          "box": [
+            539,
+            680,
+            114,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/床帘",
+      "path": "textures/shared/furniture/床帘",
+      "spriteFrame": "a460321f-5e6b-5d73-834e-710fa39dc9b2@f9941",
+      "textureSize": [
+        115,
+        151
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "床铺挂帘_独立布面",
+          "box": [
+            525,
+            305,
+            169,
+            252
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/方凳",
+      "path": "textures/shared/furniture/方凳",
+      "spriteFrame": "5c4c4c2e-f55e-5b7d-a7a3-eabcf6ffc432@f9941",
+      "textureSize": [
+        88,
+        107
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "右前空方凳",
+          "box": [
+            895,
+            808,
+            142,
+            178
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/木桌",
+      "path": "textures/shared/furniture/木桌",
+      "spriteFrame": "c700f205-9275-531e-9171-bb47588344bc@f9941",
+      "textureSize": [
+        282,
+        281
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "前景空木桌",
+          "box": [
+            209,
+            828,
+            471,
+            319
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/椅子",
+      "path": "textures/shared/furniture/椅子",
+      "spriteFrame": "0a8f253e-60e8-52b8-aee1-abd75e7d3612@f9941",
+      "textureSize": [
+        83,
+        132
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "书桌后椅子",
+          "box": [
+            812,
+            628,
+            138,
+            217
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/金属行李箱",
+      "path": "textures/shared/furniture/金属行李箱",
+      "spriteFrame": "21677b8f-919f-535d-82a4-f397c8f509c7@f9941",
+      "textureSize": [
+        188,
+        146
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "右下金属储物箱",
+          "box": [
+            779,
+            1008,
+            313,
+            215
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "furniture/金属衣柜",
+      "path": "textures/shared/furniture/金属衣柜",
+      "spriteFrame": "18698e32-3300-50b8-95ef-b76275bcb092@f9941",
+      "textureSize": [
+        128,
+        285
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "立式金属衣柜",
+          "box": [
+            665,
+            251,
+            212,
+            475
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/卡其背包",
+      "path": "textures/shared/props/卡其背包",
+      "spriteFrame": "4c10b48d-061f-523a-ad94-e5d2942dd5d1@f9941",
+      "textureSize": [
+        87,
+        96
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "背包_书桌后",
+          "box": [
+            824,
+            351,
+            121,
+            137
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "双肩包_床边地上",
+          "box": [
+            133,
+            620,
+            81,
+            134
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "双肩包_两桌间地面",
+          "box": [
+            638,
+            608,
+            132,
+            159
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/卷毛巾",
+      "path": "textures/shared/props/卷毛巾",
+      "spriteFrame": "b2f9dcd4-3251-5512-bc51-37f8ea7afdf9@f9941",
+      "textureSize": [
+        57,
+        41
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "毛巾_桌后左",
+          "box": [
+            907,
+            441,
+            47,
+            63
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "毛巾_桌后中",
+          "box": [
+            934,
+            424,
+            48,
+            66
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "毛巾_桌后右",
+          "box": [
+            955,
+            427,
+            49,
+            68
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "毛巾_桌右上",
+          "box": [
+            1153,
+            537,
+            73,
+            41
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "毛巾_桌右下",
+          "box": [
+            1127,
+            571,
+            65,
+            38
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "毛巾_收纳箱后",
+          "box": [
+            128,
+            719,
+            80,
+            43
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "毛巾_右下后右",
+          "box": [
+            1100,
+            948,
+            94,
+            67
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "毛巾_右下后中",
+          "box": [
+            1066,
+            964,
+            84,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/哑铃",
+      "path": "textures/shared/props/哑铃",
+      "spriteFrame": "c3190c02-3691-55d9-b92e-8871b08a51cc@f9941",
+      "textureSize": [
+        109,
+        67
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "哑铃_前桌",
+          "box": [
+            574,
+            910,
+            65,
+            42
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "哑铃_右下地面",
+          "box": [
+            1033,
+            1135,
+            162,
+            89
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "哑铃_左下地面",
+          "box": [
+            204,
+            1040,
+            112,
+            112
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "哑铃_桌下小",
+          "box": [
+            402,
+            1063,
+            71,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/头戴耳机",
+      "path": "textures/shared/props/头戴耳机",
+      "spriteFrame": "e8f0f800-2aba-5f5c-8a45-fa54bc888fde@f9941",
+      "textureSize": [
+        66,
+        69
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "耳机_下铺",
+          "box": [
+            369,
+            537,
+            99,
+            89
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "耳机_衣柜侧",
+          "box": [
+            782,
+            236,
+            81,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/封口包裹",
+      "path": "textures/shared/props/封口包裹",
+      "spriteFrame": "2958f9ea-966a-5d20-9f74-4d782c9ff6d5@f9941",
+      "textureSize": [
+        72,
+        64
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "包裹_上铺",
+          "box": [
+            578,
+            253,
+            72,
+            49
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_衣柜顶底",
+          "box": [
+            669,
+            215,
+            120,
+            60
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_衣柜顶后",
+          "box": [
+            679,
+            135,
+            77,
+            49
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_衣柜顶中",
+          "box": [
+            678,
+            169,
+            77,
+            43
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_桌下",
+          "box": [
+            1110,
+            871,
+            68,
+            37
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_左矮箱",
+          "box": [
+            17,
+            817,
+            82,
+            51
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_桌旁地面",
+          "box": [
+            210,
+            848,
+            56,
+            72
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_前桌下",
+          "box": [
+            538,
+            1029,
+            55,
+            36
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "包裹_两桌间",
+          "box": [
+            655,
+            765,
+            76,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/帆布鞋",
+      "path": "textures/shared/props/帆布鞋",
+      "spriteFrame": "25e3794f-026c-5c4a-9691-437bb32ea3d3@f9941",
+      "textureSize": [
+        71,
+        70
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "帆布鞋_上铺左",
+          "box": [
+            360,
+            224,
+            85,
+            86
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "帆布鞋_上铺右",
+          "box": [
+            411,
+            201,
+            78,
+            93
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "帆布鞋_地面后",
+          "box": [
+            92,
+            1010,
+            98,
+            100
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "帆布鞋_地面前",
+          "box": [
+            41,
+            1050,
+            118,
+            108
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/开口纸箱",
+      "path": "textures/shared/props/开口纸箱",
+      "spriteFrame": "773e7a68-7466-56b8-bfa6-18daab1c7405@f9941",
+      "textureSize": [
+        156,
+        132
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "纸箱_桌后毛巾箱",
+          "box": [
+            900,
+            396,
+            151,
+            155
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "纸箱_桌后篮球箱",
+          "box": [
+            1003,
+            454,
+            194,
+            139
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "纸箱_桌右小箱",
+          "box": [
+            1103,
+            505,
+            143,
+            165
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "纸箱_右下衣物箱",
+          "box": [
+            993,
+            950,
+            250,
+            220
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/手电筒",
+      "path": "textures/shared/props/手电筒",
+      "spriteFrame": "afbaaee0-60d9-5735-aaa8-204553e2c5ce@f9941",
+      "textureSize": [
+        61,
+        55
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "手电筒_衣柜顶",
+          "box": [
+            743,
+            247,
+            88,
+            36
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "手电筒_金属箱上",
+          "box": [
+            936,
+            1036,
+            101,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/搪瓷杯",
+      "path": "textures/shared/props/搪瓷杯",
+      "spriteFrame": "89499649-3ddd-5fbd-9e6a-0c08ba2076e4@f9941",
+      "textureSize": [
+        45,
+        42
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "搪瓷杯_地面",
+          "box": [
+            403,
+            1109,
+            75,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/收纳筐",
+      "path": "textures/shared/props/收纳筐",
+      "spriteFrame": "783d6390-a379-52bf-a30e-8fcb8de1597b@f9941",
+      "textureSize": [
+        109,
+        96
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "笼筐_前桌",
+          "box": [
+            375,
+            794,
+            165,
+            159
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/整鱼",
+      "path": "textures/shared/props/整鱼",
+      "spriteFrame": "dfc9751e-1b88-591e-a3c5-cdfd93cc5d4b@f9941",
+      "textureSize": [
+        133,
+        83
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "鱼_上铺",
+          "box": [
+            378,
+            281,
+            221,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/条纹拖鞋",
+      "path": "textures/shared/props/条纹拖鞋",
+      "spriteFrame": "d5e3dfa7-e1a9-57f3-93ef-4a23f056a65f@f9941",
+      "textureSize": [
+        84,
+        49
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "拖鞋_两桌中",
+          "box": [
+            702,
+            856,
+            84,
+            51
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "拖鞋_左下地面",
+          "box": [
+            246,
+            1142,
+            139,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/条纹袜",
+      "path": "textures/shared/props/条纹袜",
+      "spriteFrame": "834f6cad-f9e1-5f9f-bd12-7ec33918cf10@f9941",
+      "textureSize": [
+        47,
+        50
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "条纹袜_上铺",
+          "box": [
+            378,
+            412,
+            53,
+            83
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "条纹袜_下铺",
+          "box": [
+            601,
+            594,
+            49,
+            55
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "条纹袜_椅背",
+          "box": [
+            990,
+            704,
+            52,
+            77
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "条纹袜_左矮箱",
+          "box": [
+            92,
+            812,
+            56,
+            71
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "条纹袜_前桌左",
+          "box": [
+            308,
+            902,
+            60,
+            65
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "条纹袜_地面",
+          "box": [
+            447,
+            1160,
+            64,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/水壶",
+      "path": "textures/shared/props/水壶",
+      "spriteFrame": "471541a2-96d8-5772-9ffd-b8798bfce9e5@f9941",
+      "textureSize": [
+        76,
+        118
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "水壶_左下地面",
+          "box": [
+            172,
+            941,
+            68,
+            196
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/泡面杯",
+      "path": "textures/shared/props/泡面杯",
+      "spriteFrame": "db0740e3-050c-5991-8fa8-650ae3da0cd3@f9941",
+      "textureSize": [
+        29,
+        51
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "泡面杯_上铺",
+          "box": [
+            337,
+            287,
+            42,
+            66
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面杯_桌后左",
+          "box": [
+            789,
+            419,
+            37,
+            64
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面杯_桌中左",
+          "box": [
+            930,
+            538,
+            32,
+            53
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面杯_桌中右",
+          "box": [
+            956,
+            542,
+            34,
+            56
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面杯_桌右前",
+          "box": [
+            1083,
+            594,
+            48,
+            74
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面杯_收纳箱",
+          "box": [
+            128,
+            749,
+            40,
+            83
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面杯_前桌右下",
+          "box": [
+            603,
+            882,
+            38,
+            61
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面杯_前桌右上",
+          "box": [
+            621,
+            853,
+            39,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/泡面碗",
+      "path": "textures/shared/props/泡面碗",
+      "spriteFrame": "b74a36e1-ab08-5588-963d-5ddb6f424025@f9941",
+      "textureSize": [
+        64,
+        61
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "泡面碗_桌中央",
+          "box": [
+            843,
+            486,
+            106,
+            84
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "泡面碗_前桌",
+          "box": [
+            528,
+            824,
+            104,
+            95
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/灰手柄",
+      "path": "textures/shared/props/灰手柄",
+      "spriteFrame": "a435bc69-f4d3-5bff-aa18-92cba9628681@f9941",
+      "textureSize": [
+        55,
+        57
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "游戏手柄_下铺",
+          "box": [
+            473,
+            625,
+            73,
+            34
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "游戏手柄_桌灰",
+          "box": [
+            1030,
+            652,
+            83,
+            38
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "游戏手柄_前桌",
+          "box": [
+            368,
+            949,
+            91,
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/灰色卫衣",
+      "path": "textures/shared/props/灰色卫衣",
+      "spriteFrame": "a82a3cf9-f671-5e64-b584-8579a4752911@f9941",
+      "textureSize": [
+        124,
+        123
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "卫衣_上铺后",
+          "box": [
+            391,
+            270,
+            204,
+            99
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "卫衣_上铺前",
+          "box": [
+            389,
+            324,
+            207,
+            140
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "卫衣_桌后右",
+          "box": [
+            1009,
+            418,
+            94,
+            102
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "卫衣_桌前沿",
+          "box": [
+            1104,
+            648,
+            143,
+            169
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "卫衣_前桌后左",
+          "box": [
+            356,
+            774,
+            81,
+            74
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "卫衣_右下箱中",
+          "box": [
+            1038,
+            995,
+            159,
+            155
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/篮球",
+      "path": "textures/shared/props/篮球",
+      "spriteFrame": "e7a87714-aa3a-5992-a066-d8086c39907b@f9941",
+      "textureSize": [
+        59,
+        59
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "篮球_上铺",
+          "box": [
+            455,
+            225,
+            80,
+            76
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "篮球_桌右",
+          "box": [
+            1074,
+            453,
+            97,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/紫书",
+      "path": "textures/shared/props/紫书",
+      "spriteFrame": "76a20c3b-26f8-5677-b996-357675123efb@f9941",
+      "textureSize": [
+        79,
+        66
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "书_上铺紫中",
+          "box": [
+            239,
+            339,
+            108,
+            64
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_上铺紫上",
+          "box": [
+            280,
+            325,
+            79,
+            38
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_下铺后紫",
+          "box": [
+            452,
+            527,
+            74,
+            38
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_下铺左紫",
+          "box": [
+            258,
+            601,
+            74,
+            39
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_衣柜顶",
+          "box": [
+            733,
+            192,
+            68,
+            29
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌左紫中",
+          "box": [
+            783,
+            492,
+            79,
+            36
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌左紫上",
+          "box": [
+            771,
+            467,
+            84,
+            41
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌左侧立放",
+          "box": [
+            746,
+            487,
+            44,
+            69
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌右紫下",
+          "box": [
+            994,
+            588,
+            84,
+            35
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌右紫上",
+          "box": [
+            1009,
+            549,
+            69,
+            48
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌下上",
+          "box": [
+            1124,
+            818,
+            103,
+            64
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_收纳箱左紫下",
+          "box": [
+            23,
+            774,
+            103,
+            66
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_收纳箱右紫",
+          "box": [
+            134,
+            759,
+            97,
+            39
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌左紫中",
+          "box": [
+            246,
+            878,
+            109,
+            53
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌左紫大",
+          "box": [
+            238,
+            798,
+            124,
+            110
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌右紫下",
+          "box": [
+            550,
+            820,
+            101,
+            52
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌右紫中",
+          "box": [
+            549,
+            793,
+            105,
+            51
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌右紫上",
+          "box": [
+            550,
+            770,
+            98,
+            43
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌下左紫",
+          "box": [
+            312,
+            1020,
+            86,
+            57
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌下左底紫",
+          "box": [
+            352,
+            1096,
+            88,
+            47
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_小凳中",
+          "box": [
+            936,
+            822,
+            88,
+            40
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_小凳上",
+          "box": [
+            943,
+            803,
+            78,
+            37
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_金属箱紫下",
+          "box": [
+            807,
+            1006,
+            119,
+            59
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_右下箱侧紫",
+          "box": [
+            1143,
+            1091,
+            57,
+            106
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/能量饮料",
+      "path": "textures/shared/props/能量饮料",
+      "spriteFrame": "e5c966a1-aba8-56d4-9e43-78ea4c98e3ed@f9941",
+      "textureSize": [
+        23,
+        41
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "能量饮料_上铺",
+          "box": [
+            329,
+            384,
+            21,
+            51
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "能量饮料_衣柜顶",
+          "box": [
+            698,
+            173,
+            28,
+            52
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "能量饮料_左矮箱",
+          "box": [
+            175,
+            806,
+            30,
+            60
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "能量饮料_前桌",
+          "box": [
+            620,
+            743,
+            32,
+            67
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/蓝书",
+      "path": "textures/shared/props/蓝书",
+      "spriteFrame": "5d6547b9-3448-5fdc-a815-2e9f9bd1b269@f9941",
+      "textureSize": [
+        100,
+        81
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "书_上铺蓝下",
+          "box": [
+            241,
+            369,
+            106,
+            59
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_下铺后蓝",
+          "box": [
+            437,
+            549,
+            90,
+            44
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_下铺中蓝",
+          "box": [
+            378,
+            633,
+            97,
+            48
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌左蓝中",
+          "box": [
+            778,
+            514,
+            86,
+            46
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌下中",
+          "box": [
+            1115,
+            861,
+            105,
+            49
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_收纳箱后蓝",
+          "box": [
+            50,
+            681,
+            126,
+            65
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_收纳箱后灰",
+          "box": [
+            45,
+            723,
+            132,
+            55
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌后蓝",
+          "box": [
+            437,
+            775,
+            131,
+            62
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌下左蓝",
+          "box": [
+            308,
+            1069,
+            98,
+            60
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌下右蓝",
+          "box": [
+            506,
+            1042,
+            86,
+            58
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_金属箱蓝中",
+          "box": [
+            800,
+            978,
+            129,
+            66
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_金属箱蓝上",
+          "box": [
+            836,
+            918,
+            123,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/蓝背包",
+      "path": "textures/shared/props/蓝背包",
+      "spriteFrame": "ac85d23e-f296-55e4-9d73-24b86160a8b6@f9941",
+      "textureSize": [
+        98,
+        105
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "背包_上铺",
+          "box": [
+            507,
+            214,
+            82,
+            97
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "双肩包_衣柜顶",
+          "box": [
+            733,
+            82,
+            123,
+            175
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "背包_桌下阴影",
+          "box": [
+            1080,
+            793,
+            48,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/运动鞋",
+      "path": "textures/shared/props/运动鞋",
+      "spriteFrame": "851e4789-b020-59c3-9bed-15ca63264d47@f9941",
+      "textureSize": [
+        69,
+        56
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "运动鞋_下铺",
+          "box": [
+            518,
+            569,
+            91,
+            58
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "运动鞋_桌前地上",
+          "box": [
+            717,
+            886,
+            115,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/酒红大衣",
+      "path": "textures/shared/props/酒红大衣",
+      "spriteFrame": "4728aaf2-9054-5b18-b05e-36cbe13f4d26@f9941",
+      "textureSize": [
+        169,
+        156
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "大衣_地面酒红",
+          "box": [
+            531,
+            968,
+            268,
+            260
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/钱包",
+      "path": "textures/shared/props/钱包",
+      "spriteFrame": "7baee95c-cd0d-514e-805c-27c9ec5804d3@f9941",
+      "textureSize": [
+        65,
+        52
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "钱包_前桌",
+          "box": [
+            461,
+            915,
+            108,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/键盘",
+      "path": "textures/shared/props/键盘",
+      "spriteFrame": "933b8519-5f86-53b2-b2de-05c2d7121535@f9941",
+      "textureSize": [
+        91,
+        76
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "键盘_桌中央",
+          "box": [
+            907,
+            589,
+            152,
+            71
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/闹钟",
+      "path": "textures/shared/props/闹钟",
+      "spriteFrame": "3766bb28-4581-519c-abe7-ea498c8445b7@f9941",
+      "textureSize": [
+        44,
+        63
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "闹钟_笼筐中",
+          "box": [
+            413,
+            849,
+            72,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/黄书",
+      "path": "textures/shared/props/黄书",
+      "spriteFrame": "2ef49b8c-16a2-5ca1-b25b-2b99e7b40e42@f9941",
+      "textureSize": [
+        65,
+        75
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "书_上铺黄薄",
+          "box": [
+            228,
+            328,
+            90,
+            47
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_下铺黄",
+          "box": [
+            476,
+            577,
+            66,
+            45
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_下铺白上",
+          "box": [
+            373,
+            599,
+            99,
+            50
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_下铺白下",
+          "box": [
+            370,
+            618,
+            100,
+            48
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "练习册_下铺",
+          "box": [
+            364,
+            646,
+            74,
+            54
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌左黄下",
+          "box": [
+            783,
+            540,
+            83,
+            45
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_桌下下",
+          "box": [
+            1115,
+            886,
+            100,
+            51
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_收纳箱左黄",
+          "box": [
+            24,
+            798,
+            81,
+            74
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_收纳箱右黄",
+          "box": [
+            163,
+            783,
+            78,
+            46
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌左黄下",
+          "box": [
+            250,
+            903,
+            107,
+            48
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌后黄",
+          "box": [
+            457,
+            806,
+            108,
+            48
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "练习册_前桌",
+          "box": [
+            432,
+            982,
+            98,
+            71
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_前桌下右黄",
+          "box": [
+            514,
+            1063,
+            83,
+            60
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "书_小凳底",
+          "box": [
+            926,
+            837,
+            99,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "props/黑手柄",
+      "path": "textures/shared/props/黑手柄",
+      "spriteFrame": "817f5822-ada3-5fc9-8eaf-1f019d96a3ec@f9941",
+      "textureSize": [
+        46,
+        34
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "游戏手柄_上铺",
+          "box": [
+            279,
+            304,
+            66,
+            34
+          ]
+        },
+        {
+          "variant": "complete",
+          "node": "游戏手柄_桌黑",
+          "box": [
+            842,
+            572,
+            76,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "reference/原图整张对照",
+      "path": "textures/shared/reference/原图整张对照",
+      "spriteFrame": "fa590810-5d81-579b-9872-1c82e6811cd5@f9941",
+      "textureSize": [
+        750,
+        750
+      ],
+      "instances": [
+        {
+          "variant": "original",
+          "node": "原图整张对照",
+          "box": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "unique/书封_明天_原字",
+      "path": "textures/shared/unique/书封_明天_原字",
+      "spriteFrame": "7d6ac5d8-8c54-5513-9a38-44cbe6bfc768@f9941",
+      "textureSize": [
+        78,
+        72
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "书封_明天_原字",
+          "box": [
+            837,
+            918,
+            130,
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "unique/日光灯_完整灯管",
+      "path": "textures/shared/unique/日光灯_完整灯管",
+      "spriteFrame": "458a5609-6221-5d47-8d54-93e4e3436453@f9941",
+      "textureSize": [
+        159,
+        88
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "日光灯_完整灯管",
+          "box": [
+            973,
+            288,
+            265,
+            147
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "unique/日光灯_开关拉线",
+      "path": "textures/shared/unique/日光灯_开关拉线",
+      "spriteFrame": "9d333c09-a700-58cf-819a-c18c85f234b4@f9941",
+      "textureSize": [
+        14,
+        58
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "日光灯_开关拉线",
+          "box": [
+            1215,
+            425,
+            23,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "unique/日历_59_原字",
+      "path": "textures/shared/unique/日历_59_原字",
+      "spriteFrame": "ccd9bb88-1ea7-546b-8040-80c907a3c2ac@f9941",
+      "textureSize": [
+        47,
+        35
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "日历_59_原字",
+          "box": [
+            261,
+            770,
+            78,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "assetKey": "unique/记事板_原字勾选清单",
+      "path": "textures/shared/unique/记事板_原字勾选清单",
+      "spriteFrame": "c02952bd-b574-5394-be23-81f5bda891e5@f9941",
+      "textureSize": [
+        41,
+        51
+      ],
+      "instances": [
+        {
+          "variant": "complete",
+          "node": "记事板_原字勾选清单",
+          "box": [
+            915,
+            961,
+            67,
+            84
+          ]
+        }
+      ]
+    }
+  ]
+}

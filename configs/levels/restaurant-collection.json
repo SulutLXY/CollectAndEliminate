@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "sceneSize": [
+    1600,
+    1600
+  ],
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "sourceCoordinateFactor": 1.2759170653907497,
+  "rootScale": [
+    1,
+    1,
+    1
+  ],
+  "orderBatchSize": {
+    "min": 3,
+    "max": 7
+  },
+  "orderQuantities": {
+    "dish": [
+      6,
+      6,
+      6,
+      7
+    ],
+    "package": [
+      5,
+      5,
+      5
+    ],
+    "cookware": [
+      5,
+      5,
+      5
+    ],
+    "cleaning": [
+      6,
+      6,
+      6
+    ],
+    "condiment": [
+      5,
+      5
+    ],
+    "document": [
+      5,
+      5,
+      6
+    ]
+  },
+  "categories": [
+    {
+      "kind": "dish",
+      "name": "餐具"
+    },
+    {
+      "kind": "package",
+      "name": "外卖包装"
+    },
+    {
+      "kind": "cookware",
+      "name": "厨具"
+    },
+    {
+      "kind": "cleaning",
+      "name": "清洁用品"
+    },
+    {
+      "kind": "condiment",
+      "name": "调味用品"
+    },
+    {
+      "kind": "document",
+      "name": "单据杂物"
+    }
+  ],
+  "aliases": {
+    "38": 4,
+    "48": 88,
+    "55": 84,
+    "75": 39,
+    "78": 88,
+    "91": 32,
+    "96": 88
+  },
+  "mergedInstances": {
+    "35": 31,
+    "73": 72
+  },
+  "sourcePSD": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+  "originalPSD": "outputs/Level002_打烊餐馆_双图分层PSD_20261218/Level002_打烊餐馆_原位拆分与家具对齐.psd",
+  "layoutAuthority": "scene-prefab",
+  "orderPriority": [
+    "dish",
+    "package",
+    "cleaning",
+    "cookware",
+    "condiment",
+    "document"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-085",
+  "clips": [
+    {
+      "id": "level-085-clip-opening",
+      "phase": "opening",
+      "assetId": "level-085-video-opening",
+      "enabled": false,
+      "triggerId": "level-085-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-085-opening",
+      "fallback": "dialogue",
+      "brief": "末班车每晚多停“回头路站”，下车的人会回到最遗憾的一天。马面刷搬家车卡进站，闸机提示“大型车辆请走货运通道”；牛头跟着通过，又被判为货物。"
+    },
+    {
+      "id": "level-085-clip-during",
+      "phase": "during",
+      "assetId": "level-085-video-during",
+      "enabled": false,
+      "triggerId": "level-085-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-085-during",
+      "fallback": "dialogue",
+      "brief": "末班车每晚多停“回头路站”，下车的人会回到最遗憾的一天。马面刷搬家车卡进站，闸机提示“大型车辆请走货运通道”；牛头跟着通过，又被判为货物。"
+    },
+    {
+      "id": "level-085-clip-ending",
+      "phase": "ending",
+      "assetId": "level-085-video-ending",
+      "enabled": false,
+      "triggerId": "level-085-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-085-ending",
+      "fallback": "dialogue",
+      "brief": "司机不是困住乘客，而是在逐个提醒“可以回头看，不能留在过去”。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

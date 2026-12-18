@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-022",
+  "number": 22,
+  "title": "红衣合租室友",
+  "chapterId": "chapter-03",
+  "type": "重点单元第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-021",
+  "nextLevelId": "level-023",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-022-024-npc-88476e523fb6",
+    "unit-022-024-npc-b6668de8ccc2",
+    "unit-022-024-npc-f620176bbd92"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-022/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-022/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-022/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-022/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-022/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 22 关｜红衣合租室友"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-fde0277e041d",
+      "category-e87c6679d235",
+      "category-18729b2c1ec1",
+      "category-e1b2a4d4e13e",
+      "category-a5f841527ed4",
+      "category-126c07af6e92",
+      "category-f55106548967",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-e8a2a76a52ff"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-022-024",
+  "unitStage": 1,
+  "unitStages": 3
+}

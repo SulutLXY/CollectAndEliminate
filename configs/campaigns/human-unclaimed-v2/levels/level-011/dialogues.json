@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-011",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-011-013-npc-c4099ceb59af",
+    "unit-011-013-npc-88c3e879ed50"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-011-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "首个主线异常第 1 关。 快递驿站退货间（母亲亡魂反复寻找包裹之处，生日包裹与普通灵气都滞留在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-011-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "系统三次显示“已投递”，包裹却三次回到原位。驿站老板以为平台又推出“自动后悔服务”，马面则发现每次签收人都是“默认本人”。母亲收齐普通灵气后仍然残缺，系统却提前显示轮回办结。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-011-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-011-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "年糕对空盒低吼，盒内留下主灵被扫描抽走的蓝色痕迹。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-011-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-011-quote-001",
+      "phase": "during",
+      "text": "已投递",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-011-quote-002",
+      "phase": "during",
+      "text": "自动后悔服务",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-011-quote-003",
+      "phase": "during",
+      "text": "默认本人",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "系统三次显示“已投递”，包裹却三次回到原位。驿站老板以为平台又推出“自动后悔服务”，马面则发现每次签收人都是“默认本人”。母亲收齐普通灵气后仍然残缺，系统却提前显示轮回办结。",
+    "关尾": "年糕对空盒低吼，盒内留下主灵被扫描抽走的蓝色痕迹。"
+  }
+}

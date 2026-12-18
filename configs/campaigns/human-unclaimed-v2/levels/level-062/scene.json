@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-062",
+  "name": "旧搬家车货厢",
+  "brief": "旧搬家车货厢（重新出发前的装备整理地，本关任务是按四人新分工打包工具、通讯设备和主灵标签）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-062-scene-prefab",
+  "backgroundAssetId": "scene-4f168b2984ad",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-4f168b2984ad/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

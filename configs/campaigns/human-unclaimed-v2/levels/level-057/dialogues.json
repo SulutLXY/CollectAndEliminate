@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "levelId": "level-057",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "meng-po",
+    "unit-056-057-npc-5b88ad381737",
+    "unit-056-057-npc-73b9be6d5062"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-057-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 孟婆汤奶茶铺后厨（拒喝亡魂生前与老友共同做糖之处，旧糖果和信件被孟婆替他保存在这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-057-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "亡者只是要先确认老友收到信。孟婆坚持“喝多少可以谈，不能替人硬灌”。马面想替牛头点全糖，牛头说他只是长得壮，不代表耐甜。亡者最后自己选择喝半杯。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-057-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "两颗分别写着“苦”和“甜”的旧水果糖。孟婆恢复人工选择，送主角团四杯奶茶，年糕那杯只有奶盖。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-057-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-057-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-057-quote-001",
+      "phase": "during",
+      "text": "喝多少可以谈，不能替人硬灌",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-057-quote-002",
+      "phase": "discovery",
+      "text": "苦",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-057-quote-003",
+      "phase": "discovery",
+      "text": "甜",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "亡者只是要先确认老友收到信。孟婆坚持“喝多少可以谈，不能替人硬灌”。马面想替牛头点全糖，牛头说他只是长得壮，不代表耐甜。亡者最后自己选择喝半杯。",
+    "特别遗物与收尾": "两颗分别写着“苦”和“甜”的旧水果糖。孟婆恢复人工选择，送主角团四杯奶茶，年糕那杯只有奶盖。"
+  }
+}

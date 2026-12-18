@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-079",
+  "number": 79,
+  "title": "不是必须烧掉执念才能轮回",
+  "chapterId": "chapter-08",
+  "type": "解决方案主线第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-078",
+  "nextLevelId": "level-080",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "noodle-son",
+    "old-carrier"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-079/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-079/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-079/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-079/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-079/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 79 关｜不是必须烧掉执念才能轮回"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-49f7d7169f3f",
+      "category-86fc6be98c13",
+      "category-d46198b84871",
+      "category-2dfc479ddebb",
+      "category-033dab10685d",
+      "category-f55106548967",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-e8a2a76a52ff",
+      "category-1d0fd5f9336d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-078-080",
+  "unitStage": 2,
+  "unitStages": 3
+}

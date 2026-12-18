@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-004",
+  "number": 4,
+  "title": "凶宅直播间：别拿报警器当节目效果",
+  "chapterId": "chapter-01",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-003",
+  "nextLevelId": "level-005",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-003-004-npc-5dfe9ad15465"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-004/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-004/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-004/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-004/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-004/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 4 关｜凶宅直播间：别拿报警器当节目效果"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-643418e93680",
+      "category-e485e0081e76",
+      "category-8a2fd55b0118",
+      "category-135217b8dc3a",
+      "category-e1b2a4d4e13e",
+      "category-e8a2a76a52ff",
+      "category-d607ebe2d62d",
+      "category-dc065b07e27d",
+      "category-0e300a108584",
+      "category-0a6a3f78b5d1"
+    ],
+    "keyPropAssetIds": [
+      "level-004-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-003-004",
+  "unitStage": 2,
+  "unitStages": 2
+}

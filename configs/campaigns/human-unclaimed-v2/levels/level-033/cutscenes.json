@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-033",
+  "clips": [
+    {
+      "id": "level-033-clip-opening",
+      "phase": "opening",
+      "assetId": "level-033-video-opening",
+      "enabled": false,
+      "triggerId": "level-033-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-033-opening",
+      "fallback": "dialogue",
+      "brief": "木匠不断找凿子，是想完成最后一个榫卯。赶尸匠和马面临时合作，把其他“货物”送完再回来交货。牛头拿起锤子的姿势过于专业，被木匠当场安排为临时工，还不包饭。"
+    },
+    {
+      "id": "level-033-clip-during",
+      "phase": "during",
+      "assetId": "level-033-video-during",
+      "enabled": false,
+      "triggerId": "level-033-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-033-during",
+      "fallback": "dialogue",
+      "brief": "木匠不断找凿子，是想完成最后一个榫卯。赶尸匠和马面临时合作，把其他“货物”送完再回来交货。牛头拿起锤子的姿势过于专业，被木匠当场安排为临时工，还不包饭。"
+    },
+    {
+      "id": "level-033-clip-ending",
+      "phase": "ending",
+      "assetId": "level-033-video-ending",
+      "enabled": false,
+      "triggerId": "level-033-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-033-ending",
+      "fallback": "dialogue",
+      "brief": "刻着孩子们名字的小木牌。教师把木牌装上，木匠安心离开，赶尸匠把口号改成“生人死人，都准时送达”。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

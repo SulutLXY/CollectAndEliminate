@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-050",
+  "number": 50,
+  "title": "没有工资的最后一单",
+  "chapterId": "chapter-05",
+  "type": "主线中的独立委托／主角价值转变。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-049",
+  "nextLevelId": "level-051",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "unit-050-050-npc-a6666f714e30",
+    "unit-050-050-npc-b152a04061b6"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-050/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-050/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-050/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-050/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-050/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 50 关｜没有工资的最后一单"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-932e0d07265d",
+      "category-c7c1931bcb4d",
+      "category-8a2fd55b0118",
+      "category-dee5f49d6af4",
+      "category-66a23bfe090a",
+      "category-6d132744a95c",
+      "category-ad6998a97e98",
+      "category-56821e182fcb",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a"
+    ],
+    "keyPropAssetIds": [
+      "level-050-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-050-050",
+  "unitStage": 1,
+  "unitStages": 1
+}

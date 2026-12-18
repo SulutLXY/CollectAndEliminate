@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-029",
+  "clips": [
+    {
+      "id": "level-029-clip-opening",
+      "phase": "opening",
+      "assetId": "level-029-video-opening",
+      "enabled": false,
+      "triggerId": "level-029-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-029-opening",
+      "fallback": "dialogue",
+      "brief": "工作室每晚多出一份亡者相亲资料，要求却是“会做饭、能散步、不嫌她唠叨”。狐仙以为系统被黑，马面羡慕她连鬼都能获客。牛头被误录成会员，标签“老实、稳定、力大、不会聊天”，咨询量瞬间超过马面。"
+    },
+    {
+      "id": "level-029-clip-during",
+      "phase": "during",
+      "assetId": "level-029-video-during",
+      "enabled": false,
+      "triggerId": "level-029-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-029-during",
+      "fallback": "dialogue",
+      "brief": "工作室每晚多出一份亡者相亲资料，要求却是“会做饭、能散步、不嫌她唠叨”。狐仙以为系统被黑，马面羡慕她连鬼都能获客。牛头被误录成会员，标签“老实、稳定、力大、不会聊天”，咨询量瞬间超过马面。"
+    },
+    {
+      "id": "level-029-clip-ending",
+      "phase": "ending",
+      "assetId": "level-029-video-ending",
+      "enabled": false,
+      "triggerId": "level-029-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-029-ending",
+      "fallback": "dialogue",
+      "brief": "资料的服务对象不是老先生，而是仍在世的老伴。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-040",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "zhong-kui",
+    "unit-040-042-npc-bff530711a4b"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-040-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "重点单元第 1 关。 钟馗反诈直播间（受骗老人手机中的异常声音被引到这里，钟馗长期镇守的设备和宣传品遍布）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-040-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "老人不断接到已故亲人电话并被要求转账。钟馗直播抓鬼，却因形象过于惊悚被限流，换头像后更像诈骗账号。牛头担任“温和助播”，全程只说“别转账”，观看人数反而上涨。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-040-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-040-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "主角发现假声音中混有真正的亡者余音，诈骗团伙还在使用灵气。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-040-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-040-quote-001",
+      "phase": "during",
+      "text": "温和助播",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-040-quote-002",
+      "phase": "during",
+      "text": "别转账",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "老人不断接到已故亲人电话并被要求转账。钟馗直播抓鬼，却因形象过于惊悚被限流，换头像后更像诈骗账号。牛头担任“温和助播”，全程只说“别转账”，观看人数反而上涨。",
+    "关尾": "主角发现假声音中混有真正的亡者余音，诈骗团伙还在使用灵气。"
+  }
+}

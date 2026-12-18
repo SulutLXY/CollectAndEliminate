@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-029",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "fox-matchmaker",
+    "unit-029-031-npc-9d804e3a0f59"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-029-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元第 1 关。 狐仙相亲工作室（老先生亡魂反复修改相亲资料之处，其灵气附在纸质档案与直播设备上）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-029-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "工作室每晚多出一份亡者相亲资料，要求却是“会做饭、能散步、不嫌她唠叨”。狐仙以为系统被黑，马面羡慕她连鬼都能获客。牛头被误录成会员，标签“老实、稳定、力大、不会聊天”，咨询量瞬间超过马面。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-029-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-029-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "资料的服务对象不是老先生，而是仍在世的老伴。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-029-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-029-quote-001",
+      "phase": "during",
+      "text": "会做饭、能散步、不嫌她唠叨",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-029-quote-002",
+      "phase": "during",
+      "text": "老实、稳定、力大、不会聊天",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "工作室每晚多出一份亡者相亲资料，要求却是“会做饭、能散步、不嫌她唠叨”。狐仙以为系统被黑，马面羡慕她连鬼都能获客。牛头被误录成会员，标签“老实、稳定、力大、不会聊天”，咨询量瞬间超过马面。",
+    "关尾": "资料的服务对象不是老先生，而是仍在世的老伴。"
+  }
+}

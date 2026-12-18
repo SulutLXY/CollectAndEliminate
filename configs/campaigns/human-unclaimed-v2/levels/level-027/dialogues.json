@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-027",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-026-028-npc-4746eb96b44d",
+    "system-guard"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-027-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "年糕主线第 2 关／能力揭示。 拾遗司旧档案封闭仓（年糕旧档案和早期识灵物品存放处，也是系统试图扣押它的异常现场）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-027-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "仓库门封闭，年糕先变钥匙，再变主角引开守卫，最后短暂恢复巨大妖影护住货架。马面刚拍完“巨猫视频”就默默删除，因为上传会先暴露位置。牛头没问身份，只先把吓呆的主角拉起来。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-027-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-027-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "年糕变回猫，累得连罐头也吃不下；主角第一次主动把它抱进怀里。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-027-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-027-quote-001",
+      "phase": "during",
+      "text": "巨猫视频",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "仓库门封闭，年糕先变钥匙，再变主角引开守卫，最后短暂恢复巨大妖影护住货架。马面刚拍完“巨猫视频”就默默删除，因为上传会先暴露位置。牛头没问身份，只先把吓呆的主角拉起来。",
+    "关尾": "年糕变回猫，累得连罐头也吃不下；主角第一次主动把它抱进怀里。"
+  }
+}

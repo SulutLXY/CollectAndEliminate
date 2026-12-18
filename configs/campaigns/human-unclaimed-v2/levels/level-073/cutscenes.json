@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-073",
+  "clips": [
+    {
+      "id": "level-073-clip-opening",
+      "phase": "opening",
+      "assetId": "level-073-video-opening",
+      "enabled": false,
+      "triggerId": "level-073-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-073-opening",
+      "fallback": "dialogue",
+      "brief": "陆衡展示真实负载：没有能源，普通轮回也会延误。主角不能只喊“情感无价”，而是指出系统从未公开异常、从未允许寄存和人工复核。陆衡关闭出口时，系统还询问“是否给本次谈判评分”，马面终于遇到比自己更不合时宜的客服。"
+    },
+    {
+      "id": "level-073-clip-during",
+      "phase": "during",
+      "assetId": "level-073-video-during",
+      "enabled": false,
+      "triggerId": "level-073-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-073-during",
+      "fallback": "dialogue",
+      "brief": "陆衡展示真实负载：没有能源，普通轮回也会延误。主角不能只喊“情感无价”，而是指出系统从未公开异常、从未允许寄存和人工复核。陆衡关闭出口时，系统还询问“是否给本次谈判评分”，马面终于遇到比自己更不合时宜的客服。"
+    },
+    {
+      "id": "level-073-clip-ending",
+      "phase": "ending",
+      "assetId": "level-073-video-ending",
+      "enabled": false,
+      "triggerId": "level-073-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-073-ending",
+      "fallback": "dialogue",
+      "brief": "牛头抬起总闸门，其他人带样本突围。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

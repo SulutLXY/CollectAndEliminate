@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-083",
+  "number": 83,
+  "title": "画皮回访：假消息比鬼跑得快",
+  "chapterId": "chapter-09",
+  "type": "回访单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-082",
+  "nextLevelId": "level-084",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "painted-skin",
+    "makeup-artist"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-083/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-083/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-083/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-083/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-083/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 83 关｜画皮回访：假消息比鬼跑得快"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-a89b4b32932d",
+      "category-0979a9d6ad5e",
+      "category-4b898c9a7d4d",
+      "category-f2cd7a0cdd45",
+      "category-e87c6679d235",
+      "category-6d93fe2a3f58",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-e1a4f5479f90",
+      "category-fb48923cab72"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-083-084",
+  "unitStage": 1,
+  "unitStages": 2
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-049",
+  "number": 49,
+  "title": "失业以后，还是住在车里",
+  "chapterId": "chapter-05",
+  "type": "主线缓冲／团队日常。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-048",
+  "nextLevelId": "level-050",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-049/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-049/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-049/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-049/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-049/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 49 关｜失业以后，还是住在车里"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-90de4156f9f0",
+      "category-25d5bb56d150",
+      "category-0e089749ace2",
+      "category-27810b4f0d99",
+      "category-bb247e684919",
+      "category-b10cbce11a2a",
+      "category-fa3ab12d8b2c",
+      "category-fde0277e041d",
+      "category-43f5334fc3ea",
+      "category-b163da16a6c7"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-049-049",
+  "unitStage": 1,
+  "unitStages": 1
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-015",
+  "number": 15,
+  "title": "最后一条不发云端的语音",
+  "chapterId": "chapter-02",
+  "type": "常规单元下篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-014",
+  "nextLevelId": "level-016",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-014-015-npc-c9d1f9dd37ad",
+    "unit-014-015-npc-568f6dca9137"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-015/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-015/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-015/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-015/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-015/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 15 关｜最后一条不发云端的语音"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-52afc32ecff5",
+      "category-cf63cd9de4fb",
+      "category-849fa71bfb84",
+      "category-7a105d478c7d",
+      "category-d479fadf5c7f",
+      "category-67d67e3ff4fe",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-25672cd9d31f",
+      "category-e9dbbe1a9714"
+    ],
+    "keyPropAssetIds": [
+      "level-015-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-014-015",
+  "unitStage": 2,
+  "unitStages": 2
+}

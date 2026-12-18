@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "failureLines": [
+    {
+      "speaker": "马面",
+      "text": "箱子爆了。没事，客户不催——TA 最不缺的，就是时间了。",
+      "portrait": "horse-face:scratch_head"
+    },
+    {
+      "speaker": "牛头",
+      "text": "司规第十二条：遗物轻拿轻放。你这手法，适合去阎王殿应聘拆迁。",
+      "portrait": "bull-head:read_rulebook"
+    },
+    {
+      "speaker": "马面",
+      "text": "重来。亡者等得起，你房租等不起。",
+      "portrait": "horse-face:scratch_head"
+    }
+  ]
+}

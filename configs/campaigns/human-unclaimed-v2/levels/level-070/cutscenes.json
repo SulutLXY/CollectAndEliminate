@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-070",
+  "clips": [
+    {
+      "id": "level-070-clip-opening",
+      "phase": "opening",
+      "assetId": "level-070-video-opening",
+      "enabled": false,
+      "triggerId": "level-070-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-070-opening",
+      "fallback": "dialogue",
+      "brief": "系统试图把主角也标成“无主”，马面立刻出示身份证明，结果被标成“争议资产”。牛头被归为“重型搬运设备”，他已经懒得反驳。年糕被识别为“万相”后，最深层大门主动打开。"
+    },
+    {
+      "id": "level-070-clip-during",
+      "phase": "during",
+      "assetId": "level-070-video-during",
+      "enabled": false,
+      "triggerId": "level-070-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-070-during",
+      "fallback": "dialogue",
+      "brief": "系统试图把主角也标成“无主”，马面立刻出示身份证明，结果被标成“争议资产”。牛头被归为“重型搬运设备”，他已经懒得反驳。年糕被识别为“万相”后，最深层大门主动打开。"
+    },
+    {
+      "id": "level-070-clip-ending",
+      "phase": "ending",
+      "assetId": "level-070-video-ending",
+      "enabled": false,
+      "triggerId": "level-070-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-070-ending",
+      "fallback": "dialogue",
+      "brief": "仓库像早就等年糕回来，四人意识到旧识灵系统与这里关系更深。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-089",
+  "number": 89,
+  "title": "轮回云全面清仓",
+  "chapterId": "chapter-09",
+  "type": "终局主线第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-088",
+  "nextLevelId": "level-090",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "field-worker"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-089/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-089/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-089/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-089/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-089/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 89 关｜轮回云全面清仓"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-57ef6aa7ef5b",
+      "category-4a122390919b",
+      "category-6e5c9b03fccc",
+      "category-e0f8264cbaf3",
+      "category-5341f01887a9",
+      "category-ccfae3f5d02d",
+      "category-074a494d7fe5",
+      "category-f8b0d11c8b7a",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-089-090",
+  "unitStage": 1,
+  "unitStages": 2
+}

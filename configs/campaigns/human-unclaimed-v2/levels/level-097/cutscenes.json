@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-097",
+  "clips": [
+    {
+      "id": "level-097-clip-opening",
+      "phase": "opening",
+      "assetId": "level-097-video-opening",
+      "enabled": false,
+      "triggerId": "level-097-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-097-opening",
+      "fallback": "dialogue",
+      "brief": "道路被系统不断改写，画皮提供真实屏幕，黄皮子确认现实小路，马面必须与主角共同选路。马面喊“坐稳”，牛头问“车上哪有座位”，随后所有箱子一起滑向他。"
+    },
+    {
+      "id": "level-097-clip-during",
+      "phase": "during",
+      "assetId": "level-097-video-during",
+      "enabled": false,
+      "triggerId": "level-097-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-097-during",
+      "fallback": "dialogue",
+      "brief": "道路被系统不断改写，画皮提供真实屏幕，黄皮子确认现实小路，马面必须与主角共同选路。马面喊“坐稳”，牛头问“车上哪有座位”，随后所有箱子一起滑向他。"
+    },
+    {
+      "id": "level-097-clip-ending",
+      "phase": "ending",
+      "assetId": "level-097-video-ending",
+      "enabled": false,
+      "triggerId": "level-097-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-097-ending",
+      "fallback": "dialogue",
+      "brief": "年糕变成巨型搬家公司招牌遮住扫描，落地后累成一只普通猫饼。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

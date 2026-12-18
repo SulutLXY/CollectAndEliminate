@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-063",
+  "number": 63,
+  "title": "AI 祠堂里的奶奶不对味",
+  "chapterId": "chapter-07",
+  "type": "常规单元上篇／数字纪念。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-062",
+  "nextLevelId": "level-064",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-063-064-npc-c00635cf5423",
+    "unit-063-064-npc-39f9c6e4739f",
+    "unit-063-064-npc-14c04424049d"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-063/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-063/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-063/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-063/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-063/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 63 关｜AI 祠堂里的奶奶不对味"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-f8b0d11c8b7a",
+      "category-22083d4c3246",
+      "category-f55106548967",
+      "category-6d93fe2a3f58",
+      "category-4c9832c05493",
+      "category-88a8deb2d430",
+      "category-3d59e0ff431f",
+      "category-8362011f8e6d",
+      "category-0d1018990c73",
+      "category-3b91c1d91db2"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-063-064",
+  "unitStage": 1,
+  "unitStages": 2
+}

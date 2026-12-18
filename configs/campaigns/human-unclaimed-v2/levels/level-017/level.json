@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-017",
+  "number": 17,
+  "title": "黄皮子今晚讨封",
+  "chapterId": "chapter-02",
+  "type": "常规单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-016",
+  "nextLevelId": "level-018",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "weasel",
+    "sanitation-granny"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-017/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-017/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-017/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-017/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-017/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 17 关｜黄皮子今晚讨封"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-d3738c7a3850",
+      "category-b94841917e31",
+      "category-1dab545b4764",
+      "category-542d529cecb6",
+      "category-4cc5da63d773",
+      "category-d5f435cd8dc6",
+      "category-8362011f8e6d",
+      "category-d7db02709ad5",
+      "category-b10cbce11a2a",
+      "category-ab2775f0d353"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-017-018",
+  "unitStage": 1,
+  "unitStages": 2
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-076",
+  "clips": [
+    {
+      "id": "level-076-clip-opening",
+      "phase": "opening",
+      "assetId": "level-076-video-opening",
+      "enabled": false,
+      "triggerId": "level-076-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-076-opening",
+      "fallback": "dialogue",
+      "brief": "充电宝夜里轮流开口许愿，有人求发财，有人只求明天别下雨。马面提出按愿望大小收费，土地公以“扰乱香火市场”把他请出去。牛头的老年机完全不需要充电宝，被称为“最稳定的法器”。"
+    },
+    {
+      "id": "level-076-clip-during",
+      "phase": "during",
+      "assetId": "level-076-video-during",
+      "enabled": false,
+      "triggerId": "level-076-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-076-during",
+      "fallback": "dialogue",
+      "brief": "充电宝夜里轮流开口许愿，有人求发财，有人只求明天别下雨。马面提出按愿望大小收费，土地公以“扰乱香火市场”把他请出去。牛头的老年机完全不需要充电宝，被称为“最稳定的法器”。"
+    },
+    {
+      "id": "level-076-clip-ending",
+      "phase": "ending",
+      "assetId": "level-076-video-ending",
+      "enabled": false,
+      "triggerId": "level-076-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-076-ending",
+      "fallback": "dialogue",
+      "brief": "一只永远只剩 1% 电的充电宝里，存着老人尚未发完的语音。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

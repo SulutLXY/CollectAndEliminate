@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "assetStates": [
+    "planned",
+    "imported",
+    "scaffold",
+    "in-review",
+    "approved"
+  ],
+  "dialogueStates": [
+    "needs-script",
+    "needs-speaker-review",
+    "draft",
+    "approved"
+  ],
+  "rule": "draft production config is not directly consumable by LevelAssembler",
+  "requiredLevelConfigs": [
+    "scene",
+    "props",
+    "dialogues",
+    "cutscenes",
+    "triggers"
+  ],
+  "assetDelivery": {
+    "images": "PSD export -> PNG -> Cocos meta -> review -> approved",
+    "videos": "source project -> MP4 -> subtitle -> review -> approved"
+  }
+}

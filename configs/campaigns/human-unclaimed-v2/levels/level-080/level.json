@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-080",
+  "number": 80,
+  "title": "清仓倒计时",
+  "chapterId": "chapter-08",
+  "type": "解决方案主线第 3 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-079",
+  "nextLevelId": "level-081",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "unit-078-080-npc-12f62d9785d5"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-080/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-080/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-080/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-080/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-080/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 80 关｜清仓倒计时"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-ca701dab5449",
+      "category-a238d60be195",
+      "category-4a122390919b",
+      "category-58fbd336dfc1",
+      "category-57ef6aa7ef5b",
+      "category-ccfae3f5d02d",
+      "category-f8b0d11c8b7a",
+      "category-5341f01887a9",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-078-080",
+  "unitStage": 3,
+  "unitStages": 3
+}

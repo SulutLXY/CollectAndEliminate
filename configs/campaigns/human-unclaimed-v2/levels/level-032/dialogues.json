@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-032",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-032-033-npc-96fbaf8840b6",
+    "unit-032-033-npc-12e58f3484d1"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-032-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇。 城郊物流园赶尸装卸区（木匠亡魂随工具被运到这里，货物与工匠灵气集中，脱离队伍造成订单异常）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-032-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "赶尸匠把传统行业改成同城急送，最怕的不是诈尸，而是导航进村和收货人写“放门口”。木匠突然离队找凿子，导致整队超时。牛头被系统识别为“超重大件”，要求单独打木架，他自己走到打包区表示不用麻烦。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-032-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-032-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "木匠真正要去的是一所尚未完工的乡村小学。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-032-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-032-quote-001",
+      "phase": "during",
+      "text": "放门口",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-032-quote-002",
+      "phase": "during",
+      "text": "超重大件",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "赶尸匠把传统行业改成同城急送，最怕的不是诈尸，而是导航进村和收货人写“放门口”。木匠突然离队找凿子，导致整队超时。牛头被系统识别为“超重大件”，要求单独打木架，他自己走到打包区表示不用麻烦。",
+    "关尾": "木匠真正要去的是一所尚未完工的乡村小学。"
+  }
+}

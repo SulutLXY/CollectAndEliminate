@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-077",
+  "number": 77,
+  "title": "最后百分之一的电",
+  "chapterId": "chapter-08",
+  "type": "常规单元下篇／寄存案例。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-076",
+  "nextLevelId": "level-078",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "earth-god",
+    "unit-076-077-npc-56cfdcd7686d",
+    "unit-076-077-npc-50105889dba0"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-077/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-077/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-077/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-077/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-077/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 77 关｜最后百分之一的电"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-52afc32ecff5",
+      "category-849fa71bfb84",
+      "category-1f2c1166cbf8",
+      "category-453d81117d6c",
+      "category-0d54d9888ea0",
+      "category-7b50017ae47e",
+      "category-8362011f8e6d",
+      "category-fde0277e041d",
+      "category-f8b0d11c8b7a",
+      "category-88a8deb2d430"
+    ],
+    "keyPropAssetIds": [
+      "level-077-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-076-077",
+  "unitStage": 2,
+  "unitStages": 2
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "levelId": "level-044",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-043-044-npc-c0f57b492148"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-044-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇／轻暗线。 旧纸箱内部异常居所（无名亡者生前住处被灵气压缩在箱内，家具、信件和生活痕迹完整保留）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-044-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "亡者没有家人可签收，系统便不断转单。主角从物品发现他一直受邻居照顾，门口便签全是“饭放这里”“药记得吃”。马面看完问“这算没有收件人，还是收件人太多”，牛头第一次没有叫他闭嘴。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-044-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "写着“放门口就行，谢谢大家”的便签盒。邻居共同签收，亡者得以离开。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-044-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-044-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-044-quote-001",
+      "phase": "during",
+      "text": "饭放这里",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-044-quote-002",
+      "phase": "during",
+      "text": "药记得吃",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-044-quote-003",
+      "phase": "during",
+      "text": "这算没有收件人，还是收件人太多",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-044-quote-004",
+      "phase": "discovery",
+      "text": "放门口就行，谢谢大家",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "亡者没有家人可签收，系统便不断转单。主角从物品发现他一直受邻居照顾，门口便签全是“饭放这里”“药记得吃”。马面看完问“这算没有收件人，还是收件人太多”，牛头第一次没有叫他闭嘴。",
+    "特别遗物与收尾": "写着“放门口就行，谢谢大家”的便签盒。邻居共同签收，亡者得以离开。"
+  }
+}

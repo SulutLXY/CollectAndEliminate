@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-043",
+  "name": "纸扎店改成的旧物寄卖店",
+  "brief": "纸扎店改成的旧物寄卖店（无名亡者纸箱混入库存，纸人客服与旧物灵气造成持续错单）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-043-scene-prefab",
+  "backgroundAssetId": "scene-d402538927dc",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-d402538927dc/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

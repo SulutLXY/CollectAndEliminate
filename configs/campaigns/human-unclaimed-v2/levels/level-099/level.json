@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-099",
+  "number": 99,
+  "title": "阎王面前，不搬道理只搬证据",
+  "chapterId": "chapter-10",
+  "type": "主线收束／制度解决。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-098",
+  "nextLevelId": "level-100",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-099-099-npc-cf4c36214579",
+    "lu-heng",
+    "unit-099-099-npc-e639d0ac5211"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-099/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-099/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-099/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-099/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-099/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 99 关｜阎王面前，不搬道理只搬证据"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-2333f764502d",
+      "category-766729dc1e9f",
+      "category-5adfb478c3f9",
+      "category-29688fbbb9cf",
+      "category-ccfae3f5d02d",
+      "category-6ccd7ac70ee8",
+      "category-8362011f8e6d",
+      "category-1c4506c04f22",
+      "category-f8b0d11c8b7a",
+      "category-6a1db5c1a87d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-099-099",
+  "unitStage": 1,
+  "unitStages": 1
+}

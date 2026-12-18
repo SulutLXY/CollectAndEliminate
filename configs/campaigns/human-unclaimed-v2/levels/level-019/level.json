@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-019",
+  "number": 19,
+  "title": "游泳馆不存在的第四泳道",
+  "chapterId": "chapter-02",
+  "type": "常规单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-018",
+  "nextLevelId": "level-020",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-019-020-npc-a39084bd6388",
+    "unit-019-020-npc-62a2f31bcec7"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-019/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-019/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-019/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-019/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-019/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 19 关｜游泳馆不存在的第四泳道"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-29ad5c2c75e3",
+      "category-07aba108adca",
+      "category-5e64112f9dea",
+      "category-9e8fd0acef97",
+      "category-0d1018990c73",
+      "category-6a1db5c1a87d",
+      "category-f8b0d11c8b7a",
+      "category-587899a738c2",
+      "category-b10cbce11a2a",
+      "category-9e711418ac57"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-019-020",
+  "unitStage": 1,
+  "unitStages": 2
+}

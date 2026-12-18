@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-074",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "system-guard"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-074-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "主线战斗／逃离。 能源库运输通道（主灵样本转运的必经之路，货架、车辆零件和出口设备集中，本关在同一条通道内完成突围）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-074-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "年糕短暂变大妖固定空间，马面开旧转运车接应。牛头没有留下牺牲，而是在最后零件收齐后被强行拉上车，嘴里还在说“我还没放完”。主角只带证据与样本，不逞强搬空仓库。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-074-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-074-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "收尾与新目标",
+          "text": "众人逃出，被宣布为“非法搬离资产”。必须找到可执行的寄存与替代能源方案。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-074-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-074-quote-001",
+      "phase": "during",
+      "text": "我还没放完",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-074-quote-002",
+      "phase": "ending",
+      "text": "非法搬离资产",
+      "speakerId": null,
+      "sourceField": "收尾与新目标",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "年糕短暂变大妖固定空间，马面开旧转运车接应。牛头没有留下牺牲，而是在最后零件收齐后被强行拉上车，嘴里还在说“我还没放完”。主角只带证据与样本，不逞强搬空仓库。",
+    "收尾与新目标": "众人逃出，被宣布为“非法搬离资产”。必须找到可执行的寄存与替代能源方案。"
+  }
+}

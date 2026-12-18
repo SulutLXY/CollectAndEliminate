@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "levelId": "level-090",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "old-carrier",
+    "city-god",
+    "field-worker"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-090-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "终局主线第 2 关／紧急收集。 无主灵气库外场装车区（即将处理的主灵箱集中待运，本关需要按名单完成第一批转运打包）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-090-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "众人无法搬空所有库存，只能先转移最紧急的一批。主角放弃“能搬多少算多少”，严格按名单装车。系统给无标签箱子统一写“随便”，牛头第一次对主角说“你现在像个负责人了”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-090-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-090-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "格式化车队改道拦截，需要熟悉城市的旧角色协助。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-090-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-090-quote-001",
+      "phase": "during",
+      "text": "能搬多少算多少",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-090-quote-002",
+      "phase": "during",
+      "text": "随便",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-090-quote-003",
+      "phase": "during",
+      "text": "你现在像个负责人了",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "众人无法搬空所有库存，只能先转移最紧急的一批。主角放弃“能搬多少算多少”，严格按名单装车。系统给无标签箱子统一写“随便”，牛头第一次对主角说“你现在像个负责人了”。",
+    "关尾": "格式化车队改道拦截，需要熟悉城市的旧角色协助。"
+  }
+}

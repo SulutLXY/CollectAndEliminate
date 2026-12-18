@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "levelId": "level-061",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-061-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "角色主线第 1 关／信任修复。 废弃加油站修理间（马面多年藏匿备用车辆与运输记录之地，修车过程中必须找齐工具和剩余回执）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-061-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "马面用一大段油滑的话道歉，被牛头打断，要求别再说“为了你们好”。他承认自己既想保人也怕失去工作。年糕占走他的座位，表示“猫暂时不批准”。马面最后交出唯一能直接进入能源库的通行卡。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-061-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-061-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "主角没有立刻说原谅，只让他以后不准替全队做决定。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-061-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-061-quote-001",
+      "phase": "during",
+      "text": "为了你们好",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-061-quote-002",
+      "phase": "during",
+      "text": "猫暂时不批准",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "马面用一大段油滑的话道歉，被牛头打断，要求别再说“为了你们好”。他承认自己既想保人也怕失去工作。年糕占走他的座位，表示“猫暂时不批准”。马面最后交出唯一能直接进入能源库的通行卡。",
+    "关尾": "主角没有立刻说原谅，只让他以后不准替全队做决定。"
+  }
+}

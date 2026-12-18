@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-018",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "weasel",
+    "sanitation-granny"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-018-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 社区动物志愿站（黄皮子准备办理新身份之地，也是奶奶旧饭盒与志愿资料所在）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-018-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "马面试图给它伪造人类简历，牛头否决；主角改为登记“社区环境协助动物”。黄皮子穿小号反光背心上岗，第一条规定是“不许再问路人像不像甲方”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-018-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关键物与收尾",
+          "text": "奶奶旧饭盒，盒盖上一直给它留着位置。奶奶早知道它不是人：“是不是人不要紧，明天记得来吃饭。”"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-018-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-018-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-018-quote-001",
+      "phase": "during",
+      "text": "社区环境协助动物",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-018-quote-002",
+      "phase": "during",
+      "text": "不许再问路人像不像甲方",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-018-quote-003",
+      "phase": "discovery",
+      "text": "是不是人不要紧，明天记得来吃饭。",
+      "speakerId": null,
+      "sourceField": "关键物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "马面试图给它伪造人类简历，牛头否决；主角改为登记“社区环境协助动物”。黄皮子穿小号反光背心上岗，第一条规定是“不许再问路人像不像甲方”。",
+    "关键物与收尾": "奶奶旧饭盒，盒盖上一直给它留着位置。奶奶早知道它不是人：“是不是人不要紧，明天记得来吃饭。”"
+  }
+}

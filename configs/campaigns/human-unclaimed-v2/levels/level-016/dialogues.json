@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "levelId": "level-016",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "paper-son",
+    "unit-016-016-npc-7dbb7d25423d",
+    "unit-016-016-npc-f3441c991356"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-016-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关单元／纸扎现代梗。 纸扎店内堂（店主生前长期生活，亡父仍在这里整理货物，纸扎和包装盒密集）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-016-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "纸人排队领取纸手机，还问有没有分期、以旧换新和七天无理由。一个纸人嫌新款太贵，问能不能烧个模型机先撑场面。儿子以为父亲逼自己继承店铺，收齐后才发现父亲只怕全家福也被清仓。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-016-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "夹在纸手机包装盒里的全家福。“店可以关，你别把我一起清仓。”父亲安心离开，纸人因无人下单集体申请退货。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-016-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-016-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-016-quote-001",
+      "phase": "discovery",
+      "text": "店可以关，你别把我一起清仓。",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "纸人排队领取纸手机，还问有没有分期、以旧换新和七天无理由。一个纸人嫌新款太贵，问能不能烧个模型机先撑场面。儿子以为父亲逼自己继承店铺，收齐后才发现父亲只怕全家福也被清仓。",
+    "特别遗物与收尾": "夹在纸手机包装盒里的全家福。“店可以关，你别把我一起清仓。”父亲安心离开，纸人因无人下单集体申请退货。"
+  }
+}

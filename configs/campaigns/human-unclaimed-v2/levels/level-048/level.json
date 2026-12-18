@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-048",
+  "number": 48,
+  "title": "停业，猫被带走",
+  "chapterId": "chapter-05",
+  "type": "马面主线第 3 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-047",
+  "nextLevelId": "level-049",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-046-048-npc-4746eb96b44d"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-048/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-048/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-048/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-048/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-048/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 48 关｜停业，猫被带走"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-5341f01887a9",
+      "category-b7276598f3bf",
+      "category-6f72c17228e3",
+      "category-32e9a72c26ed",
+      "category-e03b31794a11",
+      "category-27810b4f0d99",
+      "category-1d0fd5f9336d",
+      "category-e8a2a76a52ff",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-046-048",
+  "unitStage": 3,
+  "unitStages": 3
+}

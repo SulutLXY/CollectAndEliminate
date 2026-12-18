@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-041",
+  "number": 41,
+  "title": "假声音背后的真亡者",
+  "chapterId": "chapter-05",
+  "type": "重点单元第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-040",
+  "nextLevelId": "level-042",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "zhong-kui",
+    "unit-040-042-npc-67f5dc06884a",
+    "unit-040-042-npc-bff530711a4b"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-041/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-041/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-041/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-041/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-041/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 41 关｜假声音背后的真亡者"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-4e9623d125a4",
+      "category-242485fbeb77",
+      "category-63e7b26f4139",
+      "category-22083d4c3246",
+      "category-4f153b189439",
+      "category-8d112ac9b899",
+      "category-8362011f8e6d",
+      "category-379bf89233bc",
+      "category-cf63cd9de4fb",
+      "category-0d1018990c73"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-040-042",
+  "unitStage": 2,
+  "unitStages": 3
+}

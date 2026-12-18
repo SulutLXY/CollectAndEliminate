@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-091",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "weasel",
+    "door-gods",
+    "sanitation-granny"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-091-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "前期角色回访第 1 关。 社区门岗与快递寄存间（门神长期驻守、黄皮子协助运送之地，社区物资和转运设备集中）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-091-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "黄皮子带车队走环卫小路，门神反复开关门拖住扫描车。黄皮子问自己像不像正式员工，马面回答“像外包”，它立刻要求牛头解释区别。环卫奶奶给每人发黄马甲：“干活可以，别挡道。”"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-091-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-091-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "作用",
+          "text": "前期角色用原有能力回归，不临时增加新身份。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-091-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-091-quote-001",
+      "phase": "during",
+      "text": "像外包",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-091-quote-002",
+      "phase": "during",
+      "text": "干活可以，别挡道。",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "黄皮子带车队走环卫小路，门神反复开关门拖住扫描车。黄皮子问自己像不像正式员工，马面回答“像外包”，它立刻要求牛头解释区别。环卫奶奶给每人发黄马甲：“干活可以，别挡道。”",
+    "作用": "前期角色用原有能力回归，不临时增加新身份。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-044",
+  "clips": [
+    {
+      "id": "level-044-clip-opening",
+      "phase": "opening",
+      "assetId": "level-044-video-opening",
+      "enabled": false,
+      "triggerId": "level-044-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-044-opening",
+      "fallback": "dialogue",
+      "brief": "亡者没有家人可签收，系统便不断转单。主角从物品发现他一直受邻居照顾，门口便签全是“饭放这里”“药记得吃”。马面看完问“这算没有收件人，还是收件人太多”，牛头第一次没有叫他闭嘴。"
+    },
+    {
+      "id": "level-044-clip-during",
+      "phase": "during",
+      "assetId": "level-044-video-during",
+      "enabled": false,
+      "triggerId": "level-044-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-044-during",
+      "fallback": "dialogue",
+      "brief": "亡者没有家人可签收，系统便不断转单。主角从物品发现他一直受邻居照顾，门口便签全是“饭放这里”“药记得吃”。马面看完问“这算没有收件人，还是收件人太多”，牛头第一次没有叫他闭嘴。"
+    },
+    {
+      "id": "level-044-clip-ending",
+      "phase": "ending",
+      "assetId": "level-044-video-ending",
+      "enabled": false,
+      "triggerId": "level-044-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-044-ending",
+      "fallback": "dialogue",
+      "brief": "写着“放门口就行，谢谢大家”的便签盒。邻居共同签收，亡者得以离开。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

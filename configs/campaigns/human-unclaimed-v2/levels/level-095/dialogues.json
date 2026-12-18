@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "levelId": "level-095",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "old-carrier"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-095-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "终局准备第 2 关／出发前检查。 搬家车货厢（主灵箱与出发物资已全部装入，本关在封闭货厢内完成固定、封条和名单核对）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-095-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "一只箱子没有标签，众人停下核对，确认属于第 78 关等待家人签收的亡者。年糕把自己装进箱子贴“易碎”，牛头改贴“活物，勿压，且会自己开箱”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-095-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-095-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "总部封锁路线，最终护送启动。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-095-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-095-quote-001",
+      "phase": "during",
+      "text": "易碎",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-095-quote-002",
+      "phase": "during",
+      "text": "活物，勿压，且会自己开箱",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "一只箱子没有标签，众人停下核对，确认属于第 78 关等待家人签收的亡者。年糕把自己装进箱子贴“易碎”，牛头改贴“活物，勿压，且会自己开箱”。",
+    "关尾": "总部封锁路线，最终护送启动。"
+  }
+}

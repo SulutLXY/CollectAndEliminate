@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checkedPrefabs": 12,
+  "editedPoseProbe": true,
+  "steps": [
+    "npm.cmd run levels:build",
+    "npm.cmd run story:import",
+    "npm.cmd run assets:dorm",
+    "npm.cmd run assets:tomb"
+  ]
+}

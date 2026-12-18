@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-059",
+  "number": 59,
+  "title": "猫牌背后的旧路线",
+  "chapterId": "chapter-06",
+  "type": "主线线索第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-058",
+  "nextLevelId": "level-060",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-059/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-059/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-059/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-059/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-059/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 59 关｜猫牌背后的旧路线"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-380719ec7ee4",
+      "category-eed61c88e843",
+      "category-4ce245bce9c0",
+      "category-db597cedc7a0",
+      "category-ccfae3f5d02d",
+      "category-6ccd7ac70ee8",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a",
+      "category-f47ecaf6654b",
+      "category-56435c31936b"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-059-060",
+  "unitStage": 1,
+  "unitStages": 2
+}

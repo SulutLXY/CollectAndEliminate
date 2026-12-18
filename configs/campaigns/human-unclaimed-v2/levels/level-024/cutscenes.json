@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-024",
+  "clips": [
+    {
+      "id": "level-024-clip-opening",
+      "phase": "opening",
+      "assetId": "level-024-video-opening",
+      "enabled": false,
+      "triggerId": "level-024-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-024-opening",
+      "fallback": "dialogue",
+      "brief": "学员已成为普通上班族，女魂不要求她重新追梦，只希望作品真正被穿过一次。马面把空后台当正式首演，牛头坐在唯一观众席，鼓掌声音大得像设备故障。"
+    },
+    {
+      "id": "level-024-clip-during",
+      "phase": "during",
+      "assetId": "level-024-video-during",
+      "enabled": false,
+      "triggerId": "level-024-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-024-during",
+      "fallback": "dialogue",
+      "brief": "学员已成为普通上班族，女魂不要求她重新追梦，只希望作品真正被穿过一次。马面把空后台当正式首演，牛头坐在唯一观众席，鼓掌声音大得像设备故障。"
+    },
+    {
+      "id": "level-024-clip-ending",
+      "phase": "ending",
+      "assetId": "level-024-video-ending",
+      "enabled": false,
+      "triggerId": "level-024-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-024-ending",
+      "fallback": "dialogue",
+      "brief": "缝在衣摆内侧、写着学员名字的布标。学员走完短短一段台步，女魂完整离开。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

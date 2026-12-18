@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "82a7fe54-da15-59a0-a2e3-171f672644ec",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "ui-common",
+    "priority": 10,
+    "bundleConfigID": "local-subpackage"
+  }
+}

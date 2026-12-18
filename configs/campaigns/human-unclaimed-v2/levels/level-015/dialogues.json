@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-015",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-014-015-npc-c9d1f9dd37ad",
+    "unit-014-015-npc-568f6dca9137"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-015-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 前同事的旧工位（其私人物品、盆栽与旧手机构成核心执念，亡者反复在这里试图发送语音）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-015-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "旧手机不断建群，只是在寻找能播放语音的人。内容不是控诉加班，而是告诉母亲“腊肠收到了”。马面听完先把办公室的自动回复关掉，结果所有电脑统一弹出“是否确认退出内卷”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-015-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "手机中唯一没有上传云端的本机语音。语音播放后群聊解散，亡者完整离开。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-015-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-015-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-015-quote-001",
+      "phase": "during",
+      "text": "腊肠收到了",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-015-quote-002",
+      "phase": "during",
+      "text": "是否确认退出内卷",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "旧手机不断建群，只是在寻找能播放语音的人。内容不是控诉加班，而是告诉母亲“腊肠收到了”。马面听完先把办公室的自动回复关掉，结果所有电脑统一弹出“是否确认退出内卷”。",
+    "特别遗物与收尾": "手机中唯一没有上传云端的本机语音。语音播放后群聊解散，亡者完整离开。"
+  }
+}

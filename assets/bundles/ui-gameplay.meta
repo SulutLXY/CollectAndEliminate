@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "55fbbbe4-655e-585b-9788-aea161f553a6",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "ui-gameplay",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

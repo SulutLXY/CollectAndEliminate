@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-014",
+  "clips": [
+    {
+      "id": "level-014-clip-opening",
+      "phase": "opening",
+      "assetId": "level-014-video-opening",
+      "enabled": false,
+      "triggerId": "level-014-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-014-opening",
+      "fallback": "dialogue",
+      "brief": "已解散的工作群凌晨重新邀请成员：“还差一个人。”马面先问笔仙能不能写周报，牛头入群后认真做自我介绍，立刻被设为群主。所有手机自动回复“收到”，只有旧手机始终显示语音未发送。"
+    },
+    {
+      "id": "level-014-clip-during",
+      "phase": "during",
+      "assetId": "level-014-video-during",
+      "enabled": false,
+      "triggerId": "level-014-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-014-during",
+      "fallback": "dialogue",
+      "brief": "已解散的工作群凌晨重新邀请成员：“还差一个人。”马面先问笔仙能不能写周报，牛头入群后认真做自我介绍，立刻被设为群主。所有手机自动回复“收到”，只有旧手机始终显示语音未发送。"
+    },
+    {
+      "id": "level-014-clip-ending",
+      "phase": "ending",
+      "assetId": "level-014-video-ending",
+      "enabled": false,
+      "triggerId": "level-014-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-014-ending",
+      "fallback": "dialogue",
+      "brief": "最后一名被邀请者不是员工，而是前同事的母亲。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

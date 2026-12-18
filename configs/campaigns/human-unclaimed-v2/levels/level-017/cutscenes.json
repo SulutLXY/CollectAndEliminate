@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-017",
+  "clips": [
+    {
+      "id": "level-017-clip-opening",
+      "phase": "opening",
+      "assetId": "level-017-video-opening",
+      "enabled": false,
+      "triggerId": "level-017-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-017-opening",
+      "fallback": "dialogue",
+      "brief": "黄皮子人立而起问“你看我像不像人”，马面答“像甲方”，它立刻要求全车改方案。它认真研究劳动合同，是因为听说人才能签长期合同照顾奶奶。牛头被问包吃住算不算福利，差点成为劳动仲裁证人。"
+    },
+    {
+      "id": "level-017-clip-during",
+      "phase": "during",
+      "assetId": "level-017-video-during",
+      "enabled": false,
+      "triggerId": "level-017-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-017-during",
+      "fallback": "dialogue",
+      "brief": "黄皮子人立而起问“你看我像不像人”，马面答“像甲方”，它立刻要求全车改方案。它认真研究劳动合同，是因为听说人才能签长期合同照顾奶奶。牛头被问包吃住算不算福利，差点成为劳动仲裁证人。"
+    },
+    {
+      "id": "level-017-clip-ending",
+      "phase": "ending",
+      "assetId": "level-017-video-ending",
+      "enabled": false,
+      "triggerId": "level-017-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-017-ending",
+      "fallback": "dialogue",
+      "brief": "黄皮子拿出被撕坏的志愿证，发现不变成人似乎也有别的办法留下。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

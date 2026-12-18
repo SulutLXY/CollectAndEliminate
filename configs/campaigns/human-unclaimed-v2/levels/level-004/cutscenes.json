@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-004",
+  "clips": [
+    {
+      "id": "level-004-clip-opening",
+      "phase": "opening",
+      "assetId": "level-004-video-opening",
+      "enabled": false,
+      "triggerId": "level-004-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-004-opening",
+      "fallback": "dialogue",
+      "brief": "主播此前为了效果，把报警器响声当“阴间伴奏”。马面问能否先关直播，主播却问安全科普能不能也算探灵。牛头一手托住松脱的橱柜，一手把主播从镜头前拎开。"
+    },
+    {
+      "id": "level-004-clip-during",
+      "phase": "during",
+      "assetId": "level-004-video-during",
+      "enabled": false,
+      "triggerId": "level-004-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-004-during",
+      "fallback": "dialogue",
+      "brief": "主播此前为了效果，把报警器响声当“阴间伴奏”。马面问能否先关直播，主播却问安全科普能不能也算探灵。牛头一手托住松脱的橱柜，一手把主播从镜头前拎开。"
+    },
+    {
+      "id": "level-004-clip-ending",
+      "phase": "ending",
+      "assetId": "level-004-video-ending",
+      "enabled": false,
+      "triggerId": "level-004-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-004-ending",
+      "fallback": "dialogue",
+      "brief": "外壳陈旧却不断更换电池的燃气报警器。事故被避免，屋主灵气完整；主播改做安全科普，年糕成为“全直播间唯一认真上班的人”。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

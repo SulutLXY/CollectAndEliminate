@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-040",
+  "clips": [
+    {
+      "id": "level-040-clip-opening",
+      "phase": "opening",
+      "assetId": "level-040-video-opening",
+      "enabled": false,
+      "triggerId": "level-040-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-040-opening",
+      "fallback": "dialogue",
+      "brief": "老人不断接到已故亲人电话并被要求转账。钟馗直播抓鬼，却因形象过于惊悚被限流，换头像后更像诈骗账号。牛头担任“温和助播”，全程只说“别转账”，观看人数反而上涨。"
+    },
+    {
+      "id": "level-040-clip-during",
+      "phase": "during",
+      "assetId": "level-040-video-during",
+      "enabled": false,
+      "triggerId": "level-040-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-040-during",
+      "fallback": "dialogue",
+      "brief": "老人不断接到已故亲人电话并被要求转账。钟馗直播抓鬼，却因形象过于惊悚被限流，换头像后更像诈骗账号。牛头担任“温和助播”，全程只说“别转账”，观看人数反而上涨。"
+    },
+    {
+      "id": "level-040-clip-ending",
+      "phase": "ending",
+      "assetId": "level-040-video-ending",
+      "enabled": false,
+      "triggerId": "level-040-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-040-ending",
+      "fallback": "dialogue",
+      "brief": "主角发现假声音中混有真正的亡者余音，诈骗团伙还在使用灵气。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

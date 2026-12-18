@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-079",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "lu-heng",
+    "noodle-son",
+    "old-carrier"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-079-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "解决方案主线第 2 关。 旧面馆余灵回收现场（老板正常轮回后，自然逸散且不再属于他的余灵仍留在桌椅与旧设备上，可作为替代能源示范）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-079-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "牛头旧账证明早期外勤会回收正常订单完成后的普通余灵，能量低却不含执念。马面问能否把面馆剩的饭也当能源，老板说儿子“那是你们午饭，别什么都能源化”。恢复回收网可以逐步替代主灵，不必一夜关停轮回。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-079-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-079-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "角色变化",
+          "text": "陆衡承认“不是没有办法，是我当年选了最快的办法”，同时警告清仓预案已启动。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-079-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-079-quote-001",
+      "phase": "during",
+      "text": "那是你们午饭，别什么都能源化",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-079-quote-002",
+      "phase": "ending",
+      "text": "不是没有办法，是我当年选了最快的办法",
+      "speakerId": null,
+      "sourceField": "角色变化",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "牛头旧账证明早期外勤会回收正常订单完成后的普通余灵，能量低却不含执念。马面问能否把面馆剩的饭也当能源，老板说儿子“那是你们午饭，别什么都能源化”。恢复回收网可以逐步替代主灵，不必一夜关停轮回。",
+    "角色变化": "陆衡承认“不是没有办法，是我当年选了最快的办法”，同时警告清仓预案已启动。"
+  }
+}

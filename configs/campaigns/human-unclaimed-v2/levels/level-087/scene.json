@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-087",
+  "name": "末班地铁司机室",
+  "brief": "末班地铁司机室（司机手册与信号设备所在，清仓异常在这里改写路线和站名）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-087-scene-prefab",
+  "backgroundAssetId": "scene-7c98d3c23b77",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-7c98d3c23b77/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "levelId": "level-006",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "woman-0413",
+    "unit-005-006-npc-180edf94a620"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-006-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 医院产科失物招领室（女子生前寄存安全座椅之处，也是特别遗物与妹妹签收执念的汇合点）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-006-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "女子并非带亡婴回家，而是没来得及把安全座椅送给即将生产的妹妹。她记忆里“孩子在睡觉”，只是反复想象孩子坐上去的样子。马面试图核对三年前的订单，失物柜却提示“滞留已超过平台最长客服寿命”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-006-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "座椅标签背后写着孩子小名的纸条。妹妹完成签收，女子离开；平台弹出“默认五星好评”，马面偷偷截图保存。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-006-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-006-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-006-quote-001",
+      "phase": "during",
+      "text": "孩子在睡觉",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-006-quote-002",
+      "phase": "during",
+      "text": "滞留已超过平台最长客服寿命",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-006-quote-003",
+      "phase": "discovery",
+      "text": "默认五星好评",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "女子并非带亡婴回家，而是没来得及把安全座椅送给即将生产的妹妹。她记忆里“孩子在睡觉”，只是反复想象孩子坐上去的样子。马面试图核对三年前的订单，失物柜却提示“滞留已超过平台最长客服寿命”。",
+    "特别遗物与收尾": "座椅标签背后写着孩子小名的纸条。妹妹完成签收，女子离开；平台弹出“默认五星好评”，马面偷偷截图保存。"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-044",
+  "number": 44,
+  "title": "不能上架的旧纸箱",
+  "chapterId": "chapter-05",
+  "type": "常规单元下篇／轻暗线。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-043",
+  "nextLevelId": "level-045",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-043-044-npc-c0f57b492148"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-044/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-044/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-044/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-044/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-044/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 44 关｜不能上架的旧纸箱"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-4c9832c05493",
+      "category-6b7ef585468c",
+      "category-6d132744a95c",
+      "category-05fb821fdbe9",
+      "category-22083d4c3246",
+      "category-fa3ab12d8b2c",
+      "category-0d54d9888ea0",
+      "category-8362011f8e6d",
+      "category-b079305a424b",
+      "category-fde0277e041d"
+    ],
+    "keyPropAssetIds": [
+      "level-044-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-043-044",
+  "unitStage": 2,
+  "unitStages": 2
+}

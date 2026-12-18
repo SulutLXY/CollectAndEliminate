@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-093",
+  "number": 93,
+  "title": "面馆没有重开，但面还是热的",
+  "chapterId": "chapter-10",
+  "type": "情感回访单关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-092",
+  "nextLevelId": "level-094",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "noodle-son",
+    "unit-093-093-npc-01b6d8de9733"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-093/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-093/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-093/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-093/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-093/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 93 关｜面馆没有重开，但面还是热的"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-033dab10685d",
+      "category-1f492c077cd4",
+      "category-ae4614cd00f7",
+      "category-2ef7e7a9ab4e",
+      "category-e849a1e7c1d9",
+      "category-f55106548967",
+      "category-8362011f8e6d",
+      "category-ef8c41b30e23",
+      "category-126c07af6e92",
+      "category-97786ddcf110"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-093-093",
+  "unitStage": 1,
+  "unitStages": 1
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-091",
+  "number": 91,
+  "title": "黄皮子带路，门神看门",
+  "chapterId": "chapter-10",
+  "type": "前期角色回访第 1 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-090",
+  "nextLevelId": "level-092",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "weasel",
+    "door-gods",
+    "sanitation-granny"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-091/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-091/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-091/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-091/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-091/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 91 关｜黄皮子带路，门神看门"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-b94841917e31",
+      "category-36610fdba417",
+      "category-4a1bd7ff36ff",
+      "category-a60fbf7eccd9",
+      "category-24969c136e3b",
+      "category-6d132744a95c",
+      "category-f8b0d11c8b7a",
+      "category-8362011f8e6d",
+      "category-6a1db5c1a87d",
+      "category-b10cbce11a2a"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-091-092",
+  "unitStage": 1,
+  "unitStages": 2
+}

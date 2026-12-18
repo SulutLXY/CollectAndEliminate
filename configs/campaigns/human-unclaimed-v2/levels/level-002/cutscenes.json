@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-002",
+  "clips": [
+    {
+      "id": "level-002-clip-opening",
+      "phase": "opening",
+      "assetId": "level-002-video-opening",
+      "enabled": false,
+      "triggerId": "level-002-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-002-opening",
+      "fallback": "dialogue",
+      "brief": "普通物品化为淡金色灵气，牛头解释“人用过的东西会沾灵气”，马面补充“系统知道类别，不知道人为什么舍不得”。老板一直跟在玩家后面擦桌子，马面差点顺手点单，被提醒这是收遗物，不是吃宵夜。"
+    },
+    {
+      "id": "level-002-clip-during",
+      "phase": "during",
+      "assetId": "level-002-video-during",
+      "enabled": false,
+      "triggerId": "level-002-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-002-during",
+      "fallback": "dialogue",
+      "brief": "普通物品化为淡金色灵气，牛头解释“人用过的东西会沾灵气”，马面补充“系统知道类别，不知道人为什么舍不得”。老板一直跟在玩家后面擦桌子，马面差点顺手点单，被提醒这是收遗物，不是吃宵夜。"
+    },
+    {
+      "id": "level-002-clip-ending",
+      "phase": "ending",
+      "assetId": "level-002-video-ending",
+      "enabled": false,
+      "triggerId": "level-002-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-002-ending",
+      "fallback": "dialogue",
+      "brief": "年糕从外卖单下找出记满常客口味的点餐本。老板不强求儿子继承面馆，只希望老熟客别惦记。灯光逐盏熄灭，老板完整进入轮回。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

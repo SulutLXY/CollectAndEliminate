@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-056",
+  "clips": [
+    {
+      "id": "level-056-clip-opening",
+      "phase": "opening",
+      "assetId": "level-056-video-opening",
+      "enabled": false,
+      "triggerId": "level-056-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-056-opening",
+      "fallback": "dialogue",
+      "brief": "菜单有“三分忘”“全糖去冰”“前世奶盖”。统一配方导致有人忘了仇家却记得对方欠钱。马面想点“忘掉本月罚款”，孟婆说那属于违规删除经营数据。一个亡者拒绝喝汤，因为味道让他想起尚未交付的信。"
+    },
+    {
+      "id": "level-056-clip-during",
+      "phase": "during",
+      "assetId": "level-056-video-during",
+      "enabled": false,
+      "triggerId": "level-056-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-056-during",
+      "fallback": "dialogue",
+      "brief": "菜单有“三分忘”“全糖去冰”“前世奶盖”。统一配方导致有人忘了仇家却记得对方欠钱。马面想点“忘掉本月罚款”，孟婆说那属于违规删除经营数据。一个亡者拒绝喝汤，因为味道让他想起尚未交付的信。"
+    },
+    {
+      "id": "level-056-clip-ending",
+      "phase": "ending",
+      "assetId": "level-056-video-ending",
+      "enabled": false,
+      "triggerId": "level-056-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-056-ending",
+      "fallback": "dialogue",
+      "brief": "特别遗物的气味来自后厨，而不是汤里。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

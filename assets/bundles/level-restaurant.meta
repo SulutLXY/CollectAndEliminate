@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "a6de57a6-3664-574c-b2f4-469aaf019fc5",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "level-restaurant",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

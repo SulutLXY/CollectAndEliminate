@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-066",
+  "number": 66,
+  "title": "她不是催人加班，是催人下班",
+  "chapterId": "chapter-07",
+  "type": "重点单元第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-065",
+  "nextLevelId": "level-067",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-065-067-npc-e4f942547b8c",
+    "unit-065-067-npc-7c6684cff8be"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-066/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-066/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-066/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-066/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-066/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 66 关｜她不是催人加班，是催人下班"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-5ae57cd684d9",
+      "category-9fe421291d73",
+      "category-b459676002bd",
+      "category-40f5ed5b6f3e",
+      "category-d479fadf5c7f",
+      "category-8362011f8e6d",
+      "category-6d132744a95c",
+      "category-f8b0d11c8b7a",
+      "category-bb247e684919",
+      "category-67d67e3ff4fe"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-065-067",
+  "unitStage": 2,
+  "unitStages": 3
+}

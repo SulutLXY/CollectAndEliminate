@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-021",
+  "number": 21,
+  "title": "纸人退货战",
+  "chapterId": "chapter-03",
+  "type": "独立战斗／纸扎店回访。",
+  "battle": true,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-020",
+  "nextLevelId": "level-022",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "paper-son",
+    "unit-021-021-npc-0dc8dcae3ed5"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-021/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-021/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-021/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-021/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-021/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 21 关｜纸人退货战"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-bb247e684919",
+      "category-2d225ee85022",
+      "category-d68cac23a60f",
+      "category-825acef5937b",
+      "category-adbfcdee7d1c",
+      "category-28bcd1c0978b",
+      "category-0d1018990c73",
+      "category-e8a2a76a52ff",
+      "category-8362011f8e6d",
+      "category-e1b2a4d4e13e"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-021-021",
+  "unitStage": 1,
+  "unitStages": 1
+}

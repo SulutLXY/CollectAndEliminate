@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-062",
+  "number": 62,
+  "title": "重新分工，不谈官复原职",
+  "chapterId": "chapter-07",
+  "type": "角色主线第 2 关。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-061",
+  "nextLevelId": "level-063",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-062/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-062/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-062/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-062/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-062/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 62 关｜重新分工，不谈官复原职"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-64ab5035f5ae",
+      "category-deebb61dcfcb",
+      "category-9b4ee2af37b9",
+      "category-bb247e684919",
+      "category-5341f01887a9",
+      "category-4476bc039bce",
+      "category-b10cbce11a2a",
+      "category-f8b0d11c8b7a",
+      "category-1d0fd5f9336d",
+      "category-e485e0081e76"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-061-062",
+  "unitStage": 2,
+  "unitStages": 2
+}

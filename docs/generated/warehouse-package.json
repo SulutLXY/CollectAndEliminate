@@ -1,0 +1,10 @@
+{
+  "buildFinished": true,
+  "mainBytes": 1808932,
+  "totalBytes": 28972605,
+  "subpackageCount": 14,
+  "mainBudgetBytes": 4194304,
+  "totalBudgetBytes": 20971520,
+  "mainWithinBudget": true,
+  "totalWithinBudget": false
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "nativeSceneScale": 1,
+  "sourceSize": [
+    1600,
+    1600
+  ],
+  "collectibleInstances": 99,
+  "pickups": 99,
+  "remaining": 0,
+  "peakTray": 2,
+  "miscCollectibles": 0,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "firstClearUnlock": 3,
+  "errors": []
+}

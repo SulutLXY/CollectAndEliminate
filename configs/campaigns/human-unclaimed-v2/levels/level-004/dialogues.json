@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-004",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-003-004-npc-5dfe9ad15465"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-004-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元下篇。 凶宅公寓厨房（屋主反复报修的燃气隐患所在，也是其执念核心，橱柜、维修箱和报警设备可密集摆放）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-004-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主播此前为了效果，把报警器响声当“阴间伴奏”。马面问能否先关直播，主播却问安全科普能不能也算探灵。牛头一手托住松脱的橱柜，一手把主播从镜头前拎开。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-004-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "外壳陈旧却不断更换电池的燃气报警器。事故被避免，屋主灵气完整；主播改做安全科普，年糕成为“全直播间唯一认真上班的人”。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-004-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-004-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-004-quote-001",
+      "phase": "during",
+      "text": "阴间伴奏",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-004-quote-002",
+      "phase": "discovery",
+      "text": "全直播间唯一认真上班的人",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主播此前为了效果，把报警器响声当“阴间伴奏”。马面问能否先关直播，主播却问安全科普能不能也算探灵。牛头一手托住松脱的橱柜，一手把主播从镜头前拎开。",
+    "特别遗物与收尾": "外壳陈旧却不断更换电池的燃气报警器。事故被避免，屋主灵气完整；主播改做安全科普，年糕成为“全直播间唯一认真上班的人”。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-065",
+  "name": "共享办公室夜班区",
+  "brief": "共享办公室夜班区（行政亡魂生前长期工作之处，旧门禁、盆栽和办公杂物保留其灵气）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-065-scene-prefab",
+  "backgroundAssetId": "scene-00719a6d9994",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-00719a6d9994/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

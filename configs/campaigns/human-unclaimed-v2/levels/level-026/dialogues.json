@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "levelId": "level-026",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-026-028-npc-a2c89833f019"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-026-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "年糕主线第 1 关／公司喜剧。 拾遗司年检证物间（员工档案、异常证物与扫描设备集中地，本关任务是完成年检物品分类并找出年糕档案）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-026-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "总部要求所有员工和“辅助工具”扫码。年糕的猫牌让扫描仪连续死机，审计员先要求补猫证，又准备把它登记成固定资产。年糕为躲扫描变成纸箱、拖把和牛头，三个牛头同时到场，审计员在表格上写“疑似批量复制老员工”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-026-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-026-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "年糕本体扫描结果为“档案不存在／权限不足”。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-026-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-026-quote-001",
+      "phase": "during",
+      "text": "辅助工具",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-026-quote-002",
+      "phase": "during",
+      "text": "疑似批量复制老员工",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-026-quote-003",
+      "phase": "ending",
+      "text": "档案不存在／权限不足",
+      "speakerId": null,
+      "sourceField": "关尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "总部要求所有员工和“辅助工具”扫码。年糕的猫牌让扫描仪连续死机，审计员先要求补猫证，又准备把它登记成固定资产。年糕为躲扫描变成纸箱、拖把和牛头，三个牛头同时到场，审计员在表格上写“疑似批量复制老员工”。",
+    "关尾": "年糕本体扫描结果为“档案不存在／权限不足”。"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "uiProfiles": {
+    "collection": {
+      "page": {
+        "bundle": "ui-gameplay",
+        "path": "prefabs/gameplay/GameplayPage"
+      },
+      "dialogue": {
+        "bundle": "ui-gameplay",
+        "path": "prefabs/dialogue/DialogueOverlay"
+      }
+    },
+    "preview": {
+      "page": {
+        "bundle": "ui-gameplay",
+        "path": "prefabs/gameplay/ScenePreviewPage"
+      }
+    }
+  },
+  "levels": [
+    {
+      "id": "chapter-01",
+      "slotId": 1,
+      "title": "包吃住，今天入职",
+      "relicId": null,
+      "progressId": 1,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-warehouse",
+        "path": "prefabs/chapters/Level001"
+      },
+      "config": {
+        "bundle": "level-stories",
+        "path": "configs/chapters/chapter-01"
+      },
+      "designSize": [
+        1254,
+        1254
+      ],
+      "scenePresentation": "native-pan"
+    },
+    {
+      "id": "chapter-02",
+      "slotId": 2,
+      "title": "打烊以后的面馆",
+      "relicId": null,
+      "progressId": 2,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-restaurant",
+        "path": "prefabs/chapters/Level002"
+      },
+      "config": {
+        "bundle": "level-restaurant",
+        "path": "configs/chapter-02"
+      },
+      "designSize": [
+        1600,
+        1600
+      ],
+      "scenePresentation": "native-pan"
+    },
+    {
+      "id": "chapter-03",
+      "slotId": 3,
+      "title": "马上到",
+      "relicId": null,
+      "progressId": 3,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-stories",
+        "path": "prefabs/chapters/chapter-03"
+      },
+      "config": {
+        "bundle": "level-stories",
+        "path": "configs/chapters/chapter-03"
+      },
+      "designSize": [
+        750,
+        1048
+      ]
+    },
+    {
+      "id": "chapter-04",
+      "slotId": 4,
+      "title": "到站",
+      "relicId": "ticket",
+      "progressId": 4,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-stories",
+        "path": "prefabs/chapters/chapter-04"
+      },
+      "config": {
+        "bundle": "level-stories",
+        "path": "configs/chapters/chapter-04"
+      },
+      "designSize": [
+        750,
+        1048
+      ]
+    },
+    {
+      "id": "chapter-05",
+      "slotId": 5,
+      "title": "给神搬家",
+      "relicId": null,
+      "progressId": 5,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-stories",
+        "path": "prefabs/chapters/chapter-05"
+      },
+      "config": {
+        "bundle": "level-stories",
+        "path": "configs/chapters/chapter-05"
+      },
+      "designSize": [
+        750,
+        1048
+      ]
+    },
+    {
+      "id": "chapter-06",
+      "slotId": 6,
+      "title": "一百年的愿望",
+      "relicId": null,
+      "progressId": 6,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-stories",
+        "path": "prefabs/chapters/chapter-06"
+      },
+      "config": {
+        "bundle": "level-stories",
+        "path": "configs/chapters/chapter-06"
+      },
+      "designSize": [
+        750,
+        1048
+      ]
+    },
+    {
+      "id": "chapter-07",
+      "slotId": 7,
+      "title": "只有人力",
+      "relicId": "temple-key",
+      "progressId": 7,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-stories",
+        "path": "prefabs/chapters/chapter-07"
+      },
+      "config": {
+        "bundle": "level-stories",
+        "path": "configs/chapters/chapter-07"
+      },
+      "designSize": [
+        750,
+        1048
+      ]
+    },
+    {
+      "id": "worker-dorm",
+      "slotId": 8,
+      "title": "打工宿舍",
+      "mode": "preview",
+      "uiProfile": "preview",
+      "scene": {
+        "bundle": "level-dorm",
+        "path": "prefabs/dorm/DormSceneComplete"
+      },
+      "alternates": {
+        "original": {
+          "bundle": "level-dorm",
+          "path": "prefabs/dorm/DormSceneOriginal"
+        }
+      },
+      "config": {
+        "bundle": "level-dorm",
+        "path": "configs/dorm-layout"
+      },
+      "designSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "campaign": {
+    "bundle": "level-stories",
+    "path": "configs/campaign-settings"
+  }
+}

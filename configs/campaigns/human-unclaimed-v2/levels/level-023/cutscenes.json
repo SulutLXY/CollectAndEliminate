@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-023",
+  "clips": [
+    {
+      "id": "level-023-clip-opening",
+      "phase": "opening",
+      "assetId": "level-023-video-opening",
+      "enabled": false,
+      "triggerId": "level-023-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-023-opening",
+      "fallback": "dialogue",
+      "brief": "系统把“未完成订单”写成唯一可识别执念，她因此不断重复“尾款”。马面以为终于遇到同行，认真拿出计算器，结果发现她想结清的不是钱。二房东偷偷直播女鬼，被她用一根线缝住了美颜开关。"
+    },
+    {
+      "id": "level-023-clip-during",
+      "phase": "during",
+      "assetId": "level-023-video-during",
+      "enabled": false,
+      "triggerId": "level-023-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-023-during",
+      "fallback": "dialogue",
+      "brief": "系统把“未完成订单”写成唯一可识别执念，她因此不断重复“尾款”。马面以为终于遇到同行，认真拿出计算器，结果发现她想结清的不是钱。二房东偷偷直播女鬼，被她用一根线缝住了美颜开关。"
+    },
+    {
+      "id": "level-023-clip-ending",
+      "phase": "ending",
+      "assetId": "level-023-video-ending",
+      "enabled": false,
+      "triggerId": "level-023-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-023-ending",
+      "fallback": "dialogue",
+      "brief": "真正的学员出现，却因多年放弃舞台而不敢穿那件衣服。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

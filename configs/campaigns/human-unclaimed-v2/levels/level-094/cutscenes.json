@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-094",
+  "clips": [
+    {
+      "id": "level-094-clip-opening",
+      "phase": "opening",
+      "assetId": "level-094-video-opening",
+      "enabled": false,
+      "triggerId": "level-094-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-094-opening",
+      "fallback": "dialogue",
+      "brief": "主角管清单，牛头管安全，马面管路线但改道必须共同确认，年糕管识灵。马面问谁负责喊口号，牛头说“你负责闭嘴也是重要贡献”。陆衡留在系统开放接口，其他角色按原能力协助。"
+    },
+    {
+      "id": "level-094-clip-during",
+      "phase": "during",
+      "assetId": "level-094-video-during",
+      "enabled": false,
+      "triggerId": "level-094-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-094-during",
+      "fallback": "dialogue",
+      "brief": "主角管清单，牛头管安全，马面管路线但改道必须共同确认，年糕管识灵。马面问谁负责喊口号，牛头说“你负责闭嘴也是重要贡献”。陆衡留在系统开放接口，其他角色按原能力协助。"
+    },
+    {
+      "id": "level-094-clip-ending",
+      "phase": "ending",
+      "assetId": "level-094-video-ending",
+      "enabled": false,
+      "triggerId": "level-094-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-094-ending",
+      "fallback": "dialogue",
+      "brief": "阎王只回应：“东西带到，孤当面看。”"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

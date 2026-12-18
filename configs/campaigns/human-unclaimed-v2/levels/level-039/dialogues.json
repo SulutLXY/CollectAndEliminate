@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "levelId": "level-039",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-039-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "牛头主线第 3 关。 旧转运站台货场（当年异常主灵装车之地，牛头账页与遗留标签可在此一一对应）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-039-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "牛头想独自承担旧账，主角告诉他真正要做的是把东西搬回来。马面按票据还原路线，发现自己当年也送过其中一箱，只是箱上写“办公耗材”，他至今记得自己还嫌特别沉。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-039-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-039-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "旧录音、蓝色标签和纸账形成证据链，总部审计车也抵达站台。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-039-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-039-quote-001",
+      "phase": "during",
+      "text": "办公耗材",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "牛头想独自承担旧账，主角告诉他真正要做的是把东西搬回来。马面按票据还原路线，发现自己当年也送过其中一箱，只是箱上写“办公耗材”，他至今记得自己还嫌特别沉。",
+    "关尾": "旧录音、蓝色标签和纸账形成证据链，总部审计车也抵达站台。"
+  }
+}

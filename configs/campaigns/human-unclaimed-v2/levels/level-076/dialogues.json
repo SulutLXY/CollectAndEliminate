@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "levelId": "level-076",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "earth-god",
+    "unit-076-077-npc-b6d804cb68d1"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-076-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "常规单元上篇／轻喜剧。 土地庙共享充电间（土地公长期驻地，祈愿灵气附在充电宝、电子配件和失物上，老人旧手机也被误存到这里）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-076-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "充电宝夜里轮流开口许愿，有人求发财，有人只求明天别下雨。马面提出按愿望大小收费，土地公以“扰乱香火市场”把他请出去。牛头的老年机完全不需要充电宝，被称为“最稳定的法器”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-076-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-076-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "一只永远只剩 1% 电的充电宝里，存着老人尚未发完的语音。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-076-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-076-quote-001",
+      "phase": "during",
+      "text": "扰乱香火市场",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-076-quote-002",
+      "phase": "during",
+      "text": "最稳定的法器",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "充电宝夜里轮流开口许愿，有人求发财，有人只求明天别下雨。马面提出按愿望大小收费，土地公以“扰乱香火市场”把他请出去。牛头的老年机完全不需要充电宝，被称为“最稳定的法器”。",
+    "关尾": "一只永远只剩 1% 电的充电宝里，存着老人尚未发完的语音。"
+  }
+}

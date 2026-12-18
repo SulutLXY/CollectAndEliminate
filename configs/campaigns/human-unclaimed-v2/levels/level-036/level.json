@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-036",
+  "number": 36,
+  "title": "深夜宠物医院还有最后一位病人",
+  "chapterId": "chapter-04",
+  "type": "一关温情单元。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-035",
+  "nextLevelId": "level-037",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-036-036-npc-4e26f20d8513",
+    "unit-036-036-npc-fec110038b2f",
+    "unit-036-036-npc-c2a6cab999e9"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-036/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-036/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-036/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-036/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-036/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 36 关｜深夜宠物医院还有最后一位病人"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-623cb2885f7c",
+      "category-38b7b146e535",
+      "category-7646156c4e52",
+      "category-bb910f0d0be1",
+      "category-a630d7007a97",
+      "category-6d29c1279635",
+      "category-c471aae1a90d",
+      "category-897550227013",
+      "category-f8b0d11c8b7a",
+      "category-d607ebe2d62d"
+    ],
+    "keyPropAssetIds": [
+      "level-036-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-036-036",
+  "unitStage": 1,
+  "unitStages": 1
+}

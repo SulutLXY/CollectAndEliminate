@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-014",
+  "number": 14,
+  "title": "工作群里有笔仙",
+  "chapterId": "chapter-02",
+  "type": "常规单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-013",
+  "nextLevelId": "level-015",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-014-015-npc-28361056bfcb",
+    "unit-014-015-npc-c9d1f9dd37ad"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-014/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-014/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-014/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-014/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-014/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 14 关｜工作群里有笔仙"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-f341ac285c71",
+      "category-f8b0d11c8b7a",
+      "category-7a2f1b717b43",
+      "category-d479fadf5c7f",
+      "category-97786ddcf110",
+      "category-8362011f8e6d",
+      "category-28bcd1c0978b",
+      "category-6d132744a95c",
+      "category-95f9e8e79208",
+      "category-b10cbce11a2a"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-014-015",
+  "unitStage": 1,
+  "unitStages": 2
+}

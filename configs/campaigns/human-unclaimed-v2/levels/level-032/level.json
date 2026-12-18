@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-032",
+  "number": 32,
+  "title": "赶尸改成同城急送",
+  "chapterId": "chapter-04",
+  "type": "常规单元上篇。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-031",
+  "nextLevelId": "level-033",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-032-033-npc-96fbaf8840b6",
+    "unit-032-033-npc-12e58f3484d1"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-032/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-032/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-032/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-032/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-032/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 32 关｜赶尸改成同城急送"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-e4e400095059",
+      "category-730da70298b5",
+      "category-b94841917e31",
+      "category-5182adbeaf72",
+      "category-3c19a4614dff",
+      "category-bb247e684919",
+      "category-f74215a64ecd",
+      "category-4476bc039bce",
+      "category-f8b0d11c8b7a",
+      "category-7e78587238bb"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-032-033",
+  "unitStage": 1,
+  "unitStages": 2
+}

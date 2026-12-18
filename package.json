@@ -1,0 +1,29 @@
+{
+  "name": "CollectAndEliminate",
+  "uuid": "60e8a32c-12fb-4b71-9402-a5184438267e",
+  "scripts": {
+    "test": "node tools/check.cjs",
+    "typecheck": "node tools/check.cjs --typecheck",
+    "assets:import": "python tools/import-ui-psd.py",
+    "assets:check": "node tools/check-ui-assets.cjs",
+    "assets:characters": "python tools/import-character-sheets.py",
+    "assets:tomb": "python tools/import-tomb-psd.py",
+    "story:import": "python tools/import-story-script.py",
+    "assets:dorm": "python tools/import-dorm-psd.py",
+    "assets:warehouse": "python tools/import-warehouse-psd.py",
+    "warehouse:check": "python tools/check-warehouse-native.py",
+    "warehouse:sourcecheck": "python tools/check-warehouse-source-lock.py",
+    "warehouse:approvedcheck": "python tools/check-warehouse-approved-mix.py",
+    "warehouse:redrawcheck": "python tools/check-warehouse-full-redraw.py",
+    "levels:build": "python tools/build-level-structure.py",
+    "campaign:scaffold": "python tools/campaign-production.py scaffold",
+    "campaign:tables": "python tools/campaign-production.py tables",
+    "campaign:audit": "python tools/campaign-production.py audit",
+    "assets:restaurant": "python tools/import-restaurant-psd.py",
+    "restaurant:check": "node tools/check-restaurant-layout.cjs",
+    "restaurant:assetscheck": "python tools/check-restaurant-assets.py"
+  },
+  "creator": {
+    "version": "3.8.8"
+  }
+}

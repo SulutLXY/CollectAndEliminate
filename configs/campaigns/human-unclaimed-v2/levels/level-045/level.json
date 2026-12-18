@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-045",
+  "number": 45,
+  "title": "河神与共享单车站",
+  "chapterId": "chapter-05",
+  "type": "一关短单元／民俗现代梗。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-044",
+  "nextLevelId": "level-046",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-045-045-npc-7e52fae1a1af",
+    "unit-045-045-npc-58098ae103b1"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-045/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-045/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-045/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-045/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-045/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 45 关｜河神与共享单车站"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-fb0652cccfbe",
+      "category-20b7a9d61dcd",
+      "category-eff1245e8bde",
+      "category-bae31d4fa8e3",
+      "category-c48625607f03",
+      "category-161972d81bb3",
+      "category-6a1db5c1a87d",
+      "category-0d1018990c73",
+      "category-8362011f8e6d",
+      "category-f8b0d11c8b7a"
+    ],
+    "keyPropAssetIds": [
+      "level-045-key-prop-01"
+    ]
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-045-045",
+  "unitStage": 1,
+  "unitStages": 1
+}

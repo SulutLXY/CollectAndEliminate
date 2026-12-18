@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-092",
+  "clips": [
+    {
+      "id": "level-092-clip-opening",
+      "phase": "opening",
+      "assetId": "level-092-video-opening",
+      "enabled": false,
+      "triggerId": "level-092-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-092-opening",
+      "fallback": "dialogue",
+      "brief": "居民愿意提供空间，但要求知道存什么、何时取走。一个大爷问能不能顺便寄存广场舞音响，被全体邻居拒绝。主角用明确清单换取信任，形成与总部“无主处理”完全不同的流程。"
+    },
+    {
+      "id": "level-092-clip-during",
+      "phase": "during",
+      "assetId": "level-092-video-during",
+      "enabled": false,
+      "triggerId": "level-092-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-092-during",
+      "fallback": "dialogue",
+      "brief": "居民愿意提供空间，但要求知道存什么、何时取走。一个大爷问能不能顺便寄存广场舞音响，被全体邻居拒绝。主角用明确清单换取信任，形成与总部“无主处理”完全不同的流程。"
+    },
+    {
+      "id": "level-092-clip-ending",
+      "phase": "ending",
+      "assetId": "level-092-video-ending",
+      "enabled": false,
+      "triggerId": "level-092-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-092-ending",
+      "fallback": "dialogue",
+      "brief": "最后一处分流点准备完毕，面馆老板儿子送来宵夜。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

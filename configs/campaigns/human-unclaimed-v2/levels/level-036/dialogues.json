@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "levelId": "level-036",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "unit-036-036-npc-4e26f20d8513",
+    "unit-036-036-npc-fec110038b2f",
+    "unit-036-036-npc-c2a6cab999e9"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-036-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "一关温情单元。 宠物医院住院部（兽医生前长期值班，也是其亡魂反复巡房之处，医疗用品和宠物用品丰富）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-036-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "空笼子轮流传出叫声，监控里只有去世兽医巡房。护士以为他舍不得医院，实际他守着最后一只没人收养的小猫。年糕把罐头推过去，又假装只是罐头滚了。马面问小猫会不会给五星好评，兽医说“不挠你就不错了”。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-036-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "特别遗物与收尾",
+          "text": "住院牌背后写着“找到家再划掉名字”的登记卡。护士收养小猫，兽医灵气完整离开。"
+        }
+      ]
+    },
+    "ending": {
+      "id": "level-036-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "failure": {
+      "id": "level-036-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-036-quote-001",
+      "phase": "during",
+      "text": "不挠你就不错了",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    },
+    {
+      "id": "level-036-quote-002",
+      "phase": "discovery",
+      "text": "找到家再划掉名字",
+      "speakerId": null,
+      "sourceField": "特别遗物与收尾",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "空笼子轮流传出叫声，监控里只有去世兽医巡房。护士以为他舍不得医院，实际他守着最后一只没人收养的小猫。年糕把罐头推过去，又假装只是罐头滚了。马面问小猫会不会给五星好评，兽医说“不挠你就不错了”。",
+    "特别遗物与收尾": "住院牌背后写着“找到家再划掉名字”的登记卡。护士收养小猫，兽医灵气完整离开。"
+  }
+}

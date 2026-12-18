@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "levelId": "level-071",
+  "name": "无主灵气库生活物品区",
+  "brief": "无主灵气库生活物品区（被抽走核心灵气的特别遗物原物集中储存，残缺亡魂只能在箱旁重复生前动作）。",
+  "singleInteractiveScene": true,
+  "designSize": [
+    750,
+    1048
+  ],
+  "designSizeStatus": "provisional-ui-slot",
+  "prefabAssetId": "level-071-scene-prefab",
+  "backgroundAssetId": "scene-9082996eff21",
+  "variantAssetIds": [],
+  "reuseCandidates": [],
+  "requiredRoots": [
+    "Background",
+    "Furniture",
+    "Items",
+    "Hotspots",
+    "StoryAnchors",
+    "Effects"
+  ],
+  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-9082996eff21/scene.psd",
+  "layoutAuthority": "scene-prefab"
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-041",
+  "clips": [
+    {
+      "id": "level-041-clip-opening",
+      "phase": "opening",
+      "assetId": "level-041-video-opening",
+      "enabled": false,
+      "triggerId": "level-041-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-041-opening",
+      "fallback": "dialogue",
+      "brief": "亡者被困在循环话术里，每天重复“我是你亲人，请转账”。真正的亲人声音恢复后只说“别转钱，先吃饭”。钟馗听完后顺手把自己直播间打赏功能也关了，马面评价“这才是反诈的决绝”。"
+    },
+    {
+      "id": "level-041-clip-during",
+      "phase": "during",
+      "assetId": "level-041-video-during",
+      "enabled": false,
+      "triggerId": "level-041-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-041-during",
+      "fallback": "dialogue",
+      "brief": "亡者被困在循环话术里，每天重复“我是你亲人，请转账”。真正的亲人声音恢复后只说“别转钱，先吃饭”。钟馗听完后顺手把自己直播间打赏功能也关了，马面评价“这才是反诈的决绝”。"
+    },
+    {
+      "id": "level-041-clip-ending",
+      "phase": "ending",
+      "assetId": "level-041-video-ending",
+      "enabled": false,
+      "triggerId": "level-041-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-041-ending",
+      "fallback": "dialogue",
+      "brief": "回收仓启动自毁，证据与话术纸鹤同时飞散。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

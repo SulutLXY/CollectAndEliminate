@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "campaignId": "human-unclaimed-v2",
+  "id": "level-095",
+  "number": 95,
+  "title": "不能丢一只箱子",
+  "chapterId": "chapter-10",
+  "type": "终局准备第 2 关／出发前检查。",
+  "battle": false,
+  "status": "planned",
+  "runtimeEnabled": false,
+  "previousLevelId": "level-094",
+  "nextLevelId": "level-096",
+  "uiProfile": "collection",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "old-carrier"
+  ],
+  "configs": {
+    "scene": "configs/campaigns/human-unclaimed-v2/levels/level-095/scene.json",
+    "props": "configs/campaigns/human-unclaimed-v2/levels/level-095/props.json",
+    "dialogues": "configs/campaigns/human-unclaimed-v2/levels/level-095/dialogues.json",
+    "cutscenes": "configs/campaigns/human-unclaimed-v2/levels/level-095/cutscenes.json",
+    "triggers": "configs/campaigns/human-unclaimed-v2/levels/level-095/triggers.json"
+  },
+  "source": {
+    "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
+    "heading": "第 95 关｜不能丢一只箱子"
+  },
+  "runtimeBinding": null,
+  "orderWaves": [],
+  "trayCapacity": null,
+  "completion": {
+    "type": "pending-review",
+    "requiredCategories": [
+      "category-5341f01887a9",
+      "category-4a2ca4695c26",
+      "category-ff462082af96",
+      "category-edf9f99e6fef",
+      "category-9439cde5a557",
+      "category-4476bc039bce",
+      "category-1d0fd5f9336d",
+      "category-b10cbce11a2a",
+      "category-63dd6318714a",
+      "category-8362011f8e6d"
+    ],
+    "keyPropAssetIds": []
+  },
+  "production": {
+    "scene": "scaffold",
+    "props": "planned",
+    "dialogue": "outline",
+    "video": "planning"
+  },
+  "unitId": "unit-094-095",
+  "unitStage": 2,
+  "unitStages": 2
+}

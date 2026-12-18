@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "levelId": "level-048",
+  "clips": [
+    {
+      "id": "level-048-clip-opening",
+      "phase": "opening",
+      "assetId": "level-048-video-opening",
+      "enabled": false,
+      "triggerId": "level-048-opening",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-048-opening",
+      "fallback": "dialogue",
+      "brief": "年糕被装入抑制变化的运输箱，临走只留下猫牌。马面承认举报，也发现总部准备直接拆解妖力。牛头第一次对他发火：“你想保我们，怎么不先问我们愿不愿意？”审计系统还在旁边提示“离职物品不得超过一箱”，被主角直接关机。"
+    },
+    {
+      "id": "level-048-clip-during",
+      "phase": "during",
+      "assetId": "level-048-video-during",
+      "enabled": false,
+      "triggerId": "level-048-during",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-048-during",
+      "fallback": "dialogue",
+      "brief": "年糕被装入抑制变化的运输箱，临走只留下猫牌。马面承认举报，也发现总部准备直接拆解妖力。牛头第一次对他发火：“你想保我们，怎么不先问我们愿不愿意？”审计系统还在旁边提示“离职物品不得超过一箱”，被主角直接关机。"
+    },
+    {
+      "id": "level-048-clip-ending",
+      "phase": "ending",
+      "assetId": "level-048-video-ending",
+      "enabled": false,
+      "triggerId": "level-048-ending",
+      "status": "needs-storyboard",
+      "skippable": true,
+      "subtitleSequenceId": "level-048-ending",
+      "fallback": "dialogue",
+      "brief": "主角抱着纸箱离开，猫牌在箱内发热，指向已经离开的运输车。"
+    }
+  ],
+  "notes": "每关预留关前/关中/关后视频槽，不代表必须制作三段视频；无成片前保持disabled。"
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "levelId": "level-081",
+  "actorIds": [
+    "player",
+    "bull-head",
+    "horse-face",
+    "niangao",
+    "streamer",
+    "unit-081-082-npc-86ec0f805c4c"
+  ],
+  "maxVisibleLines": 3,
+  "sequences": {
+    "opening": {
+      "id": "level-081-opening",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "类型／单一场景",
+          "text": "回访单元上篇。 原凶宅改造的安全科普工作室（旧报警器与主播长期设备共存，轮回云异常使周边灵气设备集中失灵）。"
+        }
+      ]
+    },
+    "during": {
+      "id": "level-081-during",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "剧情与梗",
+          "text": "主播以为原屋主回来，吓得重新开启探灵直播，却先检查燃气、电路和消防，弹幕反而怀念他以前“比较莽”。最后发现既有系统异常，也有一根真正松脱的电线，不能什么都怪鬼。"
+        }
+      ]
+    },
+    "discovery": {
+      "id": "level-081-discovery",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    },
+    "ending": {
+      "id": "level-081-ending",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": [
+        {
+          "sourceField": "关尾",
+          "text": "主播提出用直播网络通知各社区整理异常遗物，为终局建立民间收集网。"
+        }
+      ]
+    },
+    "failure": {
+      "id": "level-081-failure",
+      "status": "needs-script",
+      "lines": [],
+      "sourceBeats": []
+    }
+  },
+  "quoteDrafts": [
+    {
+      "id": "level-081-quote-001",
+      "phase": "during",
+      "text": "比较莽",
+      "speakerId": null,
+      "sourceField": "剧情与梗",
+      "status": "needs-speaker-review",
+      "note": "原稿引号片段，可能为对白、界面文字或物件文字；不自动当作完整台词播放。"
+    }
+  ],
+  "sourceStory": {
+    "剧情与梗": "主播以为原屋主回来，吓得重新开启探灵直播，却先检查燃气、电路和消防，弹幕反而怀念他以前“比较莽”。最后发现既有系统异常，也有一根真正松脱的电线，不能什么都怪鬼。",
+    "关尾": "主播提出用直播网络通知各社区整理异常遗物，为终局建立民间收集网。"
+  }
+}
