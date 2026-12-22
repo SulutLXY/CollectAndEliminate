@@ -79,12 +79,17 @@ test('a completed order drains exactly the required buffered amount on refresh',
   const result=collect(m,'c');
   assert.equal(result.completedOrders,2);
   assert.deepEqual(result.delivered,['c','b1','b2']);
+  assert.deepEqual(result.deliveries,[
+    {itemId:'c',orderId:'c',slot:0,fromTray:false},
+    {itemId:'b1',orderId:'b',slot:0,fromTray:true},
+    {itemId:'b2',orderId:'b',slot:0,fromTray:true},
+  ],'recipient is captured before the completed slot is replaced');
   assert.deepEqual(m.tray,['b3']);
   assert.equal(m.slots[1].kind,'hat');
 });
 test('temporary storage never clears three matching non-target objects', () => {
   const m = new CollectionModel(Array.from({length:3},(_,i)=>item(`p${i}`,'pot',i*300,0)));
-  for(let i=0;i<3;i++) collect(m,`p${i}`);
+  for(let i=0;i<3;i++) assert.deepEqual(collect(m,`p${i}`).deliveries,[]);
   assert.equal(m.tray.length,3);
   assert.equal(m.completed.length,0);
 });

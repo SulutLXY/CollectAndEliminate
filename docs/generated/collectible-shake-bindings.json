@@ -1,0 +1,24 @@
+{
+  "animation": "An_ShakeTips",
+  "levels": [
+    {
+      "level": "chapter-01",
+      "prefab": "assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab",
+      "items": 42,
+      "added": 42
+    },
+    {
+      "level": "chapter-02",
+      "prefab": "assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab",
+      "items": 99,
+      "added": 99
+    },
+    {
+      "level": "chapter-03",
+      "prefab": "assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab",
+      "items": 119,
+      "added": 119
+    }
+  ],
+  "authoredTransformsAndHierarchyPreserved": true
+}

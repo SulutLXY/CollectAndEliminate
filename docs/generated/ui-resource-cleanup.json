@@ -1,0 +1,1692 @@
+{
+  "applied": true,
+  "roots": [
+    "assets/bundles/Main_UI/ui-common/prefabs/common/OverlayRoot.prefab",
+    "assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab",
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionPage.prefab",
+    "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelsPage.prefab",
+    "assets/bundles/Main_UI/ui-message/prefabs/message/MessageDialog.prefab",
+    "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab",
+    "assets/bundles/Main_UI/ui-subscribe/prefabs/subscribe/SubscribeDialog.prefab",
+    "assets/bundles/ui-gameplay/prefabs/gameplay/GameplayPage.prefab",
+    "assets/bundles/ui-gameplay/prefabs/dialogue/DialogueOverlay.prefab",
+    "assets/bundles/characters/prefabs/bull-head/BullHeadPortrait.prefab",
+    "assets/bundles/characters/prefabs/ghost-service/GhostServicePortrait.prefab",
+    "assets/bundles/characters/prefabs/horse-face/HorseFacePortrait.prefab",
+    "assets/bundles/characters/prefabs/player/PlayerPortrait.prefab",
+    "assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab",
+    "assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab",
+    "assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level002.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level003.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level004.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level005.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level006.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level007.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level008.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level009.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level010.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level011.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level012.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level013.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level014.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level015.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level016.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level017.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level018.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level019.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-02/prefabs/scenes/Level020.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level021.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level022.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level023.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level024.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level025.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level026.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level027.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level028.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level029.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-03/prefabs/scenes/Level030.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level031.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level032.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level033.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level034.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level035.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level036.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level037.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level038.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level039.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-04/prefabs/scenes/Level040.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level041.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level042.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level043.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level044.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level045.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level046.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level047.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level048.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level049.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-05/prefabs/scenes/Level050.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level051.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level052.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level053.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level054.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level055.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level056.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level057.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level058.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level059.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-06/prefabs/scenes/Level060.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level061.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level062.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level063.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level064.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level065.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level066.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level067.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level068.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level069.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-07/prefabs/scenes/Level070.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level071.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level072.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level073.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level074.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level075.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level076.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level077.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level078.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level079.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-08/prefabs/scenes/Level080.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level081.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level082.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level083.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level084.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level085.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level086.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level087.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level088.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level089.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-09/prefabs/scenes/Level090.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level091.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level092.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level093.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level094.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level095.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level096.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level097.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level098.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level099.prefab",
+    "assets/production/human-unclaimed-v2/chapters/chapter-10/prefabs/scenes/Level100.prefab",
+    "assets/scene/PlayGame.scene",
+    "assets/scenes/Boot.scene",
+    "assets/bundles/Main_UI/Comon_Animation/An_AddDesktop_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_BtnClik_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_ComboTips_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_ComboTips_02.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_Gameflow_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_ShakeTips.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_Subscription_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_TipsAim_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_WindowOpen_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/TouchPoint_01.anim"
+  ],
+  "preservedAnimations": [
+    "assets/bundles/Main_UI/Comon_Animation/An_AddDesktop_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_BtnClik_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_ComboTips_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_ComboTips_02.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_Gameflow_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_ShakeTips.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_Subscription_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_TipsAim_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/An_WindowOpen_01.anim",
+    "assets/bundles/Main_UI/Comon_Animation/TouchPoint_01.anim"
+  ],
+  "removed": [
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/buttons/080_返回_文字.png",
+      "uuid": "4d4bd656-2f94-58f3-a64c-b8f42068d4fe",
+      "bytes": 2361,
+      "sha256": "57a52cc9c65837a0fa9fdfa0a7cb71df8bc7efdd1d6cbc7fbf99a90b20487802"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/buttons/081_遗物收藏册_文字.png",
+      "uuid": "e8b27daa-c4b9-5209-b8c2-54b8d178ebfe",
+      "bytes": 4190,
+      "sha256": "2b2c38e17a50770ac63dd241d35e0e53e0a530468db5b4b855ac513902e10454"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/019_旧饭盒_名称.png",
+      "uuid": "029ae16a-039f-5def-890c-f351a3e26ff2",
+      "bytes": 2342,
+      "sha256": "9f19321cbe7594738a7eaf9524581c84c9e9000af3fe44d3441eb877df02c4f8"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/020_旧饭盒_已收集.png",
+      "uuid": "9c7ecdbc-5328-5342-9407-33412c1089a9",
+      "bytes": 1956,
+      "sha256": "903af80771f0fd6b898471cdfe78164c834917e92a9176325633c3622c2dd6a8"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/022_红围巾_卡片空白底板.png",
+      "uuid": "ade53a97-0598-58af-95c7-eccaa548e9b8",
+      "bytes": 7616,
+      "sha256": "3379b02cc62d5c8d92032a8d31bfecb544015cf35699dccb847ee303ec7b024f"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/024_红围巾_名称.png",
+      "uuid": "b1b8e4e5-efaf-557e-96c2-45cab9d1ed5c",
+      "bytes": 2261,
+      "sha256": "31236340c71735a1f4aa90be1a4c05965987beea60dad9dfc69a8e9802a1c29b"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/025_红围巾_已收集.png",
+      "uuid": "7120a973-2eea-5466-81a7-8f5c45ef053c",
+      "bytes": 1946,
+      "sha256": "7d874d9ae4cb037266dca628ae8a32f019ebe19684c31617844742b70602d4b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/026_红围巾_绿色对勾.png",
+      "uuid": "7fa4c9a8-98a7-5dbc-9685-3c892bb33552",
+      "bytes": 1566,
+      "sha256": "e55f35d2570c1340e1a5f38ce386b593e484f82603f1540c1b01bd507726f20a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/027_发条玩具_卡片空白底板.png",
+      "uuid": "0582cf63-ea69-5f1d-b34b-daf017314bc7",
+      "bytes": 7444,
+      "sha256": "204946cabd8e7d3bcca4472cd9fe687d5f8637724834254fc54696e8069c8b8d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/028_发条玩具_图标.png",
+      "uuid": "e096fbdf-cd8c-58e6-bd13-9f98bc3698b1",
+      "bytes": 8436,
+      "sha256": "b3230c289a3db9240088946fc9bd8478722d20cf3e633d27fc67fbdd7efaa880"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/029_发条玩具_名称.png",
+      "uuid": "6ce69289-8c81-5a9c-bd71-289c8207ebd6",
+      "bytes": 2890,
+      "sha256": "0357a283742a39fb90e46cac20c12b19b9a7b6de82b939df35f1b6569cef9028"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/030_发条玩具_已收集.png",
+      "uuid": "f8eb75e3-7178-5538-9eb8-35f700c3026f",
+      "bytes": 1946,
+      "sha256": "519124083922838470ed4d961a1cb9ac47f0f4e0c7ca38359b8e753c7db9f620"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/031_发条玩具_绿色对勾.png",
+      "uuid": "ce233d7f-eae7-52e3-8d47-cf72225158c6",
+      "bytes": 1599,
+      "sha256": "e1cca61dbacdee2f9bbbbedcf67e29b7f9367b9e875b1fa608b68f5a54ad291c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/032_旧雨伞_卡片空白底板.png",
+      "uuid": "9ac343fa-acac-5838-ab19-25ebb1127ac6",
+      "bytes": 7059,
+      "sha256": "69552c7df9a3226e36094865cd3942daac7e2045f013947984fc86c4ee94d7f4"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/034_旧雨伞_名称.png",
+      "uuid": "b5b2101e-03a2-50a1-bd77-0a192800dad2",
+      "bytes": 2279,
+      "sha256": "90eabd094b2fca0f9e43f8e3a747ad0948a3b6402b08463fdded5621dbb6d4ca"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/035_旧雨伞_已收集.png",
+      "uuid": "f0aa5bea-7f2d-5d97-847d-88a330338d82",
+      "bytes": 1894,
+      "sha256": "1314e1118049ec5c607a46e2208973055d5427dbe6342225166ff2c1991b3e80"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/036_旧雨伞_绿色对勾.png",
+      "uuid": "9c66e6b6-0d79-5441-a932-1644cdfe9daf",
+      "bytes": 1577,
+      "sha256": "401aad0f1a869f4a908562003abf2f9bff7dbeb3a505c21bb9f7552646ab7323"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/037_搪瓷杯_卡片空白底板.png",
+      "uuid": "b6df9498-489a-5df0-871e-abedaccdaf5a",
+      "bytes": 6936,
+      "sha256": "5316fcf2fd8a93bef0b808220f2983fd7e029d8cb8784ae8356de8c6526ca721"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/039_搪瓷杯_名称.png",
+      "uuid": "9f96117b-dc46-5045-b72a-f6f7e52e1cc1",
+      "bytes": 2632,
+      "sha256": "d483de5dc8b5f34607f0970751769efbc7ac44b23aa964dd75dd3affb0a639ea"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/040_搪瓷杯_已收集.png",
+      "uuid": "00d6a650-5824-5864-8149-3c0e97447500",
+      "bytes": 1917,
+      "sha256": "9d3dccf81cdc1587d858d8f58dd250a4da1fecfc6fa8d3c204241d92c8cf00d8"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/041_搪瓷杯_绿色对勾.png",
+      "uuid": "afd29595-c3e6-5810-9899-aa2b56d4b239",
+      "bytes": 1602,
+      "sha256": "8acd2de1bd54c5c08f18ab4399855a71334c6ca4b0fbf20e710fd11cab387cf9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/042_旧车票_卡片空白底板.png",
+      "uuid": "aabcb406-957b-5021-9b7a-3bdd44c5f089",
+      "bytes": 6687,
+      "sha256": "53b8bdf46fd2bede02c9273d5e916185bba1f7ce3761eb02f4fe4fb72772dfc5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/044_旧车票_名称.png",
+      "uuid": "1fd500c8-d45c-5c5c-b13d-24ccd4e8f9e6",
+      "bytes": 2280,
+      "sha256": "27143fe20289f0564f0eb78f2ee9b1473e289d2322ff9fa06021c87a9eb5dc97"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/045_旧车票_已收集.png",
+      "uuid": "70376d2a-f0e1-50ab-9618-ca00290558af",
+      "bytes": 1940,
+      "sha256": "94af80f4810a57d7af473e840526b2e8276c6804611038c656275bc01380c107"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/046_旧车票_绿色对勾.png",
+      "uuid": "8201abeb-0495-5c71-a4eb-4ddacab3781b",
+      "bytes": 1569,
+      "sha256": "418f48d1697e166a4de6393db3b19589cccfe4ad329334c51fbbafcbdb2804b9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/047_布老虎_卡片空白底板.png",
+      "uuid": "6f054365-b261-5bc8-af78-708ea6a06863",
+      "bytes": 6107,
+      "sha256": "68e9c3890dfbcc451fec6976a42b97a460d68361409c412b66121ddb8d6aef3b"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/049_布老虎_名称.png",
+      "uuid": "0215264a-d32f-56a7-b711-a65b9fc0faac",
+      "bytes": 2483,
+      "sha256": "1512c1821e13edd3617532c584598618d4a7c63e0e1e5e95a40cab30f7cec87c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/050_布老虎_未收集.png",
+      "uuid": "0f41094f-830a-5e3d-8255-3fee04ef80b3",
+      "bytes": 1947,
+      "sha256": "e57b741f0b979d5b209c1802975ac2079fadc0e63177f122509d172f0799f81c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/052_旧相机_卡片空白底板.png",
+      "uuid": "0ddfaa71-e319-5657-89f6-76d1ddae48d0",
+      "bytes": 7749,
+      "sha256": "b0872314bd31b08b4dd55a9daf3e4398491c18ce9a3bc14ec7848308a5c19023"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/054_旧相机_名称.png",
+      "uuid": "9898a2c3-4e18-5388-b2af-d8be26f76acb",
+      "bytes": 2415,
+      "sha256": "35db29db049480390460d11c957f659566bb14f9af09f690b43561db8c0efdc2"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/055_旧相机_未收集.png",
+      "uuid": "ada3ab0a-506f-5bdf-b317-5e7262ad1e4b",
+      "bytes": 1966,
+      "sha256": "866e51113503fc239d2759baa3a78fd98d6641f5b37596fa279281c72b8f53c5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/056_旧相机_锁定图标.png",
+      "uuid": "0c26c50e-5e7b-560c-ba44-649c9cb72603",
+      "bytes": 1458,
+      "sha256": "828258e5db1a961bc53d9d3149f69b84f44ca9d4409e6ed68474ca3cdba4d3ab"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/057_留声机_卡片空白底板.png",
+      "uuid": "de14f6a8-fb7a-5eab-bae1-2efcf6428882",
+      "bytes": 7729,
+      "sha256": "60fa7bc94726ddf4ebf02dad345a1e2949480f0d7541140808833a3b339dc5c3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/058_留声机_图标.png",
+      "uuid": "230b747e-f18c-5a73-8eda-ec5d17363d2e",
+      "bytes": 6531,
+      "sha256": "280f6fb4a07cac8c2bb5043bda3377b1e9d70cc640f3e1f80b88681f17184564"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/059_留声机_名称.png",
+      "uuid": "2c70659e-eb3b-5119-ada3-5dbdebd62c45",
+      "bytes": 2433,
+      "sha256": "baa4ddb8814a8760be642a39dca1203f089eb1fe64cb671bfc30705799775396"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/060_留声机_未收集.png",
+      "uuid": "2418e248-5a34-53e5-8960-822a7c9b5879",
+      "bytes": 1940,
+      "sha256": "7d3bb69788aabf274005eada0cd242fb7fcb2ed26fe31b6232a7154db838d985"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/061_留声机_锁定图标.png",
+      "uuid": "1d098161-dc12-5d93-b6ed-e632b710558c",
+      "bytes": 1454,
+      "sha256": "3a44ec90a58f8ea6400d9fa4533b0753be4d1f17fdd364271dcad14e24eabf60"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/062_木梳_卡片空白底板.png",
+      "uuid": "340dc2d4-f236-5ba3-a517-8dec40252ca4",
+      "bytes": 6378,
+      "sha256": "ef0a0463df7332989e265c7d43410a0e1389e5512315f6d74fa633694e4cc385"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/064_木梳_名称.png",
+      "uuid": "d1f7a139-f2d1-58dc-97fb-9172c43b96a6",
+      "bytes": 1933,
+      "sha256": "74d64f9bcf19bffda4bf49e5ba3f0f224f9caad237cc1ac32b1fc52c6513019d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/065_木梳_未收集.png",
+      "uuid": "41758052-8625-589f-8db9-0bc7723d66b0",
+      "bytes": 1975,
+      "sha256": "8c756aa2f60aabf3f943fe739f5d37095fa194936d0fae906f4e01d29eb5e6f0"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/066_木梳_锁定图标.png",
+      "uuid": "3a72b903-cfac-5daa-9466-f453f6a37dce",
+      "bytes": 1461,
+      "sha256": "fdaf107f1fd2d53a1ea85daf843449cb7900a5a88c666facc3dc8a9318d18302"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/067_旧布鞋_卡片空白底板.png",
+      "uuid": "48cd3aaf-2e83-54df-933c-3dc834459394",
+      "bytes": 8209,
+      "sha256": "d984041fbc29d60ae945b35833d6a0c8008f16b466753d8e0601b79c335ff2b0"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/069_旧布鞋_名称.png",
+      "uuid": "b68da63e-ba4c-525a-9925-6db4f27c3e8e",
+      "bytes": 2326,
+      "sha256": "56013e845aaa5d5b14b498ca1ae2ba814be5ff24d4d0c5412199c31a6f1d0a7f"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/070_旧布鞋_未收集.png",
+      "uuid": "d7c939ff-783e-50b0-b93d-776e9dd4b8ec",
+      "bytes": 1978,
+      "sha256": "d02b8d88c912ea129bf4b2b4827ffcccccaeffe7a64174b8ca89fa538bb79968"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/071_旧布鞋_锁定图标.png",
+      "uuid": "8ab138bc-5e67-58b0-8c37-c2e70f71f29b",
+      "bytes": 1475,
+      "sha256": "52721d1a3bd31c2c35846f0f13af66e30fa179e464a717c0d01609468be8c968"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/072_铜铃_卡片空白底板.png",
+      "uuid": "a7ca6466-6a48-5a92-9422-e6f932ac9dba",
+      "bytes": 6261,
+      "sha256": "2048a40a0dbf2f02b389139adb9b847b2f8492f91f459766a7ad6777c9ed1308"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/074_铜铃_名称.png",
+      "uuid": "ad43c140-feda-5cc2-90b5-677dbe033a74",
+      "bytes": 2102,
+      "sha256": "3d87cc819869f5870d207dea6fa6778bde5109b38fe69e0971e2aacd0732ce0c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/075_铜铃_未收集.png",
+      "uuid": "e5d0c1d2-d380-5a29-bd4a-fbb930bd16c5",
+      "bytes": 1998,
+      "sha256": "61e6f14b9521f8b9ec943109a844f86ae937cf662610939d66bd01d824ecdff8"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/cards/076_铜铃_锁定图标.png",
+      "uuid": "926d185d-6247-5301-8056-9481c248bee9",
+      "bytes": 1485,
+      "sha256": "6c9e972f7917f881a08fd5fa7ca12b2ac9eb5351eed426d3b4803e8eb78f9a23"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/002_页面标题_收集道具.png",
+      "uuid": "30ef2dec-34a0-5209-8066-688550b07313",
+      "bytes": 6060,
+      "sha256": "d9b4440b61259cf792784f326945c2b7770c93d26443266c09bdedd08b4ab3ff"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/003_副标题_每一件旧物都有故事.png",
+      "uuid": "60658f74-5e25-57ac-a82f-6067bc990ca8",
+      "bytes": 7184,
+      "sha256": "d9dab157fdf969320a170d520ed2e220b7e8be615939c3ff6f25055653846154"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/005_收集计数_6比24.png",
+      "uuid": "8a632340-6fd3-5aa8-b5b5-8d3c40b9ccd8",
+      "bytes": 3748,
+      "sha256": "b9748b53d245012b163b2f649d087b763a7e082e6ff0c87e9dfdff00f8708175"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/008_进度文字_25百分比.png",
+      "uuid": "37e032fb-7fe1-5530-8521-eca9367b6806",
+      "bytes": 1695,
+      "sha256": "c1409e2a869264c8c3a246f8545d29fc58f07abc2a5651b342e8a2fe65aaddde"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/012_奇趣物件_未选中底板.png",
+      "uuid": "ffcdf2ce-14c5-5213-9575-a1ef82fd5a1d",
+      "bytes": 3420,
+      "sha256": "948818b9a1f5f3bb893f848fdcbcacee5dda11090778432ec578912c3ae0d641"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/013_全部_文字.png",
+      "uuid": "2d5c4fc1-94ff-538f-8257-9afe0cb6e93d",
+      "bytes": 2529,
+      "sha256": "62d6e7bad4328049126d972c41b4f28a6679326e5e5eecc5758ce4cb9ffcf362"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/014_日常旧物_文字.png",
+      "uuid": "0a0a7711-4fd0-5c86-a565-7ed09042ad83",
+      "bytes": 2953,
+      "sha256": "c14b74810461ece2bdee7a33b4e21acb2306ff6be745945c755d014dbc4689f5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/015_奇趣物件_文字.png",
+      "uuid": "04e5d563-b1fb-5774-853c-fe213ef96e0c",
+      "bytes": 3294,
+      "sha256": "39bfe9993e3fa3b30a6f1123f808dfcfdacf4aa402a4ea70ac6315dc951aed1a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/077_收藏册_操作提示.png",
+      "uuid": "a1336019-9b30-5dd4-ae8d-4798265ef139",
+      "bytes": 5873,
+      "sha256": "50f8d4b5f4f022512159380d1741495baff8e7a323a3a4c6c9db1453c90823eb"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/018_分享游戏_文字.png",
+      "uuid": "377702da-d528-5e47-8c3f-c77807adf4bd",
+      "bytes": 5009,
+      "sha256": "0dcc1a308523d37f5bb3e6d131001f739acc66e3af597679616eb5fe99b3c9dd"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/019_收藏游戏_文字.png",
+      "uuid": "5b0bd8d1-e72b-5478-a25f-246623a7945d",
+      "bytes": 5198,
+      "sha256": "20417efcaacf37f4069abccaef8fe5a45a9ad6f8ae704a5cff5ba5882d422418"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/020_七日签到_文字.png",
+      "uuid": "0ab44b7a-d7ea-5d1b-ab93-1bfeadbb5dbf",
+      "bytes": 4329,
+      "sha256": "1907443b336075b060248c06b575259f232b2bc3b4eff8f7413b577ce75eabd1"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/022_订阅有礼_文字.png",
+      "uuid": "357c76eb-5e3d-5d23-af4e-95fe4a260f61",
+      "bytes": 4558,
+      "sha256": "49648e86ab95d73556e1b984fa5a78814367037c99b94ec645840564461190b4"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/024_开始游戏_文字.png",
+      "uuid": "70f002ed-57e7-57be-b0f2-aada392896d8",
+      "bytes": 12693,
+      "sha256": "7cd6e5f230b04346af8a177cf753723e3392716ce022194c4a1daa558d170443"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/031_排行榜_文字.png",
+      "uuid": "17e677b3-a679-5125-883c-9e4564709c14",
+      "bytes": 4906,
+      "sha256": "c5603e8a8450727e4f649b2962407cebf3c24e0dfc1faa563821114c0cbff428"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/032_收集道具_文字.png",
+      "uuid": "136c4946-81b9-53e0-acdd-c7b490d168c0",
+      "bytes": 6102,
+      "sha256": "ab0193d4297c4c6022f6a63556dea06332ecfb55d6f38b5fd064bb64545f726f"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/buttons/033_关卡列表_文字.png",
+      "uuid": "cbe340cc-20e8-5ba3-9dd4-4df16e11280b",
+      "bytes": 5640,
+      "sha256": "969bce36196323aa5f735aa2ca372043a294d8beb55f2ac4fe970ca11f610f57"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/illustrations/006_称号_搬家新人.png",
+      "uuid": "846fb6d9-d909-5eac-98c1-665a037409f4",
+      "bytes": 6959,
+      "sha256": "4649319f12d70413680dea75bbfedc09e96ea9ac20e45fc65b9b0bf5a7098b41"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/illustrations/007_等级徽章_Lv12.png",
+      "uuid": "c46fefc2-cf96-5b89-84f6-43c317257693",
+      "bytes": 4539,
+      "sha256": "21b7b8491b5418c63f620165a9f30ce154c0dfd3f187720aa370beca229edd57"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/illustrations/009_金币数量_1280.png",
+      "uuid": "ab56ab38-3604-5bc6-9668-67c324da0b2e",
+      "bytes": 3134,
+      "sha256": "c7a4f9ef0de6a0977fd13d2ed0ab749d4730943011bda65b744983f0dad00b89"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-home/textures/panels/014_关卡标题_第12关夜班搬迁.png",
+      "uuid": "f833ef04-ba25-5ffa-b0b4-bbce79345560",
+      "bytes": 8525,
+      "sha256": "68ddc0476275d71b1af1e279c49739af1211c029b6ee3dc23eccfd5cf899d00e"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/buttons/108_上一页_文字.png",
+      "uuid": "e1bea1b1-9807-520a-b758-934fec05a19a",
+      "bytes": 7001,
+      "sha256": "a7522fad8e43eef721fa236ea3d819d8ba29d7a7472e75440e8102af2180c7de"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/buttons/110_下一页_文字.png",
+      "uuid": "1de197fe-e1d0-5ede-a1da-93afd56b865c",
+      "bytes": 2305,
+      "sha256": "0b135fbe31b3c05c847d7c1434130a1155abdd4219dceb023530b7ef0812fe19"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/buttons/111_页数_1比27.png",
+      "uuid": "94ad0f41-14d5-5595-bf61-98eff7c5c134",
+      "bytes": 2174,
+      "sha256": "ed3ba93132bc7e5e361008a1253ba13e40fe7e58f8cc320fed8e87b4efc4f1d5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/007_第1关_编号文字.png",
+      "uuid": "de1ff213-c6df-5b5d-a595-ce7905de8d73",
+      "bytes": 2500,
+      "sha256": "013371a8b07d0e5c2b0805455232cdf31c1ab80a76be4f9d54df363a2b7a7e7a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/008_第1关_关卡名称_入职报到.png",
+      "uuid": "5570a803-8d05-5456-9196-8b23cafbf3f1",
+      "bytes": 3709,
+      "sha256": "b12f18a4a8e468424dc1de248aade3a2eddf6e92602772704f9489ca4be60604"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/009_第1关_星级1_点亮.png",
+      "uuid": "7c3ee8e7-0303-5f39-8202-714eb40f1cad",
+      "bytes": 1745,
+      "sha256": "cad4a42a9603a8267d9dfc9e5da41ebf7fdbbb8e2b144ac07d350483050d9bde"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/010_第1关_星级2_点亮.png",
+      "uuid": "76330ade-b247-5fed-9f84-3ac6b38eca22",
+      "bytes": 1756,
+      "sha256": "3bc15dfb3b78d1053eb9cb670ee943ac3ec94205676556421df6c1d1799126d2"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/011_第1关_星级3_点亮.png",
+      "uuid": "e867e631-5fcc-5c14-ab63-ff73067126c4",
+      "bytes": 1754,
+      "sha256": "d60f6002df004e8927c5aba668da87599c767e12a481175a8e99be2f013dcf56"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/012_第1关_用时空白底板.png",
+      "uuid": "635ce049-3d75-5dcc-a7a4-e93685020a0f",
+      "bytes": 2543,
+      "sha256": "aa956d023c2424fcf395edd44edc62de9cf74e705fb29f6771914ed981fefcc6"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/013_第1关_时钟.png",
+      "uuid": "7ef6cb5c-c304-585e-ad20-13387bee6b9c",
+      "bytes": 1637,
+      "sha256": "a8578ffc886e03e427ade146ade9e3659b8539e598df911a8357aaa679b907e7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/014_第1关_用时.png",
+      "uuid": "bf336107-1096-50ee-88e9-69b62755d1fb",
+      "bytes": 2225,
+      "sha256": "f316dd7e75c598f592a870daab1ac9443bfec420a7c4c9d172bbf9d4bfde7f7a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/015_第2关_空白卡片.png",
+      "uuid": "550483fb-db86-5527-9024-e8c66f330b90",
+      "bytes": 6812,
+      "sha256": "bc0f33f2d45c9afc8653776c4c8e2a18b352fc69f473367b6ce4e338aee8d51d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/016_第2关_空白红色编号签.png",
+      "uuid": "1a379a56-ec75-535e-b196-1f9808e17297",
+      "bytes": 1890,
+      "sha256": "8a6fba2faf393fa07d12c8ca24293bb7a98e9599c46970f495b7caf5a81aa509"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/017_第2关_编号文字.png",
+      "uuid": "ce78330e-6b4b-54fd-bb5f-283e08ffd292",
+      "bytes": 2689,
+      "sha256": "e4f6fcb9902757539c98470f715f4becf2003395566665b328a493f21e4e0aa9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/018_第2关_关卡名称_谁的房间.png",
+      "uuid": "654eb54c-c34a-51c8-b768-8c892ebf113d",
+      "bytes": 3895,
+      "sha256": "624b19b200517469465bfba47098f4f36a664169370281c48034e48aa0234130"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/019_第2关_星级1_点亮.png",
+      "uuid": "d224c0a2-cd3e-5377-a491-d47914bb4c8f",
+      "bytes": 1772,
+      "sha256": "9dfc15d242727f02f298b981fc9ed808e80900134c7e1d71f3cd5c78c1abc4e2"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/020_第2关_星级2_点亮.png",
+      "uuid": "d8f9df76-ebf8-5d24-a1ae-2035504b3a28",
+      "bytes": 1717,
+      "sha256": "b8891739bf15cb80b17f8a8b4745279a3e64dbb02a9e7ec9fb3566a1c884c068"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/021_第2关_星级3_点亮.png",
+      "uuid": "028f9250-5b7b-546c-a4f6-af217dad15e9",
+      "bytes": 1752,
+      "sha256": "c30fc6be71af3a70b815425414eb0a75bd5140383d7f6a53783ab67b23f61add"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/022_第2关_用时空白底板.png",
+      "uuid": "3db59e19-859c-5e8b-815e-26d248225bc0",
+      "bytes": 2482,
+      "sha256": "f7db10efcee9f6e72074eb25b324444a06dd6503805a07691888a1f403a3ecbd"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/023_第2关_时钟.png",
+      "uuid": "7bfbaf4a-ddd7-539d-9a7f-f1a9216984d7",
+      "bytes": 1637,
+      "sha256": "ce0df1d4e11befb24938d2e64b08d9ee604e4a31dab7748f6d3534596ac8f31f"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/024_第2关_用时.png",
+      "uuid": "18940c82-54be-5900-bad9-66979bd0fd50",
+      "bytes": 2005,
+      "sha256": "4da4327c6645bb8a68a0c65a407a64f3adbd47f7d0d6a27379979c20503e989a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/025_第3关_空白卡片.png",
+      "uuid": "0c2ea898-a76f-562a-bcbe-93b1d13b70c1",
+      "bytes": 6498,
+      "sha256": "86155cc9ad629310ecd3f842fb44cdc50c53df1e9addbd377da46b6557b9cd32"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/026_第3关_空白红色编号签.png",
+      "uuid": "6d609ff7-83c6-5472-ac1f-36007a8818de",
+      "bytes": 1961,
+      "sha256": "d111054b418e2e104a1b48fb706db0f74a5054995efbb9ede855183ef93723bc"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/027_第3关_编号文字.png",
+      "uuid": "d6b6a0e5-282d-5378-a789-31f3c1fab9c4",
+      "bytes": 2696,
+      "sha256": "b908eac242d66bc8c4aa5963934ddca01e9a475b8a2d40eca9a55fce7d6d860a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/028_第3关_关卡名称_混乱客厅.png",
+      "uuid": "13b13df0-59f4-53fa-8eb9-7196f70e559b",
+      "bytes": 3778,
+      "sha256": "ff29696d7d2377ad8623f297c28debfe5ffaa558e85eda0bff8b15a28c31b2d5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/029_第3关_星级1_点亮.png",
+      "uuid": "aef0996e-c36a-5fe3-860f-981972990b4b",
+      "bytes": 1729,
+      "sha256": "74cb0958841d22413d7314fd453a8e576bca9d1c4322834eb63246af7247334b"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/030_第3关_星级2_未点亮.png",
+      "uuid": "5957cea2-25e2-5697-9387-c35438f197dd",
+      "bytes": 1432,
+      "sha256": "5d038a7564d5c0bde4285ca13e6206eb206dda70a17dfe11fec4efe91f26c4c7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/031_第3关_星级3_未点亮.png",
+      "uuid": "f5b01e82-df3f-5497-beaf-aba80681bf1c",
+      "bytes": 1427,
+      "sha256": "300fe1dd8ab52abf0f83d1a22a78ed7ec8be94fbf14d345172220d613d73d66a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/032_第3关_用时空白底板.png",
+      "uuid": "e342d650-7ceb-50ac-b755-c651bb8b0fa3",
+      "bytes": 2505,
+      "sha256": "ce49eda32002b231b87527a8c34f9e5cd75bbadfb83bf24abc503fedb8b744d6"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/033_第3关_时钟.png",
+      "uuid": "1b2939d7-e42a-5124-9ab0-6062b1c9d7c2",
+      "bytes": 1640,
+      "sha256": "553fd20d01fe37c3a867d30a3d7fd380882fff62ac56cf8378d1025e0cfba002"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/034_第3关_用时.png",
+      "uuid": "3c19ba7c-193a-5389-b8ba-76ea5a8db2b8",
+      "bytes": 2002,
+      "sha256": "5c9bc0453069f72e5f85fe79d066163b38aadcc48c5c309e7c0e040c4b2a02a6"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/035_第4关_空白卡片.png",
+      "uuid": "e8b2070a-cc6a-56f9-894e-a65152253c1a",
+      "bytes": 6632,
+      "sha256": "22721f6a65273f52f37f6b8ae2567d5d4ebb29b107799d774a417130062adbd0"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/036_第4关_空白红色编号签.png",
+      "uuid": "f81ff7d4-0612-563a-9690-9828a1cb7b3e",
+      "bytes": 1867,
+      "sha256": "24d8caac906fc640fbe81b7cd7ad6563de12abb154b8bea87dc5ed9253597ac7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/037_第4关_编号文字.png",
+      "uuid": "a85f4024-260e-5d62-b095-a52ee9eedb80",
+      "bytes": 2529,
+      "sha256": "956d0d0170954054b47c84232dcd0b94880854d06be817b7ccb4159b3aa4dc7b"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/038_第4关_关卡名称_顶楼阳台.png",
+      "uuid": "92c1b8af-1be0-5f5c-abc2-0bab37511519",
+      "bytes": 3848,
+      "sha256": "6fecc61ea2fddb721f5a3e60347abe81ed52717a959d57846a1f29095f249950"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/039_第4关_星级1_点亮.png",
+      "uuid": "2ebeccf7-a07d-50ba-a656-16296c441d3d",
+      "bytes": 1754,
+      "sha256": "9b5a853546dc30920dafbbd11fb9fe51ca7099ff62edd663051c45dccd2a08b1"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/040_第4关_星级2_点亮.png",
+      "uuid": "aadde2a9-b6b7-5150-8876-827e649a04c4",
+      "bytes": 1759,
+      "sha256": "95da4fd07d3acea902ccdff0b5c1b5875d9488042f63a1fb1c2d258524ad683c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/041_第4关_星级3_未点亮.png",
+      "uuid": "c0665686-329d-5c9b-96ba-0c1b726d7d64",
+      "bytes": 1440,
+      "sha256": "451223c1a21b0aa877593ba17256604cb9d12354c838a025b5ceb007dd41e3c4"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/042_第4关_用时空白底板.png",
+      "uuid": "30892346-fd21-5381-8258-b57552edaa9f",
+      "bytes": 2399,
+      "sha256": "f4d5cf709a37eb176e51a081ef0806dda67f9fca719b2e0e16ae83aae9ca9a9e"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/043_第4关_时钟.png",
+      "uuid": "ac448763-7d6d-55c6-b0a8-4b6e3b749e2a",
+      "bytes": 1464,
+      "sha256": "6f1417875c9fcdbc4d4695cc1f55906a3fad4249c99259e5c65dbb4f19de457c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/044_第4关_用时.png",
+      "uuid": "f7bd31d9-026d-56fd-a3c3-fdba1ef44835",
+      "bytes": 1871,
+      "sha256": "6601e403eeaba91a3a53d9bcfa87422e09f60de01fb88d7d53d03e56d85c0f60"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/045_第5关_空白卡片.png",
+      "uuid": "56498c4f-768a-52ce-af71-58fcf67db663",
+      "bytes": 6473,
+      "sha256": "fa1280f269a7ff289292e698b007699a243b411026d75d183237b6311c0dcc04"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/046_第5关_空白红色编号签.png",
+      "uuid": "7d30b781-0642-52a0-8494-638e1030844b",
+      "bytes": 1953,
+      "sha256": "7bbf49d413ff6abae3c3b0faed88a1f78b1be6507ee74846528fff207a0af74d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/047_第5关_编号文字.png",
+      "uuid": "1c88586d-b478-5c6d-be40-d29aab4ef062",
+      "bytes": 2654,
+      "sha256": "4f3c82afbf1fadd189d686f57357855f6c7c8325a4f4d00aad9d1d1d4d88c1a2"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/048_第5关_关卡名称_夜班宿舍.png",
+      "uuid": "c6bae37f-5860-5b09-9385-bcd48e073658",
+      "bytes": 3967,
+      "sha256": "bcd9e66e8e64a66d8cb09b31738ca2a3d62c30f6651a573611dd1bae415253ad"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/049_第5关_星级1_点亮.png",
+      "uuid": "2ccbb382-36a7-5a32-8b51-526c52c48c54",
+      "bytes": 1756,
+      "sha256": "567769605f94af5aa2acf0994d7e01ba857f81e18bf16c2e38b673877ba4c412"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/050_第5关_星级2_未点亮.png",
+      "uuid": "fdf51e18-6cd1-50b1-a6bc-eade707832ba",
+      "bytes": 1451,
+      "sha256": "c51281c24b7ee15cc24107c62661d0717177fdb7f2cb23175d118df73ee96361"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/051_第5关_星级3_未点亮.png",
+      "uuid": "3a8887a8-7ff7-5db5-9f3e-240758623f42",
+      "bytes": 1444,
+      "sha256": "d3f67791ba10b707dc2b94c8cc91aa818850266f5a4d7045d8c0de6d980d2f65"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/052_第5关_用时空白底板.png",
+      "uuid": "0473432f-1b67-5cef-80be-52dfff22f266",
+      "bytes": 2332,
+      "sha256": "eff71cbbb04d1c9671d60f319cd46b2e8946290bdfa8b081057ae6fdd8978cc4"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/053_第5关_时钟.png",
+      "uuid": "4108dbbf-bfe7-5004-88be-40ccbc8e911b",
+      "bytes": 1468,
+      "sha256": "22d6a9076558b6f0274001b2d4b92e6677eace76309fe7e70ead39b2d1e6ca54"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/054_第5关_用时.png",
+      "uuid": "50fe04a3-9419-5e55-9b66-da1557f9bb55",
+      "bytes": 1901,
+      "sha256": "e392ec3ab0e89c7f95beaa37ac1eaf42c32865448cb708fc29d5a14e29d5974e"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/055_第6关_空白卡片.png",
+      "uuid": "f938c480-57d4-53e2-8852-8243134c3bd4",
+      "bytes": 6265,
+      "sha256": "1f02fd14956881a6be42f1288370dfb0ffc6dbc4d8798ba1d40e9f6a1318e9cb"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/056_第6关_空白红色编号签.png",
+      "uuid": "dacc1278-fe51-5bed-9a76-aefc76b028c5",
+      "bytes": 1955,
+      "sha256": "4bb5f50778239728e767511f3a47ad2b4463e16d59ee6504ec30dbc650909f49"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/057_第6关_编号文字.png",
+      "uuid": "5c1a5aad-0fbe-5d31-b519-df20044fd9ed",
+      "bytes": 2667,
+      "sha256": "5719d1395193472a53837de399076451a4bdf164c84676a106643bed8ac58a63"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/058_第6关_关卡名称_旧宅厨房.png",
+      "uuid": "20ffae67-c1ae-5115-b48e-0fe80fa725b3",
+      "bytes": 3678,
+      "sha256": "980e8411c5729cd8ad3e724119f4c44306f0853ef354e8ba94e639453738713c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/059_第6关_星级1_点亮.png",
+      "uuid": "040b7128-e959-5755-a30d-03880dbab879",
+      "bytes": 1754,
+      "sha256": "eb20aa9cbacab59219e9ac04311a021ae24f438b8cf7c8f07c009249e54b1dd9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/060_第6关_星级2_点亮.png",
+      "uuid": "0f4afde3-b55b-5772-a765-eecef4abaf55",
+      "bytes": 1710,
+      "sha256": "374b04800119664780402b3db53a13fc9018fe0317f6dc516d5e232115860a98"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/061_第6关_星级3_未点亮.png",
+      "uuid": "79e39324-5107-55f0-af76-f4b2b1ab3648",
+      "bytes": 1419,
+      "sha256": "09b69e57c4de6780bb3341e126689973ad87acbdbf4bca30748996c49ca2fd2f"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/062_第6关_用时空白底板.png",
+      "uuid": "1a5cfd43-4a00-585a-a4cd-71b69f973093",
+      "bytes": 2334,
+      "sha256": "4ecabb37467812d11eee34ceeedb847db11e60f20af84da722d7920a150d9409"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/063_第6关_时钟.png",
+      "uuid": "9e85d3f2-cd13-5b6e-ab35-318271814c66",
+      "bytes": 1462,
+      "sha256": "c9aa69e9783e096c92322c94cd3d0c494e3cc86927b18fd2432757b2644c37d7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/064_第6关_用时.png",
+      "uuid": "2edbcfa1-14d5-53a9-a383-bed10288cdee",
+      "bytes": 2049,
+      "sha256": "47acc7e7ffba4dd730481bfd91c68ef3cbc408e4bfc2588489178fa5e2ef05ec"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/065_第7关_空白卡片.png",
+      "uuid": "36915b8a-a4ad-5880-88e4-10f371c2ccbe",
+      "bytes": 5854,
+      "sha256": "95d328bab1e83796030f11ff708a365e2872a5ff3ba154515d7f4cc1dd3418d5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/066_第7关_空白红色编号签.png",
+      "uuid": "6ff70abf-8acc-578f-88dd-195c45d493ac",
+      "bytes": 2046,
+      "sha256": "15a7b3ac949c7626eeaee87aaa3ec03bfe18f7d914134056c1de447e5fe8362f"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/067_第7关_编号文字.png",
+      "uuid": "b95c330b-bb49-5e25-89c6-9bb84ef82da8",
+      "bytes": 2528,
+      "sha256": "b53e73d3e56c282430ae404df805066c18bd9d33039fd30d1291724d8cb78b09"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/068_第7关_关卡名称_地下车库.png",
+      "uuid": "aba2dee5-3ac7-53da-8876-729898b627ec",
+      "bytes": 3410,
+      "sha256": "62e7c6d19abfe2b7b6b44d8610bdbef9440fe1c9e284d661cbda0f6b3a0c0a85"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/069_第7关_星级1_点亮.png",
+      "uuid": "74d28f18-44c0-57ef-a192-e5dd044633b9",
+      "bytes": 1776,
+      "sha256": "f7b5396a46f06aff10a67bacd0f0a680b9429c8c1a007c707b1cd5c9535f360c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/070_第7关_星级2_未点亮.png",
+      "uuid": "ad22d532-c106-503c-8b78-e2d2c502f7f4",
+      "bytes": 1437,
+      "sha256": "04011a33c718ecd88b7c1927667a6e07d97df44f040666cf516a6618442206b3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/071_第7关_星级3_未点亮.png",
+      "uuid": "32328b80-3429-52a6-8d34-9e15706bc011",
+      "bytes": 1445,
+      "sha256": "8f184030b15cf62f94ca8b5632d49af4d2f6a25c208ca7d359e86055074b1ceb"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/072_第7关_用时空白底板.png",
+      "uuid": "bc4fedab-964a-59e3-829c-523ff2d4bfee",
+      "bytes": 2454,
+      "sha256": "cea3c19631bd6de26d5babcb9ff1f2395318c889fc05f9564c840cdb86849838"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/073_第7关_时钟.png",
+      "uuid": "85a977d6-7806-5605-ae2e-a75ca680e19a",
+      "bytes": 1659,
+      "sha256": "a04508fc54f90eb3dbc538cc318d4823b6509c7be2458d0179aad388c4fbc16d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/074_第7关_用时.png",
+      "uuid": "34e43047-9ea1-5b56-a0e8-1815f863ae0c",
+      "bytes": 1870,
+      "sha256": "7d3c1b52fc90f816d9b9aff8309e2676b92fdb51e514d7e73bdf134b67d0d9eb"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/075_第8关_空白卡片.png",
+      "uuid": "2d234764-ff57-5652-85d4-2a4f2006b4fd",
+      "bytes": 6717,
+      "sha256": "33bb26f20d7fa11dcfa958446cb19ce50dd1089dd544ba3bb2e8f04689b1bb3d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/077_第8关_空白红色编号签.png",
+      "uuid": "38391ada-5bad-5baa-9f97-ff8ba24bac2f",
+      "bytes": 2009,
+      "sha256": "5a928f435bccd7f35a3c224224b9f6c2ea8907495d0ab56311bc68d23a98d6c1"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/078_第8关_编号文字.png",
+      "uuid": "04554a6f-5ecf-50f1-a726-39dff381a84a",
+      "bytes": 2929,
+      "sha256": "0538c359064bb88a763137426065dcc1d4ddf15905e00fe54dfad7d4469876c4"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/079_第8关_关卡名称_遗落饭盒.png",
+      "uuid": "cc340898-7a3a-5be2-8afa-1a171e98e85c",
+      "bytes": 4289,
+      "sha256": "f7214205cef49dd02203b063e4ff6de0defc0d8701f6c26c8c4080f456f8b6b3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/080_第8关_星级1_未点亮.png",
+      "uuid": "378a0d8b-126d-5720-9f5f-26275aef2e44",
+      "bytes": 1450,
+      "sha256": "98226eba766d74f9114ff9dee1d142e87d15245c9345c0358f89522317d43d65"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/081_第8关_星级2_未点亮.png",
+      "uuid": "8811f116-a725-57cb-a330-4a5f667d2af8",
+      "bytes": 1426,
+      "sha256": "6ea2c71345e46e3a4e551b4852c345d50a47c6b8c095146f5d3a82417943e6c2"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/082_第8关_星级3_未点亮.png",
+      "uuid": "fcde3789-ce0c-5ef1-8e33-cb4c1af953da",
+      "bytes": 1431,
+      "sha256": "ecc1163dbc583827f3cc5c5f66b76572bb666f846d36ec24fdac334f42421961"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/083_第8关_用时空白底板.png",
+      "uuid": "8bd77c27-8b35-5aaa-83c4-d5e87320e184",
+      "bytes": 2434,
+      "sha256": "a6e1eba4e4588ec8f6c92ad8d848f5726c7cd672df2854d936d6d2bfefe2a3b3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/084_第8关_时钟.png",
+      "uuid": "2f8d4f48-8eb9-56ad-8eed-569553f2413f",
+      "bytes": 1679,
+      "sha256": "131261ff70c0bf2b2ec9ea9ad386315b96fdec238f3e9bcff311ea31a1dbb605"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/085_第8关_用时.png",
+      "uuid": "c30ac0ff-519a-5209-ac77-0e35e59fce47",
+      "bytes": 1379,
+      "sha256": "e20597e34ca0cf2932e11c3d8c0e6e1001469c0171cb58b6729077ff839db005"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/088_第9关_编号文字.png",
+      "uuid": "e3d88492-ae9d-5b1d-8fd1-2455bc56f8a9",
+      "bytes": 2493,
+      "sha256": "f322542fb8f1afb158fb6a2282d6be94074c507129d35b431bf110672fcf1a10"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/090_第9关_未解锁文字.png",
+      "uuid": "4a2b3a86-24c1-5bd6-8b01-98d45b032435",
+      "bytes": 3262,
+      "sha256": "379f484c68129210c5db6ae9a920cfd338a363b5c2768970beef3851a63b8d8d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/091_第10关_空白卡片.png",
+      "uuid": "2286afa9-c33c-512f-8432-abf04f62d3b5",
+      "bytes": 7249,
+      "sha256": "4de56938be3e0d9d1883971a4e13df5501fa5c6f66b903e938e5490da4b3c95e"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/092_第10关_空白灰色编号签.png",
+      "uuid": "4abc5159-f814-5d68-9f1a-b79cd28d4cdd",
+      "bytes": 2400,
+      "sha256": "591125bb70c0c1924d541eb11c658e611fe47119fec084d287c74d3bf8899f50"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/093_第10关_编号文字.png",
+      "uuid": "4d997d34-4791-5830-9bbc-0a6ff78ed8a4",
+      "bytes": 2634,
+      "sha256": "6f4e1c51d9e4dc58aec000a722d8cbb40363836fa60bd3ccac23a2744ef1e72d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/094_第10关_锁定图标.png",
+      "uuid": "7655c4df-3f8b-5b47-a674-c233131e9da3",
+      "bytes": 1846,
+      "sha256": "37781c94561a8c4a9a635124144afa3a5c1e6d596fbe040d2d0d917eb375e66a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/095_第10关_未解锁文字.png",
+      "uuid": "ac94d51d-2758-5408-9831-97e22dbaa486",
+      "bytes": 3309,
+      "sha256": "183981f780a0d857b36c679e5d96f9e57259158ed59300c2012acab6c44da920"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/096_第11关_空白卡片.png",
+      "uuid": "d0ee032c-4c4a-5731-86c7-ce4064f80fc3",
+      "bytes": 7079,
+      "sha256": "5026eb756e53bd044ab5ebaf9829054d3d41abb0301080aa90d78c071a63d3a7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/097_第11关_空白灰色编号签.png",
+      "uuid": "205d17d6-8a33-5e71-9a9f-5d20fc8b1bdf",
+      "bytes": 2400,
+      "sha256": "591125bb70c0c1924d541eb11c658e611fe47119fec084d287c74d3bf8899f50"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/098_第11关_编号文字.png",
+      "uuid": "d41699d2-7196-5834-aa91-0f222b75626d",
+      "bytes": 2496,
+      "sha256": "849d0ce43c199563ecb6a36296b2ffe3370c59f08ad7848e918d038874569cd7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/099_第11关_锁定图标.png",
+      "uuid": "e105bac4-cae1-56c2-ad46-42c3afdea8e5",
+      "bytes": 1895,
+      "sha256": "0650e7f8d23223dff17be690cf1297b0d18babfcd910532ba270c7dbe046196b"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/100_第11关_未解锁文字.png",
+      "uuid": "b535c39c-5f4c-5597-97fd-c1cdfc15025f",
+      "bytes": 3359,
+      "sha256": "041997e27b449035a8fe3900dcf727186523ca46b826a802a67d25a43593f733"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/101_第12关_空白卡片.png",
+      "uuid": "ab7879cf-8111-58cc-806d-0a2fd20c29fd",
+      "bytes": 7129,
+      "sha256": "8abc8eca6611fb870697b3788fcae57d80d84047b32e7bfaf6d644da41e78c15"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/102_第12关_空白灰色编号签.png",
+      "uuid": "02b7a6be-f74b-51c5-a969-517c028a66a2",
+      "bytes": 2400,
+      "sha256": "591125bb70c0c1924d541eb11c658e611fe47119fec084d287c74d3bf8899f50"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/103_第12关_编号文字.png",
+      "uuid": "348587f2-2515-5fb0-8ff1-b87085f7f29b",
+      "bytes": 2679,
+      "sha256": "870ffb94d8469ba1651bd32588fbb65169037b58bb7ad3171253bb6b632d652d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/104_第12关_锁定图标.png",
+      "uuid": "259754a6-b317-5e06-bcb1-78719b21db50",
+      "bytes": 1863,
+      "sha256": "fb18cfb9d290b66de87e288b3209c746ac93d63e7dd96ccce2fb311312359a78"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/105_第12关_未解锁文字.png",
+      "uuid": "81099572-0380-5fe9-bcce-382e74669861",
+      "bytes": 3337,
+      "sha256": "d61dd4a3a765e09f28d6f724c861559b04f243228804699c3e66e20f05e2888c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/illustrations/106_当前_纸签.png",
+      "uuid": "5e17983a-4cb6-5cb3-ae4e-886b274d757b",
+      "bytes": 2405,
+      "sha256": "3d628dfe20f9df29855ccb086ec2d51a84d56742729ad5d726a9667a048b33de"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/panels/002_关卡列表_文字.png",
+      "uuid": "92d60828-ea2e-5517-a925-b846912e25ab",
+      "bytes": 5829,
+      "sha256": "f1a64ab1e3ac44896e5dba3c5d6fc2f26f1609ee6e69c16adc0bdc04a89c81c0"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-message/textures/buttons/007_稍后再说_文字.png",
+      "uuid": "7cd345be-8cc5-5dbf-8f12-4728e0f37cfb",
+      "bytes": 3778,
+      "sha256": "a01770f6757024b43fcab3d853382948b48a9ba100e2190d97a6931df608ddc0"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-message/textures/buttons/009_前往查看_文字.png",
+      "uuid": "7bc33cf7-ebd7-592d-8a53-5c424b5608c1",
+      "bytes": 4120,
+      "sha256": "8e0b260d39d7e1b7c784a14712d60b8a644e65064019d2d62b9aea9ae3e148ae"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-message/textures/panels/002_消息提示_标题.png",
+      "uuid": "9c00292b-1248-5645-ba84-e9d3c8178ae8",
+      "bytes": 4319,
+      "sha256": "b744da968bb7a747796e00e5b581a14bf47ac759c2f73fafcba34022c9ddd046"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/buttons/047_每日登录提示.png",
+      "uuid": "dc31c25a-49ee-564a-8212-6965b3d7caa7",
+      "bytes": 3755,
+      "sha256": "60f2d00fb1e7cc4c85ac6835d4b6ae26708a1d5f43445b277312ed9aa8ff7061"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/buttons/049_领取奖励_文字.png",
+      "uuid": "4099c961-dbbb-5ea0-b833-12528e475fd6",
+      "bytes": 4950,
+      "sha256": "7883c859e108d039068ea0ba1d592f09f36ba5624345a6b2cb8055e8b851b203"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/007_第1天_文字.png",
+      "uuid": "5a6b26bb-f596-5ac4-8d93-6641f1a0dbbd",
+      "bytes": 1963,
+      "sha256": "97eef72ff0eab8155147633ab3c97da8f020542d6fe7896ae0fbad42f27aa191"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/009_第1天_金币数量.png",
+      "uuid": "c6859edb-5a62-5dc7-b8bb-d5d5defa6856",
+      "bytes": 2188,
+      "sha256": "6992ca705dd1b3f3499877946727410551098f80ef11159cdd1ca50794676329"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/013_第2天_文字.png",
+      "uuid": "1083a38a-52ab-586c-a102-2fc451476267",
+      "bytes": 2048,
+      "sha256": "080199edfd7da6903b8b38f8b5f18c94df2acc1b528a5582641e4a20a8290749"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/015_第2天_金币数量.png",
+      "uuid": "53c027f2-9a86-5cb3-84de-e509e8ad4f33",
+      "bytes": 2180,
+      "sha256": "1a006e797df61415eab8b8038b3bca53fcaa86c5f6ddc630ce882cea517a23b9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/020_第3天_文字.png",
+      "uuid": "13c04319-a123-5d22-b144-909cbdc0662e",
+      "bytes": 2493,
+      "sha256": "1cf6792ba0cafe95d90cd6f5721e1d53e5cb76ba76de04d8ee0b0119b2ad7686"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/022_第3天_金币数量.png",
+      "uuid": "f55514ac-89ac-5f0b-ab41-2d11fba74605",
+      "bytes": 2321,
+      "sha256": "fd0fd67f6e56ee3fb2433e289fcf058b6f288e1548bf09a330fc70ee3a1af742"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/025_第4天_文字.png",
+      "uuid": "65362657-78f3-589e-819f-21153f22dd84",
+      "bytes": 2298,
+      "sha256": "4e3fb70b729dac41bf3d0d1820d2a8e35de1244424f9f737e383e2266767fd92"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/027_第4天_金币数量.png",
+      "uuid": "f37197cd-f617-53a2-8efc-1f7ce3b22959",
+      "bytes": 2322,
+      "sha256": "704c75fa64263ea7c8cc8410124edbf6c8ef88199c4121e2e9f1e628c3582315"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/031_第5天_文字.png",
+      "uuid": "07fc92dd-5172-5f8a-8619-27314fa689ac",
+      "bytes": 2350,
+      "sha256": "2ce6ff67d716170c96f8c85ee2a4936103b05164f61dfba4e99c601beb13633d"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/033_第5天_金币数量.png",
+      "uuid": "15ba391c-e0f2-5d5e-b958-12ac76d9eaa6",
+      "bytes": 2368,
+      "sha256": "9e8307f7ce06f6bd3924f92978f42e2f3a9da028e3532a19b8980d7543b86c9b"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/037_第6天_文字.png",
+      "uuid": "2889dce1-a192-51e0-8578-a52b385fbe13",
+      "bytes": 2391,
+      "sha256": "71f5fb7594f23964dfeae3b5e9f217f347a1a45fd8366721648509750e01b2c5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/039_第6天_金币数量.png",
+      "uuid": "5e223128-fadb-50e9-ab4e-4febab34dc2e",
+      "bytes": 2367,
+      "sha256": "cce62e17d9e77c6bf133d52d65b493018b22efbef849bbe58ed3e2040654f2c1"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/044_第7天_文字.png",
+      "uuid": "bdd9b16e-e10d-528e-8d7a-43be4a99704e",
+      "bytes": 2241,
+      "sha256": "8f26baf77687604efcf7b8b47eb82a9574b3f4b1615a05fc92fbbadca0c24b18"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/046_第7天_搬家礼箱数量.png",
+      "uuid": "16149844-156d-5419-b4cd-2acccb855bbe",
+      "bytes": 3532,
+      "sha256": "139abb1960df7b22a5991adc24c7caae314edd1f61ca28ce6cda7a38d0943854"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/illustrations/004_已签到2天_文字.png",
+      "uuid": "2373bc5e-737f-5cda-acc4-b50f51af08c7",
+      "bytes": 2853,
+      "sha256": "8a530bf93c2820d75b8f020d3e4674c34280372292ebeb8ad97442f03a70fe65"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/panels/002_七日签到_标题.png",
+      "uuid": "94492e10-3587-5a31-941a-f897baee0dd2",
+      "bytes": 4050,
+      "sha256": "463f10027b7646f45dc0d91fd56159d275a530fbd10942b7da65323574706bac"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/buttons/016_奖励仅可领取一次_文字.png",
+      "uuid": "75db6b02-d065-5b95-bf06-08e80c95f62d",
+      "bytes": 3285,
+      "sha256": "9573af8555231a204478d7064491207dfca8f842adde463b9979e330dd6ed730"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/buttons/018_订阅领取_文字.png",
+      "uuid": "68a6f7b5-ff7c-584a-85a2-1c4b02db1db5",
+      "bytes": 4591,
+      "sha256": "35f5fb2595f9501a32a8d65a1c48fcf6567b8d393df80298dae7f6907d3e0ab4"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/buttons/019_订阅成功即可领取_说明.png",
+      "uuid": "d4a25ee9-d8e8-5207-ba74-1c661465f715",
+      "bytes": 3590,
+      "sha256": "bc855819104925d47ed1114dd7c47fcf960a26173bd721a33adc9503ac0e6a3a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/cards/011_金币_奖励数量.png",
+      "uuid": "1334e8d6-0ceb-5496-8abf-704e93ce4942",
+      "bytes": 2450,
+      "sha256": "72eec8177fc21958d0e8d10321923f1975699c802ba15ff9820a4f7b53b5649f"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/cards/015_提示券_奖励数量.png",
+      "uuid": "111a909e-f0c7-5670-a5e5-b2b57cf3665f",
+      "bytes": 2527,
+      "sha256": "352f7670185313b812fdb413c8cdcf39531d95edd6e92c2547371f4396c25fba"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/005_订阅搬迁通知_主文案.png",
+      "uuid": "4d860f8b-d5a7-5349-8ade-e4b2201a0d89",
+      "bytes": 10458,
+      "sha256": "0d098bc5339a3c1647a8a4d3096008a9e62d2dbade66fd46fd2b08dac956223b"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/007_首次订阅_说明文字.png",
+      "uuid": "a85ec6d2-ab7c-5905-a36b-ead7c187bc94",
+      "bytes": 5059,
+      "sha256": "6293c5763ad4616c4f755846da90832a8b5170dcd9dbc37dff52699f5fa962a9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-subscribe/textures/panels/002_订阅有礼_标题.png",
+      "uuid": "f09c5691-4206-5241-b2f0-8e5e481d3de5",
+      "bytes": 4032,
+      "sha256": "60fe52e53dda0c54df3f44a01e112f0ab65a18740aa1ca9e5b016d45057aed68"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/prefabs/gameplay/ScenePreviewPage.prefab",
+      "uuid": "9cad09a8-ec50-5c6c-8398-9d3e4bae9caf",
+      "bytes": 36971,
+      "sha256": "c9b780e76bf84974af5ad9f1538936b53b577af34f1e8120278669c6ccc2bb27"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/dialogue/对白_第一行.png",
+      "uuid": "3a12f4ed-9646-5ab1-8b70-e3d656b4b280",
+      "bytes": 10230,
+      "sha256": "0ea9eaf2eeaacb6b4144f8dda931d6074c3d5f5a0c2f58335f1fc1a161c5db73"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/dialogue/对白_第二行.png",
+      "uuid": "7180951d-200e-5e1e-9c9e-af28716b4f59",
+      "bytes": 8231,
+      "sha256": "29c59aa836bdd2858f7311b059c38c8b1fe3e24e6358ddc10eef60c7bf85f305"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/dialogue/继续_点击继续文字.png",
+      "uuid": "d931d173-1646-5f67-95c9-879aeccb3107",
+      "bytes": 2741,
+      "sha256": "f03c97b5d3afe108345eda20f30f77f101f80fcaf197eef4c175c5838f6afef1"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/dialogue/说话人_牛头搬运员.png",
+      "uuid": "e34718b7-ba12-50ab-8787-3e675cbbf0d3",
+      "bytes": 4863,
+      "sha256": "72c10cd1ff7d0ab29d2abc54c52ddad7e40664a13b22d4c88816a0ced06a987b"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/免广告_关闭圆叉.png",
+      "uuid": "d96647d5-de8c-520b-bbbe-dc4f25e15d20",
+      "bytes": 1667,
+      "sha256": "8103b0567b5e6bf1df5805ed4dfe9c967fc04d522badf724d998e4babd8ae1b3"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/免广告_悬挂木牌.png",
+      "uuid": "580f5645-dac6-546a-a0c5-640eaeafc66d",
+      "bytes": 1722,
+      "sha256": "85239695e295c36cae2ec49f34c7956aebfd42bcc0cc51e2b0e523132fe4320e"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/免广告_文字.png",
+      "uuid": "88ae2872-f062-52dd-b8be-ec74f1fc1f40",
+      "bytes": 2078,
+      "sha256": "a94ec120e34dbcc4449c765edc8dbcc741e423ca2538cd6b3c0692d5cd264ff6"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/免广告_无字纸牌.png",
+      "uuid": "c11b7312-df6b-5733-ab75-ffc7e09380e7",
+      "bytes": 2537,
+      "sha256": "3c762ccca60500161d5d537c19420078dee2498878c589252c1740d49b96c204"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/关卡名_盗墓古棺.png",
+      "uuid": "b7bc9547-0395-58f3-a844-ded603cfdcd8",
+      "bytes": 4513,
+      "sha256": "8eae843151c659570493af26135fdaf9d359b921f29a12dfeb640323d575566a"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/幽灵客服_订单员立绘.png",
+      "uuid": "39f73c04-2666-538f-b5b6-156619ee7082",
+      "bytes": 11266,
+      "sha256": "08a29c94b3a0f61764b3014396f29c9c04589b41fd05c658de371a8c29691d16"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/暂存格06_扩容次数乘1.png",
+      "uuid": "b4cbbcff-160b-5533-9c24-13171c9e1e68",
+      "bytes": 1537,
+      "sha256": "8cde12ebca2ac6e12ee6ebd2ba41f307f8918ff93c12fbfca7a37f7055f96c3d"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/暂存格06_扩容次数红底.png",
+      "uuid": "895bb027-b079-5662-8980-459eb33fe824",
+      "bytes": 1519,
+      "sha256": "c6b72670b9a6b3ef7dcaa36a2ebf8510071eea4e75c5dec0d75620803487e9be"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/暂存格06_锁头.png",
+      "uuid": "8a8efadb-3a06-5c95-9cca-3e227cd148b3",
+      "bytes": 2518,
+      "sha256": "995e277739f9182fa119b13af1ebc103628c1c43d1c72708266afa428957286c"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/第三订单_广告解锁文字.png",
+      "uuid": "983a9b25-50ec-5c91-b97e-56c55eaa6e87",
+      "bytes": 3133,
+      "sha256": "3b90171765b16b78496c4dd156aad522fbbd14c046c1771c3a7379a221956ca0"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/第三订单_视频图标.png",
+      "uuid": "c6b66f7a-4f29-593c-8918-4011cb60be68",
+      "bytes": 1499,
+      "sha256": "56ab376dccfb063394993fe3b3e273c7fcd77eaac289861bf081ffe1bb229c73"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/装满_中_文字.png",
+      "uuid": "310c878a-83cd-560a-81ee-95c777725327",
+      "bytes": 2209,
+      "sha256": "6939b0b7add68f9e9241553034cb6ba8566018aaaba45838d91a65be969030fd"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/装满_中_红色底板.png",
+      "uuid": "c2d733a2-c6e0-5e45-bd68-9fea0ab42db5",
+      "bytes": 2382,
+      "sha256": "10a7bb95d9a9a676ce204fd2820e3edbec04495c7ddb1c8d7d968c77fe91970e"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/装满_中_视频图标.png",
+      "uuid": "a7840910-562b-5c6d-8cb8-ae1c715924b1",
+      "bytes": 1370,
+      "sha256": "444ce66936de28343c7f3f76792e298b5ef1428cde21d0b99622b0443ecffba3"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/装满_左_文字.png",
+      "uuid": "f2dbe270-8b58-5257-bf5c-ba04e4e14613",
+      "bytes": 2245,
+      "sha256": "56e537b7375ece6939a956c676290609a2adae40f12654146f1211fd0065dd5a"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/装满_左_红色底板.png",
+      "uuid": "a5422459-544a-5497-bb07-ba5232f41d3d",
+      "bytes": 2354,
+      "sha256": "c975fe3eee0cbb4c286b095047d3ff875243ce824a504126bd6f2df0d60dc08d"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/装满_左_视频图标.png",
+      "uuid": "43f6b248-4a7e-5470-8e04-d06a72bd4c2a",
+      "bytes": 1359,
+      "sha256": "79abb7585a6d227b42fad843fa34a5e83a6ea8591967889170fc5da17f5ddc39"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/订单_中_无字纸板.png",
+      "uuid": "c8e8f096-3e0a-5d4f-a71f-ca2a12ef8f33",
+      "bytes": 4642,
+      "sha256": "2ecce52492cfec46c1fc0e0f1b178467dac91968506a2152c1216b3b01d738ba"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/订单_玉佩文字.png",
+      "uuid": "723340a8-71e5-5be3-b258-961446120d37",
+      "bytes": 2494,
+      "sha256": "5cc69a541fba46c85968d9ffd9ab953b0589e22b3f05ef72c1ae179bd948d6fb"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/订单_玉佩进度0比5.png",
+      "uuid": "86119eee-2038-5a1f-b9ea-918c69869aa7",
+      "bytes": 2288,
+      "sha256": "11df0fe5c598f6b5020eb9af521d6228cf48890c0cf019ff07956e1cfe5b96ae"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/订单_铜镜文字.png",
+      "uuid": "ffb14b46-fbd3-52f8-8bc5-ebfc7e01c60c",
+      "bytes": 2866,
+      "sha256": "6814cde271d8b2d23c5ef0db95076557fbc6579b7d841a3966fc9c92f5601ebb"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/订单_铜镜进度0比4.png",
+      "uuid": "c2fc9a80-6be0-50c0-b0a1-d1ca235d4cc9",
+      "bytes": 2177,
+      "sha256": "58f54e45d5931f14044fbc134e336459a9862d5a4af379da73364b5638eaac36"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/金币_数值加0.png",
+      "uuid": "8159413d-025b-537b-aa44-34f5032c629b",
+      "bytes": 1662,
+      "sha256": "99d85460087287546e3b65868008c7d6b2cb744b24c0b0c84e7ee4c6cd3c996f"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/金币加成_中_数量加9.png",
+      "uuid": "e98c47c0-ffe4-50e2-b65a-fcc94e0047c8",
+      "bytes": 1635,
+      "sha256": "655a4bab8d0fed99a11ff588659098c23a9dfa382990c15751a5df030462fa3b"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/金币加成_中_空白底板.png",
+      "uuid": "34a13532-5a1d-5e58-ba43-0e6e1dfaf2b9",
+      "bytes": 1157,
+      "sha256": "284c63b867028752ac0ec5bac63b6df5ba38da995ab702f17dfaaa604d5cc8a6"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/金币加成_中_金币图标.png",
+      "uuid": "ab114744-d8e6-5279-a981-1681208623fd",
+      "bytes": 2052,
+      "sha256": "7037eba6d950b0e40baf63d09c97f8ae0f272e5b35e31032bd15bf0ed78b891e"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/金币加成_左_数量加7.png",
+      "uuid": "98e763d9-bf27-5b7b-a406-aa789d55fdf5",
+      "bytes": 1584,
+      "sha256": "d6df7ad810e542db939c80ab27c1a83f34e6dab418ffb78ce8c7db0e5dfb915a"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/金币加成_左_空白底板.png",
+      "uuid": "04509288-d2de-5156-b234-a51aff7bff30",
+      "bytes": 1157,
+      "sha256": "284c63b867028752ac0ec5bac63b6df5ba38da995ab702f17dfaaa604d5cc8a6"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/金币加成_左_金币图标.png",
+      "uuid": "2beaa7aa-287a-5f2e-a2f0-2083468ee115",
+      "bytes": 2052,
+      "sha256": "7037eba6d950b0e40baf63d09c97f8ae0f272e5b35e31032bd15bf0ed78b891e"
+    },
+    {
+      "path": "assets/bundles/ui-gameplay/textures/hud/马面_订单员立绘.png",
+      "uuid": "487d616d-4ed5-5fda-bce2-9c48254358f4",
+      "bytes": 15087,
+      "sha256": "37a4f08142112a7b9cd71a3a4a80112073f283a6b0bd90d5e08fba13fce3084a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-message/textures/illustrations/005_提示正文_发现未登记遗物.png",
+      "uuid": "e89f442e-2b9a-540a-bd1c-bd00be227020",
+      "bytes": 12495,
+      "sha256": "2a2281a630efafcf828ab3ff9c8aa85f4f0a18336b2026cf5d1c589e39856d92"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/001_页面标题_刷纹底板.png",
+      "uuid": "4d92594d-e380-5191-97b1-c28d8e25121c",
+      "bytes": 2981,
+      "sha256": "6caa34468edc2b58a1c992fa9bb2b1326a456b56abd395eff1df811771396ebc"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/011_第2天_空白奖励卡.png",
+      "uuid": "c691c959-9c47-555a-9d2d-f9f3bae1f734",
+      "bytes": 2862,
+      "sha256": "c2c0edd597e0526dd459814478ae96094090948d7849b6a77b015b422615be2c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/012_第2天_无字日签.png",
+      "uuid": "0c701016-8b4c-591f-8439-95d277c7db95",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/014_第2天_金币图标.png",
+      "uuid": "78744580-24e7-5eb8-b85b-60caeccb3ab6",
+      "bytes": 3641,
+      "sha256": "1265fe3a1e48fa05a343126e785674a8c81712a7801b4108264ffb14f284dd1a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/016_第2天_已领取对勾.png",
+      "uuid": "2f544481-bfb1-5d6d-8e73-1cb99ea25a27",
+      "bytes": 1464,
+      "sha256": "807492de7ccba695c3ac044597a41be5177140cac9804b3073cae4ceaa3d8af7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/017_第3天_空白奖励卡.png",
+      "uuid": "ef20da08-dd1c-5c77-99aa-4648b8d3ecfd",
+      "bytes": 2475,
+      "sha256": "89bbbaeead7619f22b7e17f0b46a88fc3eebfc67c54c245070c1c1de07781248"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/019_第3天_无字日签.png",
+      "uuid": "9917e11a-339c-5a1c-8666-bd8d3facdd3b",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/021_第3天_金币图标.png",
+      "uuid": "e3862840-4c34-521b-8646-62bfbc97f15d",
+      "bytes": 4148,
+      "sha256": "5cbcbe45178381d7194e9b2b81ad3ee6a02ecec7cecb64c1cbcbd4299284bae5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/023_第4天_空白奖励卡.png",
+      "uuid": "f170e38e-ff7e-5595-bb5c-a7776588e263",
+      "bytes": 2542,
+      "sha256": "d5cf3417b93a5c589f5d2c287624241c661f5533f837ec8cc1a5e0678c13bb41"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/024_第4天_无字日签.png",
+      "uuid": "4bc447a4-671c-564d-9ca0-09dbdfa1b28f",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/026_第4天_金币图标.png",
+      "uuid": "813d1d34-1122-58aa-ac83-24f439808916",
+      "bytes": 3930,
+      "sha256": "023e8cdcd3e4558ae0e4557899208b657184ee2c11916c76889fbd4bb7b72c94"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/029_第5天_空白奖励卡.png",
+      "uuid": "fa418b80-994f-5a2f-9896-93302bd4c5e4",
+      "bytes": 2555,
+      "sha256": "a42b32ea27cbb2f82e866fedba9c62aa50e2ffe58c0940e397de209a96339da5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/030_第5天_无字日签.png",
+      "uuid": "baf15643-0557-56c6-b773-8c44f4824552",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/032_第5天_金币图标.png",
+      "uuid": "d4bb05a6-806f-505a-9cb8-29271f56c3ba",
+      "bytes": 4159,
+      "sha256": "c207b22d4b47442214373b0b61950761cc64ef2b1bbc27aefcaadff9c7c095c3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/034_第5天_锁定图标.png",
+      "uuid": "ce28c1d9-3659-5a42-b359-aac621ad780f",
+      "bytes": 1742,
+      "sha256": "f0e5c7bb1a756debcd4c0f776f85e1ead1c037dd1e15df0d45fe784466492da1"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/035_第6天_空白奖励卡.png",
+      "uuid": "f0b13da2-86d2-567b-9288-22cbb786ed26",
+      "bytes": 2677,
+      "sha256": "4c65b2499e14f3aa448509b68ec173eb5ec335d42b158ac0d995f9df05f80ee9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/036_第6天_无字日签.png",
+      "uuid": "a3399f3e-5b11-5feb-be46-39ce6d79b97a",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/038_第6天_金币图标.png",
+      "uuid": "2076b040-90cb-55bc-b455-540460edbcb2",
+      "bytes": 4135,
+      "sha256": "6ce9a130025d212a585fd7434c69945d2be38d8f839dbca94d11fa66f3d8eaec"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/040_第6天_锁定图标.png",
+      "uuid": "d333175e-2dfa-5366-b4a5-d047c368f309",
+      "bytes": 1707,
+      "sha256": "c71b4cadfb51a4f6d4920ada8ad224c348724ccb83cce7236cd69db9f19bc398"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/043_第7天_无字日签.png",
+      "uuid": "ef8c201a-4a18-5a07-9904-da90a90ec202",
+      "bytes": 2158,
+      "sha256": "46ef84d8f5047de9f6287a8afa59832b95adeb01d3fdb250af2aa9f36f6036e3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/076_第8关_当前红框.png",
+      "uuid": "c914e884-7e7a-55da-9fcc-7ddd159373fb",
+      "bytes": 1429,
+      "sha256": "388f93d1f84212fb0da64f790a46a4286a9577f67dea6e07b0182ba6957832f1"
+    }
+  ],
+  "removedBytes": 863806,
+  "backup": ".tmp/unused-ui-backup",
+  "removedThisRun": [
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/076_第8关_当前红框.png",
+      "uuid": "c914e884-7e7a-55da-9fcc-7ddd159373fb",
+      "bytes": 1429,
+      "sha256": "388f93d1f84212fb0da64f790a46a4286a9577f67dea6e07b0182ba6957832f1"
+    }
+  ]
+}

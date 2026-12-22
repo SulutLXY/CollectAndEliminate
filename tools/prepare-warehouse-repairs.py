@@ -3,7 +3,7 @@ from pathlib import Path
 import json,runpy,math
 import cv2,numpy as np
 from PIL import Image,ImageDraw,ImageFont
-R=Path(__file__).resolve().parents[1];O=R/'outputs/新仓库_逐件修复_20261218';B=R/'assets/bundles/level-warehouse'
+R=Path(__file__).resolve().parents[1];O=R/'outputs/新仓库_逐件修复_20261218';B=R/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 defs=runpy.run_path(str(R/'tools/warehouse-repair-outlines.py'));baseline=O/'导入前备份';report=read(baseline/'docs/generated/warehouse-import.json' if baseline.exists() else R/'docs/generated/warehouse-import.json');assets={a['assetKey']:a for a in report['assets']}
 INPUT_B=baseline/'level-warehouse' if baseline.exists() else B

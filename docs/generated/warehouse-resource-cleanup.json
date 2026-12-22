@@ -1,23 +1,154 @@
 {
-  "removed": [
-    "textures/shared/furniture/后排空铁架.png",
-    "textures/shared/furniture/左排空铁架.png",
-    "textures/shared/furniture/右侧空工具柜.png",
-    "textures/shared/furniture/空挂板.png",
-    "textures/shared/furniture/墙面日光灯.png",
-    "textures/shared/furniture/空推车.png",
-    "textures/shared/furniture/空木桌.png",
-    "textures/shared/backgrounds/家具周边墙地适配.png",
-    "textures/shared/props/卷状护垫.png",
-    "textures/shared/props/搬运毛毯.png",
-    "textures/shared/props/金属收纳箱.png",
-    "textures/shared/props/黄铜台灯.png",
-    "textures/shared/unique/挂板左工牌.png",
-    "textures/shared/unique/挂板中工牌.png",
-    "textures/shared/unique/挂板右工牌.png",
-    "textures/shared/unique/挂板左记录板.png",
-    "textures/shared/unique/挂板右记录板.png"
+  "scope": "assets/bundles/level-warehouse",
+  "classificationAuthority": "texture-folder",
+  "sceneHash": "04624eab07c226815554facc29634be2f1a6c5c317b6ce36ab211e25fe9de9f4",
+  "retained": [
+    {
+      "path": "textures/shared/props/key/原图_067_左架棕色钥匙套.png",
+      "references": [],
+      "aliases": [
+        "prop-6f72c17228e3"
+      ]
+    }
   ],
-  "retained": [],
-  "scope": "assets/bundles/level-warehouse"
+  "removed": [
+    {
+      "path": "textures/shared/props/badge/修复_后架蓝色挂扣工牌.png",
+      "uuid": "52cdaace-def2-5c15-97ab-09048438d443",
+      "assetKey": "props/修复_后架蓝色挂扣工牌",
+      "bytes": 71873
+    },
+    {
+      "path": "textures/shared/props/badge/修复_左架紫色工牌.png",
+      "uuid": "f52a2f24-2f9c-5ee2-9571-5daa046f93b7",
+      "assetKey": "props/修复_左架紫色工牌",
+      "bytes": 84539
+    },
+    {
+      "path": "textures/shared/props/marker/原图_035_后架顶层红尾笔.png",
+      "uuid": "bd701fbb-e7d4-5dc9-b253-f81ea5df5262",
+      "assetKey": "props/原图_035_后架顶层红尾笔",
+      "bytes": 18881
+    },
+    {
+      "path": "textures/shared/props/marker/原图_036_后架顶层紫色笔.png",
+      "uuid": "98055a92-a328-5445-853a-b23c3f8ea2bb",
+      "assetKey": "props/原图_036_后架顶层紫色笔",
+      "bytes": 17264
+    },
+    {
+      "path": "textures/shared/props/marker/原图_037_左架中层黄色笔.png",
+      "uuid": "f374cac8-7798-56cc-9ac4-440187851640",
+      "assetKey": "props/原图_037_左架中层黄色笔",
+      "bytes": 11507
+    },
+    {
+      "path": "textures/shared/props/marker/原图_038_后架中层青色笔.png",
+      "uuid": "c53fed73-31aa-5f23-a72e-68385ee826f3",
+      "assetKey": "props/原图_038_后架中层青色笔",
+      "bytes": 12372
+    },
+    {
+      "path": "textures/shared/props/marker/原图_039_左架下层绿色笔.png",
+      "uuid": "6255eb08-9392-52af-8ba4-f34cb5ab727a",
+      "assetKey": "props/原图_039_左架下层绿色笔",
+      "bytes": 15459
+    },
+    {
+      "path": "textures/shared/props/marker/原图_041_右柜紫色记号笔.png",
+      "uuid": "69be8de0-e7c7-5143-9130-9f5679fbd02b",
+      "assetKey": "props/原图_041_右柜紫色记号笔",
+      "bytes": 14644
+    },
+    {
+      "path": "textures/shared/props/marker/原图_044_桌面前左灰白笔.png",
+      "uuid": "bdca7270-bd88-5f89-a581-1975f7ccafba",
+      "assetKey": "props/原图_044_桌面前左灰白笔",
+      "bytes": 20387
+    },
+    {
+      "path": "textures/shared/props/marker/原图_047_桌下蓝箱紫色笔.png",
+      "uuid": "5e785e98-a16b-5600-82b3-6ca8dfe55fc7",
+      "assetKey": "props/原图_047_桌下蓝箱紫色笔",
+      "bytes": 16872
+    },
+    {
+      "path": "textures/shared/props/marker/原图_048_桌下蓝箱白色笔.png",
+      "uuid": "4a1f9fe3-bd87-56a0-bb61-62cc97fb5ec7",
+      "assetKey": "props/原图_048_桌下蓝箱白色笔",
+      "bytes": 13085
+    },
+    {
+      "path": "textures/shared/props/carton/认可_竖纸箱.png",
+      "uuid": "121ee03d-92e1-5518-bd53-f635c77d3c3b",
+      "assetKey": "props/认可_竖纸箱",
+      "bytes": 203821
+    },
+    {
+      "path": "textures/shared/props/glove/原图_050_后架上层防割手套.png",
+      "uuid": "924ecc73-721f-5e6c-8a24-86be65389d84",
+      "assetKey": "props/原图_050_后架上层防割手套",
+      "bytes": 136030
+    },
+    {
+      "path": "textures/shared/props/glove/原图_053_右柜白色手套.png",
+      "uuid": "f74dbae1-e97a-5f4f-aa76-e7cfc9518cfb",
+      "assetKey": "props/原图_053_右柜白色手套",
+      "bytes": 96995
+    },
+    {
+      "path": "textures/shared/props/key/原图_068_左架下层挂扣钥匙.png",
+      "uuid": "22e604e6-7212-5f95-be02-4527acf4c069",
+      "assetKey": "props/原图_068_左架下层挂扣钥匙",
+      "bytes": 57384
+    },
+    {
+      "path": "textures/shared/props/marker/原图_040_右柜白绿记号笔.png",
+      "uuid": "4c6016e6-8ebc-52e3-ab5e-b3e3fc3e4ff3",
+      "assetKey": "props/原图_040_右柜白绿记号笔",
+      "bytes": 16170
+    }
+  ],
+  "remainingPNG": 40,
+  "stock": {
+    "badge": 6,
+    "glove": 9,
+    "carton": 12,
+    "tape": 8,
+    "marker": 5,
+    "key": 5
+  },
+  "sceneInstances": 46,
+  "removedThisRun": [
+    {
+      "path": "textures/shared/props/carton/认可_竖纸箱.png",
+      "uuid": "121ee03d-92e1-5518-bd53-f635c77d3c3b",
+      "assetKey": "props/认可_竖纸箱",
+      "bytes": 203821
+    },
+    {
+      "path": "textures/shared/props/glove/原图_050_后架上层防割手套.png",
+      "uuid": "924ecc73-721f-5e6c-8a24-86be65389d84",
+      "assetKey": "props/原图_050_后架上层防割手套",
+      "bytes": 136030
+    },
+    {
+      "path": "textures/shared/props/glove/原图_053_右柜白色手套.png",
+      "uuid": "f74dbae1-e97a-5f4f-aa76-e7cfc9518cfb",
+      "assetKey": "props/原图_053_右柜白色手套",
+      "bytes": 96995
+    },
+    {
+      "path": "textures/shared/props/key/原图_068_左架下层挂扣钥匙.png",
+      "uuid": "22e604e6-7212-5f95-be02-4527acf4c069",
+      "assetKey": "props/原图_068_左架下层挂扣钥匙",
+      "bytes": 57384
+    },
+    {
+      "path": "textures/shared/props/marker/原图_040_右柜白绿记号笔.png",
+      "uuid": "4c6016e6-8ebc-52e3-ab5e-b3e3fc3e4ff3",
+      "assetKey": "props/原图_040_右柜白绿记号笔",
+      "bytes": 16170
+    }
+  ]
 }

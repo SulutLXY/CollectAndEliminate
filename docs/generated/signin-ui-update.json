@@ -1,0 +1,174 @@
+{
+  "binding": {
+    "changedThisRun": [
+      "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab"
+    ],
+    "changed": [
+      "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionPage.prefab",
+      "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionTabs.prefab",
+      "assets/bundles/Main_UI/ui-collection/prefabs/collection/RelicCard.prefab",
+      "assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab",
+      "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelCard.prefab",
+      "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelsPage.prefab",
+      "assets/bundles/Main_UI/ui-levels/prefabs/levels/PaginationBar.prefab",
+      "assets/bundles/Main_UI/ui-message/prefabs/message/MessageDialog.prefab",
+      "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab",
+      "assets/bundles/Main_UI/ui-subscribe/prefabs/subscribe/SubscribeDialog.prefab",
+      "assets/bundles/ui-gameplay/prefabs/gameplay/GameplayPage.prefab"
+    ],
+    "authoredWorldPositionsPreserved": true,
+    "sevenDayReferences": true,
+    "clickFeedbackComponents": "UiClickFeedback",
+    "idleBindings": [
+      "gameflow",
+      "subscription",
+      "addDesktop",
+      "tipsAim"
+    ],
+    "rewardFeedback": "comboTips",
+    "backup": ".tmp/ui-before-signin-bindings"
+  },
+  "removedThisUpdate": [
+    {
+      "path": "assets/bundles/Main_UI/ui-collection/textures/illustrations/001_页面标题_刷纹底板.png",
+      "uuid": "4d92594d-e380-5191-97b1-c28d8e25121c",
+      "bytes": 2981,
+      "sha256": "6caa34468edc2b58a1c992fa9bb2b1326a456b56abd395eff1df811771396ebc"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/011_第2天_空白奖励卡.png",
+      "uuid": "c691c959-9c47-555a-9d2d-f9f3bae1f734",
+      "bytes": 2862,
+      "sha256": "c2c0edd597e0526dd459814478ae96094090948d7849b6a77b015b422615be2c"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/012_第2天_无字日签.png",
+      "uuid": "0c701016-8b4c-591f-8439-95d277c7db95",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/014_第2天_金币图标.png",
+      "uuid": "78744580-24e7-5eb8-b85b-60caeccb3ab6",
+      "bytes": 3641,
+      "sha256": "1265fe3a1e48fa05a343126e785674a8c81712a7801b4108264ffb14f284dd1a"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/016_第2天_已领取对勾.png",
+      "uuid": "2f544481-bfb1-5d6d-8e73-1cb99ea25a27",
+      "bytes": 1464,
+      "sha256": "807492de7ccba695c3ac044597a41be5177140cac9804b3073cae4ceaa3d8af7"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/017_第3天_空白奖励卡.png",
+      "uuid": "ef20da08-dd1c-5c77-99aa-4648b8d3ecfd",
+      "bytes": 2475,
+      "sha256": "89bbbaeead7619f22b7e17f0b46a88fc3eebfc67c54c245070c1c1de07781248"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/019_第3天_无字日签.png",
+      "uuid": "9917e11a-339c-5a1c-8666-bd8d3facdd3b",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/021_第3天_金币图标.png",
+      "uuid": "e3862840-4c34-521b-8646-62bfbc97f15d",
+      "bytes": 4148,
+      "sha256": "5cbcbe45178381d7194e9b2b81ad3ee6a02ecec7cecb64c1cbcbd4299284bae5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/023_第4天_空白奖励卡.png",
+      "uuid": "f170e38e-ff7e-5595-bb5c-a7776588e263",
+      "bytes": 2542,
+      "sha256": "d5cf3417b93a5c589f5d2c287624241c661f5533f837ec8cc1a5e0678c13bb41"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/024_第4天_无字日签.png",
+      "uuid": "4bc447a4-671c-564d-9ca0-09dbdfa1b28f",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/026_第4天_金币图标.png",
+      "uuid": "813d1d34-1122-58aa-ac83-24f439808916",
+      "bytes": 3930,
+      "sha256": "023e8cdcd3e4558ae0e4557899208b657184ee2c11916c76889fbd4bb7b72c94"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/029_第5天_空白奖励卡.png",
+      "uuid": "fa418b80-994f-5a2f-9896-93302bd4c5e4",
+      "bytes": 2555,
+      "sha256": "a42b32ea27cbb2f82e866fedba9c62aa50e2ffe58c0940e397de209a96339da5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/030_第5天_无字日签.png",
+      "uuid": "baf15643-0557-56c6-b773-8c44f4824552",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/032_第5天_金币图标.png",
+      "uuid": "d4bb05a6-806f-505a-9cb8-29271f56c3ba",
+      "bytes": 4159,
+      "sha256": "c207b22d4b47442214373b0b61950761cc64ef2b1bbc27aefcaadff9c7c095c3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/034_第5天_锁定图标.png",
+      "uuid": "ce28c1d9-3659-5a42-b359-aac621ad780f",
+      "bytes": 1742,
+      "sha256": "f0e5c7bb1a756debcd4c0f776f85e1ead1c037dd1e15df0d45fe784466492da1"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/035_第6天_空白奖励卡.png",
+      "uuid": "f0b13da2-86d2-567b-9288-22cbb786ed26",
+      "bytes": 2677,
+      "sha256": "4c65b2499e14f3aa448509b68ec173eb5ec335d42b158ac0d995f9df05f80ee9"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/036_第6天_无字日签.png",
+      "uuid": "a3399f3e-5b11-5feb-be46-39ce6d79b97a",
+      "bytes": 2151,
+      "sha256": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/038_第6天_金币图标.png",
+      "uuid": "2076b040-90cb-55bc-b455-540460edbcb2",
+      "bytes": 4135,
+      "sha256": "6ce9a130025d212a585fd7434c69945d2be38d8f839dbca94d11fa66f3d8eaec"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/040_第6天_锁定图标.png",
+      "uuid": "d333175e-2dfa-5366-b4a5-d047c368f309",
+      "bytes": 1707,
+      "sha256": "c71b4cadfb51a4f6d4920ada8ad224c348724ccb83cce7236cd69db9f19bc398"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-signin/textures/cards/043_第7天_无字日签.png",
+      "uuid": "ef8c201a-4a18-5a07-9904-da90a90ec202",
+      "bytes": 2158,
+      "sha256": "46ef84d8f5047de9f6287a8afa59832b95adeb01d3fdb250af2aa9f36f6036e3"
+    },
+    {
+      "path": "assets/bundles/Main_UI/ui-levels/textures/cards/076_第8关_当前红框.png",
+      "uuid": "c914e884-7e7a-55da-9fcc-7ddd159373fb",
+      "bytes": 1429,
+      "sha256": "388f93d1f84212fb0da64f790a46a4286a9577f67dea6e07b0182ba6957832f1"
+    }
+  ],
+  "removedCount": 21,
+  "checks": {
+    "typecheck": true,
+    "unitTests": true,
+    "assetReferences": true,
+    "signin": true,
+    "levels": true,
+    "collection": true,
+    "preload": true,
+    "warehouse": true
+  },
+  "coinsAfterSevenDays": 1350,
+  "giftBoxes": 1,
+  "emptyAnimationPreserved": "An_ShakeTips.anim",
+  "targetBuild": "web-mobile"
+}

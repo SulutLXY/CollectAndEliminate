@@ -29,9 +29,4 @@ while(fresh.status==='playing'){
  assert.equal(fresh.collect(item.id).ok,true);
 }
 assert.equal(fresh.status,'won');assert.equal(fresh.steps,19);assert.equal(fresh.remaining,0);assert.equal(fresh.tray.length,0);
-for(const layer of layout.layers){
- const p=path.join(__dirname,'../assets/bundles/level-tomb',layer.path+'.png');
- const bytes=fs.readFileSync(p);
- if(/立绘/.test(layer.name))assert(bytes.readUInt32BE(16)<=512&&bytes.readUInt32BE(20)<=512);
-}
-console.log('PASS authored tomb masks, blocked selection, all six order inventories and 19-item completion without ads');
+console.log('PASS archived tomb model masks and 19-item completion without requiring retired runtime assets');

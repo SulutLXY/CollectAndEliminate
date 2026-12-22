@@ -7,7 +7,7 @@ if '--install' in sys.argv and (ROOT/'configs/levels/warehouse-collection.json')
  raise SystemExit('This redesign builder is retired. Use rebuild-faithful-warehouse.py; preserve original poses and pixels.')
 exec(compile((ROOT/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(ROOT/'tools/import-ui-psd.py'),'exec'))
 from psd_tools.api.layers import Group,PixelLayer
-SRC=ROOT/'outputs/新仓库_双图对照切图_20261217';OUT=ROOT/'outputs/新仓库_补全重建_20261218';B=ROOT/'assets/bundles/level-warehouse'
+SRC=ROOT/'outputs/新仓库_双图对照切图_20261217';OUT=ROOT/'outputs/新仓库_补全重建_20261218';B=ROOT/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 data=read(SRC/'切图坐标与分类.json');raw={i+1:r for i,r in enumerate(data['layers'])};masters={};provenance={}
 def clean(im):
@@ -90,7 +90,7 @@ for r in instances:sprite({**r,'role':'item'},roots['Items'])
 p.data[p.root]['__editorExtras__']['warehouseSpriteRevision']='20261218-complete-v3';p.save(B/'prefabs/chapters/Level001.prefab')
 write(ROOT/'configs/art/warehouse-sprite-revision.json',{'version':'20261218-complete-v3','sourcePSD':psdpath.relative_to(ROOT).as_posix(),'masters':master_names,'instances':{},'uniformScaleOnly':True})
 write(ROOT/'configs/art/warehouse-shared-assets.json',{'version':1,'assets':assets})
-write(ROOT/'docs/generated/warehouse-import.json',{'sourcePSD':psdpath.relative_to(ROOT).as_posix(),'assets':assets,'scenePrefab':'assets/bundles/level-warehouse/prefabs/chapters/Level001.prefab'})
+write(ROOT/'docs/generated/warehouse-import.json',{'sourcePSD':psdpath.relative_to(ROOT).as_posix(),'assets':assets,'scenePrefab':'assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab'})
 policy=read(ROOT/'configs/levels/warehouse-collection.json')
 for c in policy['categories']:c['styles']=[key.split('/')[-1] for key,kind in master_kinds.items() if kind==c['kind']]
 policy['orderQuantities']={'badge':[3,4],'glove':[5,6],'tape':[4,4],'carton':[6,6,6,6,5],'misc':[3,4],'key':[3,4],'marker':[6,6,5]};policy['orderSequence']=['badge','glove','carton','marker','tape','misc','carton','key','badge','marker','carton','glove','tape','carton','misc','marker','carton','key'];policy['outputFolder']=OUT.relative_to(ROOT).as_posix();policy['baselinePrefab']=(OUT/'Level001_重建布局基准.json').relative_to(ROOT).as_posix();write(ROOT/'configs/levels/warehouse-collection.json',policy);write(OUT/'Level001_重建布局基准.json',p.data)

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "sevenDayCoins": 1350,
+  "giftBoxes": 1,
+  "animation": {
+    "min": 0.8206666700939342,
+    "plays": 1,
+    "point": {
+      "x": 81.9174757281553,
+      "y": 674.3378378378378
+    }
+  },
+  "checks": [
+    "seven cloned cards assigned independently",
+    "future and claimed cards do not grant",
+    "card and main claim buttons",
+    "same-day duplicate prevention",
+    "live Shanghai midnight refresh",
+    "seventh-day gift box",
+    "reload persistence",
+    "repeated open without duplicate listeners",
+    "animation resets",
+    "storage failure and retry"
+  ],
+  "errors": []
+}

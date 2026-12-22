@@ -3,13 +3,16 @@
 Placement and IDs belong to the scene. Cleanup is opt-in and reference checked.
 """
 from pathlib import Path
-import json,sys,hashlib,collections,copy,csv
+import json,sys,hashlib,collections,copy,csv,subprocess
 import numpy as np,cv2
 ROOT=Path(__file__).resolve().parents[1]
 exec(compile((ROOT/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(ROOT/'tools/import-ui-psd.py'),'exec'))
-B=ROOT/'assets/bundles/level-warehouse';path=B/'prefabs/chapters/Level001.prefab'
+B=ROOT/'assets/bundles/LevelPart/level-warehouse';path=B/'prefabs/chapters/Level001.prefab'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 policy=read(ROOT/'configs/levels/warehouse-collection.json');revision=read(ROOT/'configs/art/warehouse-sprite-revision.json')
+if policy.get('classificationAuthority')=='texture-folder':
+ subprocess.run(['node',str(ROOT/'tools/sync-warehouse-config.cjs')],check=True)
+ policy=read(ROOT/'configs/levels/warehouse-collection.json')
 source=ROOT/revision['sourcePSD'];psd=PSDImage.open(source);layers={}
 for group in psd:
  if group.name.startswith(('80_','90_')):
@@ -30,6 +33,9 @@ if not catalog_path.exists():
   catalog.append({'assetKey':key,'path':png.relative_to(B).with_suffix('').as_posix(),'spriteFrame':uid(png.relative_to(ROOT).as_posix())+'@f9941','nativePsdLayer':revision['masters'].get(key,ref['name'])})
  write(catalog_path,{'version':1,'assets':catalog})
 old_assets={a['assetKey']:a for a in read(catalog_path)['assets']};old_assets.update({a['assetKey']:a for a in previous['assets']})
+actual_frames={read(Path(str(p)+'.meta'))['uuid']+'@f9941':p for p in (B/'textures').rglob('*.png') if Path(str(p)+'.meta').exists()}
+for a in old_assets.values():
+ if a['spriteFrame'] in actual_frames:a['path']=actual_frames[a['spriteFrame']].relative_to(B).with_suffix('').as_posix()
 frame_keys={a['spriteFrame']:a['assetKey'] for a in old_assets.values()}
 authored=read(path);before=copy.deepcopy(authored);root=authored[authored[0]['data']['__id__']]
 assert [root['_lscale'][k] for k in ['x','y','z']]==[1,1,1]
@@ -44,6 +50,9 @@ def walk(node,active=True):
   frame=sprite['_spriteFrame']['__uuid__'];key=frame_keys.get(frame,binding['assetKey'])
   if key!=binding['assetKey']:changed.append({'id':binding['id'],'field':'assetKey','before':binding['assetKey'],'after':key});binding['assetKey']=key
   kind=next((c['kind'] for c in policy['categories'] if key.split('/')[-1] in c['styles']),policy['fallbackKind']) if key.startswith('props/') else None
+  if kind and policy.get('classificationAuthority')=='texture-folder':
+   png=actual_frames.get(frame);assert png,('missing actual prop PNG',key)
+   kind=png.parent.name;assert kind in {c['kind'] for c in policy['categories']},('unknown prop folder',png)
   role='item' if kind else 'background' if key.startswith('backgrounds/') else 'decor'
   if binding['role']!=role:changed.append({'id':binding['id'],'field':'role','before':binding['role'],'after':role});binding['role']=role
   size=next(c['_contentSize'] for c in components if c['__type__']=='cc.UITransform');w,h=size['width'],size['height']
@@ -109,6 +118,9 @@ story=cfg['story'];story['kindNames']={c['kind']:c['name'] for c in categories};
 story['remark']='每单收齐3—7件；同类分批错开交付，零散工具和吊牌统一放入杂物。'
 story['intro'][0]['text']='新人，欢迎入职拾遗司！每张工单收齐三到七件，同类物资会分批来收。先照着眼前的两张单搬，被压住的先搬开上面的。'
 story['intro'][1]['text']='拖动画面看看四周。工牌、手套这些各归各类，零散工具和吊牌都算杂物。暂时用不上的会进暂存栏，可别塞满了。'
+if policy.get('classificationAuthority')=='texture-folder':
+ story['remark']='按工单找同类旧物，每单3—7件；暂时用不上的放入暂存栏。'
+ story['intro'][1]['text']='拖动画面看看四周，按眼前的工单收集。暂时用不上的会进暂存栏，可别塞满了。'
 story['intro'][-1]['text']='因为大部分客户不会用手机。好了，先从工牌和手套开始，钥匙也记得收好。'
 story['ending'][0]['text']='库房清点完毕，一件没落！培训通过，宿舍钥匙拿好，下一张搬家单已经到了。'
 write(cfgpath,cfg)

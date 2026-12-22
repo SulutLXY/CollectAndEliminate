@@ -1,6 +1,22 @@
 {
   "assets": [
     {
+      "id": "prop-53737b7a7fb2",
+      "kind": "prop-master",
+      "name": "记号笔",
+      "path": "assets/bundles/level-warehouse/textures/shared/props/marker/原图_032_左架顶层黄色笔.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": "warehouse-c23205b6-3c0",
+      "exists": false,
+      "bytes": 0,
+      "sha256": null,
+      "cocosUuid": null,
+      "usedBy": [],
+      "sourcePsd": "outputs/新仓库_四类整套重绘_20261218/Level001_四类整套重绘.psd",
+      "reviewStatus": "needs-art-review"
+    },
+    {
       "id": "portrait-niangao",
       "kind": "portrait",
       "name": "年糕",
@@ -218,7 +234,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-022",
         "level-030",
         "level-063",
@@ -242,7 +257,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-011",
         "level-035",
         "level-042"
@@ -430,9 +444,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-003"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-dcf943eeedc4/scene.psd",
       "reviewStatus": "unreviewed"
     },
@@ -449,7 +461,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-008",
         "level-040",
         "level-081",
@@ -472,7 +483,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-034",
         "level-068",
         "level-081",
@@ -494,7 +504,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-005",
         "level-009",
         "level-011",
@@ -530,7 +539,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-005"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-83f55aeee44c/props.psd",
@@ -549,7 +557,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-004",
         "level-016",
         "level-021",
@@ -571,9 +578,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-003"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-494eb4f6ece9/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -590,7 +595,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-010"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-ed243f986553/props.psd",
@@ -17345,6 +17349,42 @@
       ],
       "sourcePsd": null,
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "warehouse-c23205b6-3c0",
+      "kind": "warehouse-texture",
+      "name": "props/原图_032_左架顶层黄色笔",
+      "path": "assets/bundles/level-warehouse/textures/shared/props/marker/原图_032_左架顶层黄色笔.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": false,
+      "bytes": 0,
+      "sha256": null,
+      "cocosUuid": null,
+      "usedBy": [
+        "level-001"
+      ],
+      "sourcePsd": "outputs/新仓库_四类整套重绘_20261218/Level001_四类整套重绘.psd",
+      "reviewStatus": "needs-art-review"
+    },
+    {
+      "id": "warehouse-451ac671-429",
+      "kind": "warehouse-texture",
+      "name": "props/原图_034_左架金属箱上粉色笔",
+      "path": "assets/bundles/level-warehouse/textures/shared/props/marker/原图_034_左架金属箱上粉色笔.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": false,
+      "bytes": 0,
+      "sha256": null,
+      "cocosUuid": null,
+      "usedBy": [
+        "level-001"
+      ],
+      "sourcePsd": "outputs/新仓库_四类整套重绘_20261218/Level001_四类整套重绘.psd",
+      "reviewStatus": "needs-art-review"
     }
   ]
 }

@@ -96,6 +96,7 @@ def scaffold():
     existing=[]
     for a in read(ROOT/'docs/generated/dorm-shared-assets.json')['assets']:
         p=ROOT/'assets/bundles/level-dorm'/(a['path']+'.png');ident='existing-dorm-'+key(a['assetKey'])
+        if not p.is_file():continue
         asset(ident,'existing-texture',a['assetKey'],p,status='imported',required=False,spriteFrame=a['spriteFrame'])
         existing.append(ident)
     char_config=read(ROOT/'assets/bundles/characters/configs/characters.json')['characters']
@@ -197,6 +198,7 @@ def scaffold():
                           'keyPropAssetIds':[p['assetId'] for p in special]},
             'production':{'scene':'scaffold','props':'planned','dialogue':'outline','video':'planning'}})
         candidates=['assets/bundles/level-dorm/prefabs/dorm/DormSceneComplete.prefab'] if n in [25,28,47] else []
+        candidates=[p for p in candidates if (ROOT/p).is_file()]
         seed(folder/'scene.json',{'version':1,'levelId':lid,'name':scene_name,'brief':fields['单一场景'],
             'singleInteractiveScene':True,'designSize':[750,1048],'designSizeStatus':'provisional-ui-slot',
             'prefabAssetId':prefab_asset,'backgroundAssetId':scene_asset,'variantAssetIds':[],

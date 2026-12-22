@@ -19,11 +19,5 @@ export class HomeView extends UiView {
         this.replace('金币数量_1280', 'coins', String(s.coins), [361,138,92,40], 31, '#f0e5cf');
         this.replace('关卡标题_第12关夜班搬迁', 'chapter', `第${level}关 · ${LEVELS[level-1].title}`, [180,238,402,53], 37, '#f0e5cf');
     }
-    private settings(): Promise<void> {
-        const s = this.context.store.state.settings;
-        return this.context.notice({ title: '设置', body: `音乐：${s.music ? '开启' : '关闭'}\n音效：${s.sound ? '开启' : '关闭'}`,
-            primary: s.sound ? '关闭音效' : '开启音效', secondary: s.music ? '关闭音乐' : '开启音乐',
-            onPrimary: () => { this.context.store.toggleSetting('sound'); this.context.toast('音效设置已保存'); },
-            onSecondary: () => { this.context.store.toggleSetting('music'); this.context.toast('音乐设置已保存'); } });
-    }
+    private settings(): Promise<void> {return this.context.dialog('settings');}
 }

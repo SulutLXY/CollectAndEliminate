@@ -1,34 +1,23 @@
-import { instantiate, Sprite } from 'cc';
-import { UiView, find } from '../common/UiView';
-const S=750/841;
+import { UiView } from '../common/UiView';
+import { SignInPageView } from './SignInPageView';
 export class SignInView extends UiView {
+    private page!:SignInPageView;
+    private claiming=false;
+    private rendered='';
     start():void{
-        const neutral=find(this.root,'第4天_空白奖励卡')?.getComponent(Sprite);
-        const third=find(this.root,'第3天_空白奖励卡')?.getComponent(Sprite);
-        if(neutral&&third)third.spriteFrame=neutral.spriteFrame;
-        this.modal();this.action('claim',()=>{
-            const result=this.context.store.claimDaily();
-            this.context.toast(result.ok?(result.day===7?'第7天签到，收到1份搬家礼箱。':`第${result.day}天签到，收到${result.coins}金币。`):'今天已经领过奖励了。');
-            this.refresh();this.context.refresh();
-        });this.refresh();
+        const page=this.root.getComponent(SignInPageView);if(!page)throw new Error('签到预制体缺少SignInPageView');this.page=page;page.validate();
+        page.onRefresh=()=>this.refresh();this.modal();this.action('claim',()=>this.claim());this.refresh();
     }
-    refresh():void{
-        const d=this.context.store.state.daily,can=this.context.store.canClaimDaily();
-        this.replace('已签到2天_文字','days',`已签到${d.claimed}天`,[123,522,245,44],30);
-        this.replace('领取奖励_文字','claim',d.claimed===7?'本期已领完':can?'领取奖励':'今日已领取',[285,1208,187,50],35,'#f0e5cf');
-        this.hideMatching(n=>n.includes('_已领取对勾')||n.includes('_锁定图标'));
-        const lockSource=find(this.root,'第4天_锁定图标'),checkSource=find(this.root,'第1天_已领取对勾');
-        const day=Math.min(d.claimed+(can?1:0),7);
-        for(let i=0;i<6;i++){
-            const x=[140,338,533][i%3],y=[648,860][Math.floor(i/3)];
-            for(const [suffix,source,on] of [['lock',lockSource,i>=d.claimed&&i+1!==day],['check',checkSource,i<d.claimed]] as const){
-                let icon=find(this.root,'Data_'+suffix+'_'+i);
-                if(!icon&&source){icon=instantiate(source);icon.name='Data_'+suffix+'_'+i;this.root.addChild(icon);}
-                if(icon){icon.active=on;icon.setPosition((x+153)*S-375,834-(y+58)*S);}
-            }
-        }
-        const mark=find(this.root,'今日_纸签'),border=find(this.root,'第3天_今日金色描边');
-        if(mark){mark.active=day<=6&&can;mark.setPosition((670+[140,338,533][(day-1)%3]-533)*S-375,834-(656+((day-1)>=3?212:0))*S);}
-        if(border){border.active=day<=6&&can;border.setPosition(([140,338,533][(day-1)%3]+87)*S-375,834-([648,860][Math.floor((day-1)/3)]+95)*S);}
+    private claim(day?:number):void{
+        if(this.claiming||!this.context.store.canClaimDaily()||(day!==undefined&&day!==this.context.store.state.daily.claimed+1))return;
+        this.claiming=true;
+        try{
+            const result=this.context.store.claimDaily();if(!result.ok)return;
+            this.refresh();this.context.refresh();this.page.days[result.day-1].celebrate();
+            this.context.toast(result.day===7?'第7天签到，收到1份搬家礼箱。':`第${result.day}天签到，收到${result.coins}金币。`);
+        }catch{this.context.toast('签到未保存，请稍后重试。');this.refresh();}
+        finally{this.claiming=false;}
     }
+    refresh():void{if(!this.page)return;const claimed=this.context.store.state.daily.claimed,can=this.context.store.canClaimDaily(),signature=claimed+':'+can;if(signature===this.rendered)return;this.page.render(claimed,can,day=>this.claim(day));this.rendered=signature;}
+    snapshot(){return this.page.snapshot();}
 }

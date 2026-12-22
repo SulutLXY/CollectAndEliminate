@@ -5,10 +5,11 @@ This only reads source artwork. All imported expressions/portraits are <=512x512
 from pathlib import Path
 import hashlib,json,uuid,copy
 from PIL import Image,ImageDraw,ImageFont
+from asset_locations import feature_dir
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'outputs/表情包拼合_2列4行'
-BUNDLE=ROOT/'assets/bundles/characters'
+BUNDLE=feature_dir('characters')
 NS=uuid.UUID('a7bc2816-dcfa-4622-9f28-764ee10fe368')
 ROLES=[
  ('player','玩家','PlayerPortrait',['shrug','tear','check_order','point_self','awkward','surprised','happy','ready']),
@@ -34,7 +35,7 @@ def directory(p):
   metadata(parent,'directory','1.2.0')
 def png_meta(p,w,h,title):
  # Use the already imported, engine-validated SpriteFrame format from this project.
- template=next((ROOT/'assets/bundles/ui-home/textures').rglob('*.png.meta'))
+ template=next((ROOT/'assets/bundles/Main_UI/ui-home/textures').rglob('*.png.meta'))
  data=json.loads(template.read_text(encoding='utf-8'))
  existing=Path(str(p)+'.meta')
  value=json.loads(existing.read_text(encoding='utf-8'))['uuid'] if existing.exists() else uid(p.relative_to(ROOT).as_posix())
@@ -61,7 +62,7 @@ def export_image(im,p,title):
   'spriteFrame':frame,'width':im.width,'height':im.height,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
 def prefab(role,prefab_name,frame):
  # Author a genuine, reusable 512x512 Cocos prefab, referencing the imported PNG.
- data=json.loads((ROOT/'assets/bundles/ui-home/prefabs/home/HomePage.prefab').read_text(encoding='utf-8'))
+ data=json.loads((ROOT/'assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab').read_text(encoding='utf-8'))
  sprite_template=copy.deepcopy(next(x for x in data if x['__type__']=='cc.Sprite'))
  node_template=copy.deepcopy(next(x for x in data if x['__type__']=='cc.Node'))
  transform_template=copy.deepcopy(next(x for x in data if x['__type__']=='cc.UITransform'))
@@ -82,9 +83,8 @@ def prefab(role,prefab_name,frame):
 def main():
  order=json.loads((SOURCE/'排列顺序.json').read_text(encoding='utf-8'))
  directory(BUNDLE)
- meta_path=Path(str(BUNDLE)+'.meta');m=json.loads(meta_path.read_text(encoding='utf-8'))
- m['userData'].update({'isBundle':True,'bundleName':'characters','priority':4,'bundleConfigID':'local-subpackage'});write(meta_path,m)
- catalog={'version':1,'bundle':'characters','maxTextureSize':[512,512],'alignment':'保留原始每格画布，不裁掉透明留白，中心锚点','characters':{}}
+ # Characters are a MainUI module; preserve the editor's folder loading settings.
+ catalog={'version':1,'bundle':'MainUI','assetPrefix':'characters/','maxTextureSize':[512,512],'alignment':'保留原始每格画布，不裁掉透明留白，中心锚点','characters':{}}
  preview=[];source_hashes={}
  for role,title,prefab_name,expression_ids in ROLES:
   sheet_path=SOURCE/(title+'_2列4行.png')
@@ -114,21 +114,13 @@ def main():
   catalog['characters'][role]=character
   print(title,len(character['expressions']),'expressions,',len(character['portraits']),'portraits',flush=True)
  cfg=BUNDLE/'configs/characters.json';directory(cfg.parent);write(cfg,catalog);metadata(cfg,'json','1.0.0')
- # Register the local subpackage without overwriting existing build/platform options.
- for platform in ['web-mobile','bytedance-mini-game']:
-  p=ROOT/'configs/build'/(platform+'.json');data=json.loads(p.read_text(encoding='utf-8'))
-  entry={'root':'db://assets/bundles/characters','name':'characters','priority':4,'compressionType':'subpackage' if platform=='bytedance-mini-game' else 'merge_dep','isRemote':False}
-  entries=data.setdefault('bundleConfigs',[])
-  existing=next((x for x in entries if x.get('name')=='characters'),None)
-  if existing is None:entries.append(entry)
-  else:existing.update(entry)
-  write(p,data)
+ # Bundle registration is generated from metadata by levels:build.
  generated=ROOT/'docs/generated';generated.mkdir(exist_ok=True)
  pngs=list(BUNDLE.rglob('*.png'));assert len(pngs)==33
  for p in pngs:
   with Image.open(p) as im:assert im.width<=512 and im.height<=512,p
  assert all(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==digest for p,digest in source_hashes.items()),'Source artwork changed'
- report={'sourceDirectory':SOURCE.relative_to(ROOT).as_posix(),'sourceHashes':source_hashes,'bundle':'characters','expressionCount':32,'additionalPortraitCount':1,'pngCount':len(pngs),'prefabCount':4,'allWithin512':True,'alphaPreserved':True,'sourceUnchanged':True,'pngBytes':sum(p.stat().st_size for p in pngs),'catalog':cfg.relative_to(ROOT).as_posix()}
+ report={'sourceDirectory':SOURCE.relative_to(ROOT).as_posix(),'sourceHashes':source_hashes,'bundle':'MainUI','expressionCount':32,'additionalPortraitCount':1,'pngCount':len(pngs),'prefabCount':4,'allWithin512':True,'alphaPreserved':True,'sourceUnchanged':True,'pngBytes':sum(p.stat().st_size for p in pngs),'catalog':cfg.relative_to(ROOT).as_posix()}
  write(generated/'character-import-report.json',report)
  font=ImageFont.truetype('C:/Windows/Fonts/msyh.ttc',18)
  # Expressions stay in role groups; previews are documentation, not runtime assets.

@@ -1,0 +1,32 @@
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
+const {chromium}=require(process.env.UI_PLAYWRIGHT_PATH||'playwright');
+const root=path.resolve(__dirname,'..'),build=path.join(root,'build/web-mobile'),out=path.join(root,'docs/generated/collection-browser');fs.mkdirSync(out,{recursive:true});
+const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writeHead(204);return res.end();}const p=path.resolve(build,'.'+(req.url==='/'?'/index.html':decodeURIComponent(req.url.split('?')[0])));if(!p.startsWith(build+path.sep)){res.writeHead(403);return res.end();}fs.readFile(p,(e,data)=>{if(e){res.writeHead(404);return res.end();}res.setHeader('Content-Type',({'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.css':'text/css'})[path.extname(p)]||'application/octet-stream');res.end(data);});});
+(async()=>{
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch({channel:'msedge',headless:true,args:['--disable-gpu-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+ const page=await browser.newPage({viewport:{width:375,height:834},deviceScaleFactor:1}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
+ const state=()=>page.evaluate(()=>globalThis.__RELIC_DEBUG__?.state()),visible=list=>list.cards.filter(c=>c.visible);
+ const ready=route=>page.waitForFunction(route=>{const s=globalThis.__RELIC_DEBUG__?.state();return s?.route===route&&!s.loading;},route,{timeout:25000});
+ async function click(p){const b=await page.locator('canvas').boundingBox();await page.mouse.click(b.x+p.x/750*b.width,b.y+p.y/1668*b.height);}
+ async function tab(index,category){await click((await state()).collection.tabs[index]);await page.waitForFunction(c=>globalThis.__RELIC_DEBUG__.state().collection.category===c,category);}
+ const shot=async name=>page.screenshot({path:path.join(out,name+'.png')});
+ const fixture={version:1,campaign:'script-seven-v1',coins:100,hints:0,giftBoxes:0,experience:50,unlockedLevel:2,records:{1:{stars:3,bestTimeMs:26000}},relics:['lunchbox','feeder','temple-key'],daily:{claimed:0,lastDate:''},subscribed:false,settings:{music:true,sound:true},receipts:['level:1']};
+ async function load(save){await page.evaluate(s=>localStorage.setItem('relic-moving.save.v1',JSON.stringify(s)),save);await page.reload({waitUntil:'networkidle'});await ready('home');await click({x:370,y:1600});await ready('collection');}
+ try{
+  await page.addInitScript(save=>{if(!localStorage.getItem('relic-moving.save.v1'))localStorage.setItem('relic-moving.save.v1',JSON.stringify(save));},fixture);
+  await page.goto(`http://127.0.0.1:${server.address().port}/`,{waitUntil:'networkidle'});await ready('home');await click({x:370,y:1600});await ready('collection');
+  let list=(await state()).collection;assert.equal(visible(list).length,12);assert.equal(list.progress.count,3);assert.equal(list.progress.total,12);assert.equal(list.progress.percent,25);assert.equal(list.progress.fillWidth,list.progress.fullWidth*.25);const ids=visible(list).map(c=>c.id);await shot('01-all');
+  await tab(1,'daily');list=(await state()).collection;assert.equal(visible(list).length,8);assert.equal(visible(list)[0].id,'lunchbox');assert.equal(list.progress.count,3);await shot('02-daily');
+  await click(visible(list)[1].point);assert.equal((await state()).dialog,null,'locked relic does not open a story');
+  await tab(2,'odd');list=(await state()).collection;assert.deepEqual(visible(list).map(c=>c.id),['feeder','tiger','temple-key','bell']);assert.equal(list.progress.count,3);assert.equal(list.progress.percent,25);
+  for(const id of ['feeder','temple-key']){const card=visible(list).find(c=>c.id===id);assert(card.checked&&!card.locked&&!card.iconVisible,'correct text fallback '+id);}
+  await shot('03-odd');await click(visible(list)[0].point);await page.waitForFunction(()=>globalThis.__RELIC_DEBUG__.state().dialog==='message');await shot('04-feeder-story');await page.waitForTimeout(200);await click({x:512,y:962});await page.waitForFunction(()=>!globalThis.__RELIC_DEBUG__.state().dialog);
+  list=(await state()).collection;assert.equal(visible(list).length,4);assert.equal(list.cards.length,12);await click(visible(list)[2].point);await page.waitForFunction(()=>globalThis.__RELIC_DEBUG__.state().dialog==='message');await shot('05-key-story');await page.waitForTimeout(200);await click({x:512,y:962});await page.waitForFunction(()=>!globalThis.__RELIC_DEBUG__.state().dialog);
+  for(let i=0;i<4;i++){await tab(0,'all');assert.equal(visible((await state()).collection).length,12);await tab(1,'daily');assert.equal(visible((await state()).collection).length,8);await tab(2,'odd');assert.equal(visible((await state()).collection).length,4);assert.equal((await state()).collection.progress.count,3);}
+  await click((await state()).collection.back);await ready('home');assert.equal((await state()).save.coins,100);
+  await load({...fixture,relics:[]});list=(await state()).collection;assert.equal(list.progress.count,0);assert.equal(list.progress.percent,0);assert(!list.progress.fillVisible);assert.equal(list.progress.fillWidth,0);assert(visible(list).every(c=>c.locked&&!c.checked));await shot('06-empty-save');
+  await load({...fixture,relics:ids});list=(await state()).collection;assert.equal(list.progress.count,12);assert.equal(list.progress.percent,100);assert.equal(list.progress.fillWidth,list.progress.fullWidth);assert(visible(list).every(c=>c.owned&&c.checked&&!c.locked));await shot('07-complete-save');
+  assert.equal(errors.length,0,errors.join('\n'));fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,cards:12,filterCounts:[12,8,4],checks:['global unique progress','zero and full progress fill','compact category layout','stable IDs after filtering','locked relic feedback','feeder and key text fallbacks','collected story dialogs','repeated category changes and refresh','back and reload','unchanged wallet'],errors},null,2));console.log('PASS modular collection: 12/8/4 category cards, global 0/25/100% progress, locked/owned markers, story dialogs, repeated refresh and back.');
+ }catch(e){await shot('FAILED');console.error(JSON.stringify({route:(await state())?.route,errors:[...new Set(errors)]},null,2));throw e;}
+ finally{await browser.close();server.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;server.close();});

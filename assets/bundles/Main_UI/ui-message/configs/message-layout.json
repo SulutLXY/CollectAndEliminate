@@ -1,0 +1,121 @@
+{
+  "page": "message",
+  "designSize": [
+    750,
+    1668
+  ],
+  "sourceSize": [
+    841,
+    1870
+  ],
+  "layers": [
+    {
+      "name": "消息弹窗_空白纸底",
+      "group": "02_弹窗底板",
+      "path": "textures/panels/000_消息弹窗_空白纸底",
+      "spriteFrame": "8e35f3a1-00b2-52f3-a361-956d648033e5@f9941",
+      "box": [
+        75.803,
+        622.601,
+        594.828,
+        421.014
+      ],
+      "sourceLayerBounds": [
+        85,
+        698,
+        667,
+        472
+      ]
+    },
+    {
+      "name": "消息弹窗_无字标题条",
+      "group": "03_标题栏",
+      "path": "textures/panels/001_消息弹窗_无字标题条",
+      "spriteFrame": "fd97f85e-4084-5491-8750-9364a3319348@f9941",
+      "box": [
+        58.859,
+        556.595,
+        635.85,
+        87.414
+      ],
+      "sourceLayerBounds": [
+        66,
+        624,
+        713,
+        98
+      ]
+    },
+    {
+      "name": "消息弹窗_关闭叉",
+      "group": "03_标题栏",
+      "path": "textures/panels/003_消息弹窗_关闭叉",
+      "spriteFrame": "5309a137-df9a-5f3c-84df-b5c34bf0722a@f9941",
+      "box": [
+        601.962,
+        572.65,
+        49.049,
+        44.599
+      ],
+      "sourceLayerBounds": [
+        675,
+        642,
+        55,
+        50
+      ]
+    },
+    {
+      "name": "旧饭盒_发现插画",
+      "group": "04_提示内容",
+      "path": "textures/illustrations/004_旧饭盒_发现插画",
+      "spriteFrame": "7d0a7909-394a-5071-9ac0-3162aa6e2e13@f9941",
+      "box": [
+        302.319,
+        662.74,
+        175.684,
+        132.905
+      ],
+      "sourceLayerBounds": [
+        339,
+        743,
+        197,
+        149
+      ]
+    },
+    {
+      "name": "稍后再说_空白蓝按钮",
+      "group": "05_操作按钮",
+      "path": "textures/buttons/006_稍后再说_空白蓝按钮",
+      "spriteFrame": "37189f36-a759-5d0b-a6d2-d8d261c87d37@f9941",
+      "box": [
+        131.094,
+        924.09,
+        222.949,
+        76.71
+      ],
+      "sourceLayerBounds": [
+        147,
+        1036,
+        250,
+        86
+      ]
+    },
+    {
+      "name": "前往查看_空白红按钮",
+      "group": "05_操作按钮",
+      "path": "textures/buttons/008_前往查看_空白红按钮",
+      "spriteFrame": "e491ea57-e5db-520f-9715-0ad3933b7037@f9941",
+      "box": [
+        381.688,
+        924.982,
+        245.244,
+        74.926
+      ],
+      "sourceLayerBounds": [
+        428,
+        1037,
+        275,
+        84
+      ]
+    }
+  ]
+}

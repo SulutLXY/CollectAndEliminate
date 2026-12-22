@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "cards": 12,
+  "filterCounts": [
+    12,
+    8,
+    4
+  ],
+  "checks": [
+    "global unique progress",
+    "zero and full progress fill",
+    "compact category layout",
+    "stable IDs after filtering",
+    "locked relic feedback",
+    "feeder and key text fallbacks",
+    "collected story dialogs",
+    "repeated category changes and refresh",
+    "back and reload",
+    "unchanged wallet"
+  ],
+  "errors": []
+}

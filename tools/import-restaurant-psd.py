@@ -9,8 +9,11 @@ import numpy as np, cv2
 R=Path(__file__).resolve().parents[1]
 exec(compile((R/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(R/'tools/import-ui-psd.py'),'exec'))
 from psd_tools.api.layers import Group, PixelLayer
+revision_path=R/'configs/art/restaurant-sprite-revision.json'
+if revision_path.exists() and json.loads(revision_path.read_text(encoding='utf-8')).get('partialOriginalSlicesAllowed') is False:
+ raise SystemExit('Legacy importer disabled: Level002 now uses complete-v2 independent objects. Export from the current PSD; do not restore old partial slices.')
 O=R/'outputs/Level002_打烊餐馆_1600场景入库_20261218'
-B=R/'assets/bundles/level-restaurant'
+B=R/'assets/bundles/LevelPart/level-restaurant'
 def read(p): return json.loads(p.read_text(encoding='utf-8'))
 plan=read(O/'补绘格位与复用规划.json'); provenance=read(O/'补绘来源.json')
 source=R/plan['sourcePSD']; old=source.parent
@@ -157,5 +160,5 @@ write(campaign/'assets.json',dict(version=1,entries=list(entries.values())))
 scene=read(cp/'scene.json');scene.update(designSize=[1600,1600],designSizeStatus='confirmed',sourcePsd=report['sourcePSD'],backgroundAssetId='restaurant-'+uid(bgkey)[:12],variantAssetIds=[],layoutAuthority='scene-prefab');write(cp/'scene.json',scene)
 props=read(cp/'props.json');props.update(categories=[dict(id='restaurant-category-'+k,kind=k,name=names[k],assetIds=['restaurant-'+uid(key)[:12] for key in assets if key.startswith('props/'+k+'/')],variants=[],instanceCount=stock[k],orderQuantity=stock[k],matchingPolicy='primary-kind',layoutStatus='assembled',notes='同款共用PNG；按实际库存分批错开交付。') for k in stock],instances=[dict(id=r['id'],assetKey=r['assetKey'],assetId='restaurant-'+uid(r['assetKey'])[:12],categoryKind=r['kind'],role='item',shape=r['shape']) for r in placements]);write(cp/'props.json',props)
 level=read(cp/'level.json');level.update(status='scene-assembled',runtimeEnabled=False,runtimePreviewEnabled=True,runtimeBinding={'registryId':'chapter-02','bundle':'level-restaurant','scene':'prefabs/chapters/Level002','scenePresentation':'native-pan'},orderWaves=[dict(id='staggered-schedule',orders=orders)],trayCapacity=7);level['completion'].update(type='all-orders',requiredCategories=[c['id'] for c in props['categories']],collectibleCount=len(items));level['production'].update(scene='assembled',props='configured');write(cp/'level.json',level)
-(O/'入库说明.md').write_text('第二关：打烊以后的面馆\n\n1600×1600；根节点与道具节点均为1倍缩放，原1254坐标统一换算一次。\nPSD保留原稿，新增1600入库版；运行PNG从隐藏共享母版导出。家具为背景，不参与收集。\n99个收集实例，6类；52份母版补绘，7处共享复用，2组同物件碎片合并。\n剧情暂接搬运说明，100关大纲的面馆正式剧本/遗物/视频仍待制作，不播放旧办公室剧情。\n编辑摆放：assets/bundles/level-restaurant/prefabs/chapters/Level002.prefab\n功能UI：assets/bundles/ui-gameplay/prefabs/gameplay/GameplayPage.prefab\n配置：configs/levels/chapters/chapter-02.json\n补绘由内置image_gen完成，提示词/来源见补绘来源.json。\n',encoding='utf-8')
+(O/'入库说明.md').write_text('第二关：打烊以后的面馆\n\n1600×1600；根节点与道具节点均为1倍缩放，原1254坐标统一换算一次。\nPSD保留原稿，新增1600入库版；运行PNG从隐藏共享母版导出。家具为背景，不参与收集。\n99个收集实例，6类；52份母版补绘，7处共享复用，2组同物件碎片合并。\n剧情暂接搬运说明，100关大纲的面馆正式剧本/遗物/视频仍待制作，不播放旧办公室剧情。\n编辑摆放：assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab\n功能UI：assets/bundles/ui-gameplay/prefabs/gameplay/GameplayPage.prefab\n配置：configs/levels/chapters/chapter-02.json\n补绘由内置image_gen完成，提示词/来源见补绘来源.json。\n',encoding='utf-8')
 print('Level002 installed:',len(items),'collectibles;',len(assets),'shared textures;',len(redraws),'redrawn masters; stock',stock,flush=True)

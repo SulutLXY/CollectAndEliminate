@@ -1,0 +1,320 @@
+{
+  "converted": [
+    {
+      "prefab": "assets/bundles/Main_UI/ui-subscribe/prefabs/subscribe/SubscribeDialog.prefab",
+      "labels": [
+        {
+          "node": "订阅有礼_标题",
+          "text": "订阅有礼",
+          "role": "title",
+          "oldTexture": "textures/panels/002_订阅有礼_标题.png"
+        },
+        {
+          "node": "订阅搬迁通知_主文案",
+          "text": "订阅搬迁通知，委托更新不迷路",
+          "role": "body",
+          "oldTexture": "textures/illustrations/005_订阅搬迁通知_主文案.png"
+        },
+        {
+          "node": "首次订阅_说明文字",
+          "text": "首次订阅可领取以下奖励",
+          "role": "body",
+          "oldTexture": "textures/illustrations/007_首次订阅_说明文字.png"
+        },
+        {
+          "node": "金币_奖励数量",
+          "text": "金币×300",
+          "role": "body",
+          "oldTexture": "textures/cards/011_金币_奖励数量.png"
+        },
+        {
+          "node": "提示券_奖励数量",
+          "text": "提示券×1",
+          "role": "body",
+          "oldTexture": "textures/cards/015_提示券_奖励数量.png"
+        },
+        {
+          "node": "奖励仅可领取一次_文字",
+          "text": "奖励仅可领取一次",
+          "role": "body",
+          "oldTexture": "textures/buttons/016_奖励仅可领取一次_文字.png"
+        },
+        {
+          "node": "订阅领取_文字",
+          "text": "订阅领取",
+          "role": "title",
+          "oldTexture": "textures/buttons/018_订阅领取_文字.png"
+        },
+        {
+          "node": "订阅成功即可领取_说明",
+          "text": "订阅成功后即可领取",
+          "role": "body",
+          "oldTexture": "textures/buttons/019_订阅成功即可领取_说明.png"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab",
+      "labels": [
+        {
+          "node": "七日签到_标题",
+          "text": "七日签到",
+          "role": "title",
+          "oldTexture": "textures/panels/002_七日签到_标题.png"
+        },
+        {
+          "node": "已签到2天_文字",
+          "text": "已签到2天",
+          "role": "body",
+          "oldTexture": "textures/illustrations/004_已签到2天_文字.png"
+        },
+        {
+          "node": "第1天_文字",
+          "text": "第1天",
+          "role": "body",
+          "oldTexture": "textures/cards/007_第1天_文字.png"
+        },
+        {
+          "node": "第1天_金币数量",
+          "text": "金币×100",
+          "role": "body",
+          "oldTexture": "textures/cards/009_第1天_金币数量.png"
+        },
+        {
+          "node": "第2天_文字",
+          "text": "第2天",
+          "role": "body",
+          "oldTexture": "textures/cards/013_第2天_文字.png"
+        },
+        {
+          "node": "第2天_金币数量",
+          "text": "金币×150",
+          "role": "body",
+          "oldTexture": "textures/cards/015_第2天_金币数量.png"
+        },
+        {
+          "node": "第3天_文字",
+          "text": "第3天",
+          "role": "body",
+          "oldTexture": "textures/cards/020_第3天_文字.png"
+        },
+        {
+          "node": "第3天_金币数量",
+          "text": "金币×200",
+          "role": "body",
+          "oldTexture": "textures/cards/022_第3天_金币数量.png"
+        },
+        {
+          "node": "第4天_文字",
+          "text": "第4天",
+          "role": "body",
+          "oldTexture": "textures/cards/025_第4天_文字.png"
+        },
+        {
+          "node": "第4天_金币数量",
+          "text": "金币×250",
+          "role": "body",
+          "oldTexture": "textures/cards/027_第4天_金币数量.png"
+        },
+        {
+          "node": "第5天_文字",
+          "text": "第5天",
+          "role": "body",
+          "oldTexture": "textures/cards/031_第5天_文字.png"
+        },
+        {
+          "node": "第5天_金币数量",
+          "text": "金币×300",
+          "role": "body",
+          "oldTexture": "textures/cards/033_第5天_金币数量.png"
+        },
+        {
+          "node": "第6天_文字",
+          "text": "第6天",
+          "role": "body",
+          "oldTexture": "textures/cards/037_第6天_文字.png"
+        },
+        {
+          "node": "第6天_金币数量",
+          "text": "金币×350",
+          "role": "body",
+          "oldTexture": "textures/cards/039_第6天_金币数量.png"
+        },
+        {
+          "node": "第7天_文字",
+          "text": "第7天",
+          "role": "body",
+          "oldTexture": "textures/cards/044_第7天_文字.png"
+        },
+        {
+          "node": "第7天_搬家礼箱数量",
+          "text": "搬家礼箱×1",
+          "role": "body",
+          "oldTexture": "textures/cards/046_第7天_搬家礼箱数量.png"
+        },
+        {
+          "node": "每日登录提示",
+          "text": "每日登录即可领取奖励",
+          "role": "body",
+          "oldTexture": "textures/buttons/047_每日登录提示.png"
+        },
+        {
+          "node": "领取奖励_文字",
+          "text": "领取奖励",
+          "role": "title",
+          "oldTexture": "textures/buttons/049_领取奖励_文字.png"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-message/prefabs/message/MessageDialog.prefab",
+      "labels": [
+        {
+          "node": "消息提示_标题",
+          "text": "消息提示",
+          "role": "title",
+          "oldTexture": "textures/panels/002_消息提示_标题.png"
+        },
+        {
+          "node": "稍后再说_文字",
+          "text": "稍后再说",
+          "role": "title",
+          "oldTexture": "textures/buttons/007_稍后再说_文字.png"
+        },
+        {
+          "node": "前往查看_文字",
+          "text": "前往查看",
+          "role": "title",
+          "oldTexture": "textures/buttons/009_前往查看_文字.png"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelsPage.prefab",
+      "labels": [
+        {
+          "node": "关卡列表_文字",
+          "text": "关卡列表",
+          "role": "title",
+          "oldTexture": "textures/panels/002_关卡列表_文字.png"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab",
+      "labels": [
+        {
+          "node": "称号_搬家新人",
+          "text": "搬家新人",
+          "role": "title",
+          "oldTexture": "textures/illustrations/006_称号_搬家新人.png"
+        },
+        {
+          "node": "等级徽章_Lv12",
+          "text": "Lv.12",
+          "role": "title",
+          "oldTexture": "textures/illustrations/007_等级徽章_Lv12.png"
+        },
+        {
+          "node": "金币数量_1280",
+          "text": "1280",
+          "role": "title",
+          "oldTexture": "textures/illustrations/009_金币数量_1280.png"
+        },
+        {
+          "node": "关卡标题_第12关夜班搬迁",
+          "text": "第12关 · 夜班搬迁",
+          "role": "title",
+          "oldTexture": "textures/panels/014_关卡标题_第12关夜班搬迁.png"
+        },
+        {
+          "node": "分享游戏_文字",
+          "text": "分享游戏",
+          "role": "title",
+          "oldTexture": "textures/buttons/018_分享游戏_文字.png"
+        },
+        {
+          "node": "收藏游戏_文字",
+          "text": "收藏游戏",
+          "role": "title",
+          "oldTexture": "textures/buttons/019_收藏游戏_文字.png"
+        },
+        {
+          "node": "七日签到_文字",
+          "text": "七日签到",
+          "role": "title",
+          "oldTexture": "textures/buttons/020_七日签到_文字.png"
+        },
+        {
+          "node": "订阅有礼_文字",
+          "text": "订阅有礼",
+          "role": "title",
+          "oldTexture": "textures/buttons/022_订阅有礼_文字.png"
+        },
+        {
+          "node": "开始游戏_文字",
+          "text": "开始游戏",
+          "role": "title",
+          "oldTexture": "textures/buttons/024_开始游戏_文字.png"
+        },
+        {
+          "node": "排行榜_文字",
+          "text": "排行榜",
+          "role": "title",
+          "oldTexture": "textures/buttons/031_排行榜_文字.png"
+        },
+        {
+          "node": "收集道具_文字",
+          "text": "收集道具",
+          "role": "title",
+          "oldTexture": "textures/buttons/032_收集道具_文字.png"
+        },
+        {
+          "node": "关卡列表_文字",
+          "text": "关卡列表",
+          "role": "title",
+          "oldTexture": "textures/buttons/033_关卡列表_文字.png"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionPage.prefab",
+      "labels": [
+        {
+          "node": "页面标题_收集道具",
+          "text": "收集道具",
+          "role": "title",
+          "oldTexture": "textures/illustrations/002_页面标题_收集道具.png"
+        },
+        {
+          "node": "副标题_每一件旧物都有故事",
+          "text": "每一件旧物，都有一段未完的故事",
+          "role": "title",
+          "oldTexture": "textures/illustrations/003_副标题_每一件旧物都有故事.png"
+        },
+        {
+          "node": "收藏册_操作提示",
+          "text": "点击已收集道具，查看委托故事",
+          "role": "body",
+          "oldTexture": "textures/illustrations/077_收藏册_操作提示.png"
+        },
+        {
+          "node": "返回_文字",
+          "text": "返回",
+          "role": "title",
+          "oldTexture": "textures/buttons/080_返回_文字.png"
+        },
+        {
+          "node": "遗物收藏册_文字",
+          "text": "遗物收藏册",
+          "role": "title",
+          "oldTexture": "textures/buttons/081_遗物收藏册_文字.png"
+        }
+      ]
+    }
+  ],
+  "existingLabelsAssigned": 61,
+  "preserved": "node IDs, transforms, component references, button actions",
+  "backup": ".tmp/asset-reorganization-before-text",
+  "configuredTextNodes": 48
+}

@@ -5,12 +5,12 @@
   "brief": "凶宅公寓客厅（屋主生前常住，也是亡魂游荡处；直播设备、旧家具与杂物构成主要堆叠）。",
   "singleInteractiveScene": true,
   "designSize": [
-    750,
-    1048
+    1800,
+    1800
   ],
-  "designSizeStatus": "provisional-ui-slot",
+  "designSizeStatus": "confirmed",
   "prefabAssetId": "level-003-scene-prefab",
-  "backgroundAssetId": "scene-dcf943eeedc4",
+  "backgroundAssetId": "livestream-8a472b0f-b07",
   "variantAssetIds": [],
   "reuseCandidates": [],
   "requiredRoots": [
@@ -21,6 +21,6 @@
     "StoryAnchors",
     "Effects"
   ],
-  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-dcf943eeedc4/scene.psd",
+  "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
   "layoutAuthority": "scene-prefab"
 }

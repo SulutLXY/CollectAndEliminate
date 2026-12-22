@@ -33,4 +33,9 @@ if (process.argv.includes('--typecheck')) {
   require('../tests/tomb.cjs');
   require('../tests/story.cjs');
   require('../tests/level-config.cjs');
+  require('../tests/level-list.cjs');
+  require('../tests/collection-ui.cjs');
+  require('../tests/scene-span.cjs');
+  require('../tests/signin-ui.cjs');
+  require('../tests/blocker-feedback.cjs');
 }

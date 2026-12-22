@@ -1,6 +1,7 @@
-import { Node, UITransform, Label, Color, Sprite, Layers, BlockInputEvents } from 'cc';
+import { Node, UITransform, Label, Color, Sprite, Layers, BlockInputEvents, Button, EventTouch } from 'cc';
 import { GameStore } from '../../domain/GameStore';
 import { PlatformBridge } from '../../services/PlatformBridge';
+import { UiTypography } from '../../services/UiTypography';
 import { PageId, DialogId } from '../../config/GameConfig';
 export interface Notice { title: string; body: string; primary?: string; secondary?: string; onPrimary?: () => void; onSecondary?: () => void; relic?: boolean }
 export interface UiContext {
@@ -23,7 +24,7 @@ export function all(root: Node, predicate: (n: Node) => boolean): Node[] {
 export function label(parent: Node, name: string, value: string, box: number[], fontSize = 30, color = '#233344'): Label {
     const existing = find(parent, name); if (existing) { const l = existing.getComponent(Label); if (l) { l.string = value; l.color = new Color().fromHEX(color); return l; } }
     const n = node(name, parent, box[0], box[1], box[2], box[3]), l = n.addComponent(Label);
-    l.string = value; l.fontSize = fontSize; l.lineHeight = fontSize * 1.35; l.fontFamily = 'Microsoft YaHei';
+    l.string = value; l.fontSize = fontSize; l.lineHeight = fontSize * 1.35; UiTypography.apply(l);
     l.color = new Color().fromHEX(color); l.horizontalAlign = Label.HorizontalAlign.CENTER;
     l.verticalAlign = Label.VerticalAlign.CENTER; l.overflow = Label.Overflow.SHRINK; return l;
 }
@@ -35,14 +36,17 @@ export class UiView {
     protected hideMatching(test: (name: string) => boolean, scope = this.root): void { all(scope, n => test(n.name)).forEach(n => n.active = false); }
     protected action(id: string, callback: () => void | Promise<void>): void {
         const hit = find(this.root, 'Action_' + id);
-        hit?.on(Node.EventType.TOUCH_END, (event: { propagationStopped: boolean }) => {
+        hit?.on(Node.EventType.TOUCH_END, (event: EventTouch) => {
             event.propagationStopped = true;
+            if(hit.getComponent(Button)?.interactable===false||!hit.getComponent(UITransform)?.hitTest(event.getLocation()))return;
             try { const result = callback(); if (result) result.catch(error => this.context.toast(error instanceof Error ? error.message : '操作未完成，请重试。')); }
             catch (error) { this.context.toast(error instanceof Error ? error.message : '操作未完成，请重试。'); }
         });
     }
-    protected replace(original: string, name: string, value: string, box: number[], size = 30, color = '#233344'): Label {
-        this.hide(original); return label(this.root, 'Data_' + name, value, box, size, color);
+    protected replace(original: string, name: string, value: string, box: number[], size = 30, color = '#233344', authored=true): Label {
+        const existing=find(this.root,original)?.getComponent(Label);
+        if(authored&&existing){existing.node.active=true;existing.string=value;if(!existing.font)UiTypography.apply(existing);return existing;}
+        this.hide(original); return label(this.root.getChildByName('WindowVisual')||this.root, 'Data_' + name, value, box, size, color);
     }
     protected grayscale(n: Node, enabled: boolean): void { all(n, child => !!child.getComponent(Sprite)).forEach(child => child.getComponent(Sprite)!.grayscale = enabled); }
     protected modal(): void { this.root.addComponent(BlockInputEvents); this.action('close', () => this.context.closeDialog()); }

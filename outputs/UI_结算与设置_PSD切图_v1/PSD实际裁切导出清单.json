@@ -1,0 +1,1348 @@
+{
+  "canvas": [
+    750,
+    1668
+  ],
+  "pages": [
+    {
+      "page": "success",
+      "psd": "胜利结算/胜利结算_分层.psd",
+      "layers": 25,
+      "nativeTypeLayers": 9,
+      "canvas": [
+        750,
+        1668
+      ]
+    },
+    {
+      "page": "failure",
+      "psd": "失败结算/失败结算_分层.psd",
+      "layers": 22,
+      "nativeTypeLayers": 9,
+      "canvas": [
+        750,
+        1668
+      ]
+    },
+    {
+      "page": "settings",
+      "psd": "游戏设置/游戏设置_分层.psd",
+      "layers": 24,
+      "nativeTypeLayers": 6,
+      "canvas": [
+        750,
+        1668
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "page": "success",
+      "group": "01_背景与遮罩",
+      "name": "warehouse_background",
+      "file": "胜利结算/透明PNG/01_背景与遮罩/warehouse_background.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "内置图像工具补全的独立空置背景；不是原图无损背景",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "01_背景与遮罩",
+      "name": "fullscreen_scrim",
+      "file": "胜利结算/透明PNG/01_背景与遮罩/fullscreen_scrim.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "全屏透明遮罩，独立图层",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "02_光效",
+      "name": "glow_success",
+      "file": "胜利结算/透明PNG/02_光效/glow_success.png",
+      "box": [
+        81,
+        206,
+        605,
+        602
+      ],
+      "source": "按选定图单独重建的透明光晕，已与角色分离",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "03_角色插画",
+      "name": "hero_success",
+      "file": "胜利结算/透明PNG/03_角色插画/hero_success.png",
+      "box": [
+        200,
+        168,
+        367,
+        510
+      ],
+      "source": "内置图像工具按选定参考提取的透明角色；非原图逐像素无损抠图",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "stage_banner",
+      "file": "胜利结算/透明PNG/04_关卡与结果标题/stage_banner.png",
+      "box": [
+        115,
+        111,
+        546,
+        72
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "text_stage_name",
+      "file": "胜利结算/文字参考PNG/04_关卡与结果标题/text_stage_name.png",
+      "box": [
+        206,
+        123,
+        374,
+        41
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "第1关 · 包吃住，今天入职",
+      "fontSize": 32.67,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "result_banner_success",
+      "file": "胜利结算/透明PNG/04_关卡与结果标题/result_banner_success.png",
+      "box": [
+        111,
+        658,
+        581,
+        152
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "text_result_title",
+      "file": "胜利结算/文字参考PNG/04_关卡与结果标题/text_result_title.png",
+      "box": [
+        263,
+        694,
+        269,
+        69
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "委托完成",
+      "fontSize": 66.64,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "05_星级",
+      "name": "star_success_1",
+      "file": "胜利结算/透明PNG/05_星级/star_success_1.png",
+      "box": [
+        234,
+        812,
+        90,
+        89
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "05_星级",
+      "name": "star_success_2",
+      "file": "胜利结算/透明PNG/05_星级/star_success_2.png",
+      "box": [
+        333,
+        800,
+        98,
+        97
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "05_星级",
+      "name": "star_success_3",
+      "file": "胜利结算/透明PNG/05_星级/star_success_3.png",
+      "box": [
+        438,
+        818,
+        94,
+        89
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "06_用时",
+      "name": "text_elapsed",
+      "file": "胜利结算/文字参考PNG/06_用时/text_elapsed.png",
+      "box": [
+        255,
+        925,
+        269,
+        42
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "本次用时 00:26",
+      "fontSize": 37.89,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "06_用时",
+      "name": "time_rule_0",
+      "file": "胜利结算/透明PNG/06_用时/time_rule_0.png",
+      "box": [
+        182,
+        945,
+        55,
+        4
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "06_用时",
+      "name": "time_rule_1",
+      "file": "胜利结算/透明PNG/06_用时/time_rule_1.png",
+      "box": [
+        540,
+        945,
+        57,
+        4
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "reward_panel_blank",
+      "file": "胜利结算/透明PNG/07_奖励/reward_panel_blank.png",
+      "box": [
+        41,
+        1025,
+        678,
+        250
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "text_reward_heading",
+      "file": "胜利结算/文字参考PNG/07_奖励/text_reward_heading.png",
+      "box": [
+        144,
+        1044,
+        146,
+        39
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "本局奖励",
+      "fontSize": 35.28,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "text_reward_value",
+      "file": "胜利结算/文字参考PNG/07_奖励/text_reward_value.png",
+      "box": [
+        261,
+        1136,
+        176,
+        42
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "金币 +100",
+      "fontSize": 37.89,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "text_reward_explanation",
+      "file": "胜利结算/文字参考PNG/07_奖励/text_reward_explanation.png",
+      "box": [
+        250,
+        1192,
+        235,
+        34
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "首次完成委托奖励",
+      "fontSize": 28.75,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "coin_reward",
+      "file": "胜利结算/透明PNG/07_奖励/coin_reward.png",
+      "box": [
+        102,
+        1138,
+        99,
+        98
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "button_next_blank",
+      "file": "胜利结算/透明PNG/08_操作按钮/button_next_blank.png",
+      "box": [
+        52,
+        1325,
+        649,
+        101
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "text_action_next",
+      "file": "胜利结算/文字参考PNG/08_操作按钮/text_action_next.png",
+      "box": [
+        286,
+        1349,
+        192,
+        52
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "下一委托",
+      "fontSize": 47.04,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "button_replay_blank",
+      "file": "胜利结算/透明PNG/08_操作按钮/button_replay_blank.png",
+      "box": [
+        50,
+        1448,
+        321,
+        89
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "text_action_replay",
+      "file": "胜利结算/文字参考PNG/08_操作按钮/text_action_replay.png",
+      "box": [
+        128,
+        1474,
+        171,
+        46
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "重玩本关",
+      "fontSize": 41.81,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "button_home_blank",
+      "file": "胜利结算/透明PNG/08_操作按钮/button_home_blank.png",
+      "box": [
+        392,
+        1448,
+        321,
+        89
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "text_action_home",
+      "file": "胜利结算/文字参考PNG/08_操作按钮/text_action_home.png",
+      "box": [
+        468,
+        1474,
+        171,
+        46
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "返回主页",
+      "fontSize": 41.81,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "胜利结算/胜利结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "01_背景与遮罩",
+      "name": "warehouse_background",
+      "file": "失败结算/透明PNG/01_背景与遮罩/warehouse_background.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "内置图像工具补全的独立空置背景；不是原图无损背景",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "01_背景与遮罩",
+      "name": "fullscreen_scrim",
+      "file": "失败结算/透明PNG/01_背景与遮罩/fullscreen_scrim.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "全屏透明遮罩，独立图层",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "02_光效",
+      "name": "glow_failure",
+      "file": "失败结算/透明PNG/02_光效/glow_failure.png",
+      "box": [
+        81,
+        206,
+        605,
+        602
+      ],
+      "source": "按选定图单独重建的透明光晕，已与角色分离",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "03_角色插画",
+      "name": "hero_failure",
+      "file": "失败结算/透明PNG/03_角色插画/hero_failure.png",
+      "box": [
+        195,
+        168,
+        378,
+        510
+      ],
+      "source": "内置图像工具按选定参考提取的透明角色；非原图逐像素无损抠图",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "04_关卡与结果标题",
+      "name": "stage_banner",
+      "file": "失败结算/透明PNG/04_关卡与结果标题/stage_banner.png",
+      "box": [
+        115,
+        111,
+        546,
+        72
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "04_关卡与结果标题",
+      "name": "text_stage_name",
+      "file": "失败结算/文字参考PNG/04_关卡与结果标题/text_stage_name.png",
+      "box": [
+        206,
+        123,
+        374,
+        41
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "第1关 · 包吃住，今天入职",
+      "fontSize": 32.67,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "04_关卡与结果标题",
+      "name": "result_banner_failure",
+      "file": "失败结算/透明PNG/04_关卡与结果标题/result_banner_failure.png",
+      "box": [
+        112,
+        658,
+        585,
+        152
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "04_关卡与结果标题",
+      "name": "text_result_title",
+      "file": "失败结算/文字参考PNG/04_关卡与结果标题/text_result_title.png",
+      "box": [
+        222,
+        694,
+        336,
+        69
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "委托未完成",
+      "fontSize": 66.64,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "05_星级",
+      "name": "star_failure_1",
+      "file": "失败结算/透明PNG/05_星级/star_failure_1.png",
+      "box": [
+        233,
+        812,
+        90,
+        89
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "05_星级",
+      "name": "star_failure_2",
+      "file": "失败结算/透明PNG/05_星级/star_failure_2.png",
+      "box": [
+        333,
+        800,
+        98,
+        97
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "05_星级",
+      "name": "star_failure_3",
+      "file": "失败结算/透明PNG/05_星级/star_failure_3.png",
+      "box": [
+        436,
+        818,
+        94,
+        89
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "06_用时",
+      "name": "failure_reason_tag",
+      "file": "失败结算/透明PNG/06_用时/failure_reason_tag.png",
+      "box": [
+        268,
+        899,
+        240,
+        55
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "06_用时",
+      "name": "text_failure_reason",
+      "file": "失败结算/文字参考PNG/06_用时/text_failure_reason.png",
+      "box": [
+        307,
+        908,
+        162,
+        37
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "暂存栏已满",
+      "fontSize": 31.36,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "06_用时",
+      "name": "text_elapsed",
+      "file": "失败结算/文字参考PNG/06_用时/text_elapsed.png",
+      "box": [
+        265,
+        963,
+        264,
+        43
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "本次用时 01:48",
+      "fontSize": 37.89,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "07_奖励",
+      "name": "reward_panel_blank",
+      "file": "失败结算/透明PNG/07_奖励/reward_panel_blank.png",
+      "box": [
+        41,
+        1025,
+        678,
+        250
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "07_奖励",
+      "name": "text_reward_heading",
+      "file": "失败结算/文字参考PNG/07_奖励/text_reward_heading.png",
+      "box": [
+        144,
+        1044,
+        146,
+        39
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "本局奖励",
+      "fontSize": 35.28,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "07_奖励",
+      "name": "text_reward_value",
+      "file": "失败结算/文字参考PNG/07_奖励/text_reward_value.png",
+      "box": [
+        276,
+        1136,
+        270,
+        43
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "本次未获得奖励",
+      "fontSize": 37.89,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "07_奖励",
+      "name": "text_reward_explanation",
+      "file": "失败结算/文字参考PNG/07_奖励/text_reward_explanation.png",
+      "box": [
+        148,
+        1192,
+        461,
+        34
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "先交付工单需要的物品，再收集其他旧物。",
+      "fontSize": 24.83,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "08_操作按钮",
+      "name": "button_retry_blank",
+      "file": "失败结算/透明PNG/08_操作按钮/button_retry_blank.png",
+      "box": [
+        50,
+        1325,
+        651,
+        101
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "08_操作按钮",
+      "name": "text_action_retry",
+      "file": "失败结算/文字参考PNG/08_操作按钮/text_action_retry.png",
+      "box": [
+        286,
+        1349,
+        193,
+        52
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "再试一次",
+      "fontSize": 47.04,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "08_操作按钮",
+      "name": "button_home_blank",
+      "file": "失败结算/透明PNG/08_操作按钮/button_home_blank.png",
+      "box": [
+        48,
+        1448,
+        661,
+        89
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "failure",
+      "group": "08_操作按钮",
+      "name": "text_action_home",
+      "file": "失败结算/文字参考PNG/08_操作按钮/text_action_home.png",
+      "box": [
+        282,
+        1474,
+        171,
+        46
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "返回主页",
+      "fontSize": 41.81,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "失败结算/失败结算_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "01_背景与遮罩",
+      "name": "warehouse_background",
+      "file": "游戏设置/透明PNG/01_背景与遮罩/warehouse_background.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "共享结算空置背景；运行时应复用当前关卡画面",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "01_背景与遮罩",
+      "name": "fullscreen_scrim",
+      "file": "游戏设置/透明PNG/01_背景与遮罩/fullscreen_scrim.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "设置弹窗全屏透明遮罩",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "02_弹窗底板",
+      "name": "settings_paper_blank",
+      "file": "游戏设置/透明PNG/02_弹窗底板/settings_paper_blank.png",
+      "box": [
+        70,
+        631,
+        616,
+        570
+      ],
+      "source": "已确认设置纸底，局部清除文字/图标/按钮后补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "settings_header_blank",
+      "file": "游戏设置/透明PNG/03_标题与提示/settings_header_blank.png",
+      "box": [
+        63,
+        559,
+        631,
+        92
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "text_settings_title",
+      "file": "游戏设置/文字参考PNG/03_标题与提示/text_settings_title.png",
+      "box": [
+        224,
+        577,
+        100,
+        52
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "设置",
+      "fontSize": 48.52,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "icon_settings_gear",
+      "file": "游戏设置/透明PNG/03_标题与提示/icon_settings_gear.png",
+      "box": [
+        138,
+        581,
+        52,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "text_paused",
+      "file": "游戏设置/文字参考PNG/03_标题与提示/text_paused.png",
+      "box": [
+        272,
+        683,
+        177,
+        37
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "游戏已暂停",
+      "fontSize": 35.13,
+      "color": [
+        45,
+        43,
+        42
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "icon_music",
+      "file": "游戏设置/透明PNG/04_声音开关/icon_music.png",
+      "box": [
+        150,
+        793,
+        54,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "text_music",
+      "file": "游戏设置/文字参考PNG/04_声音开关/text_music.png",
+      "box": [
+        232,
+        795,
+        89,
+        47
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "音乐",
+      "fontSize": 41.83,
+      "color": [
+        45,
+        43,
+        42
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_music_on_track",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_music_on_track.png",
+      "box": [
+        493,
+        793,
+        125,
+        60
+      ],
+      "source": "原有金色轨道补全；滑块已分离",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_music_knob",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_music_knob.png",
+      "box": [
+        558,
+        796,
+        52,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_music_off_track",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_music_off_track.png",
+      "box": [
+        493,
+        793,
+        125,
+        60
+      ],
+      "source": "由同尺寸开关轨道生成的蓝灰色关闭状态",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_music_off_knob",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_music_off_knob.png",
+      "box": [
+        500,
+        796,
+        52,
+        52
+      ],
+      "source": "关闭状态滑块位于左侧",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "icon_sound",
+      "file": "游戏设置/透明PNG/04_声音开关/icon_sound.png",
+      "box": [
+        147,
+        913,
+        62,
+        47
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "text_sound",
+      "file": "游戏设置/文字参考PNG/04_声音开关/text_sound.png",
+      "box": [
+        235,
+        913,
+        87,
+        49
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "音效",
+      "fontSize": 41.83,
+      "color": [
+        45,
+        43,
+        42
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_sound_on_track",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_sound_on_track.png",
+      "box": [
+        493,
+        910,
+        125,
+        60
+      ],
+      "source": "原有金色轨道补全；滑块已分离",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_sound_knob",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_sound_knob.png",
+      "box": [
+        558,
+        913,
+        52,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_sound_off_track",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_sound_off_track.png",
+      "box": [
+        493,
+        910,
+        125,
+        60
+      ],
+      "source": "由同尺寸开关轨道生成的蓝灰色关闭状态",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_sound_off_knob",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_sound_off_knob.png",
+      "box": [
+        500,
+        913,
+        52,
+        52
+      ],
+      "source": "关闭状态滑块位于左侧",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "button_home_blank",
+      "file": "游戏设置/透明PNG/05_操作按钮/button_home_blank.png",
+      "box": [
+        110,
+        1056,
+        258,
+        94
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "text_action_home",
+      "file": "游戏设置/文字参考PNG/05_操作按钮/text_action_home.png",
+      "box": [
+        163,
+        1082,
+        174,
+        49
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "返回主页",
+      "fontSize": 41.83,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "button_continue_blank",
+      "file": "游戏设置/透明PNG/05_操作按钮/button_continue_blank.png",
+      "box": [
+        378,
+        1056,
+        273,
+        94
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "text_action_continue",
+      "file": "游戏设置/文字参考PNG/05_操作按钮/text_action_continue.png",
+      "box": [
+        451,
+        1082,
+        174,
+        49
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "继续游戏",
+      "fontSize": 41.83,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "icon_continue_play",
+      "file": "游戏设置/透明PNG/05_操作按钮/icon_continue_play.png",
+      "box": [
+        414,
+        1081,
+        27,
+        37
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    }
+  ]
+}

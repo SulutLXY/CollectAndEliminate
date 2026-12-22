@@ -1,15 +1,18 @@
 import { LEVEL_CATALOG } from './GeneratedLevelCatalog';
 export type PageId = 'home' | 'collection' | 'levels';
-export type DialogId = 'message' | 'signin' | 'subscribe';
+export type DialogId = 'message' | 'signin' | 'subscribe' | 'success' | 'failure' | 'settings';
 export const UI_WIDTH = 750;
 export const UI_HEIGHT = 1668;
 export const ROUTES = {
-    home: { bundle: 'ui-home', prefab: 'prefabs/home/HomePage' },
-    collection: { bundle: 'ui-collection', prefab: 'prefabs/collection/CollectionPage' },
-    levels: { bundle: 'ui-levels', prefab: 'prefabs/levels/LevelsPage' },
-    message: { bundle: 'ui-message', prefab: 'prefabs/message/MessageDialog' },
-    signin: { bundle: 'ui-signin', prefab: 'prefabs/signin/SignInDialog' },
-    subscribe: { bundle: 'ui-subscribe', prefab: 'prefabs/subscribe/SubscribeDialog' },
+    success: { bundle: 'MainUI', prefab: 'ui-settlement/prefabs/SuccessSettlement' },
+    failure: { bundle: 'MainUI', prefab: 'ui-settlement/prefabs/FailureSettlement' },
+    settings: { bundle: 'MainUI', prefab: 'ui-settings/prefabs/SettingsDialog' },
+    home: { bundle: 'MainUI', prefab: 'ui-home/prefabs/home/HomePage' },
+    collection: { bundle: 'MainUI', prefab: 'ui-collection/prefabs/collection/CollectionPage' },
+    levels: { bundle: 'MainUI', prefab: 'ui-levels/prefabs/levels/LevelsPage' },
+    message: { bundle: 'MainUI', prefab: 'ui-message/prefabs/message/MessageDialog' },
+    signin: { bundle: 'MainUI', prefab: 'ui-signin/prefabs/signin/SignInDialog' },
+    subscribe: { bundle: 'MainUI', prefab: 'ui-subscribe/prefabs/subscribe/SubscribeDialog' },
 } as const;
 export const LEVELS = LEVEL_CATALOG;
 export const RELICS = [

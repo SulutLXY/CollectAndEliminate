@@ -1,0 +1,20 @@
+[
+  {
+    "bundle": "level-dorm",
+    "path": "D:\\CocosCreator\\Projects\\CollectAndEliminate\\CollectAndEliminate\\assets\\bundles\\level-dorm",
+    "files": 108,
+    "bytes": 1603978.0
+  },
+  {
+    "bundle": "level-tomb",
+    "path": "D:\\CocosCreator\\Projects\\CollectAndEliminate\\CollectAndEliminate\\assets\\bundles\\level-tomb",
+    "files": 73,
+    "bytes": 618346.0
+  },
+  {
+    "bundle": "level-stories",
+    "path": "D:\\CocosCreator\\Projects\\CollectAndEliminate\\CollectAndEliminate\\assets\\bundles\\level-stories",
+    "files": 34,
+    "bytes": 934896.0
+  }
+]

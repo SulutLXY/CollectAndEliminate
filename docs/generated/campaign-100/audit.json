@@ -4,15 +4,15 @@
   "scenePrefabs": 100,
   "resourceGroups": 10,
   "storyUnits": 50,
-  "assets": 1262,
-  "existingFiles": 339,
-  "missingFiles": 923,
-  "uniqueExistingFiles": 331,
+  "assets": 1385,
+  "existingFiles": 459,
+  "missingFiles": 926,
+  "uniqueExistingFiles": 452,
   "dialogueSequences": 500,
   "dialogueQuoteDrafts": 201,
   "videoSlots": 300,
-  "assetUsages": 4624,
-  "categoryAssignments": 992,
+  "assetUsages": 4853,
+  "categoryAssignments": 989,
   "uniqueCategoryMasters": 398,
   "assetKinds": {
     "existing-texture": 46,
@@ -25,11 +25,16 @@
     "cutscene-video": 300,
     "key-prop": 27,
     "warehouse-texture": 59,
-    "restaurant-texture": 93
+    "restaurant-texture": 96,
+    "livestream-texture": 120
   },
-  "existingProjectAssets": 655,
-  "reuseCandidates": 253,
-  "errors": [],
-  "passed": true,
+  "existingProjectAssets": 777,
+  "reuseCandidates": 361,
+  "errors": [
+    "claimed imported asset missing: prop-53737b7a7fb2",
+    "claimed imported asset missing: warehouse-c23205b6-3c0",
+    "claimed imported asset missing: warehouse-451ac671-429"
+  ],
+  "passed": false,
   "note": "missing planned assets are backlog, not completed resources"
 }

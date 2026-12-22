@@ -6,11 +6,16 @@
     "typecheck": "node tools/check.cjs --typecheck",
     "assets:import": "python tools/import-ui-psd.py",
     "assets:check": "node tools/check-ui-assets.cjs",
+    "fonts:build": "python tools/build-ui-fonts.py",
+    "ui:text": "python tools/rebuild-ui-text.py",
+    "ui:tidy": "node tools/tidy-ui-assets.cjs",
     "assets:characters": "python tools/import-character-sheets.py",
     "assets:tomb": "python tools/import-tomb-psd.py",
     "story:import": "python tools/import-story-script.py",
     "assets:dorm": "python tools/import-dorm-psd.py",
     "assets:warehouse": "python tools/import-warehouse-psd.py",
+    "warehouse:sync": "node tools/sync-warehouse-config.cjs",
+    "warehouse:tidy": "node tools/sync-warehouse-config.cjs && node tools/tidy-warehouse-assets.cjs --apply",
     "warehouse:check": "python tools/check-warehouse-native.py",
     "warehouse:sourcecheck": "python tools/check-warehouse-source-lock.py",
     "warehouse:approvedcheck": "python tools/check-warehouse-approved-mix.py",
@@ -21,7 +26,13 @@
     "campaign:audit": "python tools/campaign-production.py audit",
     "assets:restaurant": "python tools/import-restaurant-psd.py",
     "restaurant:check": "node tools/check-restaurant-layout.cjs",
-    "restaurant:assetscheck": "python tools/check-restaurant-assets.py"
+    "restaurant:assetscheck": "python tools/check-restaurant-assets.py",
+    "assets:livestream": "python tools/import-level003-psd.py",
+    "livestream:assetscheck": "python tools/check-livestream-assets.py",
+    "livestream:check": "node tools/check-livestream-layout.cjs",
+    "ui:settlement:psd": "python tools/build-settlement-psd.py",
+    "ui:settlement:import": "python tools/import-settlement-ui.py",
+    "test:settlement:browser": "node tools/settlement-smoke.cjs"
   },
   "creator": {
     "version": "3.8.8"

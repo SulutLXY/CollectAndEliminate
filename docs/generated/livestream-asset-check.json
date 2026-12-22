@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "sourceMode": "full-redraw-atlases",
+  "sceneSize": [
+    1800,
+    1800
+  ],
+  "PNGPixelParity": 120,
+  "redrawnActiveReferences": 119,
+  "oldReferencesRemaining": 0,
+  "sceneCentersPreserved": 119,
+  "siblingOrderPreserved": true,
+  "backgroundByteParity": true,
+  "originalSourcePSDUnmodified": true,
+  "uniformArtScaleVerified": 119,
+  "maximumSpriteSize": 512,
+  "partialLayersRemaining": 0,
+  "scenePixelMeanError": 0.13005720164609053,
+  "scenePixelMaxError": 1,
+  "visualReview": "15 before/after boards reviewed; pixel checks verify import, not semantic completeness"
+}

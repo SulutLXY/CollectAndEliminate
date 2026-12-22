@@ -1,0 +1,458 @@
+{
+  "page": "success",
+  "canvas": [
+    750,
+    1668
+  ],
+  "sourceFrame": [
+    44,
+    68,
+    618,
+    1222
+  ],
+  "uniformScale": 1.3066202090592334,
+  "offset": [
+    0.0,
+    80.08013937282237
+  ],
+  "layers": [
+    {
+      "page": "success",
+      "group": "01_背景与遮罩",
+      "name": "warehouse_background",
+      "file": "胜利结算/透明PNG/01_背景与遮罩/warehouse_background.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "内置图像工具补全的独立空置背景；不是原图无损背景",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "01_背景与遮罩",
+      "name": "fullscreen_scrim",
+      "file": "胜利结算/透明PNG/01_背景与遮罩/fullscreen_scrim.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "全屏透明遮罩，独立图层",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "02_光效",
+      "name": "glow_success",
+      "file": "胜利结算/透明PNG/02_光效/glow_success.png",
+      "box": [
+        81,
+        206,
+        605,
+        602
+      ],
+      "source": "按选定图单独重建的透明光晕，已与角色分离",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "03_角色插画",
+      "name": "hero_success",
+      "file": "胜利结算/透明PNG/03_角色插画/hero_success.png",
+      "box": [
+        200,
+        168,
+        367,
+        510
+      ],
+      "source": "内置图像工具按选定参考提取的透明角色；非原图逐像素无损抠图",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "stage_banner",
+      "file": "胜利结算/透明PNG/04_关卡与结果标题/stage_banner.png",
+      "box": [
+        115,
+        111,
+        546,
+        72
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "text_stage_name",
+      "file": "胜利结算/文字参考PNG/04_关卡与结果标题/text_stage_name.png",
+      "box": [
+        206,
+        123,
+        374,
+        41
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "第1关 · 包吃住，今天入职",
+      "fontSize": 32.67,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "result_banner_success",
+      "file": "胜利结算/透明PNG/04_关卡与结果标题/result_banner_success.png",
+      "box": [
+        111,
+        658,
+        581,
+        152
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "04_关卡与结果标题",
+      "name": "text_result_title",
+      "file": "胜利结算/文字参考PNG/04_关卡与结果标题/text_result_title.png",
+      "box": [
+        263,
+        694,
+        269,
+        69
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "委托完成",
+      "fontSize": 66.64,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "05_星级",
+      "name": "star_success_1",
+      "file": "胜利结算/透明PNG/05_星级/star_success_1.png",
+      "box": [
+        234,
+        812,
+        90,
+        89
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "05_星级",
+      "name": "star_success_2",
+      "file": "胜利结算/透明PNG/05_星级/star_success_2.png",
+      "box": [
+        333,
+        800,
+        98,
+        97
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "05_星级",
+      "name": "star_success_3",
+      "file": "胜利结算/透明PNG/05_星级/star_success_3.png",
+      "box": [
+        438,
+        818,
+        94,
+        89
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "06_用时",
+      "name": "text_elapsed",
+      "file": "胜利结算/文字参考PNG/06_用时/text_elapsed.png",
+      "box": [
+        255,
+        925,
+        269,
+        42
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "本次用时 00:26",
+      "fontSize": 37.89,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "06_用时",
+      "name": "time_rule_0",
+      "file": "胜利结算/透明PNG/06_用时/time_rule_0.png",
+      "box": [
+        182,
+        945,
+        55,
+        4
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "06_用时",
+      "name": "time_rule_1",
+      "file": "胜利结算/透明PNG/06_用时/time_rule_1.png",
+      "box": [
+        540,
+        945,
+        57,
+        4
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "reward_panel_blank",
+      "file": "胜利结算/透明PNG/07_奖励/reward_panel_blank.png",
+      "box": [
+        41,
+        1025,
+        678,
+        250
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "text_reward_heading",
+      "file": "胜利结算/文字参考PNG/07_奖励/text_reward_heading.png",
+      "box": [
+        144,
+        1044,
+        146,
+        39
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "本局奖励",
+      "fontSize": 35.28,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "text_reward_value",
+      "file": "胜利结算/文字参考PNG/07_奖励/text_reward_value.png",
+      "box": [
+        261,
+        1136,
+        176,
+        42
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "金币 +100",
+      "fontSize": 37.89,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "text_reward_explanation",
+      "file": "胜利结算/文字参考PNG/07_奖励/text_reward_explanation.png",
+      "box": [
+        250,
+        1192,
+        235,
+        34
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "首次完成委托奖励",
+      "fontSize": 28.75,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "07_奖励",
+      "name": "coin_reward",
+      "file": "胜利结算/透明PNG/07_奖励/coin_reward.png",
+      "box": [
+        102,
+        1138,
+        99,
+        98
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "button_next_blank",
+      "file": "胜利结算/透明PNG/08_操作按钮/button_next_blank.png",
+      "box": [
+        52,
+        1325,
+        649,
+        101
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "text_action_next",
+      "file": "胜利结算/文字参考PNG/08_操作按钮/text_action_next.png",
+      "box": [
+        286,
+        1349,
+        192,
+        52
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "下一委托",
+      "fontSize": 47.04,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "button_replay_blank",
+      "file": "胜利结算/透明PNG/08_操作按钮/button_replay_blank.png",
+      "box": [
+        50,
+        1448,
+        321,
+        89
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "text_action_replay",
+      "file": "胜利结算/文字参考PNG/08_操作按钮/text_action_replay.png",
+      "box": [
+        128,
+        1474,
+        171,
+        46
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "重玩本关",
+      "fontSize": 41.81,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "button_home_blank",
+      "file": "胜利结算/透明PNG/08_操作按钮/button_home_blank.png",
+      "box": [
+        392,
+        1448,
+        321,
+        89
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null
+    },
+    {
+      "page": "success",
+      "group": "08_操作按钮",
+      "name": "text_action_home",
+      "file": "胜利结算/文字参考PNG/08_操作按钮/text_action_home.png",
+      "box": [
+        468,
+        1474,
+        171,
+        46
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "返回主页",
+      "fontSize": 41.81,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold"
+    }
+  ]
+}

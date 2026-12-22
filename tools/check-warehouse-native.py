@@ -5,7 +5,7 @@ from PIL import Image
 import numpy as np
 from psd_tools import PSDImage
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
-r=read(ROOT/'docs/generated/warehouse-import.json');b=ROOT/'assets/bundles/level-warehouse'
+r=read(ROOT/'docs/generated/warehouse-import.json');b=ROOT/'assets/bundles/LevelPart/level-warehouse'
 psd=PSDImage.open(ROOT/r['sourcePSD']);g=next(g for g in psd if g.name.startswith('90_'));g.visible=True
 layers={l.name:l for l in g.descendants() if not l.is_group()}
 for group in psd:
@@ -35,7 +35,18 @@ for row in r['layers']:
   assert abs(node['_euler']['z']-row['rotationDegrees'])<.001
   half=math.radians(row['rotationDegrees'])/2
   assert abs(node['_lrot']['z']-math.sin(half))<.00001 and abs(node['_lrot']['w']-math.cos(half))<.00001
-assert len(list((b/'textures').rglob('*.png')))==len(asset_map)==r['sharedStyles']
+assert len(asset_map)==r['sharedStyles']
+cleanup=read(ROOT/'docs/generated/warehouse-resource-cleanup.json')
+retained=cleanup.get('retained',[]) if cleanup.get('classificationAuthority')=='texture-folder' else []
+ledger=read(ROOT/'configs/campaigns/human-unclaimed-v2/assets.json')['entries']
+for entry in retained:
+ assert entry.get('aliases'),('unexplained retained texture',entry)
+ for alias in entry['aliases']:
+  asset=next(a for a in ledger if a['id']==alias)
+  assert asset['path']==(b/entry['path']).relative_to(ROOT).as_posix(),('retained alias path mismatch',alias)
+expected={a['path']+'.png' for a in r['assets']}|{a['path'] for a in retained}
+actual={p.relative_to(b).as_posix() for p in (b/'textures').rglob('*.png')}
+assert actual==expected,('unregistered or missing runtime textures',actual^expected)
 registry=read(ROOT/'configs/levels/registry.json');level=next(l for l in registry['levels'] if l.get('progressId')==1)
 assert level['scenePresentation']=='native-pan' and level['designSize']==[1254,1254]
 report={'passed':True,'canvas':[1254,1254],'sceneScale':1,'pngCount':len(asset_map),'sceneInstances':len(r['layers']),

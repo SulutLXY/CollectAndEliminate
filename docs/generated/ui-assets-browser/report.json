@@ -1,0 +1,990 @@
+{
+  "passed": true,
+  "embeddedFonts": true,
+  "text": [
+    {
+      "page": "home",
+      "labels": [
+        {
+          "name": "称号_搬家新人",
+          "text": "搬家新人",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 34
+        },
+        {
+          "name": "等级徽章_Lv12",
+          "text": "Lv.1",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 38
+        },
+        {
+          "name": "金币数量_1280",
+          "text": "0",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 26
+        },
+        {
+          "name": "关卡标题_第12关夜班搬迁",
+          "text": "第1关 · 包吃住，今天入职",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 38
+        },
+        {
+          "name": "收集道具_文字",
+          "text": "收集道具",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 33
+        },
+        {
+          "name": "关卡列表_文字",
+          "text": "关卡列表",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 33
+        },
+        {
+          "name": "排行榜_文字",
+          "text": "排行榜",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 34
+        },
+        {
+          "name": "开始游戏_文字",
+          "text": "开始游戏",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 78
+        },
+        {
+          "name": "七日签到_文字",
+          "text": "七日签到",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 27
+        },
+        {
+          "name": "订阅有礼_文字",
+          "text": "订阅有礼",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 27
+        },
+        {
+          "name": "分享游戏_文字",
+          "text": "分享游戏",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 27
+        },
+        {
+          "name": "收藏游戏_文字",
+          "text": "收藏游戏",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 27
+        }
+      ]
+    },
+    {
+      "page": "levels",
+      "labels": [
+        {
+          "name": "关卡列表_文字",
+          "text": "关卡列表",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 58
+        },
+        {
+          "name": "CurrentCaption",
+          "text": "当前",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 18
+        },
+        {
+          "name": "Number",
+          "text": "第1关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "包吃住，今天入职",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "待接单",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "--:--",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第2关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第3关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第4关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第5关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第6关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第7关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第8关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第9关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第10关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第11关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Number",
+          "text": "第12关",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "Title",
+          "text": "未解锁",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Status",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "BestTime",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Caption",
+          "text": "上一页",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 35
+        },
+        {
+          "name": "Caption",
+          "text": "下一页",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 35
+        },
+        {
+          "name": "PageNumber",
+          "text": "1 / 1",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 32
+        }
+      ]
+    },
+    {
+      "page": "collection",
+      "labels": [
+        {
+          "name": "页面标题_收集道具",
+          "text": "收集道具",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 50
+        },
+        {
+          "name": "副标题_每一件旧物都有故事",
+          "text": "每一件旧物，都有一段未完的故事",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 26
+        },
+        {
+          "name": "收藏册_操作提示",
+          "text": "点击已收集道具，查看委托故事",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 25
+        },
+        {
+          "name": "遗物收藏册_文字",
+          "text": "遗物收藏册",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "返回_文字",
+          "text": "返回",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 33
+        },
+        {
+          "name": "Title",
+          "text": "旧饭盒",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "红围巾",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "FallbackName",
+          "text": "自动喂食器",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 27
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧雨伞",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "搪瓷杯",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧车票",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "布老虎",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧相机",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "FallbackName",
+          "text": "城隍庙钥匙",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 27
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "木梳",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧布鞋",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "铜铃",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "未收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Caption",
+          "text": "全部",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 31
+        },
+        {
+          "name": "Caption",
+          "text": "日常旧物",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 31
+        },
+        {
+          "name": "Caption",
+          "text": "奇趣物件",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 31
+        },
+        {
+          "name": "Count",
+          "text": "已收集 0/12",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Percent",
+          "text": "0%",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "page": "signin",
+      "labels": [
+        {
+          "name": "七日签到_标题",
+          "text": "七日签到",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 40
+        },
+        {
+          "name": "已签到2天_文字",
+          "text": "已签到0天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 26
+        },
+        {
+          "name": "laber_Day",
+          "text": "第1天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×100",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第2天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×150",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第3天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×200",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第4天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×250",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第5天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×300",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第6天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×350",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第7天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "搬家礼箱×1",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "每日登录提示",
+          "text": "每日登录即可领取奖励",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "领取奖励_文字",
+          "text": "领取奖励",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 38
+        }
+      ]
+    },
+    {
+      "page": "subscribe",
+      "labels": [
+        {
+          "name": "订阅有礼_标题",
+          "text": "订阅有礼",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 42
+        },
+        {
+          "name": "订阅搬迁通知_主文案",
+          "text": "订阅搬迁通知，委托更新不迷路",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 34
+        },
+        {
+          "name": "首次订阅_说明文字",
+          "text": "首次订阅可领取以下奖励",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 26
+        },
+        {
+          "name": "金币_奖励数量",
+          "text": "金币×300",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 23
+        },
+        {
+          "name": "提示券_奖励数量",
+          "text": "提示券×1",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 23
+        },
+        {
+          "name": "奖励仅可领取一次_文字",
+          "text": "奖励仅可领取一次",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 21
+        },
+        {
+          "name": "订阅成功即可领取_说明",
+          "text": "订阅成功后即可领取",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 21
+        },
+        {
+          "name": "订阅领取_文字",
+          "text": "订阅领取",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 39
+        }
+      ]
+    },
+    {
+      "page": "message",
+      "labels": [
+        {
+          "name": "消息提示_标题",
+          "text": "消息提示",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 39
+        },
+        {
+          "name": "前往查看_文字",
+          "text": "知道了",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 36
+        },
+        {
+          "name": "Data_body",
+          "text": "",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 30
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "key": "windowOpen",
+      "name": "An_WindowOpen_01",
+      "duration": 0.15
+    },
+    {
+      "key": "buttonClick",
+      "name": "An_BtnClik_01",
+      "duration": 0.16666666666666666
+    },
+    {
+      "key": "addDesktop",
+      "name": "An_AddDesktop_01",
+      "duration": 2
+    },
+    {
+      "key": "comboTips",
+      "name": "An_ComboTips_01",
+      "duration": 1
+    },
+    {
+      "key": "comboTipsFade",
+      "name": "An_ComboTips_02",
+      "duration": 1
+    },
+    {
+      "key": "gameflow",
+      "name": "An_Gameflow_01",
+      "duration": 1.5
+    },
+    {
+      "key": "subscription",
+      "name": "An_Subscription_01",
+      "duration": 2
+    },
+    {
+      "key": "tipsAim",
+      "name": "An_TipsAim_01",
+      "duration": 1.3333333333333333
+    },
+    {
+      "key": "touchPoint",
+      "name": "TouchPoint_01",
+      "duration": 1
+    },
+    {
+      "key": "shakeTips",
+      "name": "An_ShakeTips",
+      "duration": 0.6666666666666666
+    },
+    {
+      "key": "getItem",
+      "name": "An_PlayGetItem",
+      "duration": 0.6666666666666666
+    }
+  ],
+  "errors": []
+}

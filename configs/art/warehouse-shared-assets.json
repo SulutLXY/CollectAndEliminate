@@ -104,7 +104,7 @@
     },
     {
       "assetKey": "props/认可_灰色包装盒",
-      "path": "textures/shared/props/misc/认可_灰色包装盒",
+      "path": "textures/shared/props/carton/认可_灰色包装盒",
       "spriteFrame": "ceb6b1c4-844b-5f11-a66e-0d53482ede10@f9941",
       "textureSize": [
         359,
@@ -117,7 +117,7 @@
     },
     {
       "assetKey": "props/认可_气泡膜卷",
-      "path": "textures/shared/props/misc/认可_气泡膜卷",
+      "path": "textures/shared/props/tape/认可_气泡膜卷",
       "spriteFrame": "c363ee5d-33a2-55ad-9620-42cd81db56a0@f9941",
       "textureSize": [
         247,
@@ -143,7 +143,7 @@
     },
     {
       "assetKey": "props/认可_蓝色胶带切割器",
-      "path": "textures/shared/props/misc/认可_蓝色胶带切割器",
+      "path": "textures/shared/props/tape/认可_蓝色胶带切割器",
       "spriteFrame": "d854f6ea-f65c-5d0c-9b14-fc896e7eb025@f9941",
       "textureSize": [
         348,
@@ -156,7 +156,7 @@
     },
     {
       "assetKey": "props/认可_红色胶带切割器",
-      "path": "textures/shared/props/misc/认可_红色胶带切割器",
+      "path": "textures/shared/props/tape/认可_红色胶带切割器",
       "spriteFrame": "fb589a00-2c59-5602-af51-8ca1eae7e2d5@f9941",
       "textureSize": [
         360,
@@ -169,7 +169,7 @@
     },
     {
       "assetKey": "props/认可_绿色胶带切割器",
-      "path": "textures/shared/props/misc/认可_绿色胶带切割器",
+      "path": "textures/shared/props/tape/认可_绿色胶带切割器",
       "spriteFrame": "78678f0a-8daa-5c17-96e9-063aaa524e00@f9941",
       "textureSize": [
         332,
@@ -182,7 +182,7 @@
     },
     {
       "assetKey": "props/认可_笔筒含笔",
-      "path": "textures/shared/props/misc/认可_笔筒含笔",
+      "path": "textures/shared/props/badge/认可_笔筒含笔",
       "spriteFrame": "00db16b4-da8a-5ba0-b4be-0e0ad9bf766a@f9941",
       "textureSize": [
         236,
@@ -252,7 +252,7 @@
     },
     {
       "assetKey": "props/原图_049_左架蓝色手套",
-      "path": "textures/shared/props/glove/重绘_049_左架蓝色手套",
+      "path": "textures/shared/props/glove/原图_049_左架蓝色手套",
       "spriteFrame": "2169f404-9d2b-5f8f-ac0e-90749042db2a@f9941",
       "textureSize": [
         294,
@@ -265,7 +265,7 @@
     },
     {
       "assetKey": "props/原图_050_后架上层防割手套",
-      "path": "textures/shared/props/glove/重绘_050_后架上层防割手套",
+      "path": "textures/shared/props/glove/原图_050_后架上层防割手套",
       "spriteFrame": "924ecc73-721f-5e6c-8a24-86be65389d84@f9941",
       "textureSize": [
         292,
@@ -278,7 +278,7 @@
     },
     {
       "assetKey": "props/原图_051_后架中下灰色手套",
-      "path": "textures/shared/props/glove/重绘_051_后架中下灰色手套",
+      "path": "textures/shared/props/glove/原图_051_后架中下灰色手套",
       "spriteFrame": "e5f00775-9134-5bc0-885f-937b87ef1dd2@f9941",
       "textureSize": [
         241,
@@ -291,7 +291,7 @@
     },
     {
       "assetKey": "props/原图_052_左架底层浅蓝手套",
-      "path": "textures/shared/props/glove/重绘_052_左架底层浅蓝手套",
+      "path": "textures/shared/props/glove/原图_052_左架底层浅蓝手套",
       "spriteFrame": "a02b868a-025a-5f64-ad28-5ab2dd0b1cc8@f9941",
       "textureSize": [
         294,
@@ -304,7 +304,7 @@
     },
     {
       "assetKey": "props/原图_053_右柜白色手套",
-      "path": "textures/shared/props/glove/重绘_053_右柜白色手套",
+      "path": "textures/shared/props/glove/原图_053_右柜白色手套",
       "spriteFrame": "f74dbae1-e97a-5f4f-aa76-e7cfc9518cfb@f9941",
       "textureSize": [
         266,
@@ -317,7 +317,7 @@
     },
     {
       "assetKey": "props/原图_054_桌面防割手套",
-      "path": "textures/shared/props/glove/重绘_054_桌面防割手套",
+      "path": "textures/shared/props/glove/原图_054_桌面防割手套",
       "spriteFrame": "315fcaca-64ed-5aff-b955-81c8003a2f25@f9941",
       "textureSize": [
         327,
@@ -330,7 +330,7 @@
     },
     {
       "assetKey": "props/原图_055_桌面黑红手套",
-      "path": "textures/shared/props/glove/重绘_055_桌面黑红手套",
+      "path": "textures/shared/props/glove/原图_055_桌面黑红手套",
       "spriteFrame": "12bc531b-5f76-5fa4-bdbb-d24e89858678@f9941",
       "textureSize": [
         323,
@@ -343,7 +343,7 @@
     },
     {
       "assetKey": "props/原图_056_桌面黄色手套",
-      "path": "textures/shared/props/glove/重绘_056_桌面黄色手套",
+      "path": "textures/shared/props/glove/原图_056_桌面黄色手套",
       "spriteFrame": "6b970cc0-2743-54d7-81c8-40a0b950a2cd@f9941",
       "textureSize": [
         322,
@@ -356,7 +356,7 @@
     },
     {
       "assetKey": "props/原图_057_桌面蓝色手套",
-      "path": "textures/shared/props/glove/重绘_057_桌面蓝色手套",
+      "path": "textures/shared/props/glove/原图_057_桌面蓝色手套",
       "spriteFrame": "bb6a4ed5-0ce4-5caa-9b0c-b23f7d63054a@f9941",
       "textureSize": [
         323,
@@ -369,7 +369,7 @@
     },
     {
       "assetKey": "props/原图_058_右地面荧光工装手套",
-      "path": "textures/shared/props/glove/重绘_058_右地面荧光工装手套",
+      "path": "textures/shared/props/glove/原图_058_右地面荧光工装手套",
       "spriteFrame": "5949758f-fca7-51a5-85c9-f82235499473@f9941",
       "textureSize": [
         331,
@@ -382,7 +382,7 @@
     },
     {
       "assetKey": "props/原图_059_桌下黄色工作手套",
-      "path": "textures/shared/props/glove/重绘_059_桌下黄色工作手套",
+      "path": "textures/shared/props/glove/原图_059_桌下黄色工作手套",
       "spriteFrame": "642f4473-39b9-56a0-a898-cb87d1b8b136@f9941",
       "textureSize": [
         319,
@@ -395,7 +395,7 @@
     },
     {
       "assetKey": "props/修复_后架绿色绳工牌",
-      "path": "textures/shared/props/badge/重绘_060_后架绿色绳工牌",
+      "path": "textures/shared/props/badge/修复_后架绿色绳工牌",
       "spriteFrame": "78c7e8e7-8a2d-5dfd-a38b-d2f2dfe4aa5f@f9941",
       "textureSize": [
         215,
@@ -408,7 +408,7 @@
     },
     {
       "assetKey": "props/修复_左架蓝绳灰工牌",
-      "path": "textures/shared/props/badge/重绘_061_左架蓝绳灰工牌",
+      "path": "textures/shared/props/badge/修复_左架蓝绳灰工牌",
       "spriteFrame": "e1cad89c-1588-5d05-a030-6e870c890b6b@f9941",
       "textureSize": [
         232,
@@ -421,7 +421,7 @@
     },
     {
       "assetKey": "props/修复_左架橙色工牌",
-      "path": "textures/shared/props/badge/重绘_062_左架橙色工牌",
+      "path": "textures/shared/props/badge/修复_左架橙色工牌",
       "spriteFrame": "4164be77-94ce-5c70-bfbb-1b77495d0562@f9941",
       "textureSize": [
         179,
@@ -460,7 +460,7 @@
     },
     {
       "assetKey": "props/修复_桌面蓝绳工牌",
-      "path": "textures/shared/props/badge/重绘_065_桌面蓝绳工牌",
+      "path": "textures/shared/props/badge/修复_桌面蓝绳工牌",
       "spriteFrame": "428e7630-1b86-5a79-b915-30e99b5489bb@f9941",
       "textureSize": [
         376,
@@ -473,7 +473,7 @@
     },
     {
       "assetKey": "props/修复_桌面伸缩灰工牌",
-      "path": "textures/shared/props/badge/重绘_066_桌面伸缩灰工牌",
+      "path": "textures/shared/props/badge/修复_桌面伸缩灰工牌",
       "spriteFrame": "686e9ddb-e594-53b7-a564-9ee84c0488ad@f9941",
       "textureSize": [
         328,
@@ -486,7 +486,7 @@
     },
     {
       "assetKey": "props/原图_067_左架棕色钥匙套",
-      "path": "textures/shared/props/key/重绘_067_左架棕色钥匙套",
+      "path": "textures/shared/props/key/原图_067_左架棕色钥匙套",
       "spriteFrame": "ff0351d7-36ac-5ddc-a715-f9a718805de1@f9941",
       "textureSize": [
         221,
@@ -499,7 +499,7 @@
     },
     {
       "assetKey": "props/原图_068_左架下层挂扣钥匙",
-      "path": "textures/shared/props/key/重绘_068_左架下层挂扣钥匙",
+      "path": "textures/shared/props/key/原图_068_左架下层挂扣钥匙",
       "spriteFrame": "22e604e6-7212-5f95-be02-4527acf4c069@f9941",
       "textureSize": [
         141,
@@ -512,7 +512,7 @@
     },
     {
       "assetKey": "props/原图_069_后架灰色钥匙串",
-      "path": "textures/shared/props/key/重绘_069_后架灰色钥匙串",
+      "path": "textures/shared/props/key/原图_069_后架灰色钥匙串",
       "spriteFrame": "799cd840-16de-5afb-bd4b-05eb0f83ed16@f9941",
       "textureSize": [
         179,
@@ -525,7 +525,7 @@
     },
     {
       "assetKey": "props/原图_070_桌面纸箱棕套钥匙",
-      "path": "textures/shared/props/key/重绘_070_桌面纸箱棕套钥匙",
+      "path": "textures/shared/props/key/原图_070_桌面纸箱棕套钥匙",
       "spriteFrame": "0aecb38a-eaee-5718-ad9d-a7e2d9a0090c@f9941",
       "textureSize": [
         286,
@@ -538,7 +538,7 @@
     },
     {
       "assetKey": "props/原图_071_桌面邮政箱钥匙",
-      "path": "textures/shared/props/key/重绘_071_桌面邮政箱钥匙",
+      "path": "textures/shared/props/key/原图_071_桌面邮政箱钥匙",
       "spriteFrame": "15c30e7a-bce5-516d-8e54-bda67ddc8fd1@f9941",
       "textureSize": [
         250,
@@ -551,7 +551,7 @@
     },
     {
       "assetKey": "props/原图_072_桌面前橙带钥匙",
-      "path": "textures/shared/props/key/重绘_072_桌面前橙带钥匙",
+      "path": "textures/shared/props/key/原图_072_桌面前橙带钥匙",
       "spriteFrame": "66db82ef-810c-5c6e-a98e-7f965dc8f2c8@f9941",
       "textureSize": [
         384,
@@ -564,7 +564,7 @@
     },
     {
       "assetKey": "props/原图_073_左地面绿绳钥匙",
-      "path": "textures/shared/props/key/重绘_073_左地面绿绳钥匙",
+      "path": "textures/shared/props/key/原图_073_左地面绿绳钥匙",
       "spriteFrame": "c6476fa2-d5fc-510b-8bdf-71ec7cf1575e@f9941",
       "textureSize": [
         406,
@@ -590,7 +590,7 @@
     },
     {
       "assetKey": "props/原图_033_左架顶层白色笔",
-      "path": "textures/shared/props/marker/重绘_033_左架顶层白色笔",
+      "path": "textures/shared/props/marker/原图_033_左架顶层白色笔",
       "spriteFrame": "bb1b77a8-d7ca-5088-b249-ab5e8f87963f@f9941",
       "textureSize": [
         188,
@@ -681,7 +681,7 @@
     },
     {
       "assetKey": "props/原图_040_右柜白绿记号笔",
-      "path": "textures/shared/props/marker/重绘_040_右柜白绿记号笔",
+      "path": "textures/shared/props/marker/原图_040_右柜白绿记号笔",
       "spriteFrame": "4c6016e6-8ebc-52e3-ab5e-b3e3fc3e4ff3@f9941",
       "textureSize": [
         186,
@@ -707,7 +707,7 @@
     },
     {
       "assetKey": "props/原图_042_桌面后箱红帽笔",
-      "path": "textures/shared/props/marker/重绘_042_桌面后箱红帽笔",
+      "path": "textures/shared/props/marker/原图_042_桌面后箱红帽笔",
       "spriteFrame": "b4e30de9-68bf-5fea-9827-ad4a61bf645c@f9941",
       "textureSize": [
         210,
@@ -720,7 +720,7 @@
     },
     {
       "assetKey": "props/原图_043_桌面右箱粉红帽笔",
-      "path": "textures/shared/props/marker/重绘_043_桌面右箱粉红帽笔",
+      "path": "textures/shared/props/marker/原图_043_桌面右箱粉红帽笔",
       "spriteFrame": "6b74c45b-b0f2-5f9d-a793-116f93ae5ce0@f9941",
       "textureSize": [
         195,
@@ -746,7 +746,7 @@
     },
     {
       "assetKey": "props/原图_045_桌面前黄色笔",
-      "path": "textures/shared/props/marker/重绘_045_桌面前黄色笔",
+      "path": "textures/shared/props/marker/原图_045_桌面前黄色笔",
       "spriteFrame": "a3d7c2d6-6367-5f07-ba64-aada8b1d8fd3@f9941",
       "textureSize": [
         206,
@@ -759,7 +759,7 @@
     },
     {
       "assetKey": "props/原图_046_桌面右前黑帽白笔",
-      "path": "textures/shared/props/marker/重绘_046_桌面右前黑帽白笔",
+      "path": "textures/shared/props/marker/原图_046_桌面右前黑帽白笔",
       "spriteFrame": "68568883-adbb-5254-9ece-c71ef78d2a7e@f9941",
       "textureSize": [
         198,

@@ -20,3 +20,7 @@
 *.wav binary
 *.mp4 binary
 *.webm binary
+*.psd binary
+*.psb binary
+# Preserve original font license bytes, including upstream whitespace.
+**/OFL-*.txt -text -whitespace

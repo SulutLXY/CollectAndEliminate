@@ -1,0 +1,211 @@
+{
+  "page": "levels",
+  "designSize": [
+    750,
+    1668
+  ],
+  "sourceSize": [
+    841,
+    1870
+  ],
+  "layers": [
+    {
+      "name": "关卡列表背景_移除全部UI",
+      "group": "01_场景背景",
+      "path": "textures/backgrounds/000_关卡列表背景_移除全部UI",
+      "spriteFrame": "475c9008-73c5-5f51-9e48-058e2d62652e@f9941",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "sourceLayerBounds": [
+        0,
+        0,
+        841,
+        1870
+      ]
+    },
+    {
+      "name": "关卡列表_空白刷纹底板",
+      "group": "02_页面标题",
+      "path": "textures/panels/001_关卡列表_空白刷纹底板",
+      "spriteFrame": "80c6a710-5a69-5951-8e2d-bc86f4d95776@f9941",
+      "box": [
+        188.169,
+        165.016,
+        383.472,
+        110.605
+      ],
+      "sourceLayerBounds": [
+        211,
+        185,
+        430,
+        124
+      ]
+    },
+    {
+      "name": "返回_箭头",
+      "group": "02_页面标题",
+      "path": "textures/panels/003_返回_箭头",
+      "spriteFrame": "afb51a4f-d7da-521c-bd81-b25219a94ea0@f9941",
+      "box": [
+        61.534,
+        198.911,
+        62.426,
+        52.627
+      ],
+      "sourceLayerBounds": [
+        69,
+        223,
+        70,
+        59
+      ]
+    },
+    {
+      "name": "帮助_问号",
+      "group": "02_页面标题",
+      "path": "textures/panels/004_帮助_问号",
+      "spriteFrame": "767707d6-c74e-511c-a5c3-5c30d3b32708@f9941",
+      "box": [
+        650.119,
+        198.911,
+        48.157,
+        47.275
+      ],
+      "sourceLayerBounds": [
+        729,
+        223,
+        54,
+        53
+      ]
+    },
+    {
+      "name": "第1关_空白卡片",
+      "group": "03_第01关_已通关",
+      "path": "textures/cards/005_第1关_空白卡片",
+      "spriteFrame": "ffc18a87-a100-52f4-8205-a86d94508979@f9941",
+      "box": [
+        23.187,
+        331.816,
+        230.975,
+        223.887
+      ],
+      "sourceLayerBounds": [
+        26,
+        372,
+        259,
+        251
+      ]
+    },
+    {
+      "name": "第1关_空白红色编号签",
+      "group": "03_第01关_已通关",
+      "path": "textures/cards/006_第1关_空白红色编号签",
+      "spriteFrame": "af7548a1-0f57-55a8-bb1a-e1e44c0d578a@f9941",
+      "box": [
+        72.235,
+        311.301,
+        136.445,
+        51.735
+      ],
+      "sourceLayerBounds": [
+        81,
+        349,
+        153,
+        58
+      ]
+    },
+    {
+      "name": "第9关_空白卡片",
+      "group": "03_第09关_未解锁",
+      "path": "textures/cards/086_第9关_空白卡片",
+      "spriteFrame": "c4e6936e-e1e5-5e62-b8f6-e8855ac64589@f9941",
+      "box": [
+        501.189,
+        838.46,
+        230.975,
+        223.887
+      ],
+      "sourceLayerBounds": [
+        562,
+        940,
+        259,
+        251
+      ]
+    },
+    {
+      "name": "第9关_空白灰色编号签",
+      "group": "03_第09关_未解锁",
+      "path": "textures/cards/087_第9关_空白灰色编号签",
+      "spriteFrame": "23ccce84-d3ed-552c-becd-d20e9ce30379@f9941",
+      "box": [
+        550.238,
+        825.08,
+        136.445,
+        51.735
+      ],
+      "sourceLayerBounds": [
+        617,
+        925,
+        153,
+        58
+      ]
+    },
+    {
+      "name": "第9关_锁定图标",
+      "group": "03_第09关_未解锁",
+      "path": "textures/cards/089_第9关_锁定图标",
+      "spriteFrame": "48fc9473-3c44-52c4-b868-697d62cf3c00@f9941",
+      "box": [
+        594.828,
+        908.034,
+        44.59,
+        53.519
+      ],
+      "sourceLayerBounds": [
+        667,
+        1018,
+        50,
+        60
+      ]
+    },
+    {
+      "name": "上一页_禁用空白底板",
+      "group": "05_翻页操作",
+      "path": "textures/buttons/107_上一页_禁用空白底板",
+      "spriteFrame": "26c107cb-81ee-5cba-832b-42ca3bb6b514@f9941",
+      "box": [
+        59.75,
+        1403.082,
+        229.191,
+        80.278
+      ],
+      "sourceLayerBounds": [
+        67,
+        1573,
+        257,
+        90
+      ]
+    },
+    {
+      "name": "下一页_空白红底板",
+      "group": "05_翻页操作",
+      "path": "textures/buttons/109_下一页_空白红底板",
+      "spriteFrame": "2d615f55-08cf-5c1f-a4d0-b33a5b4f292d@f9941",
+      "box": [
+        461.95,
+        1403.082,
+        229.191,
+        80.278
+      ],
+      "sourceLayerBounds": [
+        518,
+        1573,
+        257,
+        90
+      ]
+    }
+  ]
+}

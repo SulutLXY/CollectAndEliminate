@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "uiProfiles": {
+    "collection": {
+      "page": {
+        "bundle": "ui-gameplay",
+        "path": "prefabs/gameplay/GameplayPage"
+      },
+      "dialogue": {
+        "bundle": "ui-gameplay",
+        "path": "prefabs/dialogue/DialogueOverlay"
+      }
+    }
+  },
+  "levels": [
+    {
+      "id": "chapter-01",
+      "slotId": 1,
+      "title": "包吃住，今天入职",
+      "relicId": null,
+      "progressId": 1,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-warehouse",
+        "path": "prefabs/chapters/Level001"
+      },
+      "config": {
+        "bundle": "level-warehouse",
+        "path": "configs/chapter-01"
+      },
+      "designSize": [
+        1254,
+        1254
+      ],
+      "scenePresentation": "native-pan"
+    },
+    {
+      "id": "chapter-02",
+      "slotId": 2,
+      "title": "打烊以后的面馆",
+      "relicId": null,
+      "progressId": 2,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-restaurant",
+        "path": "prefabs/chapters/Level002"
+      },
+      "config": {
+        "bundle": "level-restaurant",
+        "path": "configs/chapter-02"
+      },
+      "designSize": [
+        1600,
+        1600
+      ],
+      "scenePresentation": "native-pan"
+    },
+    {
+      "id": "chapter-03",
+      "slotId": 3,
+      "title": "凶宅直播间：身后有人",
+      "relicId": null,
+      "progressId": 3,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-livestream",
+        "path": "prefabs/chapters/Level003"
+      },
+      "config": {
+        "bundle": "level-livestream",
+        "path": "configs/chapter-03"
+      },
+      "designSize": [
+        1800,
+        1800
+      ],
+      "scenePresentation": "native-pan"
+    }
+  ],
+  "campaign": {
+    "bundle": "level-config",
+    "path": "configs/campaign-settings"
+  }
+}

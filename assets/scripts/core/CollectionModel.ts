@@ -6,8 +6,9 @@ export interface ItemState extends ItemDefinition { polygons: Polygon[]; blocker
 export interface OrderDefinition { id: string; kind: string; required: number }
 export interface OrderState extends OrderDefinition { collected: number }
 interface Snapshot { removed: string[]; tray: string[]; slots: (OrderState | null)[]; pending: OrderDefinition[]; completed: string[]; steps: number }
+export interface ItemDelivery { itemId:string; orderId:string; slot:number; fromTray:boolean }
 export type CollectResult = { ok: false; reason: 'blocked' | 'finished' | 'missing'; blockers?: string[] }
-    | { ok: true; destination: 'order' | 'tray'; slot: number; delivered: string[]; completedOrders: number; unlocked: string[] };
+    | { ok: true; destination: 'order' | 'tray'; slot: number; delivered: string[]; deliveries:ItemDelivery[]; completedOrders: number; unlocked: string[] };
 
 /** Three per type on the board; each type first requests two, then one later. */
 export function demoOrders(): OrderDefinition[] {
@@ -57,6 +58,12 @@ export class CollectionModel {
     get canUndo(): boolean { return this.history.length > 0; }
     get(id: string): ItemState | undefined { return this.items.find(i => i.id === id); }
     available(): ItemState[] { return this.items.filter(i => !i.removed && i.blockers.size === 0); }
+    /** Highest rendered blocker of this item itself; never follow another item's blockers. */
+    farthestBlocker(id:string):ItemState|undefined {
+        const selected=this.get(id);if(!selected||selected.removed)return undefined;
+        for(let i=this.items.length-1;i>=0;i--){const candidate=this.items[i];if(!candidate.removed&&selected.blockers.has(candidate.id))return candidate;}
+        return undefined;
+    }
     pick(point: Point): ItemState | undefined {
         // Shared render/pick order, including ties. Never click through opaque artwork.
         for (let i = this.items.length - 1; i >= 0; i--) {
@@ -78,7 +85,7 @@ export class CollectionModel {
         }
     }
     /** Drain matching buffered items, repeating when completed orders refresh. */
-    private settle(delivered: string[]): void {
+    private settle(delivered: string[], deliveries:ItemDelivery[]=[]): void {
         let changed = true;
         while (changed) {
             changed = false;
@@ -92,6 +99,7 @@ export class CollectionModel {
                     this.tray.splice(j, 1);
                     order.collected++;
                     delivered.push(id);
+                    deliveries.push({itemId:id,orderId:order.id,slot:i,fromTray:true});
                 }
                 if (order.collected === order.required) {
                     this.completed.push(order.id);
@@ -112,6 +120,7 @@ export class CollectionModel {
         const slot = orderSlot === -1 ? this.tray.length : orderSlot;
         const before = this.completed.length;
         const delivered: string[] = [];
+        const deliveries:ItemDelivery[]=[];
         item.removed = true;
         this.steps++;
         const unlocked: string[] = [];
@@ -121,11 +130,12 @@ export class CollectionModel {
             if (!other.removed && other.blockers.size === 0) unlocked.push(otherId);
         });
         if (orderSlot !== -1) {
+            deliveries.push({itemId:id,orderId:this.slots[orderSlot]!.id,slot:orderSlot,fromTray:false});
             this.slots[orderSlot]!.collected++;
             delivered.push(id);
         } else this.tray.push(id);
-        this.settle(delivered);
-        return { ok: true, destination, slot, delivered, completedOrders: this.completed.length - before, unlocked };
+        this.settle(delivered,deliveries);
+        return { ok: true, destination, slot, delivered, deliveries, completedOrders: this.completed.length - before, unlocked };
     }
     /** Production integration must invoke this only from the rewarded-ad success callback. */
     unlockThird(): boolean {

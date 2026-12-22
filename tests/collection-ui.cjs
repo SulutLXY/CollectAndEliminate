@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {RELICS}=require('../assets/scripts/config/GameConfig.ts');
+const {collectionProgress,visibleRelics}=require('../assets/scripts/ui/collection/CollectionState.ts');
+assert.equal(visibleRelics(RELICS,'all').length,12);assert.equal(visibleRelics(RELICS,'daily').length,8);assert.equal(visibleRelics(RELICS,'odd').length,4);
+assert.deepEqual(visibleRelics(RELICS,'odd').map(r=>r.id),['feeder','tiger','temple-key','bell']);
+assert.deepEqual(collectionProgress(RELICS,[]),{count:0,total:12,ratio:0,percent:0});
+assert.deepEqual(collectionProgress(RELICS,['lunchbox','ticket','bell','bell','unknown']),{count:3,total:12,ratio:.25,percent:25});
+assert.deepEqual(collectionProgress([],['unknown']),{count:0,total:0,ratio:0,percent:0});
+assert.equal(collectionProgress(RELICS,RELICS.map(r=>r.id)).percent,100);
+const before=RELICS.map(r=>r.id);visibleRelics(RELICS,'daily');assert.deepEqual(RELICS.map(r=>r.id),before);
+console.log('PASS collection filtering, stable relic IDs, unique global progress, empty and complete states');

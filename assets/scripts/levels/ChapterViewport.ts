@@ -4,6 +4,7 @@ const { ccclass } = _decorator;
 @ccclass('ChapterViewport')
 export class ChapterViewport extends Component {
     scenes:Node[]=[];
+    canPan:()=>boolean=()=>true;
     private down=new Vec3();
     private origin=new Vec3();
     private dragging=false;
@@ -14,8 +15,8 @@ export class ChapterViewport extends Component {
         this.node.on(Node.EventType.TOUCH_END,this.endPan,this,true);
         this.node.on(Node.EventType.TOUCH_CANCEL,this.endPan,this,true);
     }
-    private startPan(e:EventTouch):void {this.down=this.point(e);this.origin=this.scenes[0].position.clone();this.dragging=false;}
-    private movePan(e:EventTouch):void {const p=this.point(e),dx=p.x-this.down.x,dy=p.y-this.down.y;if(Math.abs(dx)+Math.abs(dy)>8)this.dragging=true;if(this.dragging){this.moveTo(this.origin.x+dx,this.origin.y+dy);e.propagationStopped=true;}}
+    private startPan(e:EventTouch):void {if(!this.canPan())return;this.down=this.point(e);this.origin=this.scenes[0].position.clone();this.dragging=false;}
+    private movePan(e:EventTouch):void {if(!this.canPan())return;const p=this.point(e),dx=p.x-this.down.x,dy=p.y-this.down.y;if(Math.abs(dx)+Math.abs(dy)>8)this.dragging=true;if(this.dragging){this.moveTo(this.origin.x+dx,this.origin.y+dy);e.propagationStopped=true;}}
     private endPan(e:EventTouch):void {if(this.dragging)e.propagationStopped=true;this.dragging=false;}
     moveTo(x:number,y:number):void {
         const view=this.node.getComponent(UITransform)!,content=this.scenes[0].getComponent(UITransform)!;

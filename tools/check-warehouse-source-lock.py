@@ -16,7 +16,7 @@ prefab=read(ROOT/r['scenePrefab']);nodes={n['_name']:n for n in prefab if n.get(
 results=[]
 for row in r['layers']:
  if row['kind'] not in ['key','marker','glove']:continue
- a=assets[row['assetKey']];im=Image.open(ROOT/'assets/bundles/level-warehouse'/(a['path']+'.png')).convert('RGBA');pixels=np.array(im)
+ a=assets[row['assetKey']];im=Image.open(ROOT/'assets/bundles/LevelPart/level-warehouse'/(a['path']+'.png')).convert('RGBA');pixels=np.array(im)
  x,y,w,h=row['box'];assert all(abs(v-round(v))<1e-5 for v in [x,y,w,h]);x,y,w,h=map(round,[x,y,w,h]);assert im.size==(w,h)
  mask=pixels[:,:,3]>0;supplement=np.zeros(mask.shape,bool)
  if row['id'] in repairs:

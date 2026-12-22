@@ -3,7 +3,7 @@ from pathlib import Path
 import json,hashlib
 import cv2,numpy as np
 from PIL import Image
-ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'outputs/新仓库_认可素材复用与修复_20261218';B=ROOT/'assets/bundles/level-warehouse'
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'outputs/新仓库_认可素材复用与修复_20261218';B=ROOT/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 log=read(OUT/'本轮修复与保留清单.json');report=read(ROOT/'docs/generated/warehouse-import.json');assets={a['assetKey']:a for a in report['assets']};prefab=read(B/'prefabs/chapters/Level001.prefab');nodes={n['_name']:n for n in prefab if n.get('__type__')=='cc.Node'}
 revision=read(ROOT/'configs/art/warehouse-sprite-revision.json');repairs={p['name']:p for p in read(ROOT/revision['assetRepairManifest'])['items']} if revision.get('assetRepairManifest') else {}

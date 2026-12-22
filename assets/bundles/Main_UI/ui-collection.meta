@@ -1,0 +1,13 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "19daef9b-4551-50a6-b164-c28ea87f0f64",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "bundleName": "ui-collection",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

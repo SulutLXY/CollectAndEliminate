@@ -4,14 +4,14 @@
     1600,
     1600
   ],
-  "masterPNGPixelParity": 93,
+  "masterPNGPixelParity": 96,
   "uniformProportionInstances": 99,
   "collectibles": 99,
-  "uniqueTextures": 93,
-  "redrawnMasters": 52,
-  "redrawnInstances": 59,
+  "uniqueTextures": 96,
+  "redrawnMasters": 95,
+  "redrawnInstances": 99,
   "sharedAliases": 7,
   "mergedFragments": 2,
-  "textureBytes": 4556395,
+  "textureBytes": 7241277,
   "sourceHashMatches": true
 }

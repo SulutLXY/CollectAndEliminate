@@ -4,7 +4,7 @@ import json,copy,sys,hashlib
 R=Path(__file__).resolve().parents[1]
 exec(compile((R/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(R/'tools/import-ui-psd.py'),'exec'))
 from psd_tools.api.layers import Group,PixelLayer
-O=R/'outputs/新仓库_预设净边修复_20261218';BACK=O/'替换前快照';B=R/'assets/bundles/level-warehouse'
+O=R/'outputs/新仓库_预设净边修复_20261218';BACK=O/'替换前快照';B=R/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 if read(R/'configs/art/warehouse-sprite-revision.json').get('sourceMode')=='full-redraw-atlas':
  raise SystemExit('Full redraw is authoritative. Use install-warehouse-full-redraw.py; original-pixel edge blending is retired.')

@@ -43,6 +43,8 @@ export class GameStore {
                     value.records={};value.unlockedLevel=1;value.receipts=value.receipts.filter(r=>!r.startsWith('level:'));value.campaign='script-seven-v1';
                     this.loadWarning='新剧情已开放，从入职培训开始。原金币、收藏与旧试玩记录已保留。';
                 }
+                const lastPlayable = LEVELS.filter(l=>l.playable).slice(-1)[0]?.id || 1;
+                value.unlockedLevel = Math.min(value.unlockedLevel,lastPlayable);
                 this.data = value;
             }
         } catch { this.loadWarning = '未能读取旧记录，本次使用新进度。'; }

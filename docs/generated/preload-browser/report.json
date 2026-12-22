@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "preloaded": {
+    "ui": true,
+    "levels": [
+      1
+    ],
+    "readyPrefabs": [
+      "MainUI/ui-common/prefabs/common/OverlayRoot",
+      "MainUI/ui-home/prefabs/home/HomePage",
+      "MainUI/ui-levels/prefabs/levels/LevelsPage",
+      "MainUI/ui-collection/prefabs/collection/CollectionPage",
+      "ui-gameplay/prefabs/gameplay/GameplayPage",
+      "ui-gameplay/prefabs/dialogue/DialogueOverlay",
+      "MainUI/ui-message/prefabs/message/MessageDialog",
+      "level-warehouse/prefabs/chapters/Level001",
+      "MainUI/ui-signin/prefabs/signin/SignInDialog",
+      "MainUI/ui-subscribe/prefabs/subscribe/SubscribeDialog"
+    ]
+  },
+  "cachedPages": [
+    "home",
+    "levels",
+    "collection"
+  ],
+  "warmMaskFlashes": 0,
+  "slowFallback": true,
+  "errors": []
+}

@@ -53,9 +53,14 @@ test('old tomb progress is archived while balances and collected relics survive 
  assert.equal(s.state.legacyProgress.records['1'].stars,3);assert.equal(s.state.records['1'],undefined);assert(!s.state.receipts.includes('level:1'));
  s.completeLevel(1,1000,6);assert.equal(s.state.coins,350);assert.equal(new GameStore(storage).currentLevel,2);
 });
-test('all seven story chapters unlock in order and stage seven never unlocks an unbuilt eighth chapter',()=>{
+test('current three levels unlock in order and retired levels cannot be entered',()=>{
  const s=new GameStore(memory());
- for(let id=1;id<=7;id++){assert(s.canEnter(id));if(id<7)assert(!s.canEnter(id+1));s.completeLevel(id,1000,12);}
- assert.equal(s.currentLevel,7);assert(!s.canEnter(8));assert.deepEqual(s.state.relics,['ticket','temple-key']);assert.equal(s.state.coins,700);
- assert.equal(s.completeLevel(7,1000,12).coins,0);assert.equal(s.state.coins,700);
+ for(let id=1;id<=3;id++){assert(s.canEnter(id));if(id<3)assert(!s.canEnter(id+1));s.completeLevel(id,1000,12);}
+ assert.equal(s.currentLevel,3);assert(!s.canEnter(4));assert(!s.canEnter(8));assert.deepEqual(s.state.relics,[]);assert.equal(s.state.coins,300);
+ assert.equal(s.completeLevel(3,1000,12).coins,0);assert.equal(s.state.coins,300);
+});
+test('retired-level saves retain rewards and records while resuming at the last active level',()=>{
+ const old=initialSave();old.unlockedLevel=7;old.coins=700;old.records={'7':{stars:3,bestTimeMs:1000}};old.relics=['temple-key'];
+ const storage=memory();storage.setItem('relic-moving.save.v1',JSON.stringify(old));const s=new GameStore(storage);
+ assert.equal(s.currentLevel,3);assert(s.canEnter(3));assert(!s.canEnter(4));assert(!s.canEnter(7));assert.equal(s.state.coins,700);assert.equal(s.state.records[7].stars,3);assert.deepEqual(s.state.relics,['temple-key']);
 });

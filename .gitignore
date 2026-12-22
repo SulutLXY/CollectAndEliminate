@@ -52,3 +52,9 @@ __pycache__/
 *.local.json
 Thumbs.db
 .DS_Store
+
+# Keep only this approved UI source handoff; all other local art outputs stay ignored.
+!/outputs/
+/outputs/*
+!/outputs/UI_结算与设置_PSD切图_v1/
+!/outputs/UI_结算与设置_PSD切图_v1/**

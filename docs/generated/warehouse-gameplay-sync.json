@@ -1,0 +1,66 @@
+{
+  "scene": "assets/bundles/level-warehouse/prefabs/chapters/Level001.prefab",
+  "collectibleInstances": 42,
+  "stock": {
+    "glove": 9,
+    "carton": 11,
+    "tape": 8,
+    "key": 5,
+    "badge": 4,
+    "marker": 5
+  },
+  "orders": [
+    {
+      "id": "warehouse-badge-1",
+      "kind": "badge",
+      "required": 4
+    },
+    {
+      "id": "warehouse-glove-1",
+      "kind": "glove",
+      "required": 5
+    },
+    {
+      "id": "warehouse-carton-1",
+      "kind": "carton",
+      "required": 4
+    },
+    {
+      "id": "warehouse-marker-1",
+      "kind": "marker",
+      "required": 5
+    },
+    {
+      "id": "warehouse-tape-1",
+      "kind": "tape",
+      "required": 4
+    },
+    {
+      "id": "warehouse-carton-2",
+      "kind": "carton",
+      "required": 4
+    },
+    {
+      "id": "warehouse-key-1",
+      "kind": "key",
+      "required": 5
+    },
+    {
+      "id": "warehouse-glove-2",
+      "kind": "glove",
+      "required": 4
+    },
+    {
+      "id": "warehouse-carton-3",
+      "kind": "carton",
+      "required": 3
+    },
+    {
+      "id": "warehouse-tape-2",
+      "kind": "tape",
+      "required": 4
+    }
+  ],
+  "removedFromGameplay": [],
+  "artworkChanged": false
+}

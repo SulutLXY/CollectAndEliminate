@@ -1,0 +1,25 @@
+{
+  "totalBytes": 58286799,
+  "totalMiB": 55.59,
+  "byPackage": {
+    "main": 1925698,
+    "characters": 7275825,
+    "level-config": 2938,
+    "level-livestream": 21184676,
+    "level-restaurant": 9839405,
+    "level-warehouse": 9235596,
+    "MainUI": 5700509,
+    "ui-fonts": 2959022,
+    "ui-gameplay": 163130
+  },
+  "fonts": [
+    "subpackages/ui-fonts/native/4f/4f926bda-d33a-5f1d-98fe-6b68736912e3/RelicUISans-Regular.ttf",
+    "subpackages/ui-fonts/native/c8/c84e1ab9-99eb-5a91-8ff4-b32eccd0408b/RelicUISerif-ExtraBold.ttf"
+  ],
+  "noDuplicateFonts": true,
+  "packReferencesValid": true,
+  "defaultPackageBudgetBytes": 20971520,
+  "defaultBudgetPassed": false,
+  "mainBudgetPassed": true,
+  "uploaded": false
+}

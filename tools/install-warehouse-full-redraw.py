@@ -4,7 +4,7 @@ import json,copy,math
 R=Path(__file__).resolve().parents[1]
 exec(compile((R/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(R/'tools/import-ui-psd.py'),'exec'))
 from psd_tools.api.layers import Group,PixelLayer
-O=R/'outputs/新仓库_四类整套重绘_20261218';BACK=O/'重绘前快照';B=R/'assets/bundles/level-warehouse'
+O=R/'outputs/新仓库_四类整套重绘_20261218';BACK=O/'重绘前快照';B=R/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 report=read(BACK/'warehouse-import.json');revision=read(BACK/'revision.json');manifest=read(O/'整套重绘切图清单.json');redraws={p['id']:p for p in manifest['items']};assert manifest['mode']=='full-redraw-atlas' and len(redraws)==42
 data=read(BACK/'level-warehouse/prefabs/chapters/Level001.prefab');nodes={n['_name']:n for n in data if n.get('__type__')=='cc.Node'};assets={a['assetKey']:copy.deepcopy(a) for a in report['assets']};images={};moved={};frames={};changes=[]

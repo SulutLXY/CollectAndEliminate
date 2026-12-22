@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "settings only four actions",
+    "pause/resume clock",
+    "music/effects actual source volume and persistence",
+    "scrim cannot dismiss",
+    "settings home ends attempt",
+    "real 42-item first clear and stars/time/reward",
+    "replay grants no duplicate first reward",
+    "next level",
+    "real tray overflow failure",
+    "retry resets board",
+    "last-level next hidden",
+    "settlement home"
+  ],
+  "errors": []
+}

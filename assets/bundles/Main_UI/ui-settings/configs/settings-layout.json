@@ -1,0 +1,440 @@
+{
+  "canvas": [
+    750,
+    1668
+  ],
+  "page": "settings",
+  "sourcePSD": "outputs\\UI_结算与设置_PSD切图_v1\\游戏设置\\游戏设置_分层.psd",
+  "layers": [
+    {
+      "page": "settings",
+      "group": "01_背景与遮罩",
+      "name": "warehouse_background",
+      "file": "游戏设置/透明PNG/01_背景与遮罩/warehouse_background.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "共享结算空置背景；运行时应复用当前关卡画面",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "01_背景与遮罩",
+      "name": "fullscreen_scrim",
+      "file": "游戏设置/透明PNG/01_背景与遮罩/fullscreen_scrim.png",
+      "box": [
+        0,
+        0,
+        750,
+        1668
+      ],
+      "source": "设置弹窗全屏透明遮罩",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "02_弹窗底板",
+      "name": "settings_paper_blank",
+      "file": "游戏设置/透明PNG/02_弹窗底板/settings_paper_blank.png",
+      "box": [
+        70,
+        631,
+        616,
+        570
+      ],
+      "source": "已确认设置纸底，局部清除文字/图标/按钮后补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "settings_header_blank",
+      "file": "游戏设置/透明PNG/03_标题与提示/settings_header_blank.png",
+      "box": [
+        63,
+        559,
+        631,
+        92
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "text_settings_title",
+      "file": "游戏设置/文字参考PNG/03_标题与提示/text_settings_title.png",
+      "box": [
+        224,
+        577,
+        100,
+        52
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "设置",
+      "fontSize": 48.52,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "icon_settings_gear",
+      "file": "游戏设置/透明PNG/03_标题与提示/icon_settings_gear.png",
+      "box": [
+        138,
+        581,
+        52,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "03_标题与提示",
+      "name": "text_paused",
+      "file": "游戏设置/文字参考PNG/03_标题与提示/text_paused.png",
+      "box": [
+        272,
+        683,
+        177,
+        37
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "游戏已暂停",
+      "fontSize": 35.13,
+      "color": [
+        45,
+        43,
+        42
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "icon_music",
+      "file": "游戏设置/透明PNG/04_声音开关/icon_music.png",
+      "box": [
+        150,
+        793,
+        54,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "text_music",
+      "file": "游戏设置/文字参考PNG/04_声音开关/text_music.png",
+      "box": [
+        232,
+        795,
+        89,
+        47
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "音乐",
+      "fontSize": 41.83,
+      "color": [
+        45,
+        43,
+        42
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_music_on_track",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_music_on_track.png",
+      "box": [
+        493,
+        793,
+        125,
+        60
+      ],
+      "source": "原有金色轨道补全；滑块已分离",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_music_knob",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_music_knob.png",
+      "box": [
+        558,
+        796,
+        52,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_music_off_track",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_music_off_track.png",
+      "box": [
+        493,
+        793,
+        125,
+        60
+      ],
+      "source": "由同尺寸开关轨道生成的蓝灰色关闭状态",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_music_off_knob",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_music_off_knob.png",
+      "box": [
+        500,
+        796,
+        52,
+        52
+      ],
+      "source": "关闭状态滑块位于左侧",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "icon_sound",
+      "file": "游戏设置/透明PNG/04_声音开关/icon_sound.png",
+      "box": [
+        147,
+        913,
+        62,
+        47
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "text_sound",
+      "file": "游戏设置/文字参考PNG/04_声音开关/text_sound.png",
+      "box": [
+        235,
+        913,
+        87,
+        49
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "音效",
+      "fontSize": 41.83,
+      "color": [
+        45,
+        43,
+        42
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_sound_on_track",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_sound_on_track.png",
+      "box": [
+        493,
+        910,
+        125,
+        60
+      ],
+      "source": "原有金色轨道补全；滑块已分离",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "04_声音开关",
+      "name": "toggle_sound_knob",
+      "file": "游戏设置/透明PNG/04_声音开关/toggle_sound_knob.png",
+      "box": [
+        558,
+        913,
+        52,
+        52
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_sound_off_track",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_sound_off_track.png",
+      "box": [
+        493,
+        910,
+        125,
+        60
+      ],
+      "source": "由同尺寸开关轨道生成的蓝灰色关闭状态",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "98_开关关闭状态_默认隐藏",
+      "name": "toggle_sound_off_knob",
+      "file": "游戏设置/透明PNG/98_开关关闭状态_默认隐藏/toggle_sound_off_knob.png",
+      "box": [
+        500,
+        913,
+        52,
+        52
+      ],
+      "source": "关闭状态滑块位于左侧",
+      "runtimeAsset": true,
+      "text": null,
+      "state": "off",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "button_home_blank",
+      "file": "游戏设置/透明PNG/05_操作按钮/button_home_blank.png",
+      "box": [
+        110,
+        1056,
+        258,
+        94
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "text_action_home",
+      "file": "游戏设置/文字参考PNG/05_操作按钮/text_action_home.png",
+      "box": [
+        163,
+        1082,
+        174,
+        49
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "返回主页",
+      "fontSize": 41.83,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "button_continue_blank",
+      "file": "游戏设置/透明PNG/05_操作按钮/button_continue_blank.png",
+      "box": [
+        378,
+        1056,
+        273,
+        94
+      ],
+      "source": "原图切片；文字覆盖区局部补底",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "text_action_continue",
+      "file": "游戏设置/文字参考PNG/05_操作按钮/text_action_continue.png",
+      "box": [
+        451,
+        1082,
+        174,
+        49
+      ],
+      "source": "项目自定义字体重排；PSD 为原生可编辑文字层",
+      "runtimeAsset": false,
+      "text": "继续游戏",
+      "fontSize": 41.83,
+      "color": [
+        240,
+        228,
+        202
+      ],
+      "font": "RelicUISerif-ExtraBold",
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    },
+    {
+      "page": "settings",
+      "group": "05_操作按钮",
+      "name": "icon_continue_play",
+      "file": "游戏设置/透明PNG/05_操作按钮/icon_continue_play.png",
+      "box": [
+        414,
+        1081,
+        27,
+        37
+      ],
+      "source": "原图像素切片",
+      "runtimeAsset": true,
+      "text": null,
+      "exportedFromPSD": "游戏设置/游戏设置_分层.psd"
+    }
+  ]
+}

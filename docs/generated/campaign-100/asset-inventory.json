@@ -3814,8 +3814,8 @@
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 270633,
-      "sha256": "da5f6af8bc0ee2507988e1950eafc75c7f05da148a5febbc689cba3459c004f5",
+      "bytes": 226006,
+      "sha256": "bc10e79cd3811f1d034ab4f34872d384f4af7999fe4e251b2caaeddd53f09952",
       "cocosUuid": "2cc58059-13ac-52f4-8aed-b8c2c31df5f4",
       "usedBy": [
         "level-001"
@@ -3922,10 +3922,10 @@
       "status": "imported",
       "required": true,
       "reuseOf": "warehouse-c23205b6-3c0",
-      "exists": true,
-      "bytes": 15909,
-      "sha256": "80c034a379405fac510219f097874af22843e4e04423cdb2c5aaab830cf5f906",
-      "cocosUuid": "87d315db-090b-570b-b694-2d61b6128721",
+      "exists": false,
+      "bytes": 0,
+      "sha256": null,
+      "cocosUuid": null,
       "usedBy": [],
       "sourcePsd": "outputs/新仓库_四类整套重绘_20261218/Level001_四类整套重绘.psd",
       "reviewStatus": "needs-art-review"
@@ -4162,8 +4162,8 @@
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 287899,
-      "sha256": "5433d43cb37a5731e6c34398d5ae81328d73b8df6eddd05a68f00d17f8767d5d",
+      "bytes": 287893,
+      "sha256": "95a977e15fb54d4a6f7775355f558dc6d0670fc09bc6b3df469bb04cb2ae5e1f",
       "cocosUuid": "6a987717-9c51-588a-b3c6-c65f554150ff",
       "usedBy": [
         "level-002"
@@ -4204,7 +4204,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-022",
         "level-030",
         "level-063",
@@ -4228,7 +4227,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-011",
         "level-035",
         "level-042"
@@ -4416,9 +4414,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-003"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-dcf943eeedc4/scene.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4426,19 +4422,19 @@
       "id": "level-003-scene-prefab",
       "kind": "scene-prefab",
       "name": "凶宅直播间：身后有人场景",
-      "path": "assets/production/human-unclaimed-v2/chapters/chapter-01/prefabs/scenes/Level003.prefab",
-      "status": "scaffold",
+      "path": "assets/bundles/level-livestream/prefabs/chapters/Level003.prefab",
+      "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 10517,
-      "sha256": "9d69b0bcc94c6e59e2ec28f228c8ddcca5ba73a5a6c63f0601256d190685a825",
-      "cocosUuid": "a2669335-23e2-5662-84a1-8eba49ec9c78",
+      "bytes": 339345,
+      "sha256": "7c9e1c1c2858482252568a91e2f0dbd71e7514b2f17fe5d10dcab57fc734eb77",
+      "cocosUuid": "077cb8a3-0278-5673-aa83-0c14d21e3c38",
       "usedBy": [
         "level-003"
       ],
       "sourcePsd": null,
-      "reviewStatus": "scaffold-only"
+      "reviewStatus": "assembled"
     },
     {
       "id": "prop-a89b4b32932d",
@@ -4453,7 +4449,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-008",
         "level-040",
         "level-081",
@@ -4476,7 +4471,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-034",
         "level-068",
         "level-081",
@@ -4498,7 +4492,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-005",
         "level-009",
         "level-011",
@@ -4534,7 +4527,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-005"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-83f55aeee44c/props.psd",
@@ -4553,7 +4545,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-004",
         "level-016",
         "level-021",
@@ -4575,9 +4566,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-003"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-494eb4f6ece9/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4594,7 +4583,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-003",
         "level-010"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-ed243f986553/props.psd",
@@ -23860,10 +23848,10 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "exists": true,
-      "bytes": 15909,
-      "sha256": "80c034a379405fac510219f097874af22843e4e04423cdb2c5aaab830cf5f906",
-      "cocosUuid": "87d315db-090b-570b-b694-2d61b6128721",
+      "exists": false,
+      "bytes": 0,
+      "sha256": null,
+      "cocosUuid": null,
       "usedBy": [
         "level-001"
       ],
@@ -23896,10 +23884,10 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "exists": true,
-      "bytes": 16510,
-      "sha256": "3988bd5c3318c042165aabe92c68f4667f89a167c39d9b35cf23d64257a0ea23",
-      "cocosUuid": "afe87f50-ed4e-54b2-a6e0-0e5086d5a824",
+      "exists": false,
+      "bytes": 0,
+      "sha256": null,
+      "cocosUuid": null,
       "usedBy": [
         "level-001"
       ],
@@ -24173,61 +24161,61 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-718b50ce-c63",
       "kind": "restaurant-texture",
       "name": "props/dish/001_后架顶部不锈钢碗",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/001_后架顶部不锈钢碗.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/001_后架顶部不锈钢碗.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 5934,
-      "sha256": "016289bab98c4c30d525502124da03d137b4a29dc67ce5799ea3ddef87125981",
-      "cocosUuid": "739ae536-e438-5fad-80fc-dfc2f379d113",
+      "bytes": 36405,
+      "sha256": "2dd0b92a0ddce0fbbb514243bd8af762d5e092a79b99b862c47b57e471cff288",
+      "cocosUuid": "bbac8222-8239-55f1-9eb5-911efcd71a11",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-1e8555af-42e",
       "kind": "restaurant-texture",
       "name": "props/package/002_后架顶部纸箱",
-      "path": "assets/bundles/level-restaurant/textures/props/package/002_后架顶部纸箱.png",
+      "path": "assets/bundles/level-restaurant/textures/props/package/complete-v2/002_后架顶部纸箱.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 10744,
-      "sha256": "25926d6f9ee36314194cc6d44ed36084782d812fff0a491fc412472d686edd01",
-      "cocosUuid": "c204afee-0e95-5859-a8c4-d918cc1835fe",
+      "bytes": 76579,
+      "sha256": "424d7c9f2e83ad7135fc3a49edc0fb6f2a87b72347424a328ce850a559301b44",
+      "cocosUuid": "106e8ad3-216c-5808-a8dd-58827f53c28b",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-9104b0a6-340",
       "kind": "restaurant-texture",
       "name": "props/cookware/003_后架顶部竹蒸笼",
-      "path": "assets/bundles/level-restaurant/textures/props/cookware/003_后架顶部竹蒸笼.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cookware/complete-v2/003_后架顶部竹蒸笼.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 16422,
-      "sha256": "e149f3657415e297c589b16e469d58ad31048f90c7edb70ab0cdb7dba081040c",
-      "cocosUuid": "ef82d089-afe4-5604-b6b7-6251899d0573",
+      "bytes": 131575,
+      "sha256": "405d6c98e0f53b3553f4ca9ce20d7a11825eab62c954705ef3ea39bbd1c72459",
+      "cocosUuid": "5cddd201-9a12-5c15-909a-458b1c4e5947",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24245,7 +24233,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24263,25 +24251,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-99f09b72-880",
       "kind": "restaurant-texture",
       "name": "props/dish/006_料理台后方小钢碗",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/006_料理台后方小钢碗.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/006_料理台后方小钢碗.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 3749,
-      "sha256": "92065c454256ee836983cb671c3e81623ff5f98f5ad73b4f1c2d57409ea7c306",
-      "cocosUuid": "ccdef1a9-3fc7-5a65-a730-9ce3d1127911",
+      "bytes": 22656,
+      "sha256": "980112136c60c94b0657316e426ef295bde0370644c90ca6117f70add9799daa",
+      "cocosUuid": "40e48d3f-4acf-5eba-9861-28b8bfcc1034",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24299,7 +24287,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24317,25 +24305,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-a6369276-26d",
       "kind": "restaurant-texture",
       "name": "props/package/009_右地面保鲜膜卷组",
-      "path": "assets/bundles/level-restaurant/textures/props/package/009_右地面保鲜膜卷组.png",
+      "path": "assets/bundles/level-restaurant/textures/props/package/complete-v2/009_右地面保鲜膜卷组.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 14266,
-      "sha256": "ac4eece9064cb08b855c51e230acd093aee48ec9a2f8248f9ad11a6ecb8821df",
-      "cocosUuid": "654c0450-9509-516b-b75f-7b276875c60c",
+      "bytes": 82956,
+      "sha256": "2bee36d00927b9b66a0d9b7283b80f24b6e77adf233e1197b519ccf21503174d",
+      "cocosUuid": "b2231ff0-0d7c-5dae-a736-937b41aa7873",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24353,7 +24341,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24371,25 +24359,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-8d56662a-75d",
       "kind": "restaurant-texture",
       "name": "props/cleaning/012_右侧长柄扫帚",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/012_右侧长柄扫帚.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/012_右侧长柄扫帚.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 31301,
-      "sha256": "bf632b1a47beaf4a1c28200aea538e736c7bbd0656599167cea9fbb540c683ea",
-      "cocosUuid": "759b2c46-e914-5648-be34-d8123b819b9d",
+      "bytes": 38579,
+      "sha256": "a7a85c336936c8ed8b6c137828d830f7460016dc61e14395b14e8f87bf8bdf71",
+      "cocosUuid": "c6929147-2934-5e6c-9f5c-bf941ec77697",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24407,25 +24395,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-11ecb6e8-eb3",
       "kind": "restaurant-texture",
       "name": "props/cleaning/014_左侧地面喷雾清洁剂",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/014_左侧地面喷雾清洁剂.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/014_左侧地面喷雾清洁剂.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 12722,
-      "sha256": "248b86ccc54c2dd22065734bdd3c257bf93377522af6e741dffc0d04d3d732cf",
-      "cocosUuid": "a501c6eb-6dad-5a70-b081-cabc9e17cd47",
+      "bytes": 82900,
+      "sha256": "53f372315e90d92aa17dc959f1d66ef5424dfab152cb40d03787b9e494f58861",
+      "cocosUuid": "90d925e4-531b-584a-88f3-993053850156",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24443,7 +24431,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24461,7 +24449,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24479,25 +24467,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-90271d34-f26",
       "kind": "restaurant-texture",
       "name": "props/cleaning/018_右侧木柄清洁刷",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/018_右侧木柄清洁刷.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/018_右侧木柄清洁刷.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 7916,
-      "sha256": "d75c7b761fd7c9ece344ca9ec42bf73def865232e9b12fbc17086f15918ba023",
-      "cocosUuid": "09810e0c-b04f-5e66-b3c5-dbd88de797e1",
+      "bytes": 51576,
+      "sha256": "ba8830e7e35b746f24e06e8285582d0cf11765b124e7e6998e8826100676f88b",
+      "cocosUuid": "6d15c698-9ac1-5a51-87ec-7b012375a96c",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24515,7 +24503,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24533,7 +24521,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24551,7 +24539,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24569,7 +24557,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24587,7 +24575,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24605,43 +24593,43 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-3613f366-ffe",
       "kind": "restaurant-texture",
       "name": "props/dish/025_料理台小碟堆",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/025_料理台小碟堆.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/025_料理台小碟堆.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 4290,
-      "sha256": "a5d2b45bf03f023845522f990b0896a3d1d76a2fc6ba23940e3db41823acc941",
-      "cocosUuid": "dc046caa-7886-5e79-9551-bf9dd7646c9f",
+      "bytes": 29314,
+      "sha256": "c41a280f4c58036822587279398efc820fe739eb135f60d4f4555024e54760c0",
+      "cocosUuid": "f236872f-63cf-5106-ac31-02963576887f",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-a92fc7b4-b1d",
       "kind": "restaurant-texture",
       "name": "props/dish/026_料理台高不锈钢杯",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/026_料理台高不锈钢杯.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/026_料理台高不锈钢杯.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 6739,
-      "sha256": "5afcd4d0d8a130627509dfb08ef7a6564bb3104c0c4524a30da02716b02ac0db",
-      "cocosUuid": "1c430114-469c-5667-97ce-2bcc7659bd45",
+      "bytes": 43146,
+      "sha256": "c429db27ca92560d99eec409c80fdac105610c24620fdce28b1d05d7890640da",
+      "cocosUuid": "3d849ead-0348-5dd7-a63b-260fdf4c7132",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24659,7 +24647,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24677,7 +24665,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24695,25 +24683,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-01e408f9-2c3",
       "kind": "restaurant-texture",
       "name": "props/condiment/030_料理台白帽红挤酱瓶",
-      "path": "assets/bundles/level-restaurant/textures/props/condiment/030_料理台白帽红挤酱瓶.png",
+      "path": "assets/bundles/level-restaurant/textures/props/condiment/complete-v2/030_料理台白帽红挤酱瓶.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 6663,
-      "sha256": "f9718acd1e45ffd89f17b2a4c797f9701f5fae801d2df59c1e7b527966cee65c",
-      "cocosUuid": "d355b888-cefb-55e7-84f6-217c87d752b2",
+      "bytes": 44431,
+      "sha256": "530666e88d40f8e6ae7e4fe584ddbf20120c5ff87ad79a37f18885ae1f15bbad",
+      "cocosUuid": "b2189730-d7c8-57b7-bbc8-414dffcefd7a",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24731,7 +24719,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24749,7 +24737,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24767,61 +24755,61 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-6672a5c3-f5b",
       "kind": "restaurant-texture",
       "name": "props/document/034_料理台叠放点菜单",
-      "path": "assets/bundles/level-restaurant/textures/props/document/034_料理台叠放点菜单.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/034_料理台叠放点菜单.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 12658,
-      "sha256": "327cf93066f03e49e2e313506198307a88d2cbbf5337b38645131b6ac00ab336",
-      "cocosUuid": "5d3c5b2e-b249-54e5-8721-a4ce4b98ed4c",
+      "bytes": 82215,
+      "sha256": "8dd21bee2a2927100378323569c08a21e4e0e2e6453b23b2191f2f7e94cdda05",
+      "cocosUuid": "26ec0bf0-a73d-59fc-8848-6af1aa09f8a4",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-faa4f4cc-42c",
       "kind": "restaurant-texture",
       "name": "props/condiment/036_料理台白盐罐",
-      "path": "assets/bundles/level-restaurant/textures/props/condiment/036_料理台白盐罐.png",
+      "path": "assets/bundles/level-restaurant/textures/props/condiment/complete-v2/036_料理台白盐罐.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 4844,
-      "sha256": "a64f1abacb4ac3cf343566bb0ddeff4743bc75845db3ef24bf6825502169db6d",
-      "cocosUuid": "2283fb74-c81c-5102-b9cd-fd6a68d43819",
+      "bytes": 34293,
+      "sha256": "af0361805b3f5cc47c4757539726570b4e6756768df5ca9d12b817373ab1f548",
+      "cocosUuid": "f004aa55-1189-5295-9402-5f9d2575dcff",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-e93422f7-1eb",
       "kind": "restaurant-texture",
       "name": "props/condiment/037_料理台深色胡椒罐",
-      "path": "assets/bundles/level-restaurant/textures/props/condiment/037_料理台深色胡椒罐.png",
+      "path": "assets/bundles/level-restaurant/textures/props/condiment/complete-v2/037_料理台深色胡椒罐.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 5308,
-      "sha256": "f49f44dd8963c0a259b5653a764541394715fa6efbd1ce416f274499d0567b8a",
-      "cocosUuid": "fdea8f6d-6d05-516e-97be-53eb4fb39c35",
+      "bytes": 37571,
+      "sha256": "4b9a752326adf7f891c139641bdad1be9be9cadd368f9f4abc90af7e67d0e636",
+      "cocosUuid": "9e03ced1-ecb5-52af-b59f-8da369cc4db2",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24839,7 +24827,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24857,25 +24845,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-2c15a774-664",
       "kind": "restaurant-texture",
       "name": "props/dish/041_料理台散筷",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/041_料理台散筷.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/041_料理台散筷.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 6184,
-      "sha256": "23f94bf37b2d200ff4f690f3c6455832dc14e849f798ae337102e925de745552",
-      "cocosUuid": "200a178d-0ebb-53db-9231-2ab8805dc6c9",
+      "bytes": 30412,
+      "sha256": "dc568e508fadeba969888eca72a95db43f78c1bb0300e56950b43e94d55b4187",
+      "cocosUuid": "6d9228c5-ba3c-56aa-9b18-6bb2483af873",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24893,25 +24881,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-8d1109db-e73",
       "kind": "restaurant-texture",
       "name": "props/dish/043_料理台独立包装筷组",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/043_料理台独立包装筷组.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/043_料理台独立包装筷组.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 14389,
-      "sha256": "8555fd1cc1d5663284ffc82e2097b6727dce488d744ece6ca04f9f072ffba48c",
-      "cocosUuid": "c68e8a33-b5d7-5844-85e5-7a7d0a3fac8d",
+      "bytes": 74618,
+      "sha256": "2ec133431d052fada1183d1225ef4682a334603e0d7cacf6928d77f573e0f376",
+      "cocosUuid": "246a9ca2-f47e-5e79-a087-e55ed723a996",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24929,43 +24917,43 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-a12d504b-b6e",
       "kind": "restaurant-texture",
       "name": "props/cookware/045_右侧小号带盖汤锅",
-      "path": "assets/bundles/level-restaurant/textures/props/cookware/045_右侧小号带盖汤锅.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cookware/complete-v2/045_右侧小号带盖汤锅.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 16567,
-      "sha256": "073487bd4ab5b922386469c466e71fb07b15dc9be5bfa498469f2812daffa4a4",
-      "cocosUuid": "62dddfa2-785e-53e9-9f71-e520a07d1d53",
+      "bytes": 115432,
+      "sha256": "306fc88ca9320dd7b8ae0dfdf7d8139b018276d3cab6f4c29fca8f869f542e30",
+      "cocosUuid": "7da8ddac-cead-5037-9ea6-663497b0636e",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-5998b301-3c9",
       "kind": "restaurant-texture",
       "name": "props/dish/046_料理台右侧浅碗双层",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/046_料理台右侧浅碗双层.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/046_料理台右侧浅碗双层.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 8100,
-      "sha256": "f37d514551c5f26ab6f64fe70a56435d5d18e4996c7dd016e1c3d3b6cf40800d",
-      "cocosUuid": "20669bff-b1a9-56a0-96c7-5e52580ba3b4",
+      "bytes": 47700,
+      "sha256": "d188d67ac84bc58c49db10a89df4283a5cd7353f89b1e0f2f1a9231c738e1534",
+      "cocosUuid": "4e5327ba-3ae0-5d22-b6b3-3123bbdbcd53",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -24983,7 +24971,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25001,79 +24989,79 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-84dfc5df-034",
       "kind": "restaurant-texture",
       "name": "props/cleaning/049_水槽旁工具篮含杯刷",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/049_水槽旁工具篮含杯刷.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/049_水槽旁工具篮含杯刷.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 19389,
-      "sha256": "9cb3b8058753d1caa2081cc8b2c980b7697618d623331c8fe3d3bc3dfebd02f2",
-      "cocosUuid": "c8640245-c1cd-50a4-a841-dee4c56b9d29",
+      "bytes": 135027,
+      "sha256": "96d9635a6199eb31008efb1fabf94c3c7f458c58440e1943fc16f3cc23635c4c",
+      "cocosUuid": "3c570e1c-fa26-5bf0-821d-d699599009f4",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-0e51e82c-81c",
       "kind": "restaurant-texture",
       "name": "props/cleaning/050_水槽边绿色洗洁精",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/050_水槽边绿色洗洁精.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/050_水槽边绿色洗洁精.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 10350,
-      "sha256": "2702394a7fb8595d5e4978fb1f184d14fa989ba6967971b4198da41ecc52952b",
-      "cocosUuid": "5476a206-2478-5396-ab25-d9a73f343f73",
+      "bytes": 63198,
+      "sha256": "9bd1a88422099ee275871cfba9b0e4ec19c26ae14c9d8e201442cb2ece0345ea",
+      "cocosUuid": "ae6b49f9-b62b-5a33-960c-bb2a5396d57f",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-23d3c5e6-4c4",
       "kind": "restaurant-texture",
       "name": "props/dish/051_水槽旁小金属杯",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/051_水槽旁小金属杯.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/051_水槽旁小金属杯.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 3246,
-      "sha256": "cbd1ed6282af847219f016558bb93a47826d559ac77f0af0c54728c71941445a",
-      "cocosUuid": "1e67210d-7940-53da-9870-322a516f6621",
+      "bytes": 18427,
+      "sha256": "7c51ef00e105da416f7d626abcc79ac592918581cc318897422519e9b24454cd",
+      "cocosUuid": "75a1bbb6-730d-5f12-91a5-01cf6357e295",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-385ea23d-d82",
       "kind": "restaurant-texture",
       "name": "props/cleaning/052_水槽边黄色海绵",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/052_水槽边黄色海绵.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/052_水槽边黄色海绵.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 5234,
-      "sha256": "5d3acc2d7fcf303112a01a7209eb40fb3079d3fc6d3c3bdc1efa63d9534c0f6e",
-      "cocosUuid": "e31b1b33-6725-529f-bb6b-8c16c7faef15",
+      "bytes": 36719,
+      "sha256": "8dc78963f7827940e10e33f2d37adc4d20537464cf22f097872a79cc066bd7b9",
+      "cocosUuid": "45bbe654-939e-50d0-bfcc-cde427b06537",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25091,7 +25079,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25109,7 +25097,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25127,7 +25115,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25145,7 +25133,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25163,7 +25151,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25181,7 +25169,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25199,43 +25187,43 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-e382f4af-c84",
       "kind": "restaurant-texture",
       "name": "props/document/060_收银台金色服务铃",
-      "path": "assets/bundles/level-restaurant/textures/props/document/060_收银台金色服务铃.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/060_收银台金色服务铃.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 4194,
-      "sha256": "7d4ad3c6127a9833c36666e40a77ae709e5b0d2d758de03ac5af119782036990",
-      "cocosUuid": "3851fe0b-16b9-5cd5-9aff-859b604f582b",
+      "bytes": 27156,
+      "sha256": "69da58e063fdb35b2b3fb8c7709693e4d6ee4f50c28f2f1949ded10090e8acdd",
+      "cocosUuid": "90cbb251-9963-53f1-84d4-3fbe01fb559d",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-bc519b5a-b11",
       "kind": "restaurant-texture",
       "name": "props/document/061_打印机出口长小票",
-      "path": "assets/bundles/level-restaurant/textures/props/document/061_打印机出口长小票.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/061_打印机出口长小票.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 9366,
-      "sha256": "681a58994703654de4db220c76cb8474207c5d688bcb7f4c109e7d8d3d35c3a1",
-      "cocosUuid": "c4218fce-6c19-58e7-b16d-61f103c8e8ca",
+      "bytes": 46174,
+      "sha256": "722aec9eecbf7ce0150f877b72f3e0c73cdc0a93d56e3ed260ff78d05f6d3ead",
+      "cocosUuid": "58cb9d17-de4b-5b05-93b3-f9c3cc4812d2",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25253,61 +25241,61 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-586488a7-99c",
       "kind": "restaurant-texture",
       "name": "props/package/063_收银台下层牛皮餐盒堆",
-      "path": "assets/bundles/level-restaurant/textures/props/package/063_收银台下层牛皮餐盒堆.png",
+      "path": "assets/bundles/level-restaurant/textures/props/package/complete-v2/063_收银台下层牛皮餐盒堆.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 10885,
-      "sha256": "fc21d32b40d93f473d94ec82abeac90d476ca85f90d3f1ee83cf107de0893402",
-      "cocosUuid": "1d9448ae-86f7-5309-8d63-d0c993cfc137",
+      "bytes": 70161,
+      "sha256": "5b60d493ad007865f1fe532d44b759dfe3b716c55a66ebdd00bd73ccd332db06",
+      "cocosUuid": "58b26d74-26e0-5f84-a27e-d85cb9c77abb",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-72627867-faa",
       "kind": "restaurant-texture",
       "name": "props/cleaning/064_收银台下垂白塑料袋",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/064_收银台下垂白塑料袋.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/064_收银台下垂白塑料袋.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 12936,
-      "sha256": "1926437103e03113d802bbae8ab25b63d52e6e11390d64e8b911661957305f15",
-      "cocosUuid": "0e81d30b-2114-53d5-9238-4c5dc54e7db8",
+      "bytes": 64097,
+      "sha256": "53da0101835b63c39161e9a99b6f956c43917ca51d31c27bf9524b59ae212228",
+      "cocosUuid": "a19878c1-5396-5447-8564-41f7c1a1ceab",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-2f63ac59-52e",
       "kind": "restaurant-texture",
       "name": "props/cleaning/065_收银台下层双卷纸",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/065_收银台下层双卷纸.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/065_收银台下层双卷纸.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 9081,
-      "sha256": "05632314de2662d40bf327c4c0b1f9ab8e3f895e20bf16a6edc68717b2a43220",
-      "cocosUuid": "aa31dd84-6e1d-566f-b6b0-02deb1615d98",
+      "bytes": 61547,
+      "sha256": "2211e5e0a0c3591ea51f43220c6efd8df503dc6c1f97577951969893015a4b8c",
+      "cocosUuid": "122bf490-67d2-57a1-a84f-2ef9e489e230",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25325,25 +25313,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-8b73ac8b-ff8",
       "kind": "restaurant-texture",
       "name": "props/document/067_收银台现金托盘含零钱",
-      "path": "assets/bundles/level-restaurant/textures/props/document/067_收银台现金托盘含零钱.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/067_收银台现金托盘含零钱.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 19166,
-      "sha256": "cb580896bc9451c2f39f493c1d81eb8f9e4d19175d06031aa4d1ece2ce239488",
-      "cocosUuid": "af1daeb1-89a0-5af5-802b-590a6ed986ce",
+      "bytes": 112968,
+      "sha256": "e16a193026c644de52047796388593adf26c0dd261379f36852a3756e264a118",
+      "cocosUuid": "3a3feb0a-98a2-547b-af16-68fc28c2fac4",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25361,61 +25349,61 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-5d25d2b4-b05",
       "kind": "restaurant-texture",
       "name": "props/document/069_收银台平放订单夹板",
-      "path": "assets/bundles/level-restaurant/textures/props/document/069_收银台平放订单夹板.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/069_收银台平放订单夹板.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 11630,
-      "sha256": "32b305207d2b44648e6a951415b584e3a05bf5d444a1e86da48c59365230cbed",
-      "cocosUuid": "e37119fe-292e-53c2-9ea5-996136009e32",
+      "bytes": 60652,
+      "sha256": "7df92f8cb68dd184a43e8075f2765c2b749a45722d4368b35986384268304d8e",
+      "cocosUuid": "ca4dd725-e3e0-52e6-bb5a-2d6153c70192",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-81a6e16e-495",
       "kind": "restaurant-texture",
       "name": "props/document/070_收银台红色纸单叠",
-      "path": "assets/bundles/level-restaurant/textures/props/document/070_收银台红色纸单叠.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/070_收银台红色纸单叠.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 5348,
-      "sha256": "2cd5a5c945a86172b53effdd3927d1ed64f0cf9183021baecabdf24a2e224b1c",
-      "cocosUuid": "b8c18714-119d-5d39-afa3-0be149768a10",
+      "bytes": 31625,
+      "sha256": "6aaaae60393bf422c788ad92c1cf4df97f7b6ba1eaa05c243fefc857b41964cb",
+      "cocosUuid": "cf626975-1306-5d12-8482-636cfcd9df19",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-8a0d1e73-103",
       "kind": "restaurant-texture",
       "name": "props/document/071_收银台黑色记号笔",
-      "path": "assets/bundles/level-restaurant/textures/props/document/071_收银台黑色记号笔.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/071_收银台黑色记号笔.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 1940,
-      "sha256": "b870542694cc9ca63bb46a58051a353869da70daeb7d44f8241daf03561de917",
-      "cocosUuid": "25c359af-65e2-5747-bdc7-b6def20944e2",
+      "bytes": 8197,
+      "sha256": "23d1e80a8ce3ff4f520743d6bb25949fa9c4b535b09c1564125aac095408c53b",
+      "cocosUuid": "38079d90-beea-5a94-ab3b-eb09bff29735",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25433,7 +25421,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25451,7 +25439,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25469,25 +25457,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-81c8b074-b7c",
       "kind": "restaurant-texture",
       "name": "props/dish/077_餐桌后方独立包装筷组",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/077_餐桌后方独立包装筷组.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/077_餐桌后方独立包装筷组.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 9692,
-      "sha256": "5e448876155352f07cf45dcbef4030ddf8d63237e45f440608d170a600e50f6e",
-      "cocosUuid": "21b71101-b891-5df1-9b84-5e23b5599afc",
+      "bytes": 65039,
+      "sha256": "7f6d85ded48002697f43d5c670eb229f14dfd8e3549e631c963124e2a8b92677",
+      "cocosUuid": "c63760d5-e0b8-5bbe-8eac-8c3dc7d3af1e",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25505,7 +25493,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25523,7 +25511,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25541,7 +25529,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25559,7 +25547,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25577,7 +25565,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25595,25 +25583,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-f3be8635-cce",
       "kind": "restaurant-texture",
       "name": "props/cookware/086_餐桌右前小汤勺",
-      "path": "assets/bundles/level-restaurant/textures/props/cookware/086_餐桌右前小汤勺.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cookware/complete-v2/086_餐桌右前小汤勺.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 7649,
-      "sha256": "cf9b59e12407f9310ab01f5f6732a7873c42d42171993ee3d6d417e5b54b000e",
-      "cocosUuid": "9e2f556a-9903-5f84-9c0a-cd045ac1c0c9",
+      "bytes": 26932,
+      "sha256": "a44d38a93ae02444115e8403ae7585332a835634a4b89645939d43e73bc1543d",
+      "cocosUuid": "80e20cb9-0321-5307-ba67-2266b6f4db32",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25631,43 +25619,43 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-76bf6b3c-280",
       "kind": "restaurant-texture",
       "name": "props/dish/089_餐桌红色回纹碗",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/089_餐桌红色回纹碗.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/089_餐桌红色回纹碗.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 17177,
-      "sha256": "a19cb8d3e2df6524e33624ee711ccf90ac897833f789b2a7253dfa93d25989a2",
-      "cocosUuid": "f2513fa9-bc98-52db-9c29-5f246d7ff151",
+      "bytes": 82951,
+      "sha256": "3c15276847a21810eac3db3e767412850e49cfcf4c05d897baeff316649b7372",
+      "cocosUuid": "64385412-cd24-5e33-9f6e-8b42acddfd02",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-5aeb5328-323",
       "kind": "restaurant-texture",
       "name": "props/dish/090_餐桌小绿碗堆",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/090_餐桌小绿碗堆.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/090_餐桌小绿碗堆.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 9477,
-      "sha256": "de6c35563e458ff1cdc1e74fdebef1f0201c760698d968de3cbb6db9ab4999d0",
-      "cocosUuid": "07e7059b-80de-5959-8e18-2758a469f501",
+      "bytes": 56686,
+      "sha256": "2488aa96dd18279c9bc219664e2dcef9cbe60f201335f0c8da262b8ce5392eb0",
+      "cocosUuid": "88ce6a6c-a278-55ba-8c2f-f7ee51e26aff",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25685,25 +25673,25 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-bdfd3569-6fb",
       "kind": "restaurant-texture",
       "name": "props/dish/093_餐桌前侧蓝纹碗",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/093_餐桌前侧蓝纹碗.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/093_餐桌前侧蓝纹碗.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 23370,
-      "sha256": "4ec4c71a56c6c3218c919455cd87d908499653deac9ad63d0d74306e98912a6f",
-      "cocosUuid": "83626382-3369-55b0-8a75-409a9b02ac69",
+      "bytes": 112499,
+      "sha256": "3df750b4c07c07c816326754655d9eba35cc1ef1c7295e9b1a5a6f20ad27f4ad",
+      "cocosUuid": "998ee50f-71fd-5bb2-b65c-73d402609a5a",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25721,7 +25709,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25739,7 +25727,7 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
@@ -25757,80 +25745,2288 @@
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-34bb2411-dd9",
       "kind": "restaurant-texture",
       "name": "props/dish/098_餐桌前沿酱汁小碟",
-      "path": "assets/bundles/level-restaurant/textures/props/dish/098_餐桌前沿酱汁小碟.png",
+      "path": "assets/bundles/level-restaurant/textures/props/dish/complete-v2/098_餐桌前沿酱汁小碟.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 6615,
-      "sha256": "3f1991c044d2d594977deaacbe401604a02df4aa701661880899e6c33002db57",
-      "cocosUuid": "65e0053c-f6cd-5368-8e54-0911984e5d89",
+      "bytes": 37489,
+      "sha256": "13fc99e96722c7713d44e7b1d861cf3faf6be3e6d0f82e655ceec38c947db856",
+      "cocosUuid": "8a08ad4e-3f77-5cd6-9119-3076a0c0f830",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-83e40a85-50a",
       "kind": "restaurant-texture",
       "name": "props/document/099_餐桌前沿红色记号笔",
-      "path": "assets/bundles/level-restaurant/textures/props/document/099_餐桌前沿红色记号笔.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/099_餐桌前沿红色记号笔.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 4726,
-      "sha256": "09ee120ea4cfc04053d36a9933423b025c7fbd027d5e693b010794f7821d1ffb",
-      "cocosUuid": "4f5f801b-c729-5cb0-a20e-bca080186657",
+      "bytes": 21491,
+      "sha256": "80efb22b2606fb15aae5af24eb49fa6a34f0ea68cb742b9ef775cbe1133469d5",
+      "cocosUuid": "9c27f77d-815f-572a-9a74-82173bacbf96",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-878ac454-ab4",
       "kind": "restaurant-texture",
       "name": "props/document/100_餐桌前沿长小票",
-      "path": "assets/bundles/level-restaurant/textures/props/document/100_餐桌前沿长小票.png",
+      "path": "assets/bundles/level-restaurant/textures/props/document/complete-v2/100_餐桌前沿长小票.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 9721,
-      "sha256": "4c44e874be03fb488614960a83c16c8f1aa4c10958ad87d27ca0916d7b54c2d8",
-      "cocosUuid": "5409c5b5-bbd2-5cfe-a288-cb4423506281",
+      "bytes": 47007,
+      "sha256": "85b36bbc1b2c8a2df2573a005850ff61362326a76b10cf4452021489a87fa327",
+      "cocosUuid": "ccf90da7-64f8-5d46-b1af-605c89dcb70d",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
     },
     {
       "id": "restaurant-2b857f62-880",
       "kind": "restaurant-texture",
       "name": "props/cleaning/101_左侧长柄棉拖把",
-      "path": "assets/bundles/level-restaurant/textures/props/cleaning/101_左侧长柄棉拖把.png",
+      "path": "assets/bundles/level-restaurant/textures/props/cleaning/complete-v2/101_左侧长柄棉拖把.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "exists": true,
-      "bytes": 31973,
-      "sha256": "6d5ab3cbbfa4c38f3c66f70c835bc3a89d71f10a23023c273c87be0893f40077",
-      "cocosUuid": "f6379e18-92b1-5948-b5e2-f7ce37f24544",
+      "bytes": 58505,
+      "sha256": "f2979d28d6e07a0fc70492b4ae6cee4ca4e37656d72d730ef3a7e67b0851efc4",
+      "cocosUuid": "57d5b7a5-a4e7-5161-a3a8-836a4fb263ab",
       "usedBy": [
         "level-002"
       ],
-      "sourcePsd": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
       "reviewStatus": "assembled"
+    },
+    {
+      "id": "restaurant-64fe799f-d2e",
+      "kind": "restaurant-texture",
+      "name": "props/cookware/onepiece/木筷圆筒_一体",
+      "path": "assets/bundles/level-restaurant/textures/props/cookware/onepiece/木筷圆筒_一体.png",
+      "status": "imported",
+      "required": false,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 246070,
+      "sha256": "aed522ea6871e36b251cbd81dae327e39df5b032ff6bf5adc84fd0b44bbef393",
+      "cocosUuid": "7447b160-8650-5e8d-87d3-acbd0d4a149c",
+      "usedBy": [],
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
+      "reviewStatus": "ready-for-manual-placement"
+    },
+    {
+      "id": "restaurant-e34665b7-32a",
+      "kind": "restaurant-texture",
+      "name": "props/cookware/onepiece/纸套筷方筒_一体",
+      "path": "assets/bundles/level-restaurant/textures/props/cookware/onepiece/纸套筷方筒_一体.png",
+      "status": "imported",
+      "required": false,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 355116,
+      "sha256": "20bf7fae86b36867676a4f242a97a985f86ef127b08b9f19fa66d94aff74cd7d",
+      "cocosUuid": "bb801aa3-945a-56cc-bbf2-ec7551833206",
+      "usedBy": [],
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
+      "reviewStatus": "ready-for-manual-placement"
+    },
+    {
+      "id": "restaurant-4c3e43fd-fdc",
+      "kind": "restaurant-texture",
+      "name": "props/cookware/onepiece/纸套筷圆筒_一体",
+      "path": "assets/bundles/level-restaurant/textures/props/cookware/onepiece/纸套筷圆筒_一体.png",
+      "status": "imported",
+      "required": false,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 208752,
+      "sha256": "15a4ab6a21f61910ed74fe763f00ba0f1a3f03cbd9de6622d4fec6d029a73181",
+      "cocosUuid": "345cd642-e8b4-5cd5-a88f-1e3dc15420cc",
+      "usedBy": [],
+      "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
+      "reviewStatus": "ready-for-manual-placement"
+    },
+    {
+      "id": "livestream-8a472b0f-b07",
+      "kind": "livestream-texture",
+      "name": "backgrounds/直播客厅_背景",
+      "path": "assets/bundles/level-livestream/textures/backgrounds/直播客厅_背景.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 3557957,
+      "sha256": "da52d2e44a176939f91c2f7832b79d69cb6ebcb3e2f62b25d5b06649c0a7ec37",
+      "cocosUuid": "6d0b82c5-da5a-553c-b350-63ae693d7be4",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_直播客厅_原图分层PSD/Level003_直播客厅_原图裁切分层.psd",
+      "reviewStatus": "assembled"
+    },
+    {
+      "id": "livestream-cb4d8895-724",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/001_摄影背包",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/001_摄影背包.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 145961,
+      "sha256": "fc8b3ca49fe98ed7231f0c236477c5245893f2387c420f10642f9d75ec571647",
+      "cocosUuid": "745f28b1-f0c6-59b5-9063-f10f2243cfcd",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-018c1860-984",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/003_后方设备航空箱",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/003_后方设备航空箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 158628,
+      "sha256": "e3650ab1c96cac14a142016b82a5750a6050f61c40f00b98be2cf4cdafaa0749",
+      "cocosUuid": "b9669ac8-13f2-5444-989d-18202f35aa14",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-ed80990e-071",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/004_航空箱顶小红配件",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/004_航空箱顶小红配件.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 87336,
+      "sha256": "62c0475b7e6d38a083aebb2d34f07bcf0109c042198761ae52f5d9da388d974a",
+      "cocosUuid": "e1e185b6-21c3-5fbc-88e2-e6a2cf118313",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-8978d5f7-2c1",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/005_后方黑灰工具箱",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/005_后方黑灰工具箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 132666,
+      "sha256": "6671bf37af460bb1d3790ace8d71cd1a4db98b3904a78d7834fc486ee13b1f23",
+      "cocosUuid": "0859bae6-63a6-55c3-a3e0-363235266381",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-1f167175-c40",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/006_折叠红色三脚架",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/006_折叠红色三脚架.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 81682,
+      "sha256": "9aeaa23101bc015bcd921d26f1df8c17f8ebd27f38b80ac744a13b75333d0d9d",
+      "cocosUuid": "7f513109-c290-5846-a648-772f408a4a64",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-1bb541f7-802",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/007_蓝灯电源箱",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/007_蓝灯电源箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 135288,
+      "sha256": "3431d167f866e9782d3a07bcabd433834a0b9c6355ee66e8dea6a1c15c72e7ea",
+      "cocosUuid": "bfbf70f5-e6dc-5af3-b1b6-2d60a84c5ca0",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-f97856e5-f4c",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/016_灯带引出线",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/016_灯带引出线.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 30805,
+      "sha256": "decd16e9c960949b241458666173ce898c0adce538c4955c86cc76a50af6e416",
+      "cocosUuid": "356055d1-b50d-5cfe-b250-0664d2d5b70d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-a826b518-620",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/019_沙发旁竖立设备箱",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/019_沙发旁竖立设备箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 135640,
+      "sha256": "825acea8cac5cf7c16abd32abbda2fe5a5fab5900e1d91612273fc532ce4cca5",
+      "cocosUuid": "e75ad668-9c03-5e93-b558-477bd06f2522",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-9179cb25-ede",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/020_八爪小脚架",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/020_八爪小脚架.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 85962,
+      "sha256": "a8a9809b770925c60958663a937f35555b1de30356ce6e637ca908038757712f",
+      "cocosUuid": "20973e5e-a1a9-5ef8-90ce-793160a12724",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-bb6bec0f-6e6",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/024_头戴耳机",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/024_头戴耳机.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 125882,
+      "sha256": "e5484af16d5c137b690e19491ba6082755995ce2b48a7d50a07f129efae2da93",
+      "cocosUuid": "9426dc4c-fb70-5ccd-849b-fadea778a385",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-d3e8b00d-4dd",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/026_沙发运动相机含底座",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/026_沙发运动相机含底座.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 104332,
+      "sha256": "0be065aace19e290246488f8b08f31bc9e88098c30089563c10cf7fffefc670d",
+      "cocosUuid": "aeddb983-5765-5307-a270-c2f0ff9b2191",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-159727d9-16f",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/027_相机右侧小电池盒",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/027_相机右侧小电池盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 97485,
+      "sha256": "c2765c08267cd76cd2dab3009501370ac1c621e1ab253dd6a48e5a2f23739da5",
+      "cocosUuid": "0cc67a90-de19-5b42-9c7d-c9f1073e4287",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-3f0ff4e4-ebc",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/028_耳机旁黑色电池",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/028_耳机旁黑色电池.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 74677,
+      "sha256": "1338a2cf6fe7eba3144ab7740e5cc5a9e133cf1d08a8c803496b862c8215fd80",
+      "cocosUuid": "e3084ae3-9bb5-5e1f-8494-b82ecc5d811c",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-d1e83bbe-dad",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/029_后方双圈线缆",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/029_后方双圈线缆.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 119394,
+      "sha256": "f1b5c4345649f88acef68e9fdd42de8981912b28b0dcc66d327142caad1d7e1d",
+      "cocosUuid": "d508bd8a-4b41-5fac-b3cb-2dadf7fd8b28",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-d750bc4a-dab",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/030_地面小线缆圈",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/030_地面小线缆圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 84641,
+      "sha256": "ea235b929744db08892b912b116f669f13d90dd8391851a829e3bc00f9e159e6",
+      "cocosUuid": "e8bf9a7e-9588-5a78-92b1-734c6a7ec17d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-85a002ca-b44",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/031_地面红色小配件包",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/031_地面红色小配件包.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 143766,
+      "sha256": "9b0862d2bf71d439a38229ebbc5e37a5e3edfbab86aaeeb33c4c46ea8ba69e57",
+      "cocosUuid": "c03923c5-578b-5494-9f3e-381edc667351",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-f3aa90fd-211",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/037_桌后黑设备盒",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/037_桌后黑设备盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 170301,
+      "sha256": "fad0fa103a8a52850a108fad5af4fdaef46265f7bc7533f625cbfea94c963b34",
+      "cocosUuid": "6e42749b-690c-5c17-a4bf-6222ad9c6316",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-5db14a41-ff9",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/038_银色笔记本电脑",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/038_银色笔记本电脑.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 176299,
+      "sha256": "b96c194f0e1930df336b55ccfd8dfdb63da94fbc569d32279219dd3e6fb81e0a",
+      "cocosUuid": "40ed5407-ec85-5de3-9227-aed83760c795",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-608054fe-515",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/040_黑色麦克风含桌面架",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/040_黑色麦克风含桌面架.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 79174,
+      "sha256": "9d87fcc81da0771bf7a968c15f5fb1d14f1f4fc39eb2e8bd7de6fa51ce583a3f",
+      "cocosUuid": "83dfa130-4565-5016-b0a9-03b285e46aad",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-51209160-2ae",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/042_麦克风右侧小云台",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/042_麦克风右侧小云台.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 74592,
+      "sha256": "541085353acad16627315bf4dca8d926bea544770ca38e69fa58e5581864469f",
+      "cocosUuid": "a1f1a5ec-9653-58d2-97df-33452f2b4347",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-c4af05ec-90e",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/045_桌面调音台",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/045_桌面调音台.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 158275,
+      "sha256": "74bb2f7aa426c4fd0c8ec4a150c5f7cb6e892f236f65e838dc99dd93dfbf5ae8",
+      "cocosUuid": "2247df35-9ab4-528b-9b87-3eff2a054fcf",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-2b3b142e-426",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/046_桌面快捷键控制器",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/046_桌面快捷键控制器.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 120836,
+      "sha256": "92456cf77926727981a937add2206405f2d6cbe7b5878bcef1b815ad419cc24c",
+      "cocosUuid": "2600093d-0e29-57b8-87a2-04e602dcb3a5",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-02bc587e-49c",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/047_单反相机含镜头",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/047_单反相机含镜头.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 158251,
+      "sha256": "b5ec5c7e98aa65e6012caaeaf9bd2d82f56df33530e26fe980aa96a34510e318",
+      "cocosUuid": "daa55bb5-2d1c-581d-a49a-e154d2004439",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-bb850e6a-558",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/048_桌面独立长镜头",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/048_桌面独立长镜头.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 106169,
+      "sha256": "0681072798d2f0c84bf467d476f02593533fb0892ee4f56342e4d3391edc3fd0",
+      "cocosUuid": "1dd5e1d1-8c70-5df5-8903-b46a3944b28f",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-ae51027f-f7b",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/049_桌面镜头盖",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/049_桌面镜头盖.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 75498,
+      "sha256": "76647a5978022bbe63626a7cec75f6887644e9784973b00b9945b636865d16b9",
+      "cocosUuid": "78438d02-a17e-5174-a89b-6b302277fd51",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-9dd877da-40b",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/050_桌面长方形电源盒",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/050_桌面长方形电源盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 118781,
+      "sha256": "6ecc92f7047ead3321f8483a5a4b19c6c6d513155450fdd47ffcf0d49dd3c612",
+      "cocosUuid": "ed5a4a9e-39be-5eeb-b306-10851878976c",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-02b4c69c-bf3",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/051_桌面红色充电宝",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/051_桌面红色充电宝.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 97654,
+      "sha256": "51b2d66162b16e69c3cd5202e6b28746419508a9abaa0e1fbf2b64696e4cd855",
+      "cocosUuid": "d5c98d2c-5ddf-5606-b984-7d65a35a134d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-6a9fd889-fed",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/052_桌面小红电池",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/052_桌面小红电池.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 110915,
+      "sha256": "c5845224f63b1bbdf9652f3b58a335ea93690c57d080efec0e5eb7068f09555d",
+      "cocosUuid": "929575d2-9c8c-59d0-bf2b-fd4dcccdad9e",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-f66b1b41-61c",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/053_桌面黑色电池",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/053_桌面黑色电池.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 88601,
+      "sha256": "517792dd8a8ba33524b1ca562be3e43202db6740590eac7d6137d9ffa3eec343",
+      "cocosUuid": "d9e3d574-57a8-52bc-866d-2ef7c7a2bca2",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-ce3ed0a6-5e1",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/054_桌面金色电池一",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/054_桌面金色电池一.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 52913,
+      "sha256": "126748a1abc635c2588686dd0d2e443e8ac1457f6b75237d063e93d7d578ddf0",
+      "cocosUuid": "779888d1-c97c-5be8-8fa1-48a1c90048cf",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-aff9b044-a34",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/055_桌面金色电池二",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/055_桌面金色电池二.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 54070,
+      "sha256": "7f9aa6bdeab4c7192b506442fd920546c2cfd93ec29cbcb9c35a071fe8fb4db5",
+      "cocosUuid": "5c37e7b4-885e-5958-a1d1-c455512339d7",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-6c28d482-3bd",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/056_桌面银色电池",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/056_桌面银色电池.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 55019,
+      "sha256": "c8995091247e6f7338f45974ca0d9923a46839f0e092768e91c398c6a634cc56",
+      "cocosUuid": "772209bc-9dd0-59ae-bb63-22653a3fae40",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-d9dedb75-3c8",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/057_黑色存储卡",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/057_黑色存储卡.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 99315,
+      "sha256": "76eefa5de7a32f3e47687c6ba6a9ce5dc2f2750c87639106d9b2008cf8ea0a19",
+      "cocosUuid": "e00dfccd-4d77-5967-9ae2-fb3cb3f979fd",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-4d11d921-df3",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/058_小金色存储卡",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/058_小金色存储卡.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 109545,
+      "sha256": "95f8a18b3002371a68e8474d95405c03d0e85e980a0a50d39cc2005f2ef4db04",
+      "cocosUuid": "1eb9c29b-9b02-5620-98d4-a06baea0bc3d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-67477c4b-3ce",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/063_桌面相机旁线圈",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/063_桌面相机旁线圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 128700,
+      "sha256": "f1c52a9f2bd1ef22eb78b17c72ac86cadea9cdc026eb88288848552cb8f605dc",
+      "cocosUuid": "2e5072d9-12ea-5098-82cb-403adcfe6ea3",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-a7a26968-1c3",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/064_桌面调音台左线圈",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/064_桌面调音台左线圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 109001,
+      "sha256": "bf0c22fc03572cbc072f97b3498aa4dbaa6fd51201c2992160d1acd6b2f78922",
+      "cocosUuid": "3f3cb1c2-c2da-54f0-b2b0-c775e263eb2e",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-63a960c8-3fb",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/065_桌左地面粗线圈",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/065_桌左地面粗线圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 119553,
+      "sha256": "a83d8280af7b5235bab304717489cbfa2953d680bcb574a018bce7f4e403777d",
+      "cocosUuid": "f682d602-aaee-5755-be52-f418d4a636ea",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-789a0ea6-b8f",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/066_电脑下线圈",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/066_电脑下线圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 100340,
+      "sha256": "fbd5c68eeb6643174493180ddbdedff6b950f7ff12bfb4b568c9905d126626fe",
+      "cocosUuid": "3e8e508a-c6d0-53f9-a275-9af911a5a455",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-96d14af9-1c0",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/079_电钻旁红黑电池",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/079_电钻旁红黑电池.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 140915,
+      "sha256": "2418a2368c4f45d036450b7eaf30f68b6480d3704087e2c2d0dcbaf2f103eb04",
+      "cocosUuid": "b67d2919-1d87-5bbd-a142-caa26fa9c2b2",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-55d1741a-cb4",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/100_白色插线板与电线",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/100_白色插线板与电线.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 123022,
+      "sha256": "426890c2443b776ef7d3b6b2795efb4dacd1abbc118d49763a09522847fc1150",
+      "cocosUuid": "38790c71-16ed-5e1a-907b-f59c3187c302",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-c0e78501-298",
+      "kind": "livestream-texture",
+      "name": "props/equipment/full-redraw/101_插线板弯曲电源线",
+      "path": "assets/bundles/level-livestream/textures/props/equipment/full-redraw/101_插线板弯曲电源线.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 76363,
+      "sha256": "c0916ccb9a4a7bc45f63a1d9861e81bb919982d2f55ef97d28aac32ea33d297d",
+      "cocosUuid": "b0c35d48-ede2-58b5-aafa-23b0e37d7c68",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-7df96042-c0a",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/002_方形摄影补光灯",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/002_方形摄影补光灯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 137833,
+      "sha256": "4444da6e9db457bcf22ccc2d9a722a035cc11bd9addd7ea7cb28835f4c0f2fb1",
+      "cocosUuid": "24b72ef2-7add-5443-b33a-42cd979acb3a",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-54fab5c7-0a6",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/013_月球灯含底座",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/013_月球灯含底座.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 130945,
+      "sha256": "15a890a469236cbc3bb0e004d9dbfb282bef0fc9517553b6d681ee449a49fbe3",
+      "cocosUuid": "3340bc47-f90a-54c9-b9c0-69ebbbb8380a",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-76b0a014-b6d",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/014_星光玻璃罐",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/014_星光玻璃罐.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 113265,
+      "sha256": "ff9d847cc4e2a3e7026a36c1e00f492f7b8df4a08629bfb7ab41fe4ca95151a2",
+      "cocosUuid": "dc40f512-9368-5d85-a76f-2567116735cf",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-cd8b5afb-748",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/015_地面蓝色灯带盘",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/015_地面蓝色灯带盘.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 120592,
+      "sha256": "ac2fdfd8395b60937b46ba004165f10b3913be84c98d6856f85c951963d0f936",
+      "cocosUuid": "c2cff64c-9efe-59ce-b442-3a26d7edf3c9",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-319b9951-980",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/025_沙发方形补光灯",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/025_沙发方形补光灯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 111719,
+      "sha256": "1c9333f88b8099d16b5b07e797ef68352f1fb770af8e1b9052dd12a2c7d233da",
+      "cocosUuid": "672c635f-71ad-5388-9589-dde58ace5daf",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-2871021e-76a",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/039_桌面独立环形补光灯含支架",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/039_桌面独立环形补光灯含支架.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 70283,
+      "sha256": "b41be78cb19639ee422d3fea3124b7039bb2a86d05e071d0d9f27561af118311",
+      "cocosUuid": "a1ab9008-f880-5644-99bb-c767a9fff638",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-75dd8b8f-95a",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/115_暖色露营提灯",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/115_暖色露营提灯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 91417,
+      "sha256": "0b3f950efd6c03fec23781c6447b8aef52741e54412fbd101b7ceaa1082baefe",
+      "cocosUuid": "d8387d87-44ef-5992-9986-88cff3a3e569",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-ac800a86-87e",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/116_红色手电筒",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/116_红色手电筒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 80565,
+      "sha256": "f32e34b48355a6b52f2c6a13e61435b023eccd47d5c2661182b533a59f16f91d",
+      "cocosUuid": "c9ed008d-9fa4-52c4-b6f1-501f109de06d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-77fcfcd9-2ec",
+      "kind": "livestream-texture",
+      "name": "props/lighting/full-redraw/117_蓝色发光棒",
+      "path": "assets/bundles/level-livestream/textures/props/lighting/full-redraw/117_蓝色发光棒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 56851,
+      "sha256": "05baea0fe8b91d6309521d87bbecc151a3d5625d0cfd188566b28adf8edb9c4b",
+      "cocosUuid": "5587398a-41a2-5cc9-b816-305d32d75e85",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-094deb8f-e31",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/067_猫抓柱含底座",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/067_猫抓柱含底座.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 135167,
+      "sha256": "2f16d2d984e60e40314b75d742729232ce5ff45b4c563a00e128a9de956af7ba",
+      "cocosUuid": "ddb8e79b-c562-5800-85db-fe023160252b",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-dd8c8970-d9b",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/068_灰色宠物窝",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/068_灰色宠物窝.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 244769,
+      "sha256": "1bfaadf330c50457b3ed5231cd5b907e3f0782034b136735b6231d60a9220fb5",
+      "cocosUuid": "912b5810-e68d-5789-8dd1-95487f325da8",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-314b4dce-fbe",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/069_金属宠物水碗",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/069_金属宠物水碗.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 161639,
+      "sha256": "c28568bcde8c04271cdfac14806a442852c5ac7a6413843a76a77cca0a58608f",
+      "cocosUuid": "0c095052-45c7-55c4-b091-0cf54ce3cefe",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-79d1a051-dfb",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/070_红色宠物粮碗",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/070_红色宠物粮碗.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 178920,
+      "sha256": "c5aab11575d93a3cf8d2eb5c6179b30de56c75b83c161690be5b4378258d37b9",
+      "cocosUuid": "8a4f6058-aea6-55f9-9505-fc2443173351",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-b9842f53-c6d",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/071_红色宠物项圈",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/071_红色宠物项圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 125343,
+      "sha256": "cb74940f5f6cc8d8e1467f9022b986af52425315403c1b2a02518a5cfedfebd7",
+      "cocosUuid": "5f530c08-335c-5719-9b21-5d656651c1ea",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-47aee9be-f68",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/072_红色镂空玩具球",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/072_红色镂空玩具球.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 187322,
+      "sha256": "8452857a5c73ed46db8a229173ffe44d523fbfc9d3f7f9603c97be1afa3c6db8",
+      "cocosUuid": "e9f8e2ee-dc7e-57aa-a94e-90a1c245f3bc",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-8fcbd5b2-b18",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/073_逗猫杆",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/073_逗猫杆.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 43693,
+      "sha256": "ce7058994347f3d69d71c1a4f7f33a135d373eef3380b20dea33317d447d7983",
+      "cocosUuid": "c0f1becc-1590-5739-b081-677e1a3ac5dc",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-e44aea1f-f09",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/074_逗猫羽毛",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/074_逗猫羽毛.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 212915,
+      "sha256": "1aec03265f8d02251da49dba3f2acd5404d8e20c11f1352febe73e7534807b72",
+      "cocosUuid": "ec731f4b-8fe4-57b8-94af-94d146c005db",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-c871402e-8bf",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/075_红色鱼玩具",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/075_红色鱼玩具.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 135358,
+      "sha256": "f1865b13142fbf206e57affccdae4822fe3be2237b291ae5d04dfa3157df02e4",
+      "cocosUuid": "bf5110aa-1a2b-581d-ab70-685a00f36687",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-5a466efd-44f",
+      "kind": "livestream-texture",
+      "name": "props/pet/full-redraw/076_编织绳结玩具",
+      "path": "assets/bundles/level-livestream/textures/props/pet/full-redraw/076_编织绳结玩具.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 110034,
+      "sha256": "7d4f5e57278e34e3554b59010417334e7296a1671a4140a7bf0b63813204a4ee",
+      "cocosUuid": "09f38b6c-b81c-5e57-aca0-ea8a9b24a617",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-4f6fe98f-a02",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/034_脚架旁黄色扳手",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/034_脚架旁黄色扳手.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 65788,
+      "sha256": "f8f773ff7798633b2818d6b0f0334a110e9b98c42967c342d1db0e7bfde04c05",
+      "cocosUuid": "629479c8-c38a-5bf3-8907-e7a3d3f9b55f",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-4c8ce14a-4ea",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/077_透明分格工具盒",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/077_透明分格工具盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 138588,
+      "sha256": "c74101f522f03c32996565570de3bb36fa1426ea6cf9b8062b260186d91cfe48",
+      "cocosUuid": "b35133fc-4669-5999-8a17-534282b6ce3f",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-8e957651-efb",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/080_红色电钻含电池",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/080_红色电钻含电池.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 106281,
+      "sha256": "8d24082eaf3c1f8740ae03936ce8ab17976cad99599eacc361d8ae1522481b55",
+      "cocosUuid": "141166e6-3c25-5c6e-8e81-0cff0a9b2241",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-33d7c062-c30",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/081_两把开口扳手",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/081_两把开口扳手.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 60272,
+      "sha256": "de9b804e1a23b7d4ea32f02933815025052ed35b85452c89329564eab0271fd4",
+      "cocosUuid": "aba63b13-56fc-5386-aa49-7511da9ca525",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-0421e2f9-8d4",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/082_黄色卷尺",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/082_黄色卷尺.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 131612,
+      "sha256": "0871a113fb79b03df68859e423c30a4215c6a26fbf2707a572bfbcbb55648b8e",
+      "cocosUuid": "74a0ecd5-23d7-5870-8b75-3f740443a0d9",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-e9da3e76-2f9",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/083_深色胶带圈",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/083_深色胶带圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 104732,
+      "sha256": "18f6a937f08ccb70c86aff451ef7594f4b89bc4d0a2656c88aa34f63a25e0159",
+      "cocosUuid": "059fc31f-9f1e-5e20-b238-dd06b3325dac",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-5cb85180-f51",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/084_银色胶带圈",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/084_银色胶带圈.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 133081,
+      "sha256": "ac45c68332d48d44c1ff4c53be98b50210ea903f66b39c4bee71187de8bf1c04",
+      "cocosUuid": "f6d6c928-fafb-5c9c-a33f-cb11baef371d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-76540340-0e6",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/085_挂扣",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/085_挂扣.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 84256,
+      "sha256": "dabc449f6cba517ac6faef33b51baec35810c0e7c4c227c3d4d2f6e4320429e7",
+      "cocosUuid": "b416db18-b1de-5f68-8ed4-59dafcfe722d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-b4b3a4f9-3d4",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/086_红色尖嘴钳",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/086_红色尖嘴钳.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 76799,
+      "sha256": "6e267723874f5bfc1147fe3d16ffab7c5deaf499cffa5cd73d96f76d4723728c",
+      "cocosUuid": "e65dcd1e-23ad-5c0c-9d0a-9b5cee2afc54",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-68ffc6a1-997",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/087_红柄内六角扳手组",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/087_红柄内六角扳手组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 136172,
+      "sha256": "1587760d9a07848496b68d2faac7a5a85994e57605345b454c63d010ee62a7cb",
+      "cocosUuid": "55887c35-cf37-5e6c-833f-d202ef13272d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-2c7e65e5-ea6",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/088_长金属扳手",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/088_长金属扳手.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 53400,
+      "sha256": "2dec140e0df8e59daf8d5f1feb54f9e238ad26786f569b9ab324cfd2618f6656",
+      "cocosUuid": "c9896640-5818-5274-b0fa-17ec35c45ecd",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-e68a9199-939",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/089_左侧螺栓组",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/089_左侧螺栓组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 76112,
+      "sha256": "f460d7589b25be1a29ab02f29079abab6fcf55d56f01635334752653c690a5d0",
+      "cocosUuid": "b9b79d0b-59a9-590a-9173-97cd0b4c544d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-d499adcd-a94",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/090_右侧螺栓组",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/090_右侧螺栓组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 94928,
+      "sha256": "cf48efd4a4ef437e312fc2988853ccd9ff98ac456b5c4951c1213b4590263b18",
+      "cocosUuid": "3024ac28-e1e8-5a9a-928c-ec4174118a4f",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-e23d3c99-4f6",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/091_金属齿轮",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/091_金属齿轮.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 130642,
+      "sha256": "24e1a57926182280453d3437b3bd7558d93cc2bd18f6fc1a2b7e81e39e66b43a",
+      "cocosUuid": "1e3392e9-6f58-5427-976f-406d32ac825c",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-2aa9f8f5-43f",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/092_地毯上细小螺丝",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/092_地毯上细小螺丝.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 52820,
+      "sha256": "e8135dc920978f35451328f5d7f15079ab31855c1f8965fed5e08bd41831d6ac",
+      "cocosUuid": "87505c3f-c795-558c-a07c-6e466a14213e",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-5b79e5fc-4bc",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/093_银色套筒",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/093_银色套筒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 71263,
+      "sha256": "bf8a71ce6dd8c6b472c554ea89da9347621f0dd289e417b4d2d0ab9d2782abd9",
+      "cocosUuid": "30656bd7-feff-54f3-9fec-adcba7127d27",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-3f7175c1-657",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/094_地面订书机",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/094_地面订书机.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 122503,
+      "sha256": "6c5207884befc20b82a56ab0872308e913645c9fa0a3c45a747274061e310058",
+      "cocosUuid": "bf77d5b8-bb1e-5bda-9296-3b3a9c019a25",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-4206b1ca-7d1",
+      "kind": "livestream-texture",
+      "name": "props/tool/full-redraw/095_灰红工作手套一双",
+      "path": "assets/bundles/level-livestream/textures/props/tool/full-redraw/095_灰红工作手套一双.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 134346,
+      "sha256": "53496748abfab7eae60ad353bb5677fc511a087aebfa3404526c585fbfaa999f",
+      "cocosUuid": "6e340528-a239-5fa0-b9e6-87a3fa3c094d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-9549e0c5-2cc",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/032_脚架旁上方杂志",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/032_脚架旁上方杂志.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 88883,
+      "sha256": "4d62d08d93f5343d0b4e32cd861432c6115c930380f1234b93ac635ac0f1add7",
+      "cocosUuid": "d6894c0e-dceb-5f8b-bf77-da31ab67886a",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-20cdf1e3-89e",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/033_脚架旁下方杂志",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/033_脚架旁下方杂志.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 87739,
+      "sha256": "419e7ab2f2ed1c6a9809b6b75030d3eadfb049eb3413a979e520f7af04a9f96f",
+      "cocosUuid": "7c091fb8-213a-58a9-933b-8747fc860867",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-3e1b0e53-d00",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/036_桌左叠放书本",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/036_桌左叠放书本.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 119177,
+      "sha256": "7df8d4bbc0a36c2202577871a9809cad464bfa6ea6f376c122c7814a89f51a58",
+      "cocosUuid": "ac02ef54-1a9c-5aea-8e1c-e9f759aba611",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-bdc4c1b8-0f8",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/059_桌面左小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/059_桌面左小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 96581,
+      "sha256": "2ab7bcd2699ce07f314eda169bf5b65b2ca850bf134ef1f5185be0c17b53bccd",
+      "cocosUuid": "82963ef2-4697-5e38-8cf4-b0b1f21693d9",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-ac31e8fd-f20",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/060_桌面中小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/060_桌面中小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 104224,
+      "sha256": "f30591edac9a2e4eac5abc035f7cfc1655f229c353dd0ba3cfbfbc7dd6af4396",
+      "cocosUuid": "a263bad1-e1b9-5fe1-b8bc-e85d78a51f9b",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-278fdbdc-ef8",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/061_桌面右横单据",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/061_桌面右横单据.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 94166,
+      "sha256": "e351cd994172a8bacc2c16c09e911a224b01100683296407f8d01504265e515c",
+      "cocosUuid": "e0dd2f15-042e-5ace-a2a8-03caa9ef5d59",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-acae3004-8a2",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/062_单据长尾夹",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/062_单据长尾夹.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 81050,
+      "sha256": "39f917254ced3cf76795817305380e7d253a231cc1e5adb1507b09868c96fa3a",
+      "cocosUuid": "d37dc5f5-9d2b-59e1-ab0c-ed942b30a70d",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-9912b805-118",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/103_牛皮纸信封",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/103_牛皮纸信封.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 109063,
+      "sha256": "eb31f8ab9b02a71186331e4e28568b9d671d4ea8c4c74fc14da4148722eafa27",
+      "cocosUuid": "b6eafc93-97b0-5fd0-86c1-a385c6b40cfd",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-163a86df-8ea",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/104_信封后小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/104_信封后小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 90789,
+      "sha256": "2fbdffd5a775c96f6eebd90d8928e12594ee87987a9aaef0c4fddd15583f68a6",
+      "cocosUuid": "6fba9ee0-cfb0-5e27-bc0d-97a1282a6977",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-847a6efd-44c",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/105_信封下小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/105_信封下小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 90960,
+      "sha256": "3926b0bcf7aac0001fddc5b9c17d62c0ebbef4832d2de05fadd64ff13cbf2c9a",
+      "cocosUuid": "1a8d5829-1d0e-510e-8487-454081698a3b",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-bf1733b3-065",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/106_红色硬皮本",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/106_红色硬皮本.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 121877,
+      "sha256": "694ecde87a8f0a7fcaa5d5a5070359c41cb9d2e585d7075e58b458739f18a313",
+      "cocosUuid": "ac11db79-e679-5f29-9aa5-ec76d1c9382e",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-add25ae7-a05",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/107_地面点单夹板",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/107_地面点单夹板.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 139112,
+      "sha256": "461acc214bd605fe1e82d361ca1ee7bfe5fc91d37275ebc19a6a13cca0d4dc93",
+      "cocosUuid": "8594cd78-4440-59f8-a4ae-5cb3bb4bc469",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-ff26ecdb-c13",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/108_夹板上二维码小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/108_夹板上二维码小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 97165,
+      "sha256": "eb898f234d78a782210d090e038e6b8601778f0a828064699193ac7b20c297c8",
+      "cocosUuid": "a9fbecd8-03e0-5887-90dc-aa3c6ed829a8",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-bd53d41a-cc4",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/109_夹板垂落长小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/109_夹板垂落长小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 98678,
+      "sha256": "377a8d27dd10a6cf24477bc1137559fc8b0c473c5a4ec46501fae237d0dcc925",
+      "cocosUuid": "d07e6a76-8257-5e82-80fe-d7c717c2b9d6",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-6cfd7647-c1e",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/110_地面上方卷曲小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/110_地面上方卷曲小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 96318,
+      "sha256": "dbf4c5ebeddac6dc53835f99b343ae1863b1f743043e83704f50e6d219ddd635",
+      "cocosUuid": "cbe57730-3671-5f1d-91f9-93e87ea8e515",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-8ff618dc-1b4",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/111_泡面旁小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/111_泡面旁小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 106689,
+      "sha256": "0f19d82882f4f65810b64a284885c5e83210fdbfe398b5675474914349fad844",
+      "cocosUuid": "79b3e7e1-dd09-527f-a376-3e07c13887a9",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-ae0cc00d-202",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/118_提灯左下小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/118_提灯左下小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 92185,
+      "sha256": "b4366110ff1906f4761076dbeed6f0acbbec1930f501b78eab13d6f43f12a032",
+      "cocosUuid": "365b1d28-7638-55e1-8759-334e2ecf3517",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-e1038365-9b9",
+      "kind": "livestream-texture",
+      "name": "props/paper/full-redraw/119_提灯右下小票",
+      "path": "assets/bundles/level-livestream/textures/props/paper/full-redraw/119_提灯右下小票.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 121595,
+      "sha256": "82cd9e889e5206b4a58ece4f985577934d69fd8ec376adc4fc575309d81878a2",
+      "cocosUuid": "d51fe7fe-6468-5f69-92fc-47cd7d6a31dd",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-e163448c-470",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/008_电热水壶",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/008_电热水壶.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 110914,
+      "sha256": "59e23bf413da715190678d07436b5102ecafb5a26ba8702c30a53dfda0858ecd",
+      "cocosUuid": "d2d09d4e-7bae-578a-8701-90379c4ed167",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-f80abf01-de3",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/009_摩卡壶",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/009_摩卡壶.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 93557,
+      "sha256": "4e04aeec10481fb4ba60a6a4c1dd5adf3caae785a20bfa4c198fb3c3130d1d20",
+      "cocosUuid": "e327987e-046d-59d7-9b67-cefb87723a2b",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-7d63f72a-275",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/010_红色带盖小锅",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/010_红色带盖小锅.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 103011,
+      "sha256": "af7d028137f4925b37d0ae4a0ae0ef655b61fc2122836ca865606b4d54b50b75",
+      "cocosUuid": "b3b6794e-67df-5f70-8ef0-0c2e1a567873",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-eb4dd453-a4b",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/011_白色马克杯",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/011_白色马克杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 89827,
+      "sha256": "1a4af5d96d407b36cdf8997852a3c2cb8b6712990ba5ce20958dec53777f067e",
+      "cocosUuid": "4253cd34-7f85-58e2-a41d-07e85af79298",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-324c3669-892",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/012_蓝黑马克杯",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/012_蓝黑马克杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 79928,
+      "sha256": "24c81485c89b9431c33820991e8fc698c7aa76881b5c709da950c88656716cf1",
+      "cocosUuid": "6b308506-312c-5c2d-b660-39377d9d7380",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-1e97ed74-637",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/017_灰色收纳箱",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/017_灰色收纳箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 138903,
+      "sha256": "767137ca762fedfa2d8da694ac52b52ce95d41671e3ea659fb3d69d866acc348",
+      "cocosUuid": "efee3258-af5e-5edc-8188-d3c7c6d570b2",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-1c4a0f7d-45c",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/018_红色镂空收纳筐",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/018_红色镂空收纳筐.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 152376,
+      "sha256": "16cf6609bfc7a0306f4480d36a0292ee43808f083d1b67f275a5a4a82cc7b030",
+      "cocosUuid": "254b32d5-d2a5-5187-bb9d-f05c47645438",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-44e5bac9-bb7",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/021_沙发手柄",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/021_沙发手柄.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 82038,
+      "sha256": "f60e46e9633a68fc98655a1793902242e64050e946bd93c5610d4d40efa7e2fc",
+      "cocosUuid": "9b73f443-a9b9-5299-80c9-627433bd1a2b",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-a1396514-83b",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/022_红色棒球帽",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/022_红色棒球帽.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 105710,
+      "sha256": "635ab1415939c09fd02c656365bbeffe7d2d71bd2bc32f9906246af5979f3363",
+      "cocosUuid": "416f29b2-ebb9-58f0-afe6-4e33e3143b06",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-8bbaa449-5cf",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/023_红色格子外套",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/023_红色格子外套.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 151334,
+      "sha256": "6fd82363c4202f7062df9029789337b70a31a3cbd5a5159accc3ac6dc00279e3",
+      "cocosUuid": "a438b435-3b5c-54ac-bfe0-66a12345e6ac",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-51b90634-ee9",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/035_后方高钢杯",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/035_后方高钢杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 74586,
+      "sha256": "0fd8f5cb8b43e84225b652f5809695b7b73dbf3a68aaab920e53dad907f0c2f0",
+      "cocosUuid": "f74bed91-fe27-563c-917a-d93ae680de0a",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-b66369b2-8a0",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/041_麦克风左侧细钢瓶",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/041_麦克风左侧细钢瓶.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 62527,
+      "sha256": "a0b73005ad6951c8e815f58fe82aea59a2e8fc1653ccaff2b8571237b3f80927",
+      "cocosUuid": "128413d5-fe50-5fd3-8cde-29cd8dd037df",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-701c703d-78c",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/043_桌面红色马克杯",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/043_桌面红色马克杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 107504,
+      "sha256": "a5d8766323fb79bf0ed3a7e8f461540567fc6bb0cbe60fb8298b3e3d5ab3581f",
+      "cocosUuid": "52881789-d3ac-5c70-92eb-fc42c6388358",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-d9ab4b84-2ab",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/044_桌面大保温杯",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/044_桌面大保温杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 86129,
+      "sha256": "ffc3a8ac95db70a932dbcf874a309ee12fad7b442594a2d00cc17f023fc540a1",
+      "cocosUuid": "6fb765d4-b335-5b10-ab4f-b4e90a312b7e",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-8868ef9e-7a3",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/078_金属饭盒",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/078_金属饭盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 139958,
+      "sha256": "e8f05221480e70e7679f0e71ef334ae193302fa81a8201eb0d95476502a700a6",
+      "cocosUuid": "98adfe09-7995-5b64-8a89-3528cdefc00e",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-4a4ddbfd-f53",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/096_落地红盖保温杯",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/096_落地红盖保温杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 71275,
+      "sha256": "284a54b09f94aa44b48f9e149126dcd2e53be406b5e0caa2ed91114ec8534fcd",
+      "cocosUuid": "5e0e6174-c4ea-5a69-a36c-3e17637dbab7",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-9a0cad16-3ac",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/097_右侧透明红盖盒组",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/097_右侧透明红盖盒组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 139665,
+      "sha256": "0a058af2b3ddbf0a7a80ea4fab19e3610a2538525475177ef647d64c1372c7cd",
+      "cocosUuid": "df4a1c33-a37d-5a27-b64e-eb7987b0995a",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-b4fa2868-43a",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/098_右侧下层透明盒",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/098_右侧下层透明盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 142902,
+      "sha256": "4f67d8479a49f488e90e22c8c2f4195eba4bec7881620d4a3adf34f5450afcaa",
+      "cocosUuid": "4cd7c785-c7bc-5a81-8b93-bab3d2d366c8",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-3c175c55-50c",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/099_泡面杯含筷子",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/099_泡面杯含筷子.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 123391,
+      "sha256": "1dfb5b32d5cad7164b74ca0cda710a6acf90e7814cc6d632ae5337d10929b048",
+      "cocosUuid": "fc9dd0b0-9b55-58d8-9452-5088637832bc",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-8cd0650f-e86",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/102_透明购物袋",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/102_透明购物袋.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 146145,
+      "sha256": "915c36d9fc3f3087f6ac69d92b66082d60d9a76908e6cb7293c080c4550f45fe",
+      "cocosUuid": "73ba18b6-65dc-5cde-a516-2f98358d7914",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-a81d09f9-37d",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/112_右侧大透明盒",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/112_右侧大透明盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 151162,
+      "sha256": "ed8b507c14bca9b1ba5098aad626525b05c9180dd779cbbd6e9eff811dec9054",
+      "cocosUuid": "9d60a6d1-32d6-50a9-aaff-204ab27ba542",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-0e06081d-b15",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/113_前景红盖收纳盒",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/113_前景红盖收纳盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 127005,
+      "sha256": "ff5ab6f5b18feb920b8119f0633ac4e70b459e0b8fa31a1179986afcf9ab4000",
+      "cocosUuid": "357997e2-fd6d-5bd8-83e5-3fab3a4e6e42",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
+    },
+    {
+      "id": "livestream-9e926ab5-c33",
+      "kind": "livestream-texture",
+      "name": "props/misc/full-redraw/114_透明矿泉水瓶",
+      "path": "assets/bundles/level-livestream/textures/props/misc/full-redraw/114_透明矿泉水瓶.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": true,
+      "bytes": 98636,
+      "sha256": "78b1c23968570c1d4e86837a98a449a73bd1d67600b58d51ad575c26b30abe30",
+      "cocosUuid": "5ec24093-fec2-591a-8ab4-7c2a015e5b9a",
+      "usedBy": [
+        "level-003"
+      ],
+      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+      "reviewStatus": "complete-redraw-reviewed"
     }
   ],
   "usages": [
@@ -27846,53 +30042,1198 @@
     },
     {
       "levelId": "level-003",
-      "assetId": "scene-dcf943eeedc4",
+      "assetId": "livestream-8a472b0f-b07",
       "role": "background"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-a89b4b32932d",
-      "role": "category:category-a89b4b32932d"
+      "assetId": "livestream-cb4d8895-724",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-f55106548967",
-      "role": "category:category-f55106548967"
+      "assetId": "livestream-018c1860-984",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-1fb4c0592ac0",
-      "role": "category:category-1fb4c0592ac0"
+      "assetId": "livestream-ed80990e-071",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-aef0eb27f2c8",
-      "role": "category:category-aef0eb27f2c8"
+      "assetId": "livestream-8978d5f7-2c1",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-126c07af6e92",
-      "role": "category:category-126c07af6e92"
+      "assetId": "livestream-1f167175-c40",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-83f55aeee44c",
-      "role": "category:category-83f55aeee44c"
+      "assetId": "livestream-1bb541f7-802",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-e1b2a4d4e13e",
-      "role": "category:category-e1b2a4d4e13e"
+      "assetId": "livestream-f97856e5-f4c",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-494eb4f6ece9",
-      "role": "category:category-494eb4f6ece9"
+      "assetId": "livestream-a826b518-620",
+      "role": "category:livestream-category-equipment"
     },
     {
       "levelId": "level-003",
-      "assetId": "prop-ed243f986553",
-      "role": "category:category-ed243f986553"
+      "assetId": "livestream-9179cb25-ede",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bb6bec0f-6e6",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d3e8b00d-4dd",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-159727d9-16f",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3f0ff4e4-ebc",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d1e83bbe-dad",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d750bc4a-dab",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-85a002ca-b44",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-f3aa90fd-211",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5db14a41-ff9",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-608054fe-515",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-51209160-2ae",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-c4af05ec-90e",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2b3b142e-426",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-02bc587e-49c",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bb850e6a-558",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ae51027f-f7b",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9dd877da-40b",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-02b4c69c-bf3",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-6a9fd889-fed",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-f66b1b41-61c",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ce3ed0a6-5e1",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-aff9b044-a34",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-6c28d482-3bd",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d9dedb75-3c8",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4d11d921-df3",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-67477c4b-3ce",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-a7a26968-1c3",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-63a960c8-3fb",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-789a0ea6-b8f",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-96d14af9-1c0",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-55d1741a-cb4",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-c0e78501-298",
+      "role": "category:livestream-category-equipment"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-7df96042-c0a",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-54fab5c7-0a6",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-76b0a014-b6d",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-cd8b5afb-748",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-319b9951-980",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2871021e-76a",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-75dd8b8f-95a",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ac800a86-87e",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-77fcfcd9-2ec",
+      "role": "category:livestream-category-lighting"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e163448c-470",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-f80abf01-de3",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-7d63f72a-275",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-eb4dd453-a4b",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-324c3669-892",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-1e97ed74-637",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-1c4a0f7d-45c",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-44e5bac9-bb7",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-a1396514-83b",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8bbaa449-5cf",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-51b90634-ee9",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b66369b2-8a0",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-701c703d-78c",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d9ab4b84-2ab",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8868ef9e-7a3",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4a4ddbfd-f53",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9a0cad16-3ac",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b4fa2868-43a",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3c175c55-50c",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8cd0650f-e86",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-a81d09f9-37d",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-0e06081d-b15",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9e926ab5-c33",
+      "role": "category:livestream-category-misc"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9549e0c5-2cc",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-20cdf1e3-89e",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3e1b0e53-d00",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bdc4c1b8-0f8",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ac31e8fd-f20",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-278fdbdc-ef8",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-acae3004-8a2",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9912b805-118",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-163a86df-8ea",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-847a6efd-44c",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bf1733b3-065",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-add25ae7-a05",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ff26ecdb-c13",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bd53d41a-cc4",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-6cfd7647-c1e",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8ff618dc-1b4",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ae0cc00d-202",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e1038365-9b9",
+      "role": "category:livestream-category-paper"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4f6fe98f-a02",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4c8ce14a-4ea",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8e957651-efb",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-33d7c062-c30",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-0421e2f9-8d4",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e9da3e76-2f9",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5cb85180-f51",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-76540340-0e6",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b4b3a4f9-3d4",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-68ffc6a1-997",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2c7e65e5-ea6",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e68a9199-939",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d499adcd-a94",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e23d3c99-4f6",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2aa9f8f5-43f",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5b79e5fc-4bc",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3f7175c1-657",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4206b1ca-7d1",
+      "role": "category:livestream-category-tool"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-094deb8f-e31",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-dd8c8970-d9b",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-314b4dce-fbe",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-79d1a051-dfb",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b9842f53-c6d",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-47aee9be-f68",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8fcbd5b2-b18",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e44aea1f-f09",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-c871402e-8bf",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5a466efd-44f",
+      "role": "category:livestream-category-pet"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-cb4d8895-724",
+      "role": "scene-instance:level003-001"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-7df96042-c0a",
+      "role": "scene-instance:level003-002"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-018c1860-984",
+      "role": "scene-instance:level003-003"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ed80990e-071",
+      "role": "scene-instance:level003-004"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8978d5f7-2c1",
+      "role": "scene-instance:level003-005"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-1f167175-c40",
+      "role": "scene-instance:level003-006"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-1bb541f7-802",
+      "role": "scene-instance:level003-007"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e163448c-470",
+      "role": "scene-instance:level003-008"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-f80abf01-de3",
+      "role": "scene-instance:level003-009"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-7d63f72a-275",
+      "role": "scene-instance:level003-010"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-eb4dd453-a4b",
+      "role": "scene-instance:level003-011"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-324c3669-892",
+      "role": "scene-instance:level003-012"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-54fab5c7-0a6",
+      "role": "scene-instance:level003-013"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-76b0a014-b6d",
+      "role": "scene-instance:level003-014"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-cd8b5afb-748",
+      "role": "scene-instance:level003-015"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-f97856e5-f4c",
+      "role": "scene-instance:level003-016"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-1e97ed74-637",
+      "role": "scene-instance:level003-017"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-1c4a0f7d-45c",
+      "role": "scene-instance:level003-018"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-a826b518-620",
+      "role": "scene-instance:level003-019"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9179cb25-ede",
+      "role": "scene-instance:level003-020"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-44e5bac9-bb7",
+      "role": "scene-instance:level003-021"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-a1396514-83b",
+      "role": "scene-instance:level003-022"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8bbaa449-5cf",
+      "role": "scene-instance:level003-023"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bb6bec0f-6e6",
+      "role": "scene-instance:level003-024"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-319b9951-980",
+      "role": "scene-instance:level003-025"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d3e8b00d-4dd",
+      "role": "scene-instance:level003-026"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-159727d9-16f",
+      "role": "scene-instance:level003-027"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3f0ff4e4-ebc",
+      "role": "scene-instance:level003-028"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d1e83bbe-dad",
+      "role": "scene-instance:level003-029"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d750bc4a-dab",
+      "role": "scene-instance:level003-030"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-85a002ca-b44",
+      "role": "scene-instance:level003-031"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9549e0c5-2cc",
+      "role": "scene-instance:level003-032"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-20cdf1e3-89e",
+      "role": "scene-instance:level003-033"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4f6fe98f-a02",
+      "role": "scene-instance:level003-034"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-51b90634-ee9",
+      "role": "scene-instance:level003-035"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3e1b0e53-d00",
+      "role": "scene-instance:level003-036"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-f3aa90fd-211",
+      "role": "scene-instance:level003-037"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5db14a41-ff9",
+      "role": "scene-instance:level003-038"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2871021e-76a",
+      "role": "scene-instance:level003-039"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-608054fe-515",
+      "role": "scene-instance:level003-040"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b66369b2-8a0",
+      "role": "scene-instance:level003-041"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-51209160-2ae",
+      "role": "scene-instance:level003-042"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-701c703d-78c",
+      "role": "scene-instance:level003-043"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d9ab4b84-2ab",
+      "role": "scene-instance:level003-044"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-c4af05ec-90e",
+      "role": "scene-instance:level003-045"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2b3b142e-426",
+      "role": "scene-instance:level003-046"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-02bc587e-49c",
+      "role": "scene-instance:level003-047"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bb850e6a-558",
+      "role": "scene-instance:level003-048"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ae51027f-f7b",
+      "role": "scene-instance:level003-049"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9dd877da-40b",
+      "role": "scene-instance:level003-050"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-02b4c69c-bf3",
+      "role": "scene-instance:level003-051"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-6a9fd889-fed",
+      "role": "scene-instance:level003-052"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-f66b1b41-61c",
+      "role": "scene-instance:level003-053"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ce3ed0a6-5e1",
+      "role": "scene-instance:level003-054"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-aff9b044-a34",
+      "role": "scene-instance:level003-055"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-6c28d482-3bd",
+      "role": "scene-instance:level003-056"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d9dedb75-3c8",
+      "role": "scene-instance:level003-057"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4d11d921-df3",
+      "role": "scene-instance:level003-058"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bdc4c1b8-0f8",
+      "role": "scene-instance:level003-059"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ac31e8fd-f20",
+      "role": "scene-instance:level003-060"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-278fdbdc-ef8",
+      "role": "scene-instance:level003-061"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-acae3004-8a2",
+      "role": "scene-instance:level003-062"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-67477c4b-3ce",
+      "role": "scene-instance:level003-063"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-a7a26968-1c3",
+      "role": "scene-instance:level003-064"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-63a960c8-3fb",
+      "role": "scene-instance:level003-065"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-789a0ea6-b8f",
+      "role": "scene-instance:level003-066"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-094deb8f-e31",
+      "role": "scene-instance:level003-067"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-dd8c8970-d9b",
+      "role": "scene-instance:level003-068"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-314b4dce-fbe",
+      "role": "scene-instance:level003-069"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-79d1a051-dfb",
+      "role": "scene-instance:level003-070"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b9842f53-c6d",
+      "role": "scene-instance:level003-071"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-47aee9be-f68",
+      "role": "scene-instance:level003-072"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8fcbd5b2-b18",
+      "role": "scene-instance:level003-073"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e44aea1f-f09",
+      "role": "scene-instance:level003-074"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-c871402e-8bf",
+      "role": "scene-instance:level003-075"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5a466efd-44f",
+      "role": "scene-instance:level003-076"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4c8ce14a-4ea",
+      "role": "scene-instance:level003-077"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8868ef9e-7a3",
+      "role": "scene-instance:level003-078"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-96d14af9-1c0",
+      "role": "scene-instance:level003-079"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8e957651-efb",
+      "role": "scene-instance:level003-080"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-33d7c062-c30",
+      "role": "scene-instance:level003-081"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-0421e2f9-8d4",
+      "role": "scene-instance:level003-082"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e9da3e76-2f9",
+      "role": "scene-instance:level003-083"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5cb85180-f51",
+      "role": "scene-instance:level003-084"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-76540340-0e6",
+      "role": "scene-instance:level003-085"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b4b3a4f9-3d4",
+      "role": "scene-instance:level003-086"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-68ffc6a1-997",
+      "role": "scene-instance:level003-087"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2c7e65e5-ea6",
+      "role": "scene-instance:level003-088"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e68a9199-939",
+      "role": "scene-instance:level003-089"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-d499adcd-a94",
+      "role": "scene-instance:level003-090"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e23d3c99-4f6",
+      "role": "scene-instance:level003-091"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-2aa9f8f5-43f",
+      "role": "scene-instance:level003-092"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-5b79e5fc-4bc",
+      "role": "scene-instance:level003-093"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3f7175c1-657",
+      "role": "scene-instance:level003-094"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4206b1ca-7d1",
+      "role": "scene-instance:level003-095"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-4a4ddbfd-f53",
+      "role": "scene-instance:level003-096"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9a0cad16-3ac",
+      "role": "scene-instance:level003-097"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-b4fa2868-43a",
+      "role": "scene-instance:level003-098"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-3c175c55-50c",
+      "role": "scene-instance:level003-099"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-55d1741a-cb4",
+      "role": "scene-instance:level003-100"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-c0e78501-298",
+      "role": "scene-instance:level003-101"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8cd0650f-e86",
+      "role": "scene-instance:level003-102"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9912b805-118",
+      "role": "scene-instance:level003-103"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-163a86df-8ea",
+      "role": "scene-instance:level003-104"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-847a6efd-44c",
+      "role": "scene-instance:level003-105"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bf1733b3-065",
+      "role": "scene-instance:level003-106"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-add25ae7-a05",
+      "role": "scene-instance:level003-107"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ff26ecdb-c13",
+      "role": "scene-instance:level003-108"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-bd53d41a-cc4",
+      "role": "scene-instance:level003-109"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-6cfd7647-c1e",
+      "role": "scene-instance:level003-110"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-8ff618dc-1b4",
+      "role": "scene-instance:level003-111"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-a81d09f9-37d",
+      "role": "scene-instance:level003-112"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-0e06081d-b15",
+      "role": "scene-instance:level003-113"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-9e926ab5-c33",
+      "role": "scene-instance:level003-114"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-75dd8b8f-95a",
+      "role": "scene-instance:level003-115"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ac800a86-87e",
+      "role": "scene-instance:level003-116"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-77fcfcd9-2ec",
+      "role": "scene-instance:level003-117"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-ae0cc00d-202",
+      "role": "scene-instance:level003-118"
+    },
+    {
+      "levelId": "level-003",
+      "assetId": "livestream-e1038365-9b9",
+      "role": "scene-instance:level003-119"
     },
     {
       "levelId": "level-003",

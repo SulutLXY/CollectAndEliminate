@@ -2,57 +2,45 @@
   "passed": true,
   "status": "won",
   "stock": {
-    "carton": 29,
+    "glove": 9,
+    "carton": 11,
     "tape": 8,
-    "misc": 7,
-    "glove": 11,
-    "badge": 7,
-    "key": 7,
-    "marker": 17
+    "key": 5,
+    "badge": 4,
+    "marker": 5
   },
   "demand": {
-    "badge": 7,
-    "glove": 11,
-    "carton": 29,
-    "marker": 17,
+    "badge": 4,
+    "glove": 9,
+    "carton": 11,
+    "marker": 5,
     "tape": 8,
-    "misc": 7,
-    "key": 7
+    "key": 5
   },
-  "collectibles": 86,
-  "collected": 86,
+  "collectibles": 42,
+  "collected": 42,
   "remaining": 0,
   "peakTray": 0,
   "capacity": 7,
-  "layoutUnchanged": true,
+  "layoutUnchanged": null,
   "steps": [
     {
-      "id": "new-warehouse-054",
+      "id": "new-warehouse-052",
       "kind": "glove",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-059",
+      "id": "new-warehouse-058",
       "kind": "glove",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-062",
+      "id": "new-warehouse-060",
       "kind": "badge",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-065",
-      "kind": "badge",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-050",
-      "kind": "glove",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-056",
+      "id": "new-warehouse-049",
       "kind": "glove",
       "destination": "order"
     },
@@ -62,12 +50,17 @@
       "destination": "order"
     },
     {
-      "id": "new-warehouse-031",
-      "kind": "carton",
+      "id": "new-warehouse-066",
+      "kind": "badge",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-010",
+      "id": "new-warehouse-051",
+      "kind": "glove",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-024",
       "kind": "carton",
       "destination": "order"
     },
@@ -77,33 +70,8 @@
       "destination": "order"
     },
     {
-      "id": "new-warehouse-060",
-      "kind": "badge",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-032",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-033",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-035",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-037",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-042",
-      "kind": "marker",
+      "id": "new-warehouse-016",
+      "kind": "carton",
       "destination": "order"
     },
     {
@@ -117,192 +85,17 @@
       "destination": "order"
     },
     {
-      "id": "new-warehouse-080",
-      "kind": "tape",
+      "id": "new-warehouse-062",
+      "kind": "badge",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-005",
-      "kind": "tape",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-075",
-      "kind": "tape",
+      "id": "new-warehouse-065",
+      "kind": "badge",
       "destination": "order"
     },
     {
       "id": "new-warehouse-074",
-      "kind": "tape",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-004",
-      "kind": "misc",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-081",
-      "kind": "misc",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-082",
-      "kind": "misc",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-071",
-      "kind": "key",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-068",
-      "kind": "key",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-070",
-      "kind": "key",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-063",
-      "kind": "badge",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-064",
-      "kind": "badge",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-001",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-002",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-003",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-006",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-008",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-009",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-011",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-012",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-048",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-047",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-061",
-      "kind": "badge",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-066",
-      "kind": "badge",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-013",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-014",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-015",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-016",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-018",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-021",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-049",
-      "kind": "glove",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-058",
-      "kind": "glove",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-051",
-      "kind": "glove",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-052",
-      "kind": "glove",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-053",
-      "kind": "glove",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-055",
-      "kind": "glove",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-076",
-      "kind": "tape",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-078",
       "kind": "tape",
       "destination": "order"
     },
@@ -312,87 +105,17 @@
       "destination": "order"
     },
     {
-      "id": "new-warehouse-034",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-036",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-038",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-039",
-      "kind": "marker",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-007",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-023",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-024",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-025",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-026",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-027",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-083",
-      "kind": "misc",
-      "destination": "order"
-    },
-    {
       "id": "new-warehouse-084",
-      "kind": "misc",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-077",
       "kind": "tape",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-085",
-      "kind": "misc",
+      "id": "new-warehouse-080",
+      "kind": "tape",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-086",
-      "kind": "misc",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-022",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
-      "id": "new-warehouse-020",
+      "id": "new-warehouse-021",
       "kind": "carton",
       "destination": "order"
     },
@@ -402,23 +125,73 @@
       "destination": "order"
     },
     {
-      "id": "new-warehouse-029",
-      "kind": "carton",
-      "destination": "order"
-    },
-    {
       "id": "new-warehouse-030",
       "kind": "carton",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-067",
+      "id": "new-warehouse-033",
+      "kind": "marker",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-042",
+      "kind": "marker",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-045",
+      "kind": "marker",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-046",
+      "kind": "marker",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-070",
       "kind": "key",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-071",
+      "kind": "key",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-022",
+      "kind": "carton",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-054",
+      "kind": "glove",
       "destination": "order"
     },
     {
       "id": "new-warehouse-069",
       "kind": "key",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-055",
+      "kind": "glove",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-056",
+      "kind": "glove",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-059",
+      "kind": "glove",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-004",
+      "kind": "carton",
       "destination": "order"
     },
     {
@@ -432,28 +205,33 @@
       "destination": "order"
     },
     {
-      "id": "new-warehouse-040",
-      "kind": "marker",
+      "id": "new-warehouse-081",
+      "kind": "tape",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-041",
-      "kind": "marker",
+      "id": "new-warehouse-025",
+      "kind": "carton",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-044",
-      "kind": "marker",
+      "id": "new-warehouse-013",
+      "kind": "carton",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-045",
-      "kind": "marker",
+      "id": "new-warehouse-083",
+      "kind": "tape",
       "destination": "order"
     },
     {
-      "id": "new-warehouse-046",
-      "kind": "marker",
+      "id": "new-warehouse-085",
+      "kind": "tape",
+      "destination": "order"
+    },
+    {
+      "id": "new-warehouse-078",
+      "kind": "tape",
       "destination": "order"
     }
   ]

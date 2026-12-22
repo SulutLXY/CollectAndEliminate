@@ -1,6 +1,6 @@
 # 100关制作配置入口
 
-第一关已导入原尺寸旧仓库，资产台账指向 `assets/bundles/level-warehouse/prefabs/chapters/Level001.prefab`，取代原空骨架；其设计尺寸为1254×1254，运行场景scale=1并支持拖动。详见 `docs/15-第一关旧仓库原尺寸入库.md`，下述production目录为其他关卡的通用交付布局。
+第一关已导入原尺寸旧仓库，资产台账指向 `assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab`，取代原空骨架；其设计尺寸为1254×1254，运行场景scale=1并支持拖动。详见 `docs/15-第一关旧仓库原尺寸入库.md`，下述production目录为其他关卡的通用交付布局。
 
 `catalog.json` 是100关的排布表：正式编号、关名、前后关、连续剧情单元、每10关资源组。`assets.json` 是共享资源身份及交付路径台账；`characters.json` 管角色立绘和表情。修改这些JSON及每关配置，再执行 `npm run campaign:tables` 更新查账表。
 

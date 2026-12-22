@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "pages": [
+    {
+      "page": "success",
+      "psd": "胜利结算/胜利结算_分层.psd",
+      "layers": 25,
+      "nativeTypeLayers": 9,
+      "canvas": [
+        750,
+        1668
+      ]
+    },
+    {
+      "page": "failure",
+      "psd": "失败结算/失败结算_分层.psd",
+      "layers": 22,
+      "nativeTypeLayers": 9,
+      "canvas": [
+        750,
+        1668
+      ]
+    },
+    {
+      "page": "settings",
+      "psd": "游戏设置/游戏设置_分层.psd",
+      "layers": 24,
+      "nativeTypeLayers": 6,
+      "canvas": [
+        750,
+        1668
+      ]
+    }
+  ],
+  "pngLayers": 71,
+  "nativeTypeLayers": 24,
+  "runtimeAssetsChanged": false,
+  "textBakedIntoButtonPlates": false,
+  "backgroundRepaired": true,
+  "heroHiddenAreasRepainted": false
+}

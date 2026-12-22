@@ -7,14 +7,16 @@ R=Path(__file__).resolve().parents[1];sys.path.append(str(R/'.tmp/ui_psd_libs'))
 from psd_tools import PSDImage
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 r=read(R/'docs/generated/restaurant-import.json');p=PSDImage.open(R/r['sourcePSD']);p[0].visible=True;layers={l.name:l for l in p[0]};assets=r['assets'];checks=[]
-bundle=R/'assets/bundles/level-restaurant'
+bundle=R/'assets/bundles/LevelPart/level-restaurant'
 assert p.size==(1600,1600)
 for a in assets:
  im=Image.open(bundle/(a['path']+'.png')).convert('RGBA');l=layers[a['nativePsdLayer']];ps=l.composite(viewport=l.bbox,force=True).convert('RGBA')
+ if r.get('oldPartialSlicesAllowed') is False:
+  alpha=ps.getchannel('A');ps=l.topil().convert('RGBA');ps.putalpha(alpha)
  assert np.array_equal(np.array(im),np.array(ps)),a['assetKey']
  assert list(im.size)==a['textureSize'];checks.append(a['assetKey'])
  if a['assetKey'].startswith('props/'):assert max(im.size)<=512 and im.getchannel('A').getextrema()[0]==0
-assert len(checks)==93 and len(list(bundle.rglob('*.png')))==93
+assert len(checks)==r['sharedStyles'] and len(list(bundle.rglob('*.png')))==r['sharedStyles']
 for row in r['layers']:
  a=next(a for a in assets if a['assetKey']==row['assetKey']);w,h=a['textureSize'];sw,sh=row['box'][2:];assert abs(sw/w-sh/h)<1e-6,row['id']
 assert r['sourceSHA256']==hashlib.sha256((R/r['sourcePSD']).read_bytes()).hexdigest()

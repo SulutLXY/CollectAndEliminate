@@ -7,7 +7,7 @@
   "chapterId": "chapter-01",
   "type": "常规单元上篇。",
   "battle": false,
-  "status": "planned",
+  "status": "scene-assembled",
   "runtimeEnabled": false,
   "previousLevelId": "level-002",
   "nextLevelId": "level-004",
@@ -31,31 +31,141 @@
     "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
     "heading": "第 3 关｜凶宅直播间：身后有人"
   },
-  "runtimeBinding": null,
-  "orderWaves": [],
-  "trayCapacity": null,
+  "runtimeBinding": {
+    "registryId": "chapter-03",
+    "bundle": "level-livestream",
+    "scene": "prefabs/chapters/Level003",
+    "scenePresentation": "native-pan"
+  },
+  "orderWaves": [
+    {
+      "id": "staggered-schedule",
+      "orders": [
+        {
+          "id": "livestream-equipment-1",
+          "kind": "equipment",
+          "required": 6
+        },
+        {
+          "id": "livestream-misc-1",
+          "kind": "misc",
+          "required": 5
+        },
+        {
+          "id": "livestream-paper-1",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "livestream-equipment-2",
+          "kind": "equipment",
+          "required": 7
+        },
+        {
+          "id": "livestream-misc-2",
+          "kind": "misc",
+          "required": 6
+        },
+        {
+          "id": "livestream-tool-1",
+          "kind": "tool",
+          "required": 6
+        },
+        {
+          "id": "livestream-equipment-3",
+          "kind": "equipment",
+          "required": 7
+        },
+        {
+          "id": "livestream-lighting-1",
+          "kind": "lighting",
+          "required": 4
+        },
+        {
+          "id": "livestream-misc-3",
+          "kind": "misc",
+          "required": 6
+        },
+        {
+          "id": "livestream-equipment-4",
+          "kind": "equipment",
+          "required": 7
+        },
+        {
+          "id": "livestream-paper-2",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "livestream-tool-2",
+          "kind": "tool",
+          "required": 6
+        },
+        {
+          "id": "livestream-equipment-5",
+          "kind": "equipment",
+          "required": 7
+        },
+        {
+          "id": "livestream-pet-1",
+          "kind": "pet",
+          "required": 5
+        },
+        {
+          "id": "livestream-lighting-2",
+          "kind": "lighting",
+          "required": 5
+        },
+        {
+          "id": "livestream-equipment-6",
+          "kind": "equipment",
+          "required": 7
+        },
+        {
+          "id": "livestream-misc-4",
+          "kind": "misc",
+          "required": 6
+        },
+        {
+          "id": "livestream-paper-3",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "livestream-tool-3",
+          "kind": "tool",
+          "required": 6
+        },
+        {
+          "id": "livestream-pet-2",
+          "kind": "pet",
+          "required": 5
+        }
+      ]
+    }
+  ],
+  "trayCapacity": 7,
   "completion": {
-    "type": "pending-review",
+    "type": "all-orders",
     "requiredCategories": [
-      "category-a89b4b32932d",
-      "category-f55106548967",
-      "category-1fb4c0592ac0",
-      "category-aef0eb27f2c8",
-      "category-126c07af6e92",
-      "category-83f55aeee44c",
-      "category-e1b2a4d4e13e",
-      "category-494eb4f6ece9",
-      "category-ed243f986553"
+      "livestream-category-equipment",
+      "livestream-category-lighting",
+      "livestream-category-misc",
+      "livestream-category-paper",
+      "livestream-category-tool",
+      "livestream-category-pet"
     ],
-    "keyPropAssetIds": []
+    "keyPropAssetIds": [],
+    "collectibleCount": 119
   },
   "production": {
-    "scene": "scaffold",
-    "props": "planned",
+    "scene": "assembled",
+    "props": "configured",
     "dialogue": "outline",
     "video": "planning"
   },
   "unitId": "unit-003-004",
   "unitStage": 1,
-  "unitStages": 2
+  "unitStages": 2,
+  "runtimePreviewEnabled": true
 }

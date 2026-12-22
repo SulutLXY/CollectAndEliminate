@@ -6,6 +6,7 @@ PSD source files stay outside assets; only runtime PNG/JSON/prefabs enter the bu
 from pathlib import Path
 import sys,json,uuid,hashlib,copy,re
 from PIL import Image
+from asset_locations import feature_dir
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT/'.tmp/ui_psd_libs'))
 from psd_tools import PSDImage
@@ -24,6 +25,8 @@ def dirs(p):
   if d.name=='assets':break
   meta(d,'directory','1.2.0')
 def image_meta(p,size):
+ existing=Path(str(p)+'.meta')
+ if existing.exists():return json.loads(existing.read_text(encoding='utf-8'))['uuid']+'@f9941'
  u=uid(p.relative_to(ROOT).as_posix());w,h=size
  user={'wrapModeS':'clamp-to-edge','wrapModeT':'clamp-to-edge','minfilter':'linear','magfilter':'linear','mipfilter':'none','anisotropy':0,'isUuid':True,'imageUuidOrDatabaseUri':u,'premultiplyAlpha':False}
  sf={'trimType':'custom','trimThreshold':1,'rotated':False,'offsetX':0,'offsetY':0,'trimX':0,'trimY':0,'width':w,'height':h,'rawWidth':w,'rawHeight':h,'borderTop':0,'borderBottom':0,'borderLeft':0,'borderRight':0,'isUuid':True,'imageUuidOrDatabaseUri':u+'@6c48a','atlasUuid':'','packable':w<512 and h<512,'pixelsToUnit':100,'pivotX':.5,'pivotY':.5,'meshType':0}
@@ -62,8 +65,9 @@ ACTIONS={
 }
 manifest=[]
 for key,title,psd_path,prefab_name in PAGES:
- bundle=ROOT/'assets/bundles'/('ui-'+key);dirs(bundle)
- bm=json.loads(Path(str(bundle)+'.meta').read_text(encoding='utf-8'));bm['userData']={'isBundle':True,'bundleName':'ui-'+key,'priority':5,'bundleConfigID':'local-subpackage'};write(Path(str(bundle)+'.meta'),bm)
+ bundle=feature_dir('ui-'+key);dirs(bundle)
+ current_layout=bundle/'configs'/f'{key}-layout.json'
+ retained={row['name']:row for row in json.loads(current_layout.read_text(encoding='utf-8'))['layers']} if current_layout.exists() else {}
  psd=PSDImage.open(psd_path);sx=750/psd.width;sy=1668/psd.height
  prefab=Prefab(prefab_name);groups={};rows=[]
  for group in psd:
@@ -74,9 +78,10 @@ for key,title,psd_path,prefab_name in PAGES:
    if layer.is_group() or not layer.visible:continue
    # frompil-authored PSDs store transparency in a raster mask. topil() alone
    # reads only pixel channels and would bake black rectangles into the PNG.
+   if retained and layer.name not in retained:continue
    im=layer.composite(viewport=layer.bbox,force=True).convert('RGBA');index=len(rows)
    category='backgrounds' if group.name.startswith('01_') else 'cards' if ('奖励' in group.name or '第' in group.name or re.match(r'05_\d',group.name)) else 'buttons' if ('操作' in group.name or '功能' in group.name or '导航' in group.name or '开始' in group.name) else 'panels' if '底板' in group.name or '标题' in group.name else 'illustrations'
-   dest=bundle/'textures'/category/f'{index:03d}_{layer.name}.png';dirs(dest.parent)
+   dest=bundle/(retained[layer.name]['path']+'.png') if layer.name in retained else bundle/'textures'/category/f'{index:03d}_{layer.name}.png';dirs(dest.parent)
    # Layout keeps PSD pixel coordinates; imported texture resolution can be smaller.
    target=(max(1,round(im.width*sx)),max(1,round(im.height*sy)))
    if max(im.size)>512:im=im.resize(target,Image.Resampling.LANCZOS)
@@ -95,49 +100,20 @@ for key,title,psd_path,prefab_name in PAGES:
    x=[61,311,562][i%3];y=[516,795,1081,1347][i//3];prefab.action('Action_relic_'+str(i),[x*sx,y*sy,226*sx,260*sy])
  if key=='levels':
   for i in range(12):prefab.action('Action_level_'+str(i+1),[[26,294,562][i%3]*sx,[372,654,940,1234][i//3]*sy,259*sx,251*sy])
- pf=bundle/'prefabs'/key/(prefab_name+'.prefab');dirs(pf.parent);prefab.save(pf)
+ pf=bundle/'prefabs'/key/(prefab_name+'.prefab');dirs(pf.parent)
+ existing=json.loads(pf.read_text(encoding='utf-8')) if pf.exists() else []
+ modular=key in ['collection','levels'] and any(o.get('cardPrefab') and 'slots' in o for o in existing)
+ if pf.exists():print('Preserved authored page and text components:',pf.relative_to(ROOT),flush=True)
+ else:prefab.save(pf)
  layout=bundle/'configs'/f'{key}-layout.json';dirs(layout.parent);write(layout,{'page':key,'designSize':[750,1668],'sourceSize':list(psd.size),'layers':rows});meta(layout,'json','1.0.0')
  size=sum(p.stat().st_size for p in bundle.rglob('*.png'))
  manifest.append({'module':key,'bundle':'ui-'+key,'sourcePSD':psd_path.relative_to(ROOT).as_posix(),'sourceSHA256':hashlib.sha256(psd_path.read_bytes()).hexdigest(),'prefab':pf.relative_to(bundle).with_suffix('').as_posix(),'layers':len(rows),'pngBytes':size})
  print(key,len(rows),round(size/1024/1024,2),'MiB',flush=True)
 
-# Common functional overlay only. Gameplay UI/chapters have their own generators.
-for name in ['ui-common']:
- b=ROOT/'assets/bundles'/name;dirs(b);m=json.loads(Path(str(b)+'.meta').read_text());m['userData']={'isBundle':True,'bundleName':name,'priority':10 if name=='ui-common' else 3,'bundleConfigID':'local-subpackage'};write(Path(str(b)+'.meta'),m)
- p=b/'prefabs/common/OverlayRoot.prefab';dirs(p.parent);Prefab(p.stem).save(p)
+# Existing bundle metadata, authored pages, Boot and builder settings remain authoritative.
+import subprocess
+subprocess.run([sys.executable,str(ROOT/'tools/build-level-structure.py')],check=True)
 
-config=ROOT/'settings/v2/packages/builder.json';bc=json.loads(config.read_text(encoding='utf-8'))
-bc.setdefault('bundleConfig',{})['custom']={'local-subpackage':{'displayName':'本地小游戏分包（网页本地Bundle）','configs':{p:{'configMode':'fallback','fallbackOptions':{'compressionType':('subpackage' if p=='miniGame' else 'merge_dep'),'isRemote':False}} for p in ['miniGame','web','native']}}}
-write(config,bc)
-all_bundles=[m['bundle'] for m in manifest]+['ui-common']
-# Preserve separately imported feature bundles (for example the character library).
-for folder in sorted((ROOT/'assets/bundles').iterdir()):
- mp=Path(str(folder)+'.meta')
- if folder.is_dir() and mp.exists():
-  data=json.loads(mp.read_text(encoding='utf-8')).get('userData',{})
-  if data.get('isBundle') and folder.name not in all_bundles:all_bundles.append(folder.name)
-boot_uuid=uid('assets/scenes/Boot.scene')
-base={'name':'RelicMoving','scenes':[{'url':'db://assets/scenes/Boot.scene','uuid':boot_uuid}],'startScene':boot_uuid,'buildPath':'project://build','debug':False,'sourceMaps':False,'md5Cache':False,'mainBundleCompressionType':'merge_dep','mainBundleIsRemote':False,'startSceneAssetBundle':False,'designResolution':{'width':750,'height':1668,'fitWidth':True,'fitHeight':False},'includeModules':['2d','affine-transform','base','custom-pipeline','gfx-webgl','gfx-webgl2','graphics','mask','tween','ui'],'bundleConfigs':[{'root':'db://assets/bundles/'+b,'name':b,'compressionType':'subpackage','isRemote':False,'priority':10 if b=='ui-common' else 5} for b in all_bundles]}
-for platform in ['web-mobile','bytedance-mini-game']:
- cfg=copy.deepcopy(base);cfg.update({'platform':platform,'outputName':platform})
- if platform=='web-mobile':
-  cfg['debug']=True
-  for b in cfg['bundleConfigs']:b['compressionType']='merge_dep'
- else:cfg['packages']={'bytedance-mini-game':{'appid':'','orientation':'portrait','buildOpenDataContextTemplate':False}}
- write(ROOT/'configs/build'/f'{platform}.json',cfg)
-
-# Preserve the original standalone Demo; Boot is a sibling scene with a separate component.
-scene=json.loads((ROOT/'assets/scene/PlayGame.scene').read_text(encoding='utf-8'))
-scene[0]['_name']='Boot';scene[1]['_name']='Boot';scene[1]['_id']=boot_uuid
-scene[2]['_lpos']=vec(375,834);scene[4]['_orthoHeight']=834
-scene[5]['_contentSize']={'__type__':'cc.Size','width':750,'height':1668}
-def compressed(u):
- h=u.replace('-','');b64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'
- return h[:5]+''.join(b64[int(h[i:i+3],16)>>6]+b64[int(h[i:i+3],16)&63] for i in range(5,32,3))
-scene[17]['__type__']=compressed(uid('assets/scripts/app/AppRoot.ts'));scene[17]['_id']='AppRootComponent'
-sc=ROOT/'assets/scenes/Boot.scene';dirs(sc.parent);write(sc,scene);meta(sc,'scene','1.1.50')
-proj=ROOT/'settings/v2/packages/project.json';pd=json.loads(proj.read_text());pd['general']['designResolution']={'width':750,'height':1668};write(proj,pd)
-prev=ROOT/'settings/v2/packages/preview.json';pr=json.loads(prev.read_text());pr['start_scene']=boot_uuid;write(prev,pr)
 write(ROOT/'docs/generated/ui-asset-manifest.json',{'designSize':[750,1668],'totalPngBytes':sum(m['pngBytes'] for m in manifest),'modules':manifest})
 for script in (ROOT/'assets/scripts').rglob('*.ts'):
  dirs(script.parent);meta(script,'typescript','4.0.24')

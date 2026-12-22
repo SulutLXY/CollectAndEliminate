@@ -1,0 +1,9 @@
+{
+  "version": "livestream-complete-v2",
+  "sourcePSD": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+  "sourceSHA256": "970177541b41d8e34251335f89605b899b569685b350fa2ece2959022702f5a0",
+  "sourceMode": "full-redraw-atlases",
+  "hiddenPartsRedrawn": true,
+  "redrawnMasters": 119,
+  "originalPixelsPasted": 0
+}

@@ -1,0 +1,13 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "2d180c9d-9b32-5740-8d7e-9c84e8bd981b",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "bundleName": "ui-fonts",
+    "priority": 6,
+    "bundleConfigID": "local-subpackage"
+  }
+}

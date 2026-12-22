@@ -1,5 +1,23 @@
 # 遗物搬迁项目 · 开发文档入口
 
+胜利、失败、设置页的 PSD 源文件、切图、Creator 预制体和功能接线已完成，接手请先看[结算设置页面交接](结算设置页面交接.md)。
+
+收集物件的 `An_ShakeTips` 已按“仅选 A 自身遮挡集合中的最高层”接入，见[遮挡物动画反馈](遮挡物动画反馈.md)。
+
+最新签到页已按七张同构卡片重绑，并接入点击/弹窗/首页提示动画，见[七日签到与点击动画绑定](七日签到与点击动画绑定.md)。
+
+最新资产已按 `Main_UI` / `LevelPart` 层级接入；独立文字图片已转为自定义字体组件，动画与清理记录见[资产层级与字体组件接入](资产层级与字体组件接入.md)。
+
+页面切换已加入后台预加载、普通页面实例复用和延迟加载提示，策略与验证见[页面预加载与切换](页面预加载与切换.md)。
+
+收藏页共享卡片、分类标签、全局进度及维护方式见[收藏页模块化接入](收藏页模块化接入.md)。
+
+关卡列表已拆为共享卡片、翻页栏预制体和页面组件，编辑入口与引用维护见[关卡列表模块化接入](关卡列表模块化接入.md)。
+
+玩法页面最新结构见[玩法页面模块化接入](玩法页面模块化接入.md)：订单卡、可见暂存格和工具栏改用组件引用，适配底部布局与设置菜单。
+
+当前运行资源只保留仓库、面馆、直播间前三关。`level-dorm`、`level-tomb`、`level-stories` 及其meta已删除，网页与抖音构建同步移除这三个分包。第一关配置迁至 `level-warehouse/configs/chapter-01.json`，共用失败台词迁至 `level-config/configs/campaign-settings.json`。后续 `npm run levels:build` 只发布注册表里的现有关卡，不重新生成旧试玩分包。旧存档的金币、收藏和记录保留，停在已移除关卡的进度回到当前最后一关。删除清单见 `generated/retired-level-bundles.json`。
+
 第一关已接入原尺寸旧仓库，资源、Prefab与操作说明见[15-第一关旧仓库原尺寸入库](15-第一关旧仓库原尺寸入库.md)。
 
 100关实际制作入口：[逐关配置与资产目录说明](../configs/campaigns/human-unclaimed-v2/README.md)，[关卡总表](generated/campaign-100/levels.csv)，[道具表](generated/campaign-100/props.csv)，[对白表](generated/campaign-100/dialogues.csv)，[视频表](generated/campaign-100/videos.csv)，[资源台账](generated/campaign-100/assets.csv)，[缺件清单](generated/campaign-100/missing-assets.csv)。

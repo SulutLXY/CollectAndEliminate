@@ -5,16 +5,23 @@ import { AssetRef, LevelRegistry, LevelDefinition, CollectionLevelConfig, valida
 import { find } from '../ui/common/UiView';
 import { ChapterSceneView } from '../levels/ChapterSceneView';
 import { DialogueLine } from '../gameplay/DialogueSession';
+import { GameplayHud } from '../ui/gameplay/GameplayHud';
 export interface MountedLevel { root:Node;definition:LevelDefinition;scene:Node;alternates:Record<string,Node>;dialogue:Node|null;data:unknown;view:ChapterSceneView|null; }
 /** The single composition boundary: no prefab has a static UI-to-chapter reference. */
 export class LevelAssembler {
     private catalog:Promise<LevelRegistry>|null=null;
+    private data=new Map<string,Promise<unknown>>();
     constructor(private loader:BundleLoader){}
     registry():Promise<LevelRegistry>{
         if(!this.catalog){this.catalog=this.loader.load('level-config').then(b=>new Promise<LevelRegistry>((resolve,reject)=>b.load('configs/levels',JsonAsset,(e,a)=>{if(e){reject(e);return;}try{const r=a.json as LevelRegistry;validateLevelRegistry(r);resolve(r);}catch(error){reject(error);}})));this.catalog.catch(()=>this.catalog=null);}
         return this.catalog;
     }
-    private async json(ref:AssetRef):Promise<unknown>{const b=await this.loader.load(ref.bundle);return new Promise((resolve,reject)=>b.load(ref.path,JsonAsset,(e,a)=>e?reject(e):resolve(JSON.parse(JSON.stringify(a.json)))));}
+    private async json(ref:AssetRef):Promise<unknown>{const key=ref.bundle+'/'+ref.path;if(!this.data.has(key)){const request=this.loader.load(ref.bundle).then(b=>new Promise((resolve,reject)=>b.load(ref.path,JsonAsset,(e,a)=>e?reject(e):resolve(a.json))));this.data.set(key,request);request.catch(()=>this.data.delete(key));}return JSON.parse(JSON.stringify(await this.data.get(key)!));}
+    async prepare(id:number):Promise<CollectionLevelConfig>{
+        const registry=await this.registry(),definition=registry.levels.find(l=>l.progressId===id);if(!definition||definition.mode!=='collection')throw new Error('未登记关卡：'+id);
+        const profile=registry.uiProfiles[definition.uiProfile];const [config]=await Promise.all([this.json(definition.config),this.loader.prepare(profile.page.bundle,profile.page.path),this.loader.prepare(definition.scene.bundle,definition.scene.path),profile.dialogue?this.loader.prepare(profile.dialogue.bundle,profile.dialogue.path):Promise.resolve()]);
+        validateCollectionConfig(config as CollectionLevelConfig);return config as CollectionLevelConfig;
+    }
     async campaign():Promise<{failureLines:DialogueLine[]}>{return this.json((await this.registry()).campaign) as Promise<{failureLines:DialogueLine[]}>;}
     async load(id:string|number):Promise<MountedLevel>{
         const registry=await this.registry(),definition=registry.levels.find(l=>typeof id==='number'?l.progressId===id:l.id===id);
@@ -26,10 +33,11 @@ export class LevelAssembler {
         if(failure){nodes.forEach(n=>n.destroy());throw failure.error;}
         const values=results.map(r=>r.value),root=values[0] as Node,scene=values[1] as Node;root.active=false;
         try{
-            const required=definition.mode==='collection'?['HudRoot','SceneSlot','DialogueSlot','Action_back','Action_hint','Action_undo','Action_review','TrayContent','Coins','StageTitle','GameplayNotice','Order_0','Order_1']:['HudRoot','SceneSlot','DialogueSlot','Action_original','Action_complete','Action_empty','Action_back','Title','Selection','SelectionText'];
-            if(definition.mode==='collection')required.push(...Array.from({length:7},(_,i)=>'TraySlot_'+i),'OrderTarget_0','OrderTarget_1');
+            const required=definition.mode==='collection'?['HudRoot','SceneSlot','DialogueSlot']:['HudRoot','SceneSlot','DialogueSlot','Action_original','Action_complete','Action_empty','Action_back','Title','Selection','SelectionText'];
             for(const name of required)if(!find(root,name))throw new Error('UI接口节点缺失：'+name);
+            if(definition.mode==='collection'){const hud=root.getComponentInChildren(GameplayHud);if(!hud)throw new Error('玩法页面缺少GameplayHud组件');hud.validate();}
             const mount=find(root,'SceneSlot'),overlay=find(root,'DialogueSlot');if(!mount||!overlay)throw new Error('UI缺少标准挂载点');
+            if(definition.mode==='collection')root.getComponentInChildren(GameplayHud)!.fitScene(root,mount);
             const target=mount.getComponent(UITransform)!,[w,h]=definition.designSize,scale=definition.scenePresentation==='native-pan'?1:Math.min(target.width/w,target.height/h);
             const content=scene.getComponent(UITransform)!;if(content.width!==w||content.height!==h)throw new Error('场景设计尺寸与目录不一致：'+definition.id);
             const attach=(n:Node)=>{mount.addChild(n);n.setPosition(Vec3.ZERO);n.setScale(scale,scale,1);};attach(scene);

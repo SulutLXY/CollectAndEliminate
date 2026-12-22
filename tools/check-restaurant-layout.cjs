@@ -5,7 +5,7 @@ require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f
 const {CollectionModel}=require('../assets/scripts/core/CollectionModel.ts');
 const {validateCollectionConfig,validateLevelRegistry}=require('../assets/scripts/config/LevelDefinition.ts');
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),write=(p,v)=>fs.writeFileSync(path.join(root,p),JSON.stringify(v,null,2)+'\n');
-const prefab=read('assets/bundles/level-restaurant/prefabs/chapters/Level002.prefab'),cfg=read('configs/levels/chapters/chapter-02.json'),registry=read('configs/levels/registry.json');validateCollectionConfig(cfg);validateLevelRegistry(registry);
+const prefab=read('assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab'),cfg=read('configs/levels/chapters/chapter-02.json'),registry=read('configs/levels/registry.json');validateCollectionConfig(cfg);validateLevelRegistry(registry);
 const entry=registry.levels.find(e=>e.id==='chapter-02');assert.deepEqual(entry.designSize,[1600,1600]);assert.equal(entry.scenePresentation,'native-pan');assert.equal(entry.scene.path,'prefabs/chapters/Level002');
 const rootNode=prefab[prefab[0].data.__id__],size=prefab[rootNode._components[0].__id__]._contentSize;assert.equal(size.width,1600);assert.equal(size.height,1600);assert.deepEqual([rootNode._lscale.x,rootNode._lscale.y,rootNode._lscale.z],[1,1,1]);
 const ids=[],bindings=new Map();

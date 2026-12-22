@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "18b5f947-688e-5977-a2c1-f05056bbbc7f",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "level-livestream",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

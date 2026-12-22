@@ -1,0 +1,263 @@
+{
+  "passed": true,
+  "pickups": 42,
+  "deliveries": [
+    {
+      "itemId": "new-warehouse-052",
+      "orderId": "warehouse-glove-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-058",
+      "orderId": "warehouse-glove-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-060",
+      "orderId": "warehouse-badge-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-049",
+      "orderId": "warehouse-glove-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-057",
+      "orderId": "warehouse-glove-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-051",
+      "orderId": "warehouse-glove-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-019",
+      "orderId": "warehouse-carton-1",
+      "slot": 1,
+      "fromTray": true
+    },
+    {
+      "itemId": "new-warehouse-024",
+      "orderId": "warehouse-carton-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-017",
+      "orderId": "warehouse-carton-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-016",
+      "orderId": "warehouse-carton-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-043",
+      "orderId": "warehouse-marker-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-062",
+      "orderId": "warehouse-badge-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-065",
+      "orderId": "warehouse-badge-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-066",
+      "orderId": "warehouse-badge-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-074",
+      "orderId": "warehouse-tape-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-080",
+      "orderId": "warehouse-tape-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-081",
+      "orderId": "warehouse-tape-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-083",
+      "orderId": "warehouse-tape-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-025",
+      "orderId": "warehouse-carton-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-013",
+      "orderId": "warehouse-carton-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-021",
+      "orderId": "warehouse-carton-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-028",
+      "orderId": "warehouse-carton-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-070",
+      "orderId": "warehouse-key-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-071",
+      "orderId": "warehouse-key-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-069",
+      "orderId": "warehouse-key-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-072",
+      "orderId": "warehouse-key-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-073",
+      "orderId": "warehouse-key-1",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-055",
+      "orderId": "warehouse-glove-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-056",
+      "orderId": "warehouse-glove-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-059",
+      "orderId": "warehouse-glove-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-033",
+      "orderId": "warehouse-marker-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-042",
+      "orderId": "warehouse-marker-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-045",
+      "orderId": "warehouse-marker-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-046",
+      "orderId": "warehouse-marker-1",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-022",
+      "orderId": "warehouse-carton-3",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-054",
+      "orderId": "warehouse-glove-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-030",
+      "orderId": "warehouse-carton-3",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-004",
+      "orderId": "warehouse-carton-3",
+      "slot": 1,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-084",
+      "orderId": "warehouse-tape-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-085",
+      "orderId": "warehouse-tape-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-078",
+      "orderId": "warehouse-tape-2",
+      "slot": 0,
+      "fromTray": false
+    },
+    {
+      "itemId": "new-warehouse-079",
+      "orderId": "warehouse-tape-2",
+      "slot": 0,
+      "fromTray": false
+    }
+  ],
+  "visiblePulse": true,
+  "buffered": true,
+  "authoredScaleRestored": true,
+  "lockedNpcSilent": true,
+  "errors": []
+}

@@ -14,6 +14,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
  async function ready(route,dialog=null){await page.waitForFunction(({route,dialog})=>{const s=globalThis.__RELIC_DEBUG__?.state();return s?.route===route&&s.dialog===dialog&&!s.loading;},{route,dialog},{timeout:30000});}
  async function xy(x,y){const b=await page.locator('canvas').boundingBox();return {x:b.x+x/750*b.width,y:b.y+y/1668*b.height};}
  async function click(x,y){const p=await xy(x,y);await page.mouse.click(p.x,p.y);}
+ async function menuAction(key){if(key==='hint'||key==='undo'){await page.evaluate(key=>globalThis.__RELIC_DEBUG__.gameplayAction(key),key);return;}const p=(await state()).gameplay.ui.settings;await click(p.x,p.y);await page.waitForFunction(()=>globalThis.__RELIC_DEBUG__.state().gameplay.settingsOpen);const target=(await state()).settings[key==='back'?'home':key==='continue'?'resume':key];await click(target.x,target.y);await page.waitForFunction(()=>!globalThis.__RELIC_DEBUG__.state().gameplay.settingsOpen);}
  async function drag(x,y,dx,dy){const a=await xy(x,y),b=await xy(x+dx,y+dy);await page.mouse.move(a.x,a.y);await page.mouse.down();await page.mouse.move(b.x,b.y,{steps:15});await page.mouse.up();}
  async function shot(name){await page.screenshot({path:path.join(out,name+'.png')});}
  async function drain(){for(let i=0;(await state()).gameplay?.dialogue;i++){assert(i<50);await page.waitForTimeout(210);await click(630,1590);}}
@@ -22,22 +23,22 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   await page.goto(`http://127.0.0.1:${server.address().port}/`,{waitUntil:'networkidle'});await ready('home');await click(375,1375);await ready('gameplay');
   assert.equal((await state()).assembly.scenePrefab,'prefabs/chapters/Level002');await shot('01-intro');await drain();
   let game=(await state()).gameplay;assert.equal(game.viewport.scale,1);assert.equal(game.boardToUi.scaleX,1);assert.equal(game.boardToUi.scaleY,1);assert.equal(game.board.length,expectedItems);assert.equal(game.boardToUi.scaleX,1);assert.equal(game.boardToUi.scaleY,1);await shot('02-native-center');
-  await drag(375,1150,220,50);game=(await state()).gameplay;assert(game.viewport.position.x>150,'native viewport pans');assert.equal(game.steps,0,'drag never picks an item');await shot('03-native-pan');
+  await drag(375,700,220,50);game=(await state()).gameplay;assert(game.viewport.position.x>150,'native viewport pans');assert.equal(game.steps,0,'drag never picks an item');await shot('03-native-pan');
   game=(await state()).gameplay;
   const model=new CollectionModel(game.board,game.orderDefinitions);let undone=false,peakTray=0,miscScreenshot=false;
   while(model.status==='playing'){
-   const target=model.hint();assert(target);await click(190,320);await page.waitForTimeout(60);game=(await state()).gameplay;
+   const target=model.hint();assert(target);await menuAction('hint');await page.waitForTimeout(60);game=(await state()).gameplay;
    if(target.kind==='misc'&&!miscScreenshot){miscScreenshot=true;await shot('06-misc-collection');}
    const map=game.boardToUi;const pixel=p=>({x:Math.round((map.offsetX+p.x)/2)*2-map.offsetX,y:Math.round((map.offsetY+p.y)/2)*2-map.offsetY});
    const safe=p=>[[0,0],[.4,0],[-.4,0],[0,.4],[0,-.4]].every(([dx,dy])=>model.pick({x:p.x+dx,y:p.y+dy})?.id===target.id);
    let point=safe(pixel(target))?pixel(target):null;
    for(const poly of target.polygons){if(point)break;const xs=poly.map(p=>p.x),ys=poly.map(p=>p.y);for(let y=Math.min(...ys)+.5;y<Math.max(...ys)&&!point;y+=.5)for(let x=Math.min(...xs)+.5;x<Math.max(...xs);x+=.5)if(safe(pixel({x,y}))){point=pixel({x,y});break;}}
-   assert(point,'clickable '+target.id);const x=map.offsetX+point.x,y=map.offsetY+point.y;assert(x>=0&&x<=750&&y>=620&&y<=1668,'hint reveals target inside native viewport');
+   assert(point,'clickable '+target.id);const x=map.offsetX+point.x,y=map.offsetY+point.y;assert(x>=0&&x<=750&&y>=game.ui.scene.y&&y<=game.ui.scene.y+game.ui.scene.height,'hint reveals target inside native viewport');
    const expected=model.steps+1;await click(x,y);try{await page.waitForFunction(n=>{const g=globalThis.__RELIC_DEBUG__.state().gameplay;return g.steps===n&&!g.busy;},expected,{timeout:8000});}catch(e){throw new Error(JSON.stringify({id:target.id,point,ui:{x,y},expected,actual:(({steps,busy,dialogue,viewport})=>({steps,busy,dialogue,viewport}))((await state()).gameplay)}),{cause:e});}assert(model.collect(target.id).ok);peakTray=Math.max(peakTray,model.tray.length);
-   if(!undone){undone=true;await click(70,320);assert(model.undo());await page.waitForFunction(()=>globalThis.__RELIC_DEBUG__.state().gameplay.steps===0);await shot('04-undo');}
+   if(!undone){undone=true;await menuAction('undo');assert(model.undo());await page.waitForFunction(()=>globalThis.__RELIC_DEBUG__.state().gameplay.steps===0);await shot('04-undo');}
    if((await state()).gameplay.dialogue)await drain();
   }
-  assert.equal(model.status,'won');assert.equal(model.remaining,0);assert.equal(model.steps,expectedItems);await ready('gameplay','message');await shot('05-cleared');assert.equal((await state()).save.unlockedLevel,3);assert.equal(errors.length,0,errors.join('\n'));
+  assert.equal(model.status,'won');assert.equal(model.remaining,0);assert.equal(model.steps,expectedItems);await ready('gameplay','success');await shot('05-cleared');assert.equal((await state()).save.unlockedLevel,3);assert.equal(errors.length,0,errors.join('\n'));
   fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,nativeSceneScale:1,sourceSize:[1600,1600],collectibleInstances:expectedItems,pickups:model.steps,remaining:model.remaining,peakTray,miscCollectibles:model.items.filter(i=>i.kind==='misc').length,dragSuppressesPick:true,hintRevealsOffscreenTarget:true,undo:true,firstClearUnlock:3,errors},null,2));console.log('PASS restaurant: '+model.steps+' items fully cleared, pan, undo and unlock; peak tray '+peakTray+'/7.');
  }catch(e){await shot('FAILED');throw e;}finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

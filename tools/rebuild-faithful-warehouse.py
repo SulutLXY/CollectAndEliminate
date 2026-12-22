@@ -8,7 +8,7 @@ if '--install' in sys.argv and json.loads((ROOT/'configs/levels/warehouse-collec
 exec(compile((ROOT/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(ROOT/'tools/import-ui-psd.py'),'exec'))
 from psd_tools.api.layers import Group,PixelLayer
 from PIL import ImageDraw,ImageFont
-SRC=ROOT/'outputs/新仓库_双图对照切图_20261217';OUT=ROOT/'outputs/新仓库_原图保真修正_20261218';OUT.mkdir(parents=True,exist_ok=True);B=ROOT/'assets/bundles/level-warehouse'
+SRC=ROOT/'outputs/新仓库_双图对照切图_20261217';OUT=ROOT/'outputs/新仓库_原图保真修正_20261218';OUT.mkdir(parents=True,exist_ok=True);B=ROOT/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 rows=read(SRC/'切图坐标与分类.json')['layers'];S=Image.open(SRC/'参考图1_堆满.png').convert('RGBA');E=Image.open(SRC/'参考图2_空置.png').convert('RGBA');source=np.array(S)
 owner=np.zeros((1254,1254),np.uint16);images={};kinds={'纸箱':'carton','杂物':'misc','手套':'glove','工牌':'badge','钥匙':'key','胶带':'tape','记号笔':'marker'}
@@ -128,7 +128,7 @@ am={a['assetKey']:a for a in assets}
 for r in [{'id':'new-warehouse-background','name':'空房背景_补绘','assetKey':'backgrounds/空房背景','center':[627,627],'size':[1254,1254],'role':'background'}]+[{**r,'role':'item'} for r in instances]:
  cx,cy=r['center'];w,h=r['size'];parent=roots['Background' if r['role']=='background' else 'Items'];p.sprite(r['name'],parent,[cx-w/2+375-627,cy-h/2+834-627,w,h],am[r['assetKey']]['spriteFrame']);n=p.data[parent]['_children'][-1]['__id__'];p.component(n,{'__type__':cls,'id':r['id'],'assetKey':r['assetKey'],'role':r['role']})
 art_version=globals().get('ART_VERSION','20261218-source-locked-v4');p.data[p.root]['__editorExtras__']['warehouseSpriteRevision']=art_version;p.save(B/'prefabs/chapters/Level001.prefab')
-write(ROOT/'configs/art/warehouse-sprite-revision.json',{'version':art_version,'sourcePSD':path.relative_to(ROOT).as_posix(),'masters':master_names,'instances':{},'sourcePixelLock':True,'uniformScaleOnly':True});write(ROOT/'configs/art/warehouse-shared-assets.json',{'version':1,'assets':assets});write(ROOT/'docs/generated/warehouse-import.json',{'sourcePSD':path.relative_to(ROOT).as_posix(),'assets':assets,'scenePrefab':'assets/bundles/level-warehouse/prefabs/chapters/Level001.prefab'})
+write(ROOT/'configs/art/warehouse-sprite-revision.json',{'version':art_version,'sourcePSD':path.relative_to(ROOT).as_posix(),'masters':master_names,'instances':{},'sourcePixelLock':True,'uniformScaleOnly':True});write(ROOT/'configs/art/warehouse-shared-assets.json',{'version':1,'assets':assets});write(ROOT/'docs/generated/warehouse-import.json',{'sourcePSD':path.relative_to(ROOT).as_posix(),'assets':assets,'scenePrefab':'assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab'})
 policy=read(ROOT/'configs/levels/warehouse-collection.json')
 for c in policy['categories']:c['styles']=[key.split('/')[-1] for key,kind in kind_by_key.items() if kind==c['kind']]
 policy['outputFolder']=OUT.relative_to(ROOT).as_posix();policy['baselinePrefab']=(OUT/'Level001_原图布局基准.json').relative_to(ROOT).as_posix();policy['referenceLock']=True;write(ROOT/'configs/levels/warehouse-collection.json',policy);write(OUT/'Level001_原图布局基准.json',p.data)

@@ -8,7 +8,7 @@ if '--install' in sys.argv and any(k in json.loads((ROOT/'configs/art/warehouse-
 exec(compile((ROOT/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(ROOT/'tools/import-ui-psd.py'),'exec'))
 from psd_tools.api.layers import Group,PixelLayer
 from PIL import ImageDraw,ImageFont
-OUT=ROOT/'outputs/新仓库_认可素材复用与修复_20261218';B=ROOT/'assets/bundles/level-warehouse';ART_VERSION='20261218-approved-mixed-v5'
+OUT=ROOT/'outputs/新仓库_认可素材复用与修复_20261218';B=ROOT/'assets/bundles/LevelPart/level-warehouse';ART_VERSION='20261218-approved-mixed-v5'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 snapshot=OUT/'输入快照';snapshot.mkdir(exist_ok=True)
 if not (snapshot/'资源账.json').exists():

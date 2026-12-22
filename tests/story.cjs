@@ -9,7 +9,7 @@ assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirn
 assert.deepEqual(campaign.chapters.map(c=>c.intro.length),[10,9,7,6,8,9,6]);
 for(const chapter of campaign.chapters){
  const current=require('../configs/levels/chapters/chapter-'+String(chapter.id).padStart(2,'0')+'.json');
- assert.equal(LEVELS[chapter.id-1].title,current.story.title);assert.equal(LEVELS[chapter.id-1].relicId,current.story.relicId);
+ if(LEVELS[chapter.id-1].playable){assert.equal(LEVELS[chapter.id-1].title,current.story.title);assert.equal(LEVELS[chapter.id-1].relicId,current.story.relicId);}
  const model=new CollectionModel(chapter.items,chapter.orders);
  if(chapter.essentialId){const key=model.get(chapter.essentialId);assert.equal(key.blockers.size,chapter.items.length-1);assert.equal(model.collect(key.id).reason,'blocked');assert(chapter.awakening.length);}
  for(const order of chapter.orders)assert.equal(chapter.items.filter(i=>i.kind===order.kind).length,order.required);

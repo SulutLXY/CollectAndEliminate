@@ -8,7 +8,7 @@
   "collectibleInstances": 99,
   "pickups": 99,
   "remaining": 0,
-  "peakTray": 2,
+  "peakTray": 4,
   "miscCollectibles": 0,
   "dragSuppressesPick": true,
   "hintRevealsOffscreenTarget": true,

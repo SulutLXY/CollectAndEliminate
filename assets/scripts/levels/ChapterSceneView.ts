@@ -4,6 +4,7 @@ import { CollectionLevelConfig } from '../config/LevelDefinition';
 import { ItemState } from '../core/CollectionModel';
 import { StoryChapter, StoryItem } from '../gameplay/StoryChapter';
 import { ChapterViewport } from './ChapterViewport';
+import { CollectibleShake } from './CollectibleShake';
 /** Owns only the mounted chapter. Prefab transforms, not UI coordinates, place items. */
 export class ChapterSceneView {
     private bindings=new Map<string,ChapterBinding>();
@@ -14,6 +15,7 @@ export class ChapterSceneView {
         for(const binding of root.getComponentsInChildren(ChapterBinding)){
             if(!binding.id||this.bindings.has(binding.id))throw new Error('场景绑定ID为空或重复：'+binding.id);
             this.bindings.set(binding.id,binding);this.initial.set(binding.id,{position:binding.node.position.clone(),scale:binding.node.scale.clone(),rotation:binding.node.rotation.clone()});
+            if(binding.role==='item'&&!binding.node.getComponent(CollectibleShake))binding.node.addComponent(CollectibleShake);
         }
         const items:StoryItem[]=config.items.map((entry,index)=>{
             const b=this.bindings.get(entry.id);if(!b||b.role!=='item'||b.assetKey!==entry.assetKey)throw new Error('场景道具与关卡配置不匹配：'+entry.id);
@@ -47,7 +49,7 @@ export class ChapterSceneView {
     }
     refresh(items:ItemState[]):void{
         for(const item of items){
-            const b=this.bindings.get(item.id)!,start=this.initial.get(item.id)!;b.node.active=!item.removed;b.node.setPosition(start.position);b.node.setScale(start.scale);b.node.setRotation(start.rotation);
+            const b=this.bindings.get(item.id)!,start=this.initial.get(item.id)!;b.node.getComponent(CollectibleShake)?.cancel();b.node.active=!item.removed;b.node.setPosition(start.position);b.node.setScale(start.scale);b.node.setRotation(start.rotation);
             const caption=b.node.getChildByName('Caption')?.getComponent(Label);
             if(caption&&item.id===this.chapter.essentialId)caption.string=item.blockers.size?'尚未整理的箱底':this.chapter.essentialName!;
         }
@@ -56,13 +58,17 @@ export class ChapterSceneView {
     setLabel(id:string,value:string):void{const l=this.bindings.get(id)?.node.getComponent(Label);if(!l)throw new Error('缺少场景文字绑定：'+id);l.string=value;}
     clearHint():void{this.hint.getComponent(Graphics)?.clear();}
     showHint(id:string):void{
+        this.bindings.get(id)!.node.getComponent(CollectibleShake)?.cancel();
         this.root.parent?.getComponent(ChapterViewport)?.reveal(this.bindings.get(id)!.node);
         this.clearHint();const [x,y,w,h]=this.box(this.bindings.get(id)!.node),t=this.root.getComponent(UITransform)!;
         const g=this.hint.getComponent(Graphics)||this.hint.addComponent(Graphics);g.strokeColor=new Color(255,221,100,255);g.lineWidth=4;g.roundRect(x-t.width/2-4,t.height/2-y-h-4,w+8,h+8,10);g.stroke();
     }
     viewportSnapshot(){return this.root.parent?.getComponent(ChapterViewport)?.snapshot()||null;}
+    shake(id:string):void{const binding=this.bindings.get(id);if(binding?.role==='item')void binding.node.getComponent(CollectibleShake)?.play();}
+    shakeSnapshot(){return Array.from(this.bindings.values()).filter(b=>b.role==='item').map(b=>({id:b.id,...b.node.getComponent(CollectibleShake)?.snapshot()}));}
     animate(id:string,ui:Node,destination:Vec3,done:()=>void):void{
         const n=this.bindings.get(id)!.node,parent=n.parent!,index=n.getSiblingIndex(),start=this.initial.get(id)!;
+        n.getComponent(CollectibleShake)?.cancel();
         n.setParent(ui,true);const scale=n.scale.clone();
         tween(n).to(.23,{position:destination,scale:new Vec3(scale.x*.35,scale.y*.35,1)}).call(()=>{n.setParent(parent,false);n.setSiblingIndex(index);n.setPosition(start.position);n.setScale(start.scale);n.setRotation(start.rotation);done();}).start();
     }

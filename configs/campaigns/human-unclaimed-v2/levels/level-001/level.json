@@ -52,12 +52,12 @@
         {
           "id": "warehouse-carton-1",
           "kind": "carton",
-          "required": 6
+          "required": 3
         },
         {
           "id": "warehouse-marker-1",
           "kind": "marker",
-          "required": 6
+          "required": 5
         },
         {
           "id": "warehouse-tape-1",
@@ -65,39 +65,29 @@
           "required": 4
         },
         {
-          "id": "warehouse-misc-1",
-          "kind": "misc",
-          "required": 3
-        },
-        {
           "id": "warehouse-carton-2",
           "kind": "carton",
-          "required": 6
+          "required": 3
         },
         {
           "id": "warehouse-key-1",
           "kind": "key",
-          "required": 3
+          "required": 5
         },
         {
           "id": "warehouse-badge-2",
           "kind": "badge",
-          "required": 4
-        },
-        {
-          "id": "warehouse-marker-2",
-          "kind": "marker",
-          "required": 6
+          "required": 3
         },
         {
           "id": "warehouse-carton-3",
           "kind": "carton",
-          "required": 6
+          "required": 3
         },
         {
           "id": "warehouse-glove-2",
           "kind": "glove",
-          "required": 6
+          "required": 4
         },
         {
           "id": "warehouse-tape-2",
@@ -107,27 +97,7 @@
         {
           "id": "warehouse-carton-4",
           "kind": "carton",
-          "required": 6
-        },
-        {
-          "id": "warehouse-misc-2",
-          "kind": "misc",
-          "required": 4
-        },
-        {
-          "id": "warehouse-marker-3",
-          "kind": "marker",
-          "required": 5
-        },
-        {
-          "id": "warehouse-carton-5",
-          "kind": "carton",
-          "required": 5
-        },
-        {
-          "id": "warehouse-key-2",
-          "kind": "key",
-          "required": 4
+          "required": 3
         }
       ]
     }
@@ -138,16 +108,15 @@
     "requiredCategories": [
       "category-8a833efe93a0",
       "category-d3db5e560619",
-      "category-2d225ee85022",
       "category-bb247e684919",
-      "category-5a1ae3a7232a",
-      "category-6f72c17228e3",
-      "category-53737b7a7fb2"
+      "category-2d225ee85022",
+      "category-53737b7a7fb2",
+      "category-6f72c17228e3"
     ],
     "keyPropAssetIds": [
       "story-carton"
     ],
-    "collectibleCount": 86
+    "collectibleCount": 45
   },
   "production": {
     "scene": "assembled",

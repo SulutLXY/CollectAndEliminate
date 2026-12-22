@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "nativeSceneScale": 1,
+  "sourceSize": [
+    1800,
+    1800
+  ],
+  "collectibleInstances": 119,
+  "pickups": 119,
+  "remaining": 0,
+  "peakTray": 0,
+  "miscCollectibles": 23,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "lastPlayableLevel": 3,
+  "errors": []
+}

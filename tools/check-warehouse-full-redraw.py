@@ -3,7 +3,7 @@ from pathlib import Path
 import json,hashlib,math
 import numpy as np
 from PIL import Image
-R=Path(__file__).resolve().parents[1];B=R/'assets/bundles/level-warehouse'
+R=Path(__file__).resolve().parents[1];B=R/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 revision=read(R/'configs/art/warehouse-sprite-revision.json');assert revision.get('sourceMode')=='full-redraw-atlas';manifest=read(R/revision['redrawManifest']);assert manifest['mode']=='full-redraw-atlas' and manifest['originalPixelsPasted']==0

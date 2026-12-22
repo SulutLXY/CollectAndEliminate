@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "cardCount": 12,
+  "reusableCardPrefab": true,
+  "reusablePaginationPrefab": true,
+  "checks": [
+    "home Start enters second level",
+    "null NPC bindings automatically recover within each card",
+    "completed stars and time",
+    "current marker follows save",
+    "locked and retired entries stay closed",
+    "single-page buttons disabled",
+    "help and repeated refresh",
+    "first and second level entry",
+    "back navigation",
+    "fresh-save states"
+  ],
+  "errors": []
+}

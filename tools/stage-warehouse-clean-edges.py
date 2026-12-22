@@ -8,7 +8,7 @@ from pathlib import Path
 import json,math,shutil
 import cv2,numpy as np
 from PIL import Image,ImageDraw,ImageFont
-R=Path(__file__).resolve().parents[1];O=R/'outputs/新仓库_预设净边修复_20261218';V6=R/'outputs/新仓库_逐件修复_20261218';B=R/'assets/bundles/level-warehouse'
+R=Path(__file__).resolve().parents[1];O=R/'outputs/新仓库_预设净边修复_20261218';V6=R/'outputs/新仓库_逐件修复_20261218';B=R/'assets/bundles/LevelPart/level-warehouse'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def write(p,v):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 backup=O/'替换前快照';backup.mkdir(exist_ok=True)

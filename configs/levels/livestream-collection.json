@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "sourcePSD": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
+  "sceneSize": [
+    1800,
+    1800
+  ],
+  "rootScale": [
+    1,
+    1,
+    1
+  ],
+  "orderBatchSize": {
+    "min": 3,
+    "max": 7
+  },
+  "orderQuantities": {
+    "equipment": [
+      6,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "lighting": [
+      4,
+      5
+    ],
+    "misc": [
+      5,
+      6,
+      6,
+      6
+    ],
+    "paper": [
+      6,
+      6,
+      6
+    ],
+    "tool": [
+      6,
+      6,
+      6
+    ],
+    "pet": [
+      5,
+      5
+    ]
+  },
+  "layoutAuthority": "scene-prefab",
+  "partialArtworkMarked": false,
+  "orderPriority": [
+    "equipment",
+    "lighting",
+    "misc",
+    "paper",
+    "tool",
+    "pet"
+  ],
+  "artWorkflow": "full-redraw-atlases"
+}

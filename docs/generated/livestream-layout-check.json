@@ -1,0 +1,626 @@
+{
+  "passed": true,
+  "stock": {
+    "equipment": 41,
+    "lighting": 9,
+    "misc": 23,
+    "paper": 18,
+    "tool": 18,
+    "pet": 10
+  },
+  "demand": {
+    "equipment": 41,
+    "misc": 23,
+    "paper": 18,
+    "tool": 18,
+    "lighting": 9,
+    "pet": 10
+  },
+  "collectibles": 119,
+  "status": "won",
+  "collected": 119,
+  "remaining": 0,
+  "peakTray": 0,
+  "steps": [
+    {
+      "id": "level003-066",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-004",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-006",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-028",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-035",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-041",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-043",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-055",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-063",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-062",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-061",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-102",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-106",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-109",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-111",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-010",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-046",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-045",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-007",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-005",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-003",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-027",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-026",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-009",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-012",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-018",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-017",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-033",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-044",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-088",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-092",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-099",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-016",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-031",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-037",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-040",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-053",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-052",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-054",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-025",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-002",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-115",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-013",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-098",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-113",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-114",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-008",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-011",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-021",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-051",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-050",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-020",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-049",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-048",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-042",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-057",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-104",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-105",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-108",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-119",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-032",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-034",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-059",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-058",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-047",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-065",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-101",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-001",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-019",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-024",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-074",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-069",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-071",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-068",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-073",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-014",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-015",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-039",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-077",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-080",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-081",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-082",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-083",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-084",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-085",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-086",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-087",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-029",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-030",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-038",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-056",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-064",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-079",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-100",
+      "kind": "equipment",
+      "destination": "order"
+    },
+    {
+      "id": "level003-022",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-023",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-078",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-096",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-097",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-112",
+      "kind": "misc",
+      "destination": "order"
+    },
+    {
+      "id": "level003-036",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-060",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-103",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-107",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-110",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-116",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-117",
+      "kind": "lighting",
+      "destination": "order"
+    },
+    {
+      "id": "level003-089",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-090",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-091",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-093",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-094",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-095",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-067",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-070",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-072",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-075",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-076",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-118",
+      "kind": "paper",
+      "destination": "order"
+    }
+  ],
+  "sceneSize": [
+    1800,
+    1800
+  ],
+  "nativeScale": 1
+}

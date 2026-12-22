@@ -16,45 +16,45 @@ export const LEVEL_CATALOG = [
   },
   {
     "id": 3,
-    "title": "马上到",
+    "title": "凶宅直播间：身后有人",
     "playable": true,
     "relicId": null,
     "previewId": null
   },
   {
     "id": 4,
-    "title": "到站",
-    "playable": true,
-    "relicId": "ticket",
+    "title": "后续委托",
+    "playable": false,
+    "relicId": null,
     "previewId": null
   },
   {
     "id": 5,
-    "title": "给神搬家",
-    "playable": true,
+    "title": "后续委托",
+    "playable": false,
     "relicId": null,
     "previewId": null
   },
   {
     "id": 6,
-    "title": "一百年的愿望",
-    "playable": true,
+    "title": "后续委托",
+    "playable": false,
     "relicId": null,
     "previewId": null
   },
   {
     "id": 7,
-    "title": "只有人力",
-    "playable": true,
-    "relicId": "temple-key",
+    "title": "后续委托",
+    "playable": false,
+    "relicId": null,
     "previewId": null
   },
   {
     "id": 8,
-    "title": "打工宿舍",
+    "title": "后续委托",
     "playable": false,
     "relicId": null,
-    "previewId": "worker-dorm"
+    "previewId": null
   },
   {
     "id": 9,

@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict');
+const {levelCardState,levelPageCount}=require('../assets/scripts/ui/levels/LevelCardState.ts');
+const first=levelCardState({id:1,title:'第一委托',playable:true},2,{stars:3,bestTimeMs:26000});
+assert.deepEqual([first.title,first.status,first.time,first.locked,first.current],['第一委托','★★★','00:26',false,false]);
+const second=levelCardState({id:2,title:'第二委托',playable:true},2);
+assert.deepEqual([second.title,second.status,second.time,second.current],['第二委托','待接单','--:--',true]);
+const locked=levelCardState({id:3,title:'第三委托',playable:true},2);
+assert.deepEqual([locked.title,locked.time,locked.locked,locked.current],['未解锁','',true,false]);
+const retired=levelCardState({id:4,title:'后续委托',playable:false},7,{stars:3,bestTimeMs:1000});
+assert(retired.locked);assert.equal(retired.status,'');assert(!retired.current);
+const preview=levelCardState({id:8,title:'场景查看',playable:false,previewId:'preview'},1);
+assert(!preview.locked);assert.equal(preview.status,'查看场景');
+for(const [count,pages] of [[0,1],[12,1],[13,2],[24,2],[25,3]])assert.equal(levelPageCount(count,12),pages);
+assert.throws(()=>levelPageCount(12,0));assert.equal(first.id,1);assert.equal(second.id,2);
+console.log('PASS level cards: record formatting, current/locked/retired states, preview and page boundaries');

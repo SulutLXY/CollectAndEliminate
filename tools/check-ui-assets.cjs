@@ -1,15 +1,20 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
+const locations=require('./lib/asset-locations.cjs'),enabled=locations.bundles(),builtin=locations.builtinAssets();
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);}
 const paths=files(path.join(root,'assets')),uuids=new Map();
 for(const p of paths.filter(p=>p.endsWith('.meta'))){const m=JSON.parse(fs.readFileSync(p,'utf8'));assert(!uuids.has(m.uuid),`duplicate UUID ${m.uuid}`);uuids.set(m.uuid,p.slice(0,-5));for(const s of Object.values(m.subMetas||{}))uuids.set(s.uuid,p.slice(0,-5));}
 const bundleRoot=path.join(root,'assets','bundles');
-const bundles=fs.readdirSync(bundleRoot,{withFileTypes:true}).filter(e=>e.isDirectory()).map(e=>e.name);
-const requiredBundles=['ui-common','ui-home','ui-collection','ui-levels','ui-message','ui-signin','ui-subscribe','ui-gameplay','level-stories','level-tomb'];
+const bundles=[...enabled.keys()];
+const requiredBundles=['MainUI','ui-gameplay','level-config'];
+for(const retired of ['level-dorm','level-tomb','level-stories'])assert(!bundles.includes(retired),'retired bundle recreated: '+retired);
 assert(requiredBundles.every(b=>bundles.includes(b)),'missing required UI/gameplay bundle');
+assert(!bundles.includes('ui-fonts')&&!bundles.includes('characters'),'shared modules now belong to MainUI');
+assert(enabled.get('MainUI').settings.priority>enabled.get('ui-gameplay').settings.priority,'shared UI assets must remain in the boot-loaded MainUI bundle');
+for(const name of ['RelicUISans-Regular','RelicUISerif-ExtraBold'])assert(fs.existsSync(path.join(enabled.get('MainUI').dir,'ui-fonts',name+'.ttf')),'missing dynamic font '+name);
 let count=0;
 for(const bundle of bundles){
- const dir=path.join(bundleRoot,bundle),m=JSON.parse(fs.readFileSync(dir+'.meta','utf8'));
+ const dir=enabled.get(bundle).dir,m=JSON.parse(fs.readFileSync(dir+'.meta','utf8'));
  assert.equal(m.userData.isBundle,true);assert.equal(m.userData.bundleConfigID,'local-subpackage');
  for(const p of files(dir)){
   assert(!/\.(psd|jpg|jpeg)$/i.test(p),`source/editor-only asset in bundle ${p}`);
@@ -18,18 +23,20 @@ for(const bundle of bundles){
    assert.equal(data[0].__type__,'cc.Prefab');
    for(const obj of data){
     if(obj.__type__==='cc.Sprite'){
-     const target=uuids.get(obj._spriteFrame.__uuid__);assert(target,`missing sprite ${obj._spriteFrame.__uuid__}`);
-     const targetBundle=path.relative(bundleRoot,target).split(path.sep)[0];
-     assert(target.startsWith(dir+path.sep)||targetBundle.startsWith('shared-')||targetBundle==='characters',`illegal cross-feature dependency: ${p} -> ${target}`);
+     const id=obj._spriteFrame.__uuid__,target=uuids.get(id)||builtin.get(id);assert(target,`missing sprite ${id}`);
+     const targetBundle=[...enabled.values()].find(b=>target.startsWith(b.dir+path.sep))?.name;
+     const sharedCharacter=target.startsWith(path.join(enabled.get('MainUI').dir,'characters')+path.sep);
+     assert(builtin.has(id)||target.startsWith(dir+path.sep)||targetBundle?.startsWith('shared-')||sharedCharacter,`illegal cross-feature dependency: ${p} -> ${target}`);
     }
    }
    for(const match of JSON.stringify(data).matchAll(/"__id__":(\d+)/g))assert(Number(match[1])<data.length,`invalid internal id in ${p}`);
+   for(const obj of data.filter(o=>o.__type__==='cc.Label')){assert(obj._font&&uuids.has(obj._font.__uuid__),'UI text must use an embedded project font: '+p);assert.equal(obj._isSystemFontUsed,false);}
   }
  }
 }
 assert(count>=requiredBundles.length,'missing feature prefabs');
-if(bundles.includes('characters')){
- const characterDir=path.join(bundleRoot,'characters');
+{
+ const characterDir=path.join(enabled.get('MainUI').dir,'characters');
  const catalog=JSON.parse(fs.readFileSync(path.join(characterDir,'configs/characters.json'),'utf8'));
  let expressions=0,portraits=0;
  for(const character of Object.values(catalog.characters)){
@@ -52,13 +59,20 @@ if(bundles.includes('characters')){
 for(const platform of ['web-mobile','bytedance-mini-game']){
  const cfg=JSON.parse(fs.readFileSync(path.join(root,'configs/build',platform+'.json'),'utf8'));
  assert.deepEqual(cfg.bundleConfigs.map(b=>b.name).sort(),[...bundles].sort());assert.equal(cfg.scenes.length,1);assert(cfg.scenes[0].url.endsWith('Boot.scene'));
+ for(const b of cfg.bundleConfigs)assert.equal(b.root,'db://'+locations.relative(enabled.get(b.name).dir));
+ assert(cfg.includeModules.includes('animation'),'authored AnimationClip module must be included');
  if(platform==='bytedance-mini-game')assert(cfg.bundleConfigs.every(b=>b.compressionType==='subpackage'&&!b.isRemote));
 }
 const boot=JSON.parse(fs.readFileSync(path.join(root,'assets/scenes/Boot.scene'),'utf8'));
+const gameplayPage=JSON.parse(fs.readFileSync(path.join(enabled.get('ui-gameplay').dir,'prefabs/gameplay/GameplayPage.prefab'),'utf8'));
+const orderCards=gameplayPage.filter(c=>c.activePanel&&c.lockedPanel&&c.progress&&c.target);
+assert.equal(orderCards.length,3);
+assert.equal(new Set(orderCards.map(c=>c.npc?.__id__)).size,3,'order cards must have independent NPC bindings');
+for(const card of orderCards)assert(/^item_NPC/.test(gameplayPage[card.npc?.__id__]?._name),'order NPC binding missing');
 assert(!bundles.includes('gameplay'),'legacy mixed gameplay bundle must not return');
-const registry=JSON.parse(fs.readFileSync(path.join(root,'assets/bundles/level-config/configs/levels.json'),'utf8'));
+const registry=JSON.parse(fs.readFileSync(path.join(root,'assets/bundles/LevelPart/level-config/configs/levels.json'),'utf8'));
 assert.deepEqual(registry,JSON.parse(fs.readFileSync(path.join(root,'configs/levels/registry.json'),'utf8')),'registry changed: run npm run levels:build');
-const prefab=(ref)=>JSON.parse(fs.readFileSync(path.join(bundleRoot,ref.bundle,ref.path+'.prefab'),'utf8'));
+const prefab=(ref)=>JSON.parse(fs.readFileSync(path.join(enabled.get(ref.bundle).dir,ref.path+'.prefab'),'utf8'));
 for(const level of registry.levels){
  assert(level.scene.bundle.startsWith('level-'),'chapter art must belong to a level bundle');
  const ui=registry.uiProfiles[level.uiProfile];assert(ui.page.bundle.startsWith('ui-'),'functional UI must belong to a UI bundle');
@@ -67,11 +81,20 @@ for(const level of registry.levels){
  assert(!scene.some(n=>n.__type__==='cc.Node'&&['SceneSlot','HudRoot','DialogueSlot','Action_undo','Action_hint','Order_0'].includes(n._name)),'UI nodes leaked into chapter prefab');
  assert(!page.some(n=>n.role==='item'||n.role==='hotspot'),'chapter bindings leaked into UI prefab');
  if(level.mode==='collection'){
-  const data=JSON.parse(fs.readFileSync(path.join(bundleRoot,level.config.bundle,level.config.path+'.json'),'utf8'));
+  const data=JSON.parse(fs.readFileSync(path.join(enabled.get(level.config.bundle).dir,level.config.path+'.json'),'utf8'));
   assert.deepEqual(data,JSON.parse(fs.readFileSync(path.join(root,'configs/levels/chapters',level.id+'.json'),'utf8')),'chapter config changed: run npm run levels:build');
   const bindings=scene.filter(n=>n.role==='item'),ids=bindings.map(b=>b.id);assert.equal(new Set(ids).size,ids.length,'duplicate chapter instance IDs');
   assert.equal(ids.length,data.items.length,'chapter/config item count mismatch');
   for(const item of data.items){const binding=bindings.find(b=>b.id===item.id);assert(binding&&binding.assetKey===item.assetKey,'missing or mismatched chapter binding');assert(!['x','y','box','order'].some(k=>k in item),'placement must be authored only in the chapter prefab');}
+  if(level.id==='chapter-01'){
+   const policy=JSON.parse(fs.readFileSync(path.join(root,'configs/levels/warehouse-collection.json'),'utf8'));
+   if(policy.classificationAuthority==='texture-folder')for(const item of data.items){
+    const binding=bindings.find(b=>b.id===item.id),node=scene[binding.node.__id__];
+    const sprite=node._components.map(c=>scene[c.__id__]).find(c=>c.__type__==='cc.Sprite');
+    const png=uuids.get(sprite._spriteFrame.__uuid__);
+    assert.equal(path.basename(path.dirname(png)),item.kind,'prop category differs from its actual texture folder: '+item.id);
+   }
+  }
  }
 }
 assert(!fs.existsSync(path.join(bundleRoot,'level-dorm/prefabs/dorm/DormPage.prefab')),'functional dorm page leaked into scene bundle');

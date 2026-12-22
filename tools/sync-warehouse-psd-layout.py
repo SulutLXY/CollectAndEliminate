@@ -32,7 +32,7 @@ def walk(n):
  for c in n['_children']:walk(prefab[c['__id__']])
 walk(prefab[prefab[0]['data']['__id__']])
 def raster(row,factor=1):
- a=assets[row['assetKey']];im=Image.open(ROOT/'assets/bundles/level-warehouse'/(a['path']+'.png')).convert('RGBA')
+ a=assets[row['assetKey']];im=Image.open(ROOT/'assets/bundles/LevelPart/level-warehouse'/(a['path']+'.png')).convert('RGBA')
  sx,sy,_=row['nodeScale']
  x,y,w,h=row['box'];im=im.resize((max(1,round(w*factor*abs(sx))),max(1,round(h*factor*abs(sy)))),Image.Resampling.LANCZOS)
  if sx<0:im=im.transpose(Image.Transpose.FLIP_LEFT_RIGHT)

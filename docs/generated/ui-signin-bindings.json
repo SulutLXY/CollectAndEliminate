@@ -1,0 +1,29 @@
+{
+  "changedThisRun": [
+    "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab"
+  ],
+  "changed": [
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionPage.prefab",
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionTabs.prefab",
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/RelicCard.prefab",
+    "assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab",
+    "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelCard.prefab",
+    "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelsPage.prefab",
+    "assets/bundles/Main_UI/ui-levels/prefabs/levels/PaginationBar.prefab",
+    "assets/bundles/Main_UI/ui-message/prefabs/message/MessageDialog.prefab",
+    "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab",
+    "assets/bundles/Main_UI/ui-subscribe/prefabs/subscribe/SubscribeDialog.prefab",
+    "assets/bundles/ui-gameplay/prefabs/gameplay/GameplayPage.prefab"
+  ],
+  "authoredWorldPositionsPreserved": true,
+  "sevenDayReferences": true,
+  "clickFeedbackComponents": "UiClickFeedback",
+  "idleBindings": [
+    "gameflow",
+    "subscription",
+    "addDesktop",
+    "tipsAim"
+  ],
+  "rewardFeedback": "comboTips",
+  "backup": ".tmp/ui-before-signin-bindings"
+}

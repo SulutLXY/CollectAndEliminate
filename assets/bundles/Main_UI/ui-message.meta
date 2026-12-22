@@ -1,0 +1,13 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "a41c58dc-414b-5455-84f1-c79f2f63bcd4",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "bundleName": "ui-message",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

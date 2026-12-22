@@ -1,0 +1,26 @@
+{
+  "fonts": [
+    {
+      "role": "body",
+      "source": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf",
+      "sourceSHA256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "family": "NotoSansSC",
+      "weight": 400,
+      "font": "assets/bundles/ui-fonts/RelicUISans-Regular.ttf",
+      "glyphCharacters": 7542,
+      "bytes": 2315380
+    },
+    {
+      "role": "title",
+      "source": "C:\\Windows\\Fonts\\NotoSerifSC-VF.ttf",
+      "sourceSHA256": "a4aed9985a5916fbf6690456f8732a9fccd517938e353165d4142b4f11a39280",
+      "family": "NotoSerifSC",
+      "weight": 800,
+      "font": "assets/bundles/ui-fonts/RelicUISerif-ExtraBold.ttf",
+      "glyphCharacters": 1712,
+      "bytes": 633120
+    }
+  ],
+  "coverage": "GB2312 + current project text + ASCII and UI symbols; rerun after adding rare characters",
+  "license": "SIL OFL 1.1; original license files are distributed beside the fonts"
+}
