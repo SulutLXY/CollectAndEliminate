@@ -35,7 +35,7 @@
     "registryId": "chapter-03",
     "bundle": "level-livestream",
     "scene": "prefabs/chapters/Level003",
-    "scenePresentation": "contain"
+    "scenePresentation": "cover-pan"
   },
   "orderWaves": [
     {

@@ -94,7 +94,7 @@ export class GameplaySession extends Component {
             elapsedMs: this.story.elapsedMs, dialogue: this.story.current ? { ...this.story.current, position: this.story.position, total: this.story.total } : null,
             tray: [...this.model.tray], orders: this.model.slots.map(s => s ? { ...s } : null) };
     }
-    private sceneBounds(){const mount=this.sceneView.root.parent!,size=mount.getComponent(UITransform)!,center=this.hudView.point(this.node,mount);return {x:center.x-size.width/2,y:center.y-size.height/2,width:size.width,height:size.height};}
+    private sceneBounds(){const area=this.hudView.playableBounds();if(area)return area;const mount=this.sceneView.root.parent!,size=mount.getComponent(UITransform)!,center=this.hudView.point(this.node,mount);return {x:center.x-size.width/2,y:center.y-size.height/2,width:size.width,height:size.height};}
     setPaused(paused:boolean):void {this.paused=paused;this.story.suspend(paused||this.background||this.ended);}
     /** Development-only caller is registered by AppRoot under DEBUG. */
     debugAction(action:'hint'|'undo'):void {

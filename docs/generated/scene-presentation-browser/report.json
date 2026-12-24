@@ -123,26 +123,84 @@
         ],
         "scene": {
           "x": 0,
-          "y": 494.5545000000001,
+          "y": 494.55449999999996,
           "width": 750,
           "height": 1173.4455
         },
         "menu": {}
       },
       "scale": {
-        "offsetX": 0,
-        "offsetY": 706.27725,
-        "scaleX": 0.5980861244019025,
-        "scaleY": 0.5980861244019025
+        "offsetX": -410.4285,
+        "offsetY": 97.14300000000003,
+        "scaleX": 1.2526770334927733,
+        "scaleY": 1.2526770334927733
       },
       "sceneSize": [
         1254,
         1254
       ],
-      "viewport": null,
+      "viewport": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1.252677033492823,
+        "baseScale": 1.252677033492823,
+        "zoom": 1,
+        "maxZoom": 2,
+        "topInset": 397.41149999999993,
+        "viewportSize": [
+          750,
+          1570.857
+        ]
+      },
       "npcTop": 97.14300000000003,
-      "decorativeBindings": 0,
-      "backgroundCount": 1
+      "sceneItemBindings": 42,
+      "backgroundCount": 1,
+      "aligned": {
+        "before": {
+          "delta": [
+            -74.87375896889955,
+            -163.79002748325354
+          ],
+          "bgSize": [
+            1254,
+            1254
+          ],
+          "itemLocal": [
+            -59.771000000000015,
+            -130.75199999999995,
+            1,
+            1
+          ]
+        },
+        "after": {
+          "delta": [
+            -149.74751793779907,
+            -327.5800549665071
+          ],
+          "bgSize": [
+            1254,
+            1254
+          ],
+          "itemLocal": [
+            -59.771000000000015,
+            -130.75199999999995,
+            1,
+            1
+          ]
+        },
+        "max": 2,
+        "min": 1,
+        "focus": {
+          "x": 0,
+          "y": -198.70574999999997,
+          "z": 0
+        },
+        "base": 1.252677033492823
+      },
+      "pinch": true,
+      "wheel": true
     },
     {
       "id": 2,
@@ -266,26 +324,84 @@
         ],
         "scene": {
           "x": 0,
-          "y": 494.5545000000001,
+          "y": 494.55449999999996,
           "width": 750,
           "height": 1173.4455
         },
         "menu": {}
       },
       "scale": {
-        "offsetX": 0,
-        "offsetY": 706.27725,
-        "scaleX": 0.46875,
-        "scaleY": 0.46875
+        "offsetX": -410.4285,
+        "offsetY": 97.14300000000003,
+        "scaleX": 0.9817856250000432,
+        "scaleY": 0.9817856250001569
       },
       "sceneSize": [
         1600,
         1600
       ],
-      "viewport": null,
+      "viewport": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 0.981785625,
+        "baseScale": 0.981785625,
+        "zoom": 1,
+        "maxZoom": 2,
+        "topInset": 397.41149999999993,
+        "viewportSize": [
+          750,
+          1570.857
+        ]
+      },
       "npcTop": 97.14300000000003,
-      "decorativeBindings": 0,
-      "backgroundCount": 1
+      "sceneItemBindings": 99,
+      "backgroundCount": 1,
+      "aligned": {
+        "before": {
+          "delta": [
+            -67.64455980861248,
+            683.3353217703348
+          ],
+          "bgSize": [
+            1600,
+            1600
+          ],
+          "itemLocal": [
+            -68.8995215311005,
+            696.0127591706539,
+            1,
+            1
+          ]
+        },
+        "after": {
+          "delta": [
+            -135.28911961722494,
+            1366.6706435406695
+          ],
+          "bgSize": [
+            1600,
+            1600
+          ],
+          "itemLocal": [
+            -68.8995215311005,
+            696.0127591706539,
+            1,
+            1
+          ]
+        },
+        "max": 2,
+        "min": 1,
+        "focus": {
+          "x": 0,
+          "y": 183.83064354066983,
+          "z": 0
+        },
+        "base": 0.981785625
+      },
+      "pinch": true,
+      "wheel": true
     },
     {
       "id": 3,
@@ -409,26 +525,84 @@
         ],
         "scene": {
           "x": 0,
-          "y": 494.5545000000001,
+          "y": 494.55449999999996,
           "width": 750,
           "height": 1173.4455
         },
         "menu": {}
       },
       "scale": {
-        "offsetX": 0,
-        "offsetY": 706.27725,
-        "scaleX": 0.41666666666662877,
-        "scaleY": 0.41666666666662877
+        "offsetX": -410.4285,
+        "offsetY": 97.14300000000003,
+        "scaleX": 0.8726983333333465,
+        "scaleY": 0.8726983333333465
       },
       "sceneSize": [
         1800,
         1800
       ],
-      "viewport": null,
+      "viewport": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 0.8726983333333334,
+        "baseScale": 0.8726983333333334,
+        "zoom": 1,
+        "maxZoom": 2,
+        "topInset": 397.41149999999993,
+        "viewportSize": [
+          750,
+          1570.857
+        ]
+      },
       "npcTop": 97.14300000000003,
-      "decorativeBindings": 0,
-      "backgroundCount": 1
+      "sceneItemBindings": 119,
+      "backgroundCount": 1,
+      "aligned": {
+        "before": {
+          "delta": [
+            31.85348916666669,
+            217.30188499999997
+          ],
+          "bgSize": [
+            1800,
+            1800
+          ],
+          "itemLocal": [
+            36.5,
+            249,
+            1,
+            1
+          ]
+        },
+        "after": {
+          "delta": [
+            63.706978333333325,
+            434.60377000000005
+          ],
+          "bgSize": [
+            1800,
+            1800
+          ],
+          "itemLocal": [
+            36.5,
+            249,
+            1,
+            1
+          ]
+        },
+        "max": 2,
+        "min": 1,
+        "focus": {
+          "x": 0,
+          "y": -198.70574999999985,
+          "z": 0
+        },
+        "base": 0.8726983333333334
+      },
+      "pinch": true,
+      "wheel": true
     }
   ],
   "errors": []

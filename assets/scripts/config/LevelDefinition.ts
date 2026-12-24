@@ -4,7 +4,7 @@ export interface AssetRef { bundle:string; path:string; }
 export interface LevelDefinition {
     id:string; title:string;slotId:number;progressId?:number; mode:'collection'|'preview'; uiProfile:string;
     scene:AssetRef; config:AssetRef; designSize:number[]; alternates?:Record<string,AssetRef>;
-    scenePresentation?:'contain'|'native-pan';
+    scenePresentation?:'contain'|'native-pan'|'cover-pan';
 }
 export interface LevelRegistry { version:1;campaign:AssetRef;uiProfiles:Record<string,{page:AssetRef;dialogue?:AssetRef}>;levels:LevelDefinition[]; }
 export interface ItemBindingConfig { id:string;assetKey:string;kind:string;name:string;shape:number[][]; }

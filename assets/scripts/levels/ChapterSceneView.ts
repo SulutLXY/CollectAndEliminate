@@ -39,6 +39,7 @@ export class ChapterSceneView {
         const x=Math.min(...corners.map(p=>p.x)),y=Math.min(...corners.map(p=>p.y));return [x,y,Math.max(...corners.map(p=>p.x))-x,Math.max(...corners.map(p=>p.y))-y];
     }
     pointer(event:EventTouch):{x:number;y:number}|null{
+        const viewport=this.root.parent?.getComponent(ChapterViewport);if(viewport&&!viewport.allowsInput(event.getUILocation()))return null;
         const p=event.getUILocation(),t=this.root.getComponent(UITransform)!,q=t.convertToNodeSpaceAR(new Vec3(p.x,p.y));
         const result={x:q.x+t.width/2,y:t.height/2-q.y};return result.x<0||result.x>t.width||result.y<0||result.y>t.height?null:result;
     }
@@ -64,6 +65,12 @@ export class ChapterSceneView {
         const g=this.hint.getComponent(Graphics)||this.hint.addComponent(Graphics);g.strokeColor=new Color(255,221,100,255);g.lineWidth=4;g.roundRect(x-t.width/2-4,t.height/2-y-h-4,w+8,h+8,10);g.stroke();
     }
     viewportSnapshot(){return this.root.parent?.getComponent(ChapterViewport)?.snapshot()||null;}
+    /** Find-item integration: zoom the entire chapter and reveal an uncollected item. */
+    focusItem(id:string,zoom=2):boolean {
+        const binding=this.bindings.get(id),viewport=this.root.parent?.getComponent(ChapterViewport);
+        if(!binding||binding.role!=='item'||!binding.node.active||!viewport)return false;
+        viewport.focus(binding.node,zoom);this.showHint(id);return true;
+    }
     shake(id:string):void{const binding=this.bindings.get(id);if(binding?.role==='item')void binding.node.getComponent(CollectibleShake)?.play();}
     shakeSnapshot(){return Array.from(this.bindings.values()).filter(b=>b.role==='item').map(b=>({id:b.id,...b.node.getComponent(CollectibleShake)?.snapshot()}));}
     animate(id:string,ui:Node,destination:Vec3,done:()=>void):void{

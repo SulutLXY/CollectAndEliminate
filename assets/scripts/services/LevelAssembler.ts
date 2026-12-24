@@ -38,19 +38,17 @@ export class LevelAssembler {
             if(definition.mode==='collection'){const hud=root.getComponentInChildren(GameplayHud);if(!hud)throw new Error('玩法页面缺少GameplayHud组件');hud.validate();}
             const mount=find(root,'SceneSlot'),overlay=find(root,'DialogueSlot');if(!mount||!overlay)throw new Error('UI缺少标准挂载点');
             if(definition.mode==='collection')root.getComponentInChildren(GameplayHud)!.fitScene(root,mount);
-            const target=mount.getComponent(UITransform)!,[w,h]=definition.designSize,scale=definition.scenePresentation==='native-pan'?1:Math.min(target.width/w,target.height/h);
+            const topInset=definition.scenePresentation==='cover-pan'?root.getComponentInChildren(GameplayHud)!.expandSceneArea(root,mount):0;
+            const target=mount.getComponent(UITransform)!,[w,h]=definition.designSize,scale=definition.scenePresentation==='native-pan'?1:definition.scenePresentation==='cover-pan'?Math.max(target.width/w,target.height/h):Math.min(target.width/w,target.height/h);
             const content=scene.getComponent(UITransform)!;if(content.width!==w||content.height!==h)throw new Error('场景设计尺寸与目录不一致：'+definition.id);
             const attach=(n:Node)=>{mount.addChild(n);n.setPosition(Vec3.ZERO);n.setScale(scale,scale,1);};attach(scene);
-            // Contained chapters remain wholly inside the authored playable region.
-            // The sole original background extends behind the order portraits.
             if(definition.mode==='collection'){
                 const mask=mount.getComponent(Mask)||mount.addComponent(Mask);mask.type=Mask.Type.GRAPHICS_RECT;
-                root.getComponentInChildren(GameplayHud)!.extendSceneBackground(root,scene);
             }
             const alternates:Record<string,Node>={};alternatives.forEach(([key],i)=>{const n=values[i+4] as Node;attach(n);n.active=false;alternates[key]=n;});
-            if(definition.scenePresentation==='native-pan'){
+            if(definition.scenePresentation==='native-pan'||definition.scenePresentation==='cover-pan'){
                 const mask=mount.getComponent(Mask)||mount.addComponent(Mask);mask.type=Mask.Type.GRAPHICS_RECT;
-                const viewport=mount.addComponent(ChapterViewport);viewport.scenes=[scene,...Object.values(alternates)];
+                const viewport=mount.addComponent(ChapterViewport);viewport.scenes=[scene,...Object.values(alternates)];viewport.baseScale=scale;viewport.topInset=topInset;
             }
             const dialogue=values[3] as Node|null;if(dialogue)overlay.addChild(dialogue);
             if(dialogue)for(const name of ['PortraitSlot','Portrait','Speaker','DialogueBody','Direction','Continue'])if(!find(dialogue,name))throw new Error('对话UI接口节点缺失：'+name);

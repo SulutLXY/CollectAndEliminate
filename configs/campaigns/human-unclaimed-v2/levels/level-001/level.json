@@ -33,7 +33,7 @@
     "registryId": "chapter-01",
     "bundle": "level-warehouse",
     "scene": "prefabs/chapters/Level001",
-    "scenePresentation": "contain"
+    "scenePresentation": "cover-pan"
   },
   "orderWaves": [
     {
