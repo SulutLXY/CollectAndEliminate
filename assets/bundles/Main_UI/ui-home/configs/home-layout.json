@@ -12,7 +12,7 @@
     {
       "name": "背景_移除全部UI及人物_补绘",
       "group": "01_场景背景",
-      "path": "textures/backgrounds/000_背景_移除全部UI及人物_补绘",
+      "path": "UI/textures/home/backgrounds/bg_home_warehouse",
       "spriteFrame": "5f14c370-1688-5bac-8632-77572b115981@f9941",
       "box": [
         0,
@@ -30,7 +30,7 @@
     {
       "name": "主角_脚底柔影",
       "group": "02_人物",
-      "path": "textures/illustrations/001_主角_脚底柔影",
+      "path": "UI/textures/home/effects/fx_home_player_shadow",
       "spriteFrame": "e7775b1f-409d-587d-9404-0eabe17ffce4@f9941",
       "box": [
         189.32,
@@ -48,7 +48,7 @@
     {
       "name": "年糕_举箱搬运",
       "group": "02_人物",
-      "path": "textures/illustrations/002_年糕_举箱搬运",
+      "path": "UI/textures/home/characters/character_home_ghost_mover",
       "spriteFrame": "ee7b6615-4570-5135-81b2-827b992d70e8@f9941",
       "box": [
         416.262,
@@ -66,7 +66,7 @@
     {
       "name": "主角_主页全身立绘",
       "group": "02_人物",
-      "path": "textures/illustrations/003_主角_主页全身立绘",
+      "path": "UI/textures/home/characters/character_home_player",
       "spriteFrame": "43244224-6608-5b48-b02e-37dcd9c06c1f@f9941",
       "box": [
         138.35,
@@ -84,7 +84,7 @@
     {
       "name": "信息条_暗色底",
       "group": "03_顶部信息",
-      "path": "textures/illustrations/004_信息条_暗色底",
+      "path": "UI/textures/home/panels/panel_home_status",
       "spriteFrame": "6bc60161-b137-5e7b-85cd-682dc58261ab@f9941",
       "box": [
         135.316,
@@ -102,7 +102,7 @@
     {
       "name": "头像_人物及石框",
       "group": "03_顶部信息",
-      "path": "textures/illustrations/005_头像_人物及石框",
+      "path": "UI/textures/home/portraits/portrait_home_player",
       "spriteFrame": "52664893-aeb9-5041-bb8d-d8a9da4d679c@f9941",
       "box": [
         13.956,
@@ -120,7 +120,7 @@
     {
       "name": "金币图标",
       "group": "03_顶部信息",
-      "path": "textures/illustrations/008_金币图标",
+      "path": "UI/textures/home/icons/icon_home_coin",
       "spriteFrame": "78e5bd0a-7111-5c0a-89d4-09e75dbc47b9@f9941",
       "box": [
         316.141,
@@ -138,7 +138,7 @@
     {
       "name": "设置_齿轮",
       "group": "03_顶部信息",
-      "path": "textures/illustrations/010_设置_齿轮",
+      "path": "UI/textures/home/icons/icon_home_settings",
       "spriteFrame": "106d0a97-5614-5173-b67c-d46555304f1c@f9941",
       "box": [
         496.966,
@@ -156,7 +156,7 @@
     {
       "name": "信息分隔线",
       "group": "03_顶部信息",
-      "path": "textures/illustrations/011_信息分隔线",
+      "path": "UI/textures/home/decorations/line_home_status_dividers",
       "spriteFrame": "d543fa89-2b6b-546a-8629-882723239c8e@f9941",
       "box": [
         287.015,
@@ -174,7 +174,7 @@
     {
       "name": "称号下划线",
       "group": "03_顶部信息",
-      "path": "textures/illustrations/012_称号下划线",
+      "path": "UI/textures/home/decorations/line_home_name_underline",
       "spriteFrame": "4bdde4c6-e2bc-523f-bd8b-982ed8ad4cf7@f9941",
       "box": [
         155.34,
@@ -192,7 +192,7 @@
     {
       "name": "关卡横幅_空白红刷底",
       "group": "04_关卡标题",
-      "path": "textures/panels/013_关卡横幅_空白红刷底",
+      "path": "UI/textures/home/panels/panel_home_stage_title",
       "spriteFrame": "85508919-82f5-5c53-9577-8bc062d5d202@f9941",
       "box": [
         126.82,
@@ -210,7 +210,7 @@
     {
       "name": "分享_图标",
       "group": "05_左侧功能",
-      "path": "textures/buttons/015_分享_图标",
+      "path": "UI/textures/home/icons/icon_home_share",
       "spriteFrame": "5b5b6e62-23dc-5f2a-94e3-990541689c72@f9941",
       "box": [
         46.117,
@@ -228,7 +228,7 @@
     {
       "name": "收藏_图标",
       "group": "05_左侧功能",
-      "path": "textures/buttons/016_收藏_图标",
+      "path": "UI/textures/home/icons/icon_home_favorite",
       "spriteFrame": "f0cc83c9-75fc-55e1-bd6f-3322c7bfc00b@f9941",
       "box": [
         41.869,
@@ -246,7 +246,7 @@
     {
       "name": "签到_图标",
       "group": "05_左侧功能",
-      "path": "textures/buttons/017_签到_图标",
+      "path": "UI/textures/home/icons/icon_home_calendar",
       "spriteFrame": "e898e49e-6cf5-541d-b543-a25fde889d19@f9941",
       "box": [
         45.51,
@@ -264,7 +264,7 @@
     {
       "name": "订阅礼包_图标",
       "group": "06_右侧功能",
-      "path": "textures/buttons/021_订阅礼包_图标",
+      "path": "UI/textures/home/icons/icon_home_subscribe_gift",
       "spriteFrame": "3a698a54-77bc-5a08-9fcd-af057c071d2f@f9941",
       "box": [
         635.922,
@@ -282,7 +282,7 @@
     {
       "name": "开始游戏_空白红刷底",
       "group": "07_开始游戏",
-      "path": "textures/buttons/023_开始游戏_空白红刷底",
+      "path": "UI/textures/home/buttons/btn_home_start",
       "spriteFrame": "235d7d94-20d7-5dc6-acfb-45f7dc2b1ace@f9941",
       "box": [
         113.471,
@@ -300,7 +300,7 @@
     {
       "name": "导航栏_深蓝底板",
       "group": "08_底部导航",
-      "path": "textures/buttons/025_导航栏_深蓝底板",
+      "path": "UI/textures/home/panels/panel_home_navigation",
       "spriteFrame": "803ad4c7-b575-588a-943c-ffc930d40ccf@f9941",
       "box": [
         0,
@@ -318,7 +318,7 @@
     {
       "name": "导航栏_上边线",
       "group": "08_底部导航",
-      "path": "textures/buttons/026_导航栏_上边线",
+      "path": "UI/textures/home/decorations/line_home_navigation_top",
       "spriteFrame": "fc7da6c9-1b39-583d-9571-9fea544c5220@f9941",
       "box": [
         0,
@@ -336,7 +336,7 @@
     {
       "name": "导航栏_两条分隔线",
       "group": "08_底部导航",
-      "path": "textures/buttons/027_导航栏_两条分隔线",
+      "path": "UI/textures/home/decorations/line_home_navigation_dividers",
       "spriteFrame": "68df1cbe-802c-5601-9f25-e17fa461c72d@f9941",
       "box": [
         255.461,
@@ -354,7 +354,7 @@
     {
       "name": "排行榜_奖杯图标",
       "group": "08_底部导航",
-      "path": "textures/buttons/028_排行榜_奖杯图标",
+      "path": "UI/textures/home/icons/icon_home_ranking_trophy",
       "spriteFrame": "30510011-2a05-51b3-a899-a653496da460@f9941",
       "box": [
         71.602,
@@ -372,7 +372,7 @@
     {
       "name": "收集道具_箱子图标",
       "group": "08_底部导航",
-      "path": "textures/buttons/029_收集道具_箱子图标",
+      "path": "UI/textures/home/icons/icon_home_relic_chest",
       "spriteFrame": "ee61e850-9d77-515b-9bee-f1b67bc88748@f9941",
       "box": [
         322.816,
@@ -390,7 +390,7 @@
     {
       "name": "关卡列表_地图图标",
       "group": "08_底部导航",
-      "path": "textures/buttons/030_关卡列表_地图图标",
+      "path": "UI/textures/home/icons/icon_home_level_map",
       "spriteFrame": "ca40758b-b7a7-587c-adc8-2cdcc3deeeb9@f9941",
       "box": [
         572.209,
@@ -405,5 +405,6 @@
         147
       ]
     }
-  ]
+  ],
+  "assetRoot": "MainUI"
 }

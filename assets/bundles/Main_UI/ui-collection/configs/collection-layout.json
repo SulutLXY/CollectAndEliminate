@@ -12,7 +12,7 @@
     {
       "name": "收藏室背景_移除全部UI",
       "group": "01_场景背景",
-      "path": "textures/backgrounds/000_收藏室背景_移除全部UI",
+      "path": "UI/textures/collection/backgrounds/bg_collection_warehouse",
       "spriteFrame": "490628ae-9412-594b-be70-38b257c3f188@f9941",
       "box": [
         0,
@@ -30,7 +30,7 @@
     {
       "name": "收藏箱_插画",
       "group": "02_顶部信息",
-      "path": "textures/illustrations/004_收藏箱_插画",
+      "path": "UI/textures/collection/illustrations/illustration_collection_keepsakes_box",
       "spriteFrame": "d0cd8cdc-40bb-5db9-af17-54fdbadac199@f9941",
       "box": [
         175.684,
@@ -48,7 +48,7 @@
     {
       "name": "进度条_空槽",
       "group": "02_顶部信息",
-      "path": "textures/illustrations/006_进度条_空槽",
+      "path": "UI/textures/collection/bars/bar_collection_progress_track",
       "spriteFrame": "868e14e5-f5d8-5788-a0f1-95b7d01513eb@f9941",
       "box": [
         338.882,
@@ -66,7 +66,7 @@
     {
       "name": "进度条_填充25百分比",
       "group": "02_顶部信息",
-      "path": "textures/illustrations/007_进度条_填充25百分比",
+      "path": "UI/textures/collection/bars/bar_collection_progress_fill",
       "spriteFrame": "3e12435d-7af3-56dd-b170-87e159f5a06b@f9941",
       "box": [
         340.666,
@@ -84,7 +84,7 @@
     {
       "name": "收藏册_空白纸底",
       "group": "03_收藏册底板",
-      "path": "textures/panels/009_收藏册_空白纸底",
+      "path": "UI/textures/collection/panels/panel_collection_paper",
       "spriteFrame": "20f90859-d099-5de8-9f2b-762c8f2f6899@f9941",
       "box": [
         6.243,
@@ -102,7 +102,7 @@
     {
       "name": "全部_选中刷纹底板",
       "group": "04_分类页签",
-      "path": "textures/illustrations/010_全部_选中刷纹底板",
+      "path": "UI/textures/collection/tabs/tab_collection_selected",
       "spriteFrame": "ac617f1e-f079-55ce-af6d-4d761c771230@f9941",
       "box": [
         48.157,
@@ -120,7 +120,7 @@
     {
       "name": "日常旧物_未选中底板",
       "group": "04_分类页签",
-      "path": "textures/illustrations/011_日常旧物_未选中底板",
+      "path": "UI/textures/collection/tabs/tab_collection_unselected",
       "spriteFrame": "819e023e-b61b-5e8b-9681-444af6902724@f9941",
       "box": [
         261.296,
@@ -138,7 +138,7 @@
     {
       "name": "全部_红色下划线",
       "group": "04_分类页签",
-      "path": "textures/illustrations/016_全部_红色下划线",
+      "path": "UI/textures/collection/decorations/line_collection_tab_underline",
       "spriteFrame": "b83ab087-5fc1-5446-b3b9-26224e4f1cb4@f9941",
       "box": [
         82.045,
@@ -156,7 +156,7 @@
     {
       "name": "旧饭盒_卡片空白底板",
       "group": "05_01_旧饭盒",
-      "path": "textures/cards/017_旧饭盒_卡片空白底板",
+      "path": "UI/textures/collection/cards/card_collection_relic",
       "spriteFrame": "e0fd5cc0-9fbf-5915-a095-126c991940af@f9941",
       "box": [
         54.4,
@@ -174,7 +174,7 @@
     {
       "name": "旧饭盒_图标",
       "group": "05_01_旧饭盒",
-      "path": "textures/cards/018_旧饭盒_图标",
+      "path": "UI/textures/collection/icons/icon_collection_lunchbox",
       "spriteFrame": "532158be-6bab-56d0-a42e-f5cab835f703@f9941",
       "box": [
         85.612,
@@ -192,7 +192,7 @@
     {
       "name": "旧饭盒_绿色对勾",
       "group": "05_01_旧饭盒",
-      "path": "textures/cards/021_旧饭盒_绿色对勾",
+      "path": "UI/textures/collection/icons/icon_collection_collected",
       "spriteFrame": "fc1b12a6-aadd-566e-a57b-ac7f0a29f7a1@f9941",
       "box": [
         211.356,
@@ -210,7 +210,7 @@
     {
       "name": "红围巾_图标",
       "group": "05_02_红围巾",
-      "path": "textures/cards/023_红围巾_图标",
+      "path": "UI/textures/collection/icons/icon_collection_scarf",
       "spriteFrame": "b12e17ec-c8ca-5957-81f4-c7515f3c13e7@f9941",
       "box": [
         298.751,
@@ -228,7 +228,7 @@
     {
       "name": "旧雨伞_图标",
       "group": "05_04_旧雨伞",
-      "path": "textures/cards/033_旧雨伞_图标",
+      "path": "UI/textures/collection/icons/icon_collection_umbrella",
       "spriteFrame": "0b4e8992-9c12-57ed-a212-a84bb4469dfc@f9941",
       "box": [
         74.911,
@@ -246,7 +246,7 @@
     {
       "name": "搪瓷杯_图标",
       "group": "05_05_搪瓷杯",
-      "path": "textures/cards/038_搪瓷杯_图标",
+      "path": "UI/textures/collection/icons/icon_collection_cup",
       "spriteFrame": "dea5d3ed-8b3e-542e-9851-68e2b5d6a760@f9941",
       "box": [
         321.046,
@@ -264,7 +264,7 @@
     {
       "name": "旧车票_图标",
       "group": "05_06_旧车票",
-      "path": "textures/cards/043_旧车票_图标",
+      "path": "UI/textures/collection/icons/icon_collection_ticket",
       "spriteFrame": "fa183646-3620-52c4-ab63-84e216a90b35@f9941",
       "box": [
         517.241,
@@ -282,7 +282,7 @@
     {
       "name": "布老虎_图标",
       "group": "05_07_布老虎",
-      "path": "textures/cards/048_布老虎_图标",
+      "path": "UI/textures/collection/icons/icon_collection_tiger",
       "spriteFrame": "07295364-17ed-5bf1-9dfe-942ab9f0ebee@f9941",
       "box": [
         87.396,
@@ -300,7 +300,7 @@
     {
       "name": "布老虎_锁定图标",
       "group": "05_07_布老虎",
-      "path": "textures/cards/051_布老虎_锁定图标",
+      "path": "UI/textures/collection/icons/icon_collection_locked",
       "spriteFrame": "35ce0e7b-6e72-5af3-9651-2dee27d49ef3@f9941",
       "box": [
         212.247,
@@ -318,7 +318,7 @@
     {
       "name": "旧相机_图标",
       "group": "05_08_旧相机",
-      "path": "textures/cards/053_旧相机_图标",
+      "path": "UI/textures/collection/icons/icon_collection_camera",
       "spriteFrame": "7078eb0d-d677-5976-8a5c-f2f5266aa493@f9941",
       "box": [
         292.509,
@@ -336,7 +336,7 @@
     {
       "name": "木梳_图标",
       "group": "05_10_木梳",
-      "path": "textures/cards/063_木梳_图标",
+      "path": "UI/textures/collection/icons/icon_collection_comb",
       "spriteFrame": "a1709239-8269-57b2-bae7-1168e61687fa@f9941",
       "box": [
         79.37,
@@ -354,7 +354,7 @@
     {
       "name": "旧布鞋_图标",
       "group": "05_11_旧布鞋",
-      "path": "textures/cards/068_旧布鞋_图标",
+      "path": "UI/textures/collection/icons/icon_collection_shoes",
       "spriteFrame": "ae51414a-cdc0-5568-8ab2-94026f867265@f9941",
       "box": [
         301.427,
@@ -372,7 +372,7 @@
     {
       "name": "铜铃_图标",
       "group": "05_12_铜铃",
-      "path": "textures/cards/073_铜铃_图标",
+      "path": "UI/textures/collection/icons/icon_collection_bell",
       "spriteFrame": "1537b713-d7ce-5f86-af8b-876085a5c77e@f9941",
       "box": [
         543.103,
@@ -390,7 +390,7 @@
     {
       "name": "返回栏_深色底板",
       "group": "07_底部导航",
-      "path": "textures/buttons/078_返回栏_深色底板",
+      "path": "UI/textures/collection/panels/panel_collection_navigation",
       "spriteFrame": "b8badc9c-5831-50fd-9a9b-7a176b1da828@f9941",
       "box": [
         0,
@@ -408,7 +408,7 @@
     {
       "name": "返回_箭头",
       "group": "07_底部导航",
-      "path": "textures/buttons/079_返回_箭头",
+      "path": "UI/textures/collection/icons/icon_collection_back",
       "spriteFrame": "b58dd241-152b-56eb-8707-c93828a14c35@f9941",
       "box": [
         45.482,
@@ -426,7 +426,7 @@
     {
       "name": "自动喂食器_图标",
       "group": "重绘补齐道具图标",
-      "path": "textures/cards/080_自动喂食器_图标",
+      "path": "UI/textures/collection/icons/icon_collection_feeder",
       "spriteFrame": "0e338933-9d87-50f0-8346-57e82a7d22bc@f9941",
       "box": [
         0,
@@ -439,7 +439,7 @@
     {
       "name": "城隍庙钥匙_图标",
       "group": "重绘补齐道具图标",
-      "path": "textures/cards/081_城隍庙钥匙_图标",
+      "path": "UI/textures/collection/icons/icon_collection_temple_key",
       "spriteFrame": "f5261549-dfb7-5a08-b786-5af29a39a995@f9941",
       "box": [
         0,
@@ -449,5 +449,6 @@
       ],
       "source": "outputs/UI_主页关联页面重绘_v3/relics/repaint.png"
     }
-  ]
+  ],
+  "assetRoot": "MainUI"
 }

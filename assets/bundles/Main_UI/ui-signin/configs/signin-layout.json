@@ -12,7 +12,7 @@
     {
       "name": "签到弹窗_空白纸底",
       "group": "02_弹窗底板",
-      "path": "textures/panels/000_签到弹窗_空白纸底",
+      "path": "UI/textures/signin/panels/panel_signin_paper",
       "spriteFrame": "eb57fc4c-0cde-54df-a5ef-92efa4110931@f9941",
       "box": [
         87.396,
@@ -30,7 +30,7 @@
     {
       "name": "签到弹窗_无字标题条",
       "group": "03_标题栏",
-      "path": "textures/panels/001_签到弹窗_无字标题条",
+      "path": "UI/textures/signin/panels/panel_signin_header",
       "spriteFrame": "477b2e7f-5861-5c97-adaa-6fc3d2286943@f9941",
       "box": [
         71.344,
@@ -48,7 +48,7 @@
     {
       "name": "签到弹窗_关闭叉",
       "group": "03_标题栏",
-      "path": "textures/panels/003_签到弹窗_关闭叉",
+      "path": "UI/textures/signin/icons/icon_signin_close",
       "spriteFrame": "c09dcbfb-b2f5-5c66-a531-29c67c109ad2@f9941",
       "box": [
         594.828,
@@ -66,7 +66,7 @@
     {
       "name": "第1天_空白奖励卡",
       "group": "05_第1天奖励",
-      "path": "textures/cards/005_第1天_空白奖励卡",
+      "path": "UI/textures/signin/cards/card_signin_daily",
       "spriteFrame": "64ef3f9a-c7c3-5025-8cea-8b19855e1ddb@f9941",
       "box": [
         124.851,
@@ -84,7 +84,7 @@
     {
       "name": "第1天_无字日签",
       "group": "05_第1天奖励",
-      "path": "textures/cards/006_第1天_无字日签",
+      "path": "UI/textures/signin/panels/panel_signin_day_label",
       "spriteFrame": "c1a4251e-16e1-5d34-9649-3b93933afd4f@f9941",
       "box": [
         134.661,
@@ -102,7 +102,7 @@
     {
       "name": "第1天_金币图标",
       "group": "05_第1天奖励",
-      "path": "textures/cards/008_第1天_金币图标",
+      "path": "UI/textures/signin/icons/icon_signin_reward_coins",
       "spriteFrame": "b1a9c1a5-44d1-5945-81d6-8bad56e7dac6@f9941",
       "box": [
         160.523,
@@ -120,7 +120,7 @@
     {
       "name": "第1天_已领取对勾",
       "group": "05_第1天奖励",
-      "path": "textures/cards/010_第1天_已领取对勾",
+      "path": "UI/textures/signin/icons/icon_signin_claimed",
       "spriteFrame": "5fb62974-125c-5cd5-987f-5b08520e0cef@f9941",
       "box": [
         242.568,
@@ -138,7 +138,7 @@
     {
       "name": "第3天_今日金色描边",
       "group": "05_第3天奖励",
-      "path": "textures/cards/018_第3天_今日金色描边",
+      "path": "UI/textures/signin/effects/fx_signin_today_frame",
       "spriteFrame": "54d703d3-4d72-5a3f-9b2d-6cc86d4a61f3@f9941",
       "box": [
         475.327,
@@ -156,7 +156,7 @@
     {
       "name": "第4天_锁定图标",
       "group": "05_第4天奖励",
-      "path": "textures/cards/028_第4天_锁定图标",
+      "path": "UI/textures/signin/icons/icon_signin_locked",
       "spriteFrame": "299a528f-cb83-51c8-97d6-0d9155ad0d8e@f9941",
       "box": [
         245.244,
@@ -174,7 +174,7 @@
     {
       "name": "今日_纸签",
       "group": "06_今日标记",
-      "path": "textures/illustrations/041_今日_纸签",
+      "path": "UI/textures/signin/panels/panel_signin_today_tag",
       "spriteFrame": "077dc06c-1634-5db4-b62e-5fdf9473502e@f9941",
       "box": [
         563.615,
@@ -192,7 +192,7 @@
     {
       "name": "第7天_空白横卡",
       "group": "06_第7天奖励",
-      "path": "textures/cards/042_第7天_空白横卡",
+      "path": "UI/textures/signin/cards/card_signin_day_seven",
       "spriteFrame": "509e3326-9126-53f1-9926-834197a46c42@f9941",
       "box": [
         124.851,
@@ -210,7 +210,7 @@
     {
       "name": "第7天_搬家礼箱图标",
       "group": "06_第7天奖励",
-      "path": "textures/cards/045_第7天_搬家礼箱图标",
+      "path": "UI/textures/signin/illustrations/illustration_signin_reward_gift",
       "spriteFrame": "4867290e-9f0d-5dde-828c-2e16f0a1e3e9@f9941",
       "box": [
         259.512,
@@ -228,7 +228,7 @@
     {
       "name": "领取奖励_空白红按钮",
       "group": "07_领取操作",
-      "path": "textures/buttons/048_领取奖励_空白红按钮",
+      "path": "UI/textures/signin/buttons/btn_signin_claim",
       "spriteFrame": "2ea36dce-afd1-53a8-af64-6e3d48864eaf@f9941",
       "box": [
         214.031,
@@ -243,5 +243,6 @@
         91
       ]
     }
-  ]
+  ],
+  "assetRoot": "MainUI"
 }

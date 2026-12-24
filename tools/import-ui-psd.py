@@ -6,7 +6,7 @@ PSD source files stay outside assets; only runtime PNG/JSON/prefabs enter the bu
 from pathlib import Path
 import sys,json,uuid,hashlib,copy,re
 from PIL import Image
-from asset_locations import feature_dir
+from asset_locations import feature_dir,bundle_dir,resolve_ui_asset
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT/'.tmp/ui_psd_libs'))
 from psd_tools import PSDImage
@@ -83,7 +83,10 @@ for key,title,psd_path,prefab_name in PAGES:
    if retained and layer.name not in retained:continue
    im=layer.composite(viewport=layer.bbox,force=True).convert('RGBA');index=len(rows)
    category='backgrounds' if group.name.startswith('01_') else 'cards' if ('奖励' in group.name or '第' in group.name or re.match(r'05_\d',group.name)) else 'buttons' if ('操作' in group.name or '功能' in group.name or '导航' in group.name or '开始' in group.name) else 'panels' if '底板' in group.name or '标题' in group.name else 'illustrations'
-   dest=bundle/(retained[layer.name]['path']+'.png') if layer.name in retained else bundle/'textures'/category/f'{index:03d}_{layer.name}.png';dirs(dest.parent)
+   stored=retained[layer.name]['path'] if layer.name in retained else f'textures/{category}/{index:03d}_{layer.name}'
+   dest=(bundle_dir('MainUI')/(stored+'.png')) if stored.startswith('UI/') else resolve_ui_asset(bundle/(stored+'.png'))
+   if not dest.resolve().is_relative_to((bundle_dir('MainUI')/'UI/textures').resolve()):raise ValueError('Register the new texture with an English path in configs/ui/asset-catalog.json before importing: '+layer.name)
+   dirs(dest.parent)
    # Layout keeps PSD pixel coordinates; imported texture resolution can be smaller.
    target=(max(1,round(im.width*sx)),max(1,round(im.height*sy)))
    if max(im.size)>512:im=im.resize(target,Image.Resampling.LANCZOS)
@@ -95,7 +98,7 @@ for key,title,psd_path,prefab_name in PAGES:
    frame=image_meta(dest,im.size)
    box=[round(layer.left*sx,3),round(layer.top*sy,3),round(layer.width*sx,3),round(layer.height*sy,3)]
    prefab.sprite(layer.name,g,box,frame)
-   rows.append({'name':layer.name,'group':group.name,'path':dest.relative_to(bundle).with_suffix('').as_posix(),'spriteFrame':frame,'box':box,'sourceLayerBounds':[layer.left,layer.top,layer.width,layer.height]})
+   rows.append({'name':layer.name,'group':group.name,'path':dest.relative_to(bundle_dir('MainUI')).with_suffix('').as_posix(),'spriteFrame':frame,'box':box,'sourceLayerBounds':[layer.left,layer.top,layer.width,layer.height]})
  # Keep new hand-bound relics which have no layer in the archived source PSD.
  rows.extend(row for row in retained.values() if row.get('source','').startswith('outputs/UI_主页关联页面重绘_v3/') and not any(r['name']==row['name'] for r in rows))
  for action,rect in ACTIONS[key].items():prefab.action('Action_'+action,[rect[0]*sx,rect[1]*sy,rect[2]*sx,rect[3]*sy])
@@ -109,8 +112,8 @@ for key,title,psd_path,prefab_name in PAGES:
  modular=key in ['collection','levels'] and any(o.get('cardPrefab') and 'slots' in o for o in existing)
  if pf.exists():print('Preserved authored page and text components:',pf.relative_to(ROOT),flush=True)
  else:prefab.save(pf)
- layout=bundle/'configs'/f'{key}-layout.json';dirs(layout.parent);write(layout,{'page':key,'designSize':[750,1668],'sourceSize':list(psd.size),'layers':rows});meta(layout,'json','1.0.0')
- size=sum(p.stat().st_size for p in bundle.rglob('*.png'))
+ layout=bundle/'configs'/f'{key}-layout.json';dirs(layout.parent);write(layout,{'page':key,'assetRoot':'MainUI','designSize':[750,1668],'sourceSize':list(psd.size),'layers':rows});meta(layout,'json','1.0.0')
+ size=sum(p.stat().st_size for p in (bundle_dir('MainUI')/'UI/textures'/key).rglob('*.png'))
  manifest.append({'module':key,'bundle':'ui-'+key,'sourcePSD':psd_path.relative_to(ROOT).as_posix(),'sourceSHA256':hashlib.sha256(psd_path.read_bytes()).hexdigest(),'prefab':pf.relative_to(bundle).with_suffix('').as_posix(),'layers':len(rows),'pngBytes':size})
  print(key,len(rows),round(size/1024/1024,2),'MiB',flush=True)
 

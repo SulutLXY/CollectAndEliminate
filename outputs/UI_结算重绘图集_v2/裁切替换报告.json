@@ -1,7 +1,7 @@
 {
   "assets": [
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/hero_success.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/characters/character_settlement_success_player.png",
       "cell": "hero_success",
       "size": [
         367,
@@ -15,7 +15,7 @@
       "sha256": "0dee65872d23310647f605f9072d96b088803198d4c1ef093d046ff1af9bd658"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/hero_failure.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/characters/character_settlement_failure_player.png",
       "cell": "hero_failure",
       "size": [
         378,
@@ -29,7 +29,7 @@
       "sha256": "87602669c37916c354d8f61e7fb831652c6d030d890efb78b0c31ede53c4ce31"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/glow_success.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/effects/fx_settlement_success_glow.png",
       "cell": "glow_success",
       "size": [
         605,
@@ -43,7 +43,7 @@
       "sha256": "c0f919880ca42df9c72bc75b09b4895b9e54a073153a269bcae515f19d0447da"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/glow_failure.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/effects/fx_settlement_failure_glow.png",
       "cell": "glow_failure",
       "size": [
         605,
@@ -57,7 +57,7 @@
       "sha256": "49ece3f5fa1e045453453f8427445b042d7fec7b72e015c5aec39c7b614607b4"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/star_success_1.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_success_star_01.png",
       "cell": "gold_star",
       "size": [
         90,
@@ -71,7 +71,7 @@
       "sha256": "fc8a21e067bddebf50c88e9cb8ce2b87074a728035287b55f3f941aff223e063"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/star_success_2.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_success_star_02.png",
       "cell": "gold_star",
       "size": [
         98,
@@ -85,7 +85,7 @@
       "sha256": "31b8f03dea075e374bffc476697cad5408e89efb698bb429521e0e5f1287f261"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/star_failure_1.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_failure_star_01.png",
       "cell": "gray_star",
       "size": [
         90,
@@ -99,7 +99,7 @@
       "sha256": "30526c8ff7a6f67dabcd2118a200d09a56ab72e70a3d44a18053db0de3af7ddf"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/star_failure_2.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_failure_star_02.png",
       "cell": "gray_star",
       "size": [
         98,
@@ -113,7 +113,7 @@
       "sha256": "447d8ab77ff97c762eff7e29ee1f3ee1ee9cb5de2f3beb3e168ffed7a3b68c8b"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/coin_reward.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_reward_coin.png",
       "cell": "coin",
       "size": [
         99,
@@ -127,7 +127,7 @@
       "sha256": "3da33f421ba6e2820270dcdaf6bf779838c4ab7b75f7c4876fa1f39a730de9a1"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/time_rule_0.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/decorations/line_settlement_time_left.png",
       "cell": "time_rule",
       "size": [
         55,
@@ -141,7 +141,7 @@
       "sha256": "122ad8d181232e2f8c241a010ecad02370e6b19c85d33b1c39e175c974c061c6"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/time_rule_1.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/decorations/line_settlement_time_right.png",
       "cell": "time_rule",
       "size": [
         57,
@@ -155,7 +155,7 @@
       "sha256": "70dc6fc208b62d187f95f03e239c05c93ceb8f2046f93315514be22f64c8f3ef"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/stage_banner.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_stage_title.png",
       "cell": "stage_banner",
       "size": [
         546,
@@ -169,7 +169,7 @@
       "sha256": "6b91826f643da9b6954300cb2232a4694c228a46d7f54f660f37f2027ab74b62"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/result_banner_success.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_result_title.png",
       "cell": "result_banner",
       "size": [
         581,
@@ -183,7 +183,7 @@
       "sha256": "250d28e1078383128527873edcbcbf8ab994ba90360d472578f86bbd79413cba"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/failure_reason_tag.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_failure_reason.png",
       "cell": "failure_tag",
       "size": [
         240,
@@ -197,7 +197,7 @@
       "sha256": "fe6aa252746cc21400f7c675860c874cc09b2c665189fca26840a36b39176032"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/reward_panel_blank.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_reward.png",
       "cell": "reward_panel",
       "size": [
         678,
@@ -211,7 +211,7 @@
       "sha256": "0caac969a3a92b7e5e1b052f37a5e1f46fa3fea4a190fcda5c16588864d01cb7"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/button_next_blank.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_next.png",
       "cell": "red_button",
       "size": [
         649,
@@ -225,7 +225,7 @@
       "sha256": "0cd34ccc85cbc821ff18732527ff4fd62242025d3fddf99e987f628c4b2dfcd2"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/button_retry_blank.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_failure_retry.png",
       "cell": "red_button",
       "size": [
         651,
@@ -239,7 +239,7 @@
       "sha256": "96ee483882be44d8e9c328ea2cfcef8a57f24e24c88e088b3787bc89369716fa"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/failure/button_home_blank.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_failure_home.png",
       "cell": "blue_button_wide",
       "size": [
         661,
@@ -253,7 +253,7 @@
       "sha256": "92068d015d084a3bcde0836363cb3b40ad2f0e0ce97fb1e80881d490ffcbbe0a"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/button_home_blank.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_home.png",
       "cell": "blue_button_small",
       "size": [
         321,
@@ -267,7 +267,7 @@
       "sha256": "c417fff07fddf6aa6aedfd34a654916bad93156f9000f2f109798081bda8d8e2"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-settlement/textures/success/button_replay_blank.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_replay.png",
       "cell": "blue_button_small",
       "size": [
         321,

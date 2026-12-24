@@ -4,7 +4,7 @@ Editor-authored prefabs are authoritative and are never regenerated here.
 from pathlib import Path
 import json,uuid,shutil,sys
 from PIL import Image
-from asset_locations import ROOT,bundle_dir
+from asset_locations import ROOT,bundle_dir,resolve_ui_asset,ui_texture_dir
 sys.path.append(str(ROOT/'.tmp/ui_psd_libs'))
 from psd_tools import PSDImage
 SOURCE=ROOT/'outputs/UI_结算与设置_PSD切图_v1'
@@ -30,7 +30,7 @@ def dirs(p):
 
 def texture(p,src):
  dirs(p.parent);shutil.copy2(src,p);w,h=Image.open(src).size;u=read(Path(str(p)+'.meta'))['uuid'] if Path(str(p)+'.meta').exists() else uid(p)
- template=read(next((BASE/'ui-home/textures').rglob('*.png.meta')))
+ template=read(next(ui_texture_dir('home').rglob('*.png.meta')))
  template['uuid']=u;template['userData'].update(type='sprite-frame',hasAlpha=True,redirect=u+'@6c48a')
  for key,sub in template['subMetas'].items():
   sub['uuid']=u+'@'+key;sub['displayName']=p.stem
@@ -73,7 +73,7 @@ def main():
  for row in manifest['layers']:
   if not row['runtimeAsset']:continue
   module='ui-settings' if row['page']=='settings' else 'ui-settlement'
-  target=BASE/module/'textures'/row['page']/(row['name']+'.png')
+  target=resolve_ui_asset(BASE/module/'textures'/row['page']/(row['name']+'.png'))
   if str(target.resolve()) in repainted:
    protected.append(str(target.relative_to(ROOT)));continue
   m=Path(str(target)+'.meta')

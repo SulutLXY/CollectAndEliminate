@@ -4,6 +4,7 @@ import json,shutil,hashlib,sys
 import numpy as np
 import cv2
 from PIL import Image,ImageDraw,ImageFont
+from asset_locations import resolve_ui_asset
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'outputs/UI_结算重绘图集_v2'
 BASE=ROOT/'assets/bundles/Main_UI/ui-settlement/textures'
@@ -35,13 +36,14 @@ def save_json(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',e
 def stage():
  OUT.mkdir(parents=True,exist_ok=True);atlas=Image.new('RGBA',(2048,1792));rows=[]
  for name,box,file in CELLS:
-  im=Image.open(BASE/file).convert('RGBA');im=im.crop(im.getchannel('A').getbbox())
+  im=Image.open(resolve_ui_asset(BASE/file)).convert('RGBA');im=im.crop(im.getchannel('A').getbbox())
   x,y,w,h=box;im.thumbnail((w-48,h-40),Image.Resampling.LANCZOS)
   pos=(x+(w-im.width)//2,y+(h-im.height)//2);atlas.alpha_composite(im,pos)
   targets=[]
   for f in ALIASES.get(name,[file]):
-   if not (BASE/f).exists():continue
-   targets.append({'file':f,'size':list(Image.open(BASE/f).size),'uuid':json.loads(Path(str(BASE/f)+'.meta').read_text(encoding='utf-8'))['uuid']})
+   path=resolve_ui_asset(BASE/f)
+   if not path.exists():continue
+   targets.append({'file':f,'size':list(Image.open(path).size),'uuid':json.loads(Path(str(path)+'.meta').read_text(encoding='utf-8'))['uuid']})
   rows.append({'name':name,'cell':list(box),'source':file,'targets':targets})
  atlas.save(OUT/'素材图集_重绘前.png');save_json(OUT/'图集坐标.json',{'canvas':[2048,1792],'cells':rows})
  board=Image.new('RGB',atlas.size,(44,48,56));board.paste(atlas,(0,0),atlas);d=ImageDraw.Draw(board);font=ImageFont.truetype('C:/Windows/Fonts/msyh.ttc',18)
@@ -98,7 +100,7 @@ def apply():
   im=art[row['name']];dest=OUT/'裁切PNG'/(row['name']+'.png');dest.parent.mkdir(exist_ok=True);im.save(dest)
   x,y,w,h=row['cell'];thumb=im.copy();thumb.thumbnail((w-48,h-40),Image.Resampling.LANCZOS);final.alpha_composite(thumb,(x+(w-thumb.width)//2,y+(h-thumb.height)//2))
   for target in row['targets']:
-   p=BASE/target['file'];meta=Path(str(p)+'.meta');before_meta=meta.read_bytes()
+   p=resolve_ui_asset(BASE/target['file']);meta=Path(str(p)+'.meta');before_meta=meta.read_bytes()
    assert json.loads(before_meta)['uuid']==target['uuid']
    b=backup/target['file'];b.parent.mkdir(parents=True,exist_ok=True)
    if not b.exists():shutil.copy2(p,b);shutil.copy2(meta,Path(str(b)+'.meta'))

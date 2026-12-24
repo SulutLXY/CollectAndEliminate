@@ -35,7 +35,7 @@ def directory(p):
   metadata(parent,'directory','1.2.0')
 def png_meta(p,w,h,title):
  # Use the already imported, engine-validated SpriteFrame format from this project.
- template=next((ROOT/'assets/bundles/Main_UI/ui-home/textures').rglob('*.png.meta'))
+ template=next((ROOT/'assets/bundles/Main_UI/UI/textures/home').rglob('*.png.meta'))
  data=json.loads(template.read_text(encoding='utf-8'))
  existing=Path(str(p)+'.meta')
  value=json.loads(existing.read_text(encoding='utf-8'))['uuid'] if existing.exists() else uid(p.relative_to(ROOT).as_posix())

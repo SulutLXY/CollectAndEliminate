@@ -4,6 +4,7 @@ import json,hashlib,shutil,sys
 import numpy as np
 import cv2
 from PIL import Image,ImageDraw,ImageFont
+from asset_locations import legacy_ui_texture,ui_texture_dir
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'assets/bundles/Main_UI'
 OUT=ROOT/'outputs/UI_主页关联页面重绘_v3'
@@ -12,12 +13,12 @@ def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def write(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 def meta_fingerprint(data,new=False):
  value=json.loads(json.dumps(data));value.get('userData',{}).pop('hasAlpha',None)
+ # Artists may adjust nine-slice borders while retaining the same raw texture.
+ for name in ('borderTop','borderBottom','borderLeft','borderRight'):value.get('subMetas',{}).get('f9941',{}).get('userData',{}).pop(name,None)
  if new:value.get('subMetas',{}).get('f9941',{}).get('userData',{}).pop('vertices',None)
  return hashlib.sha256(json.dumps(value,sort_keys=True).encode()).hexdigest()
 def source(module,index):
- matches=list((BASE/('ui-'+module)/'textures').rglob(f'{index:03d}_*.png'))
- assert len(matches)==1,(module,index,matches)
- return matches[0]
+ return legacy_ui_texture(module,index)
 def item(name,module,index,*aliases,kind='sprite'):
  return {'name':name,'paths':[source(module,index),*[source(m,i) for m,i in aliases]],'kind':kind}
 def plans():
@@ -29,7 +30,7 @@ def plans():
   ('home-illustrations',(1536,1536),[
    *[item(n,'home',i) for n,i in [('share',15),('favorite',16),('calendar',17),('subscribe_gift',21),('ranking_trophy',28),('relic_chest',29),('level_map',30),('coin',8),('level_badge',10)]],
    item('collection_box','collection',4),item('signin_gift','signin',45),item('subscribe_letter','subscribe',4),item('message_lunchbox','message',4)]),
-  ('relics',(1536,1536),[item(n,'collection',i) for n,i in [('lunchbox',18),('scarf',23),('umbrella',33),('cup',38),('ticket',43),('tiger',48),('camera',53),('comb',63),('shoes',68),('bell',73)]]+[item(n,'collection',i) for n,i in [('feeder',80),('temple_key',81)] if list((BASE/'ui-collection/textures/cards').glob(f'{i:03d}_*.png'))]),
+  ('relics',(1536,1536),[item(n,'collection',i) for n,i in [('lunchbox',18),('scarf',23),('umbrella',33),('cup',38),('ticket',43),('tiger',48),('camera',53),('comb',63),('shoes',68),('bell',73),('feeder',80),('temple_key',81)]]),
   ('paper-panels',(1536,1792),[item('collection_paper','collection',9,kind='surface'),item('signin_paper','signin',0,kind='surface'),item('subscribe_paper','subscribe',0,kind='surface'),item('message_paper','message',0,kind='surface')]),
   ('cards',(1536,1536),[
    item('relic_card','collection',17,kind='surface'),item('level_card','levels',5,kind='surface'),item('locked_level_card','levels',86,kind='surface'),
@@ -72,7 +73,7 @@ def stage():
   for i,row in enumerate(rows):
    x,y,w,h=row['cell'];d.rectangle((x,y,x+w-1,y+h-1),outline=(140,145,150),width=1);d.text((x+6,y+4),f'{i+1} {row["name"]}',font=font,fill=(240,235,220))
   board.save(folder/'numbered.jpg',quality=94);manifest.append({'name':name,'canvas':list(size),'cells':rows})
- expected={p for mod in ['home','levels','collection','signin','subscribe','message'] for p in (BASE/('ui-'+mod)/'textures').rglob('*.png')}
+ expected={p for mod in ['home','levels','collection','signin','subscribe','message'] for p in ui_texture_dir(mod).rglob('*.png')}
  assert expected==covered,{'missing':[str(p) for p in expected-covered],'extra':[str(p) for p in covered-expected]}
  write(OUT/'manifest.json',{'groups':manifest,'textureCount':len(covered),'prefabHashes':{p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for mod in ['home','levels','collection','signin','subscribe','message'] for p in (BASE/('ui-'+mod)).rglob('*.prefab')}})
  preview=OUT/'before';preview.mkdir(exist_ok=True)

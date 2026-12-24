@@ -2,7 +2,7 @@
   "count": 89,
   "assets": [
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/backgrounds/000_背景_移除全部UI及人物_补绘.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.png",
       "group": "home-background",
       "cell": "home_background",
       "size": [
@@ -18,7 +18,7 @@
       "sha256": "3833a9c1c3f5f2b67ef2afb1d4cba77b831280c7cc344d71aa9d99eef0e84043"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/backgrounds/000_关卡列表背景_移除全部UI.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.png",
       "group": "levels-background",
       "cell": "levels_background",
       "size": [
@@ -34,7 +34,7 @@
       "sha256": "a8970728a89fc847ee27abf4daa5eac830e7079898907d052ff9c8619204fa28"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/backgrounds/000_收藏室背景_移除全部UI.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.png",
       "group": "collection-background",
       "cell": "collection_background",
       "size": [
@@ -50,7 +50,7 @@
       "sha256": "e1e18f3d1cd868e7a96b00207b67f2f20c7ca9ed9d7f350692edf57f4535bfde"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/001_主角_脚底柔影.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/effects/fx_home_player_shadow.png",
       "group": "home-characters",
       "cell": "player_shadow",
       "size": [
@@ -66,7 +66,7 @@
       "sha256": "599deef656fb5863f01b19a04c7f6aebc2b0f89d9f90f6bce3f6cc0c18ed0f1b"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/002_年糕_举箱搬运.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_ghost_mover.png",
       "group": "home-characters",
       "cell": "bull_mover",
       "size": [
@@ -82,7 +82,7 @@
       "sha256": "be8b804be5489e0235d4e95f0af600a493287037e50546b1b8bbfaf7cd938dce"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/003_主角_主页全身立绘.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_player.png",
       "group": "home-characters",
       "cell": "player_full",
       "size": [
@@ -98,7 +98,7 @@
       "sha256": "9676f0dd4310682e6d4c7bc75b36fbd2e6edaa04c97c80ad9bd5513a111f2e23"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/005_头像_人物及石框.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/portraits/portrait_home_player.png",
       "group": "home-characters",
       "cell": "player_avatar",
       "size": [
@@ -114,7 +114,7 @@
       "sha256": "2b3526d3c6de5e4c9d143439569c5d2af252669a3710e272d091e826bc16c4cc"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/015_分享_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_share.png",
       "group": "home-illustrations",
       "cell": "share",
       "size": [
@@ -130,7 +130,7 @@
       "sha256": "7856db7a85b805a3edfe48c9df068587f0a8b303e9d026367d3890f80f21c400"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/016_收藏_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_favorite.png",
       "group": "home-illustrations",
       "cell": "favorite",
       "size": [
@@ -146,7 +146,7 @@
       "sha256": "c8ee242630f2dc030e1cf627851d1aed17aa7b69a64be4c3f6d762ebf26981bd"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/017_签到_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_calendar.png",
       "group": "home-illustrations",
       "cell": "calendar",
       "size": [
@@ -162,7 +162,7 @@
       "sha256": "5f42729db4b5dc64a2c30b6af61e07a7606ba6d553b5e5993c7f422c3730115b"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/021_订阅礼包_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_subscribe_gift.png",
       "group": "home-illustrations",
       "cell": "subscribe_gift",
       "size": [
@@ -178,7 +178,7 @@
       "sha256": "3fec8df2cd04200623910836ef830245206cd58b702f70b05916642b7b4f01d6"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/028_排行榜_奖杯图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_ranking_trophy.png",
       "group": "home-illustrations",
       "cell": "ranking_trophy",
       "size": [
@@ -194,7 +194,7 @@
       "sha256": "e9e801ff1b6a2bd47c61e3960741a457b1779316f22801a239bfeb7755f19afc"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/029_收集道具_箱子图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_relic_chest.png",
       "group": "home-illustrations",
       "cell": "relic_chest",
       "size": [
@@ -210,7 +210,7 @@
       "sha256": "b99d82aef3e4b378167093e10a682b88512cb2ced48b1341056ddc47f95f4d12"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/030_关卡列表_地图图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_level_map.png",
       "group": "home-illustrations",
       "cell": "level_map",
       "size": [
@@ -226,7 +226,7 @@
       "sha256": "ebc762156b6ff18dc8cde08a8027615b184e3511db6324f90d457e0a540db0c4"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/008_金币图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_coin.png",
       "group": "home-illustrations",
       "cell": "coin",
       "size": [
@@ -242,7 +242,7 @@
       "sha256": "65b5ced72d6c653f50aec8381f4ca788f2c3f892218d211ee8c467f92ec00173"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/010_设置_齿轮.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_settings.png",
       "group": "home-illustrations",
       "cell": "level_badge",
       "size": [
@@ -258,7 +258,7 @@
       "sha256": "0df4db7755934a2630f2871c0f2f9dff9a2d36fb6a62d652128277550d748702"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/004_收藏箱_插画.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/illustrations/illustration_collection_keepsakes_box.png",
       "group": "home-illustrations",
       "cell": "collection_box",
       "size": [
@@ -274,7 +274,7 @@
       "sha256": "6cd3bee785ba0498b3dba80aa5d27a654c7d0b1d0d897519e1044a5ab58d9b74"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/045_第7天_搬家礼箱图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/illustrations/illustration_signin_reward_gift.png",
       "group": "home-illustrations",
       "cell": "signin_gift",
       "size": [
@@ -290,7 +290,7 @@
       "sha256": "1d412067be03b2ad5e6917a31d5e791958f4553a5257ca5b31625d9cbdf242e6"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/004_年糕_寄信及礼物插画.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/illustrations/illustration_subscribe_ghost_letter.png",
       "group": "home-illustrations",
       "cell": "subscribe_letter",
       "size": [
@@ -306,7 +306,7 @@
       "sha256": "19dee0aaa469d3969a6be922e5b8a671717cc0609d3e7e24e4723543d8d5f2b3"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-message/textures/illustrations/004_旧饭盒_发现插画.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/illustrations/illustration_message_lunchbox_notice.png",
       "group": "home-illustrations",
       "cell": "message_lunchbox",
       "size": [
@@ -322,7 +322,7 @@
       "sha256": "aeb66a65dd67352a1ded27a8a17a7b4a984e27520995b82c24cc577f67b2d0a9"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/018_旧饭盒_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_lunchbox.png",
       "group": "relics",
       "cell": "lunchbox",
       "size": [
@@ -338,7 +338,7 @@
       "sha256": "8c6e3951a788f038eb88be8a02114e70fd0682e4931803cd93fe443a03490dc1"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/023_红围巾_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_scarf.png",
       "group": "relics",
       "cell": "scarf",
       "size": [
@@ -354,7 +354,7 @@
       "sha256": "a1f863717a3af7f40431e143438e4e6cdf4ae20c266a8a30edbdbf476cabef89"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/033_旧雨伞_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_umbrella.png",
       "group": "relics",
       "cell": "umbrella",
       "size": [
@@ -370,7 +370,7 @@
       "sha256": "9d73e6594f9c081fbe0a440d18d72c82213d6b86198e2d94c922d7d0bf925dbb"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/038_搪瓷杯_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_cup.png",
       "group": "relics",
       "cell": "cup",
       "size": [
@@ -386,7 +386,7 @@
       "sha256": "a24e64c05db0b2b0e484043b8989959dbdb5b012dcfd0a5913a3577f1b0a9b08"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/043_旧车票_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_ticket.png",
       "group": "relics",
       "cell": "ticket",
       "size": [
@@ -402,7 +402,7 @@
       "sha256": "74ec82ef9061e0302eefd274925fad02ea6a82cd597e838e5c84abee36098d57"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/048_布老虎_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_tiger.png",
       "group": "relics",
       "cell": "tiger",
       "size": [
@@ -418,7 +418,7 @@
       "sha256": "e33452d41c44a7466202091ad6523826a7281191cfc83005a1b6f913de0c7852"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/053_旧相机_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_camera.png",
       "group": "relics",
       "cell": "camera",
       "size": [
@@ -434,7 +434,7 @@
       "sha256": "c54eee211e87ff82c7209e07b0799c4bfe35d67b2216c9ecb0e6fe64b307b63a"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/063_木梳_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_comb.png",
       "group": "relics",
       "cell": "comb",
       "size": [
@@ -450,7 +450,7 @@
       "sha256": "c4438da112c7d5e6bda9caa8278db2ba7ed4971ccb3acaf664de37aa8007d708"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/068_旧布鞋_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_shoes.png",
       "group": "relics",
       "cell": "shoes",
       "size": [
@@ -466,7 +466,7 @@
       "sha256": "669b244004f289942b4a0262ddd850f78506357a1e0946a7b4dedcb52623c4cf"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/073_铜铃_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_bell.png",
       "group": "relics",
       "cell": "bell",
       "size": [
@@ -482,7 +482,7 @@
       "sha256": "93f5da077c69a14863983ca23d3bf593dff9a81fd3e74cdea0bf5d2466e3e2f7"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/panels/009_收藏册_空白纸底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_paper.png",
       "group": "paper-panels",
       "cell": "collection_paper",
       "size": [
@@ -498,7 +498,7 @@
       "sha256": "086cf414aee801ae1d05fbe2799af780ac0b81fb7316da064ee66d9617fd74af"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/000_签到弹窗_空白纸底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_paper.png",
       "group": "paper-panels",
       "cell": "signin_paper",
       "size": [
@@ -514,7 +514,7 @@
       "sha256": "5ec2701b4970390a09a4590289a18332a05b91725c4c42a8058c2e55e8de484f"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/000_订阅弹窗_空白纸底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_paper.png",
       "group": "paper-panels",
       "cell": "subscribe_paper",
       "size": [
@@ -530,7 +530,7 @@
       "sha256": "376bfd21bd457744937a06df0a258bf82bdd4c918e5443d76d5b59943098d881"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-message/textures/panels/000_消息弹窗_空白纸底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_paper.png",
       "group": "paper-panels",
       "cell": "message_paper",
       "size": [
@@ -546,7 +546,7 @@
       "sha256": "f9849926ea13afd14db41c826ff75af4282596b7f91007aebc5845ace5aaf4e2"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/017_旧饭盒_卡片空白底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/cards/card_collection_relic.png",
       "group": "cards",
       "cell": "relic_card",
       "size": [
@@ -562,7 +562,7 @@
       "sha256": "c8b84858ec483fedb8fd08ddef4351805a9e1201b4bb31c4f205729ecf3ecfc0"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/005_第1关_空白卡片.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_unlocked.png",
       "group": "cards",
       "cell": "level_card",
       "size": [
@@ -578,7 +578,7 @@
       "sha256": "62b68be75166c51bc638a543758ba2138939b38b6b41c7963591b8eafc6d7ea3"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/086_第9关_空白卡片.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_locked.png",
       "group": "cards",
       "cell": "locked_level_card",
       "size": [
@@ -594,7 +594,7 @@
       "sha256": "aaec72a917c8c72efdd5b11e7d9c5721688b9e16577eb8b2d3b1162a16d84c8b"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/005_第1天_空白奖励卡.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_daily.png",
       "group": "cards",
       "cell": "signin_card",
       "size": [
@@ -610,7 +610,7 @@
       "sha256": "df7c120bf0613d24be0d4a06c6a46492c9e5eb4663fc43f334799906be22477d"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/018_第3天_今日金色描边.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/effects/fx_signin_today_frame.png",
       "group": "cards",
       "cell": "signin_today_card",
       "size": [
@@ -626,7 +626,7 @@
       "sha256": "b934a167b61829d1530190df8a01b098e14f20c7d3a29bafa614e3a57db325fa"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/042_第7天_空白横卡.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_day_seven.png",
       "group": "cards",
       "cell": "signin_day7_card",
       "size": [
@@ -642,7 +642,7 @@
       "sha256": "290db2a30ad8dc981a9c40e8553fb4f95dbdee23ccfe4e9542b9837a8e4e0208"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/008_金币_空白奖励卡.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_coins.png",
       "group": "cards",
       "cell": "subscription_card",
       "size": [
@@ -658,7 +658,7 @@
       "sha256": "0b45151bff7a41cd52598ef8fcc5c84c51feabaae0a1716d6aca1010eee48e18"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/012_提示券_空白奖励卡.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_hint_ticket.png",
       "group": "cards",
       "cell": "subscription_card",
       "size": [
@@ -674,7 +674,7 @@
       "sha256": "8edc5b982f794fc138237d94addc4a15af90026a858133ec09d3817f42ec4239"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/009_金币_图标浅蓝底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_coins_backing.png",
       "group": "cards",
       "cell": "reward_icon_backing",
       "size": [
@@ -690,7 +690,7 @@
       "sha256": "3648e477f8d4ce491c49e454e2dd90b6b3a68e8c7c37a95fc8cbff3b110159e8"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/013_提示券_图标浅蓝底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_hint_ticket_backing.png",
       "group": "cards",
       "cell": "reward_icon_backing",
       "size": [
@@ -706,7 +706,7 @@
       "sha256": "e51f7d99343a923d6bb9b4c0c5f7d1ce3f70352fc71c602f85ebf746cbcf1968"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/004_信息条_暗色底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_status.png",
       "group": "controls-a",
       "cell": "info_strip",
       "size": [
@@ -722,7 +722,7 @@
       "sha256": "01ae23eaa97ac679598eac1c84e09ecccf23e3e6eb352c9a287f2c13a49a581c"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/011_信息分隔线.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_status_dividers.png",
       "group": "controls-a",
       "cell": "info_dividers",
       "size": [
@@ -738,7 +738,7 @@
       "sha256": "300b658f725e69e13f72e48b02de3933bddfd648290a321f8ef822eeb61c134c"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/012_称号下划线.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_name_underline.png",
       "group": "controls-a",
       "cell": "name_underline",
       "size": [
@@ -754,7 +754,7 @@
       "sha256": "214974a8c7ae6b2106ba63fcee3082d042de823151084c4c684dec633c98337b"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/panels/013_关卡横幅_空白红刷底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_stage_title.png",
       "group": "controls-a",
       "cell": "stage_banner",
       "size": [
@@ -770,7 +770,7 @@
       "sha256": "4245aa7961f6c21f33ea534df7698078b8a70d9ab9319b3107f6e13b9871b70f"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/023_开始游戏_空白红刷底.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/buttons/btn_home_start.png",
       "group": "controls-a",
       "cell": "start_brush",
       "size": [
@@ -786,7 +786,7 @@
       "sha256": "03d0d5a54e1a2f5256095734cce1a939f442d503759dfe04f7a90d94f6c21578"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/025_导航栏_深蓝底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_navigation.png",
       "group": "controls-a",
       "cell": "navigation_bar",
       "size": [
@@ -802,7 +802,7 @@
       "sha256": "daf339c9f09c25ee3bd396f95599afa5445509b76cfca5bd7cf84cf254f5efb8"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/026_导航栏_上边线.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_top.png",
       "group": "controls-a",
       "cell": "navigation_top_line",
       "size": [
@@ -818,7 +818,7 @@
       "sha256": "6784bdb7ef728d5123ad6e8bbb26afdcdc1ef32045042e7a7ff44060d465fd10"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/027_导航栏_两条分隔线.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_dividers.png",
       "group": "controls-a",
       "cell": "navigation_dividers",
       "size": [
@@ -834,7 +834,7 @@
       "sha256": "88e355537777e0c15d5480af6b5b16b63dfcf6febf389744a2c3d8966886dcd8"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/001_签到弹窗_无字标题条.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_header.png",
       "group": "controls-a",
       "cell": "dialog_header",
       "size": [
@@ -850,7 +850,7 @@
       "sha256": "b12d62154f48fee0246767a59fb54ce3b3aafc6659a5d908c52732e38343e7e5"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/001_订阅弹窗_无字标题条.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_header.png",
       "group": "controls-a",
       "cell": "dialog_header",
       "size": [
@@ -866,7 +866,7 @@
       "sha256": "a511902e22863a26fd28dcc164b90978e80aa3dfa1028a92193046f9076ae69f"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-message/textures/panels/001_消息弹窗_无字标题条.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_header.png",
       "group": "controls-a",
       "cell": "dialog_header",
       "size": [
@@ -882,7 +882,7 @@
       "sha256": "6f8f5e30d016831220c559b7215ce9efcc0ffe435f808fd96a59845334d778c1"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/buttons/048_领取奖励_空白红按钮.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/buttons/btn_signin_claim.png",
       "group": "controls-a",
       "cell": "primary_button",
       "size": [
@@ -898,7 +898,7 @@
       "sha256": "729fbb8d67b84258877d87306e936ec511e3a9b23e1192a942d94418ce4b4640"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/buttons/017_订阅领取_空白红按钮.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/buttons/btn_subscribe_claim.png",
       "group": "controls-a",
       "cell": "primary_button",
       "size": [
@@ -914,7 +914,7 @@
       "sha256": "8539fc47e9f61a668c9744b1dfd423a0e5636ee6da1463681aa397ceaa1f87eb"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-message/textures/buttons/008_前往查看_空白红按钮.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_primary.png",
       "group": "controls-a",
       "cell": "primary_button",
       "size": [
@@ -930,7 +930,7 @@
       "sha256": "57dd9a2ae0f8921db0ed00fed63f92c99391a521e8479052aef000b79b5e4d1d"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-message/textures/buttons/006_稍后再说_空白蓝按钮.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_secondary.png",
       "group": "controls-a",
       "cell": "secondary_button",
       "size": [
@@ -946,7 +946,7 @@
       "sha256": "4b9e42ed386dd115e85b98638c49b7bc5d8e0e5b05f9983e70128b0cebb9e012"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/buttons/078_返回栏_深色底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_navigation.png",
       "group": "controls-a",
       "cell": "collection_navigation_bar",
       "size": [
@@ -962,7 +962,7 @@
       "sha256": "21e09d134d6cc9105cd95214045561dbc1e81403de68d996f8ab187235773286"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/006_进度条_空槽.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_track.png",
       "group": "controls-b",
       "cell": "progress_track",
       "size": [
@@ -978,7 +978,7 @@
       "sha256": "48325b6d57ce3b4d1fa4a437395459d65fe33d79eeaec5435eccd6404f390447"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/007_进度条_填充25百分比.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_fill.png",
       "group": "controls-b",
       "cell": "progress_fill",
       "size": [
@@ -994,7 +994,7 @@
       "sha256": "38e1c522999a1530611c541c7771220cf53a3d5e654ae145e1fe8b6ed3de663b"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/010_全部_选中刷纹底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_selected.png",
       "group": "controls-b",
       "cell": "tab_selected",
       "size": [
@@ -1010,7 +1010,7 @@
       "sha256": "3340d6b256a3a4156a237a6daa36f2e3b397fd80e00b272daba976e2608f60d4"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/011_日常旧物_未选中底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_unselected.png",
       "group": "controls-b",
       "cell": "tab_unselected",
       "size": [
@@ -1026,7 +1026,7 @@
       "sha256": "d184eec3822b450de6afc10403502028630f9318ddd2629ba64ab16b9bc3421f"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/016_全部_红色下划线.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/decorations/line_collection_tab_underline.png",
       "group": "controls-b",
       "cell": "tab_underline",
       "size": [
@@ -1042,7 +1042,7 @@
       "sha256": "da04eae6ab82593e526f24d4e9547080bad3d50be9c3cd06d6bb23fef71bfe30"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/buttons/107_上一页_禁用空白底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_previous.png",
       "group": "controls-b",
       "cell": "previous_button",
       "size": [
@@ -1058,7 +1058,7 @@
       "sha256": "bd2c42dec7329f1158ac8a2f20586b7994336b46c4e285822343d0a20b7fedc6"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/buttons/109_下一页_空白红底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_next.png",
       "group": "controls-b",
       "cell": "next_button",
       "size": [
@@ -1074,7 +1074,7 @@
       "sha256": "799aa6f96207892023bde0bfb419175e282288eb6b23bfc602a73c9c9e9329d6"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/006_第1关_空白红色编号签.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_unlocked.png",
       "group": "controls-b",
       "cell": "level_red_label",
       "size": [
@@ -1090,7 +1090,7 @@
       "sha256": "462fd1ea93e8ac39a56587b6ad658a9d061e3723e7e764a512b0649a440f9919"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/087_第9关_空白灰色编号签.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_locked.png",
       "group": "controls-b",
       "cell": "level_gray_label",
       "size": [
@@ -1106,7 +1106,7 @@
       "sha256": "2e210e9c4f54434e7085c0a830a55e4e5e6ba9373c1fc9148a4ffaac119e966d"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/001_关卡列表_空白刷纹底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_title.png",
       "group": "controls-b",
       "cell": "levels_header",
       "size": [
@@ -1122,7 +1122,7 @@
       "sha256": "290a08bbbcb982a43eaf747f8d15edf60117a577e0975792ec3348ed0deea74e"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/006_首次订阅_浅蓝刷纹底板.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_note.png",
       "group": "controls-b",
       "cell": "subscription_note_strip",
       "size": [
@@ -1138,7 +1138,7 @@
       "sha256": "9cf902dd7ece05aee81f73b04703d1ff95488c53c1066439b5b82d996a95be9b"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/006_第1天_无字日签.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_day_label.png",
       "group": "controls-b",
       "cell": "signin_day_label",
       "size": [
@@ -1154,7 +1154,7 @@
       "sha256": "8e3c20c56f8bd30daf1262591600723770c596958cd5dd58fa450b1329fa535d"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/buttons/079_返回_箭头.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_back.png",
       "group": "small-icons",
       "cell": "back_arrow",
       "size": [
@@ -1170,7 +1170,7 @@
       "sha256": "57648f2797c699fa77f02c0b666f73738044e41f275ac8ab45b8a26b9a1c352c"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/003_返回_箭头.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_back.png",
       "group": "small-icons",
       "cell": "back_arrow",
       "size": [
@@ -1186,7 +1186,7 @@
       "sha256": "dbbbc26fc3297e0f733f68b2601bc7577f9932bc1d04ae68101b9e09c7ccfe47"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/051_布老虎_锁定图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_locked.png",
       "group": "small-icons",
       "cell": "lock",
       "size": [
@@ -1202,7 +1202,7 @@
       "sha256": "35cb83b5d0651a5527ff2d2967598297dee431df2f595f4a133ba9c9848f3055"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/089_第9关_锁定图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_locked.png",
       "group": "small-icons",
       "cell": "lock",
       "size": [
@@ -1218,7 +1218,7 @@
       "sha256": "50e4489568f1dd65d2f200651c1ef4d5a0d5f9c1fdf199e1175ea690ecfe8caa"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/028_第4天_锁定图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_locked.png",
       "group": "small-icons",
       "cell": "lock",
       "size": [
@@ -1234,7 +1234,7 @@
       "sha256": "85799a965c4390ec4592e0d482b6abb83df88604d25136dcfaf847ae09dda2c8"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/003_签到弹窗_关闭叉.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_close.png",
       "group": "small-icons",
       "cell": "close_cross",
       "size": [
@@ -1250,7 +1250,7 @@
       "sha256": "7f6d31e10ce3dbbcd9151a1f71bc0e27b57d1177f327f6adfd26fca63be1e153"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/003_订阅弹窗_关闭叉.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_close.png",
       "group": "small-icons",
       "cell": "close_cross",
       "size": [
@@ -1266,7 +1266,7 @@
       "sha256": "566cbe8414df6cf48936aaafe6c23d6dff07150944ba1c0889eeeda908e6eeb1"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-message/textures/panels/003_消息弹窗_关闭叉.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/icons/icon_message_close.png",
       "group": "small-icons",
       "cell": "close_cross",
       "size": [
@@ -1282,7 +1282,7 @@
       "sha256": "9a7539ace49682ca067f6c0613433bc3c7e46f7d53300ce3223888013c563962"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/008_第1天_金币图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_reward_coins.png",
       "group": "small-icons",
       "cell": "reward_coins",
       "size": [
@@ -1298,7 +1298,7 @@
       "sha256": "6fa31b8d926bccc7e70c889ffcb4ebbe102114f1476115a515edb9ee41ed3818"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/010_金币_奖励图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_reward_coins.png",
       "group": "small-icons",
       "cell": "reward_coins",
       "size": [
@@ -1314,7 +1314,7 @@
       "sha256": "518631bea2cde8a58f8efa04fa9dd378ac7cb3ef00b6837a020ec79ffabbe446"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/illustrations/041_今日_纸签.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_today_tag.png",
       "group": "small-icons",
       "cell": "today_tag",
       "size": [
@@ -1330,7 +1330,7 @@
       "sha256": "f1a44aea118b961df82ed2162a980fbf23860a518c3dda8baf3dbc0549e0707e"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/010_第1天_已领取对勾.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_claimed.png",
       "group": "small-icons",
       "cell": "signin_check",
       "size": [
@@ -1346,7 +1346,7 @@
       "sha256": "0c916aae709dd58874240433b1b7fd40822bbfb55a67e516bf05b297188e9735"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/021_旧饭盒_绿色对勾.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_collected.png",
       "group": "small-icons",
       "cell": "collection_check",
       "size": [
@@ -1362,7 +1362,7 @@
       "sha256": "643288cbe36ac65f1c9c4deee399b3e46219fa276cc4f441924b22be082b3d53"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/014_提示券_奖励图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_hint_ticket.png",
       "group": "small-icons",
       "cell": "hint_ticket",
       "size": [
@@ -1378,7 +1378,7 @@
       "sha256": "45c4c391d480ce975554e0d4356ad794bd9a0e16ba9aa7910aa6fe62f3f691d3"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/004_帮助_问号.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_help.png",
       "group": "small-icons",
       "cell": "help",
       "size": [
@@ -1394,7 +1394,7 @@
       "sha256": "0d4304e7fb713085bc3ce4b725893d9947c594e839b98cf85f4896727f8325e3"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/080_自动喂食器_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_feeder.png",
       "group": "relics",
       "cell": "feeder",
       "size": [
@@ -1410,7 +1410,7 @@
       "sha256": "8a6124fcd3ffee87d1dd9f6498a92850cd73b8378c4a8d332702f1916f88a228"
     },
     {
-      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/081_城隍庙钥匙_图标.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_temple_key.png",
       "group": "relics",
       "cell": "temple_key",
       "size": [

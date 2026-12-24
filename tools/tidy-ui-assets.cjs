@@ -1,6 +1,6 @@
 // Trace serialized references from live routes, configured gameplay UI and authored animation clips.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
-const {root,files,bundleDir,relative,builtinAssets}=require('./lib/asset-locations.cjs');
+const {root,files,bundleDir,relative,builtinAssets,resolveUiAsset}=require('./lib/asset-locations.cjs');
 const builtin=builtinAssets();
 const scopes=[bundleDir('MainUI'),bundleDir('ui-gameplay')],all=files(path.join(root,'assets')),byUuid=new Map();
 for(const p of all.filter(p=>p.endsWith('.meta'))){const m=JSON.parse(fs.readFileSync(p));function add(v){if(v.uuid)byUuid.set(v.uuid,p.slice(0,-5));for(const s of Object.values(v.subMetas||{}))add(s);}add(m);}
@@ -21,7 +21,7 @@ const removed=candidates.map(p=>({path:relative(p),uuid:JSON.parse(fs.readFileSy
 const report={applied:process.argv.includes('--apply'),roots:roots.map(relative),preservedAnimations:all.filter(p=>ui(p)&&p.endsWith('.anim')).map(relative),removed,removedBytes:removed.reduce((n,r)=>n+r.bytes,0),backup:'.tmp/unused-ui-backup'};
 if(report.applied){
  for(const entry of removed){const p=path.resolve(root,entry.path);assert(ui(p)&&p.startsWith(root+path.sep));assert.equal(crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),entry.sha256,'Asset changed after planning');const backup=path.resolve(root,report.backup,entry.path);assert(backup.startsWith(path.resolve(root,report.backup)+path.sep));fs.mkdirSync(path.dirname(backup),{recursive:true});for(const suffix of ['', '.meta']){fs.copyFileSync(p+suffix,backup+suffix);fs.unlinkSync(p+suffix);}}
- for(const p of all.filter(p=>ui(p)&&p.endsWith('-layout.json'))){const data=JSON.parse(fs.readFileSync(p));data.layers=data.layers.filter(r=>fs.existsSync(path.join(path.dirname(p),'..',r.path+'.png')));fs.writeFileSync(p,JSON.stringify(data,null,2)+'\n');}
+ for(const p of all.filter(p=>ui(p)&&p.endsWith('-layout.json'))){const data=JSON.parse(fs.readFileSync(p));data.layers=data.layers.filter(r=>!r.path||fs.existsSync(r.path.startsWith('UI/')?path.join(bundleDir('MainUI'),r.path+'.png'):resolveUiAsset(path.join(path.dirname(p),'..',r.path+'.png'))));fs.writeFileSync(p,JSON.stringify(data,null,2)+'\n');}
 }
 const out=path.join(root,'docs/generated/ui-resource-cleanup'+(report.applied?'':'-preview')+'.json');
 if(report.applied&&fs.existsSync(out)){const previous=JSON.parse(fs.readFileSync(out));report.removedThisRun=removed;report.removed=[...new Map([...(previous.removed||[]),...removed].map(r=>[r.uuid,r])).values()];report.removedBytes=report.removed.reduce((n,r)=>n+r.bytes,0);}

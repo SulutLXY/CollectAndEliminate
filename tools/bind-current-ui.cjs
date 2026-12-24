@@ -1,6 +1,6 @@
 // Bind components to the currently authored nodes; preserve all existing world positions.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
-const {root,featureDir,relative}=require('./lib/asset-locations.cjs');
+const {root,featureDir,relative,resolveUiAsset}=require('./lib/asset-locations.cjs');
 const ref=i=>({__id__:i}),vec=(x=0,y=0,z=0)=>({__type__:'cc.Vec3',x,y,z});
 function tag(name,folder){const file=path.join(root,'assets/scripts/ui',folder,name+'.ts.meta'),u=JSON.parse(fs.readFileSync(file)).uuid.replaceAll('-',''),chars='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';let s=u.slice(0,5);for(let i=5;i<32;i+=3){const n=parseInt(u.slice(i,i+3),16);s+=chars[n>>6]+chars[n&63];}return s;}
 const clickTag=tag('UiClickFeedback','common'),idleTag=tag('UiIdleMotion','common');
@@ -38,7 +38,7 @@ for(const [module,name]of [['message','MessageDialog'],['subscribe','SubscribeDi
 const signin=new Edit(file('signin','SignInDialog'));signin.window();
 const previousPage=signin.a.find(n=>n.__type__===tag('SignInPageView','signin'));
 const dayNodes=previousPage?.days?.length===7?previousPage.days.map(r=>signin.a[r.__id__].node.__id__):signin.a.map((n,i)=>[n,i]).filter(([n])=>n.__type__==='cc.Node'&&/^05_第1天奖励/.test(n._name)).map(([,i])=>i);assert.equal(dayNodes.length,7,'Expected seven authored reward cards');
-const frame=name=>({__uuid__:JSON.parse(fs.readFileSync(path.join(featureDir('ui-signin'),'textures/cards',name+'.png.meta'))).uuid+'@f9941',__expectedType__:'cc.SpriteFrame'});
+const frame=name=>({__uuid__:JSON.parse(fs.readFileSync(resolveUiAsset(path.join(featureDir('ui-signin'),'textures/cards',name+'.png.meta')))).uuid+'@f9941',__expectedType__:'cc.SpriteFrame'});
 const claimed=frame('010_第1天_已领取对勾'),locked=frame('028_第4天_锁定图标'),dayComponents=[];
 for(const [index,n]of dayNodes.entries()){
  const get=name=>signin.find(name,n),label=name=>signin.comp(get(name),'cc.Label');
