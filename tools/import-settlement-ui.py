@@ -64,16 +64,23 @@ def main():
  if not merged.exists():raise FileNotFoundError('Restore the tracked editor-authored SuccessSettlement.prefab before importing.')
  manifest=export_psd_slices(read(SOURCE/'总切图清单.json'))
  references=merged.read_text(encoding='utf-8')+settings.read_text(encoding='utf-8')
+ # The v2 repaint is authoritative for repaired settlement sprites. Exporting
+ # the archived v1 PSD must not silently restore its damaged cutouts.
+ repaint_report=ROOT/'outputs/UI_结算重绘图集_v2/裁切替换报告.json'
+ repainted={str((ROOT/r['asset'].replace('\\','/')).resolve()) for r in read(repaint_report)['assets']} if repaint_report.exists() else set()
  refreshed=[]
+ protected=[]
  for row in manifest['layers']:
   if not row['runtimeAsset']:continue
   module='ui-settings' if row['page']=='settings' else 'ui-settlement'
   target=BASE/module/'textures'/row['page']/(row['name']+'.png')
+  if str(target.resolve()) in repainted:
+   protected.append(str(target.relative_to(ROOT)));continue
   m=Path(str(target)+'.meta')
   if not target.exists() or not m.exists():continue
   if read(m)['uuid'] not in references:continue
   texture(target,SOURCE/row['file']);refreshed.append(str(target.relative_to(ROOT)))
- write(ROOT/'docs/generated/settlement-import.json',{'mergedPrefab':str(merged.relative_to(ROOT)),'states':['success','failure'],'preservedAuthoring':True,'refreshedTextures':refreshed})
+ write(ROOT/'docs/generated/settlement-import.json',{'mergedPrefab':str(merged.relative_to(ROOT)),'states':['success','failure'],'preservedAuthoring':True,'refreshedTextures':refreshed,'preservedRepaintedTextures':protected})
  print('Refreshed retained PSD textures:',len(refreshed),'; preserved merged settlement and settings prefabs.')
 
 if __name__=='__main__':main()

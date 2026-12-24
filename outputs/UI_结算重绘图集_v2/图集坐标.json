@@ -1,0 +1,348 @@
+{
+  "canvas": [
+    2048,
+    1792
+  ],
+  "cells": [
+    {
+      "name": "hero_success",
+      "cell": [
+        32,
+        32,
+        480,
+        640
+      ],
+      "source": "success/hero_success.png",
+      "targets": [
+        {
+          "file": "success/hero_success.png",
+          "size": [
+            367,
+            510
+          ],
+          "uuid": "90068e14-15dd-5689-a48c-20f96db0b34d"
+        }
+      ]
+    },
+    {
+      "name": "hero_failure",
+      "cell": [
+        544,
+        32,
+        480,
+        640
+      ],
+      "source": "failure/hero_failure.png",
+      "targets": [
+        {
+          "file": "failure/hero_failure.png",
+          "size": [
+            378,
+            510
+          ],
+          "uuid": "01fc32ae-1004-586a-9d37-b2bb24e44159"
+        }
+      ]
+    },
+    {
+      "name": "glow_success",
+      "cell": [
+        1056,
+        32,
+        448,
+        448
+      ],
+      "source": "success/glow_success.png",
+      "targets": [
+        {
+          "file": "success/glow_success.png",
+          "size": [
+            605,
+            602
+          ],
+          "uuid": "b2db780a-b725-54c3-9563-aa44b26cb8d5"
+        }
+      ]
+    },
+    {
+      "name": "glow_failure",
+      "cell": [
+        1568,
+        32,
+        448,
+        448
+      ],
+      "source": "failure/glow_failure.png",
+      "targets": [
+        {
+          "file": "failure/glow_failure.png",
+          "size": [
+            605,
+            602
+          ],
+          "uuid": "180fe581-86c5-5a18-a532-0f2f488b92ec"
+        }
+      ]
+    },
+    {
+      "name": "gold_star",
+      "cell": [
+        1088,
+        520,
+        152,
+        152
+      ],
+      "source": "success/star_success_1.png",
+      "targets": [
+        {
+          "file": "success/star_success_1.png",
+          "size": [
+            90,
+            89
+          ],
+          "uuid": "bd44f181-5e8b-5e87-a4b4-86391ed7bb2f"
+        },
+        {
+          "file": "success/star_success_2.png",
+          "size": [
+            98,
+            97
+          ],
+          "uuid": "f635074d-3136-5f6b-80ed-50ca30435135"
+        }
+      ]
+    },
+    {
+      "name": "gray_star",
+      "cell": [
+        1320,
+        520,
+        152,
+        152
+      ],
+      "source": "failure/star_failure_1.png",
+      "targets": [
+        {
+          "file": "failure/star_failure_1.png",
+          "size": [
+            90,
+            89
+          ],
+          "uuid": "c5582386-2551-5776-b8ab-bc9d0efa9791"
+        },
+        {
+          "file": "failure/star_failure_2.png",
+          "size": [
+            98,
+            97
+          ],
+          "uuid": "54287fc4-7b05-5d30-a1ad-d3414010d037"
+        }
+      ]
+    },
+    {
+      "name": "coin",
+      "cell": [
+        1552,
+        520,
+        152,
+        152
+      ],
+      "source": "success/coin_reward.png",
+      "targets": [
+        {
+          "file": "success/coin_reward.png",
+          "size": [
+            99,
+            98
+          ],
+          "uuid": "259da60c-7377-5dd4-838c-8f23595558e8"
+        }
+      ]
+    },
+    {
+      "name": "time_rule",
+      "cell": [
+        1740,
+        560,
+        264,
+        72
+      ],
+      "source": "success/time_rule_0.png",
+      "targets": [
+        {
+          "file": "success/time_rule_0.png",
+          "size": [
+            55,
+            4
+          ],
+          "uuid": "0965e12a-bc3c-5a30-ac52-0c387f9dddb0"
+        },
+        {
+          "file": "success/time_rule_1.png",
+          "size": [
+            57,
+            4
+          ],
+          "uuid": "c5fe3358-9d36-5c84-a72d-417d78bc4789"
+        }
+      ]
+    },
+    {
+      "name": "stage_banner",
+      "cell": [
+        32,
+        744,
+        820,
+        144
+      ],
+      "source": "success/stage_banner.png",
+      "targets": [
+        {
+          "file": "success/stage_banner.png",
+          "size": [
+            546,
+            72
+          ],
+          "uuid": "0f3b7dc6-c871-5256-bd8e-25304dec7840"
+        }
+      ]
+    },
+    {
+      "name": "result_banner",
+      "cell": [
+        930,
+        736,
+        1086,
+        280
+      ],
+      "source": "success/result_banner_success.png",
+      "targets": [
+        {
+          "file": "success/result_banner_success.png",
+          "size": [
+            581,
+            152
+          ],
+          "uuid": "ba3423d0-1267-5c85-963c-a6ae86cb49a8"
+        }
+      ]
+    },
+    {
+      "name": "failure_tag",
+      "cell": [
+        32,
+        924,
+        600,
+        144
+      ],
+      "source": "failure/failure_reason_tag.png",
+      "targets": [
+        {
+          "file": "failure/failure_reason_tag.png",
+          "size": [
+            240,
+            55
+          ],
+          "uuid": "7bab4ca8-5f1b-5f5e-9542-ad917dcc5f61"
+        }
+      ]
+    },
+    {
+      "name": "reward_panel",
+      "cell": [
+        32,
+        1120,
+        980,
+        400
+      ],
+      "source": "failure/reward_panel_blank.png",
+      "targets": [
+        {
+          "file": "failure/reward_panel_blank.png",
+          "size": [
+            678,
+            250
+          ],
+          "uuid": "47439f12-f0b1-5f13-959e-362836f3495b"
+        }
+      ]
+    },
+    {
+      "name": "red_button",
+      "cell": [
+        1056,
+        1100,
+        960,
+        168
+      ],
+      "source": "success/button_next_blank.png",
+      "targets": [
+        {
+          "file": "success/button_next_blank.png",
+          "size": [
+            649,
+            101
+          ],
+          "uuid": "21230fe7-e2a9-5fff-babf-43e31878f796"
+        },
+        {
+          "file": "failure/button_retry_blank.png",
+          "size": [
+            651,
+            101
+          ],
+          "uuid": "c596f1d9-dc01-5dfa-b464-4ec75f0c0172"
+        }
+      ]
+    },
+    {
+      "name": "blue_button_wide",
+      "cell": [
+        1056,
+        1320,
+        960,
+        168
+      ],
+      "source": "failure/button_home_blank.png",
+      "targets": [
+        {
+          "file": "failure/button_home_blank.png",
+          "size": [
+            661,
+            89
+          ],
+          "uuid": "1419475d-ef60-53ae-956c-488641bad42f"
+        }
+      ]
+    },
+    {
+      "name": "blue_button_small",
+      "cell": [
+        1056,
+        1560,
+        448,
+        144
+      ],
+      "source": "success/button_home_blank.png",
+      "targets": [
+        {
+          "file": "success/button_home_blank.png",
+          "size": [
+            321,
+            89
+          ],
+          "uuid": "c3161961-6255-51c0-8d90-4a9a86bab1f8"
+        },
+        {
+          "file": "success/button_replay_blank.png",
+          "size": [
+            321,
+            89
+          ],
+          "uuid": "5816e474-a63d-5d97-9638-7a8907337ddc"
+        }
+      ]
+    }
+  ]
+}
