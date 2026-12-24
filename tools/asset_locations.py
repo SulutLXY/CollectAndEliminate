@@ -23,8 +23,11 @@ def resolve_ui_asset(value):
     key=str(p)[:-5] if suffix else str(p)
     try:relative=Path(key).relative_to(ROOT).as_posix()
     except ValueError:return p
-    row=next((r for r in ui_catalog() if r['legacy']==relative),None)
-    return Path(str(ROOT/row['asset'])+suffix) if row else p
+    row=next((r for r in ui_catalog() if relative in [r['legacy'],*r.get('aliases',[])]),None)
+    if row:return Path(str(ROOT/row['asset'])+suffix)
+    formats=ROOT/'configs/assets/image-formats.json'
+    renamed=json.loads(formats.read_text(encoding='utf-8'))['backgrounds'].get(relative) if formats.exists() else None
+    return Path(str(ROOT/renamed)+suffix) if renamed else p
 def legacy_ui_texture(page,index):
     page=page.removeprefix('ui-');row=next((r for r in ui_catalog() if r.get('legacyId')==f'{page}:{index:03d}'),None)
     if row:return ROOT/row['asset']

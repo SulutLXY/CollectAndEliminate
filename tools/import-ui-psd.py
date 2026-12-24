@@ -7,6 +7,7 @@ from pathlib import Path
 import sys,json,uuid,hashlib,copy,re
 from PIL import Image
 from asset_locations import feature_dir,bundle_dir,resolve_ui_asset
+from compress_ui_images import save_runtime_image
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT/'.tmp/ui_psd_libs'))
 from psd_tools import PSDImage
@@ -84,7 +85,7 @@ for key,title,psd_path,prefab_name in PAGES:
    im=layer.composite(viewport=layer.bbox,force=True).convert('RGBA');index=len(rows)
    category='backgrounds' if group.name.startswith('01_') else 'cards' if ('奖励' in group.name or '第' in group.name or re.match(r'05_\d',group.name)) else 'buttons' if ('操作' in group.name or '功能' in group.name or '导航' in group.name or '开始' in group.name) else 'panels' if '底板' in group.name or '标题' in group.name else 'illustrations'
    stored=retained[layer.name]['path'] if layer.name in retained else f'textures/{category}/{index:03d}_{layer.name}'
-   dest=(bundle_dir('MainUI')/(stored+'.png')) if stored.startswith('UI/') else resolve_ui_asset(bundle/(stored+'.png'))
+   dest=resolve_ui_asset((bundle_dir('MainUI')/(stored+'.png')) if stored.startswith('UI/') else bundle/(stored+'.png'))
    if not dest.resolve().is_relative_to((bundle_dir('MainUI')/'UI/textures').resolve()):raise ValueError('Register the new texture with an English path in configs/ui/asset-catalog.json before importing: '+layer.name)
    dirs(dest.parent)
    # Layout keeps PSD pixel coordinates; imported texture resolution can be smaller.
@@ -92,7 +93,7 @@ for key,title,psd_path,prefab_name in PAGES:
    if max(im.size)>512:im=im.resize(target,Image.Resampling.LANCZOS)
    if im.getchannel('A').getextrema()==(255,255):q=im.convert('RGB').quantize(colors=256,method=Image.Quantize.MEDIANCUT)
    else:q=im.quantize(colors=256,method=Image.Quantize.FASTOCTREE)
-   if str(dest.resolve()) not in repainted:q.save(dest,optimize=True,compress_level=9)
+   if str(dest.resolve()) not in repainted:save_runtime_image(im,dest)
    if im.getchannel('A').getextrema()[0]<255:
     assert Image.open(dest).convert('RGBA').getchannel('A').getextrema()[0]<255,layer.name
    frame=image_meta(dest,im.size)

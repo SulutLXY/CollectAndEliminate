@@ -107,10 +107,8 @@ psd[0].visible=True
 master_layers={l.name:l for l in psd[0]};assets={}
 for key in masters:
  l=master_layers[key];im=l.composite(viewport=l.bbox,force=True).convert('RGBA');masters[key]=im
- png=B/'textures'/(key+'.png');dirs(png.parent)
- if key.startswith('backgrounds/'):
-  im.convert('RGB').quantize(colors=256,method=Image.Quantize.MEDIANCUT,dither=Image.Dither.NONE).save(png,optimize=True)
- else:im.save(png,optimize=True)
+ png=resolve_ui_asset(B/'textures'/(key+'.png'));dirs(png.parent)
+ save_runtime_image(im,png)
  frame=image_meta(png,im.size)
  m=read(Path(str(png)+'.meta'));m['userData']['fixAlphaTransparencyArtifacts']=True;m['subMetas']['f9941']['userData']['packable']=False;m['subMetas']['6c48a']['userData']['mipfilter']='linear';write(Path(str(png)+'.meta'),m)
  assets[key]=dict(assetKey=key,path=png.relative_to(B).with_suffix('').as_posix(),spriteFrame=frame,textureSize=list(im.size),nativePsdLayer=key,instances=[])

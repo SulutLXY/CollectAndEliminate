@@ -2,16 +2,16 @@
   "ver": "1.0.27",
   "importer": "image",
   "imported": true,
-  "uuid": "1b6a86b8-9ddc-5e67-b93f-0cebd9575b69",
+  "uuid": "5f14c370-1688-5bac-8632-77572b115981",
   "files": [
-    ".json",
-    ".png"
+    ".jpg",
+    ".json"
   ],
   "subMetas": {
     "6c48a": {
       "importer": "texture",
-      "uuid": "1b6a86b8-9ddc-5e67-b93f-0cebd9575b69@6c48a",
-      "displayName": "打烊餐馆_空场景",
+      "uuid": "5f14c370-1688-5bac-8632-77572b115981@6c48a",
+      "displayName": "bg_home_warehouse",
       "id": "6c48a",
       "name": "texture",
       "userData": {
@@ -19,10 +19,10 @@
         "wrapModeT": "clamp-to-edge",
         "minfilter": "linear",
         "magfilter": "linear",
-        "mipfilter": "linear",
+        "mipfilter": "none",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "1b6a86b8-9ddc-5e67-b93f-0cebd9575b69",
+        "imageUuidOrDatabaseUri": "5f14c370-1688-5bac-8632-77572b115981",
         "premultiplyAlpha": false,
         "visible": false
       },
@@ -35,8 +35,8 @@
     },
     "f9941": {
       "importer": "sprite-frame",
-      "uuid": "1b6a86b8-9ddc-5e67-b93f-0cebd9575b69@f9941",
-      "displayName": "打烊餐馆_空场景",
+      "uuid": "5f14c370-1688-5bac-8632-77572b115981@f9941",
+      "displayName": "bg_home_warehouse",
       "id": "f9941",
       "name": "spriteFrame",
       "userData": {
@@ -44,19 +44,19 @@
         "trimThreshold": 1,
         "rotated": false,
         "offsetX": 0,
-        "offsetY": 0,
+        "offsetY": 154,
         "trimX": 0,
         "trimY": 0,
-        "width": 1600,
-        "height": 1600,
-        "rawWidth": 1600,
-        "rawHeight": 1600,
+        "width": 750,
+        "height": 1668,
+        "rawWidth": 750,
+        "rawHeight": 1976,
         "borderTop": 0,
         "borderBottom": 0,
         "borderLeft": 0,
         "borderRight": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "1b6a86b8-9ddc-5e67-b93f-0cebd9575b69@6c48a",
+        "imageUuidOrDatabaseUri": "5f14c370-1688-5bac-8632-77572b115981@6c48a",
         "atlasUuid": "",
         "packable": false,
         "pixelsToUnit": 100,
@@ -65,17 +65,17 @@
         "meshType": 0,
         "vertices": {
           "rawPosition": [
-            -800,
-            -800,
+            -375,
+            -834,
             0,
-            800,
-            -800,
+            375,
+            -834,
             0,
-            -800,
-            800,
+            -375,
+            834,
             0,
-            800,
-            800,
+            375,
+            834,
             0
           ],
           "indexes": [
@@ -88,32 +88,32 @@
           ],
           "uv": [
             0,
-            1600,
-            1600,
-            1600,
+            1976,
+            750,
+            1976,
             0,
-            0,
-            1600,
-            0
+            308,
+            750,
+            308
           ],
           "nuv": [
             0,
-            0,
+            0.15587044534412955,
             1,
-            0,
+            0.15587044534412955,
             0,
             1,
             1,
             1
           ],
           "minPos": [
-            -800,
-            -800,
+            -375,
+            -834,
             0
           ],
           "maxPos": [
-            800,
-            800,
+            375,
+            834,
             0
           ]
         }
@@ -129,7 +129,7 @@
   "userData": {
     "type": "sprite-frame",
     "hasAlpha": false,
-    "redirect": "1b6a86b8-9ddc-5e67-b93f-0cebd9575b69@6c48a",
-    "fixAlphaTransparencyArtifacts": true
+    "redirect": "5f14c370-1688-5bac-8632-77572b115981@6c48a",
+    "fixAlphaTransparencyArtifacts": false
   }
 }

@@ -2,7 +2,7 @@
   "count": 89,
   "assets": [
     {
-      "asset": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.jpg",
       "group": "home-background",
       "cell": "home_background",
       "size": [
@@ -15,10 +15,10 @@
         255,
         255
       ],
-      "sha256": "3833a9c1c3f5f2b67ef2afb1d4cba77b831280c7cc344d71aa9d99eef0e84043"
+      "sha256": "650b2a2a2ea04a5b189a26592860154a07126c5540353f955ab85a87f7831b47"
     },
     {
-      "asset": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.jpg",
       "group": "levels-background",
       "cell": "levels_background",
       "size": [
@@ -31,10 +31,10 @@
         255,
         255
       ],
-      "sha256": "a8970728a89fc847ee27abf4daa5eac830e7079898907d052ff9c8619204fa28"
+      "sha256": "84c8153e665486999a51cacddef4020bafadb30ef3d23eec6961656cf9974105"
     },
     {
-      "asset": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.jpg",
       "group": "collection-background",
       "cell": "collection_background",
       "size": [
@@ -47,7 +47,7 @@
         255,
         255
       ],
-      "sha256": "e1e18f3d1cd868e7a96b00207b67f2f20c7ca9ed9d7f350692edf57f4535bfde"
+      "sha256": "f3342f7c104f15f4bb6244a1327105f94431a9503899f0b98ce392970d81cbe5"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/effects/fx_home_player_shadow.png",
@@ -63,7 +63,7 @@
         0,
         61
       ],
-      "sha256": "599deef656fb5863f01b19a04c7f6aebc2b0f89d9f90f6bce3f6cc0c18ed0f1b"
+      "sha256": "246d2313aed993cd3de31b6377f0963ce5f3fcfecd941db112e71bbc99737725"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_ghost_mover.png",
@@ -79,7 +79,7 @@
         0,
         255
       ],
-      "sha256": "be8b804be5489e0235d4e95f0af600a493287037e50546b1b8bbfaf7cd938dce"
+      "sha256": "090435925de29c11eecadbf48c7b881b9fdf6f2d431c909e88d332318b041b11"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_player.png",
@@ -95,7 +95,7 @@
         0,
         255
       ],
-      "sha256": "9676f0dd4310682e6d4c7bc75b36fbd2e6edaa04c97c80ad9bd5513a111f2e23"
+      "sha256": "7603556cdc124a656577ee3d936ec020c70c7d57f3da75bfeda824927f5fe630"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/portraits/portrait_home_player.png",
@@ -111,7 +111,7 @@
         0,
         255
       ],
-      "sha256": "2b3526d3c6de5e4c9d143439569c5d2af252669a3710e272d091e826bc16c4cc"
+      "sha256": "b573b617f6ead9a5c3f860f75e4852b7840a10bb7f9222ab85f95e3185f02000"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_share.png",
@@ -127,7 +127,7 @@
         0,
         255
       ],
-      "sha256": "7856db7a85b805a3edfe48c9df068587f0a8b303e9d026367d3890f80f21c400"
+      "sha256": "663010588ce0cc01034db7c1a03ccdc81dfddada81b95890f38bda453bef03fe"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_favorite.png",
@@ -143,7 +143,7 @@
         0,
         255
       ],
-      "sha256": "c8ee242630f2dc030e1cf627851d1aed17aa7b69a64be4c3f6d762ebf26981bd"
+      "sha256": "383c94a71a6527f017c5d1422f4404cfc83d0dc8a76ae57a02303e2bc5af6d41"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_calendar.png",
@@ -159,7 +159,7 @@
         0,
         255
       ],
-      "sha256": "5f42729db4b5dc64a2c30b6af61e07a7606ba6d553b5e5993c7f422c3730115b"
+      "sha256": "fe1bc905779bafd4cfbfbe221ea723ed6e1e977e399f06bde1c4f02edab7b31a"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_subscribe_gift.png",
@@ -175,7 +175,7 @@
         0,
         255
       ],
-      "sha256": "3fec8df2cd04200623910836ef830245206cd58b702f70b05916642b7b4f01d6"
+      "sha256": "d27e8905eba3b282bbdb48a488f481d4501b1bfd32a076c5bd6ced34e825e38b"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_ranking_trophy.png",
@@ -191,7 +191,7 @@
         0,
         255
       ],
-      "sha256": "e9e801ff1b6a2bd47c61e3960741a457b1779316f22801a239bfeb7755f19afc"
+      "sha256": "6b72edd29bd7ec7650383488847b2a7df4dc65637a5749b453dfb433583c8ac1"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_relic_chest.png",
@@ -207,7 +207,7 @@
         0,
         255
       ],
-      "sha256": "b99d82aef3e4b378167093e10a682b88512cb2ced48b1341056ddc47f95f4d12"
+      "sha256": "7599e14a1fa431722c3e73ecf8556e62fbda6e7fcebb55b58f11c83b146e4d1b"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_level_map.png",
@@ -223,7 +223,7 @@
         0,
         255
       ],
-      "sha256": "ebc762156b6ff18dc8cde08a8027615b184e3511db6324f90d457e0a540db0c4"
+      "sha256": "d779bbdbb5790e6df00499f13c64ef05f8088d6060009564bce20bee4cc6a98e"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_coin.png",
@@ -239,7 +239,7 @@
         0,
         255
       ],
-      "sha256": "65b5ced72d6c653f50aec8381f4ca788f2c3f892218d211ee8c467f92ec00173"
+      "sha256": "9f4935120100c77a97ceb101a78b333a4a87482192fd958683191b858e2743cb"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_settings.png",
@@ -271,7 +271,7 @@
         0,
         255
       ],
-      "sha256": "6cd3bee785ba0498b3dba80aa5d27a654c7d0b1d0d897519e1044a5ab58d9b74"
+      "sha256": "48635650a4506e3d70bcbab605f3dc0ea72345b62d6492123a5a4f75de0f2b7e"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/illustrations/illustration_signin_reward_gift.png",
@@ -287,7 +287,7 @@
         0,
         255
       ],
-      "sha256": "1d412067be03b2ad5e6917a31d5e791958f4553a5257ca5b31625d9cbdf242e6"
+      "sha256": "b3ddf0bc14340c5f52553337e3305cbee2eada2412ac3e98ebde6811f04aa33a"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/illustrations/illustration_subscribe_ghost_letter.png",
@@ -303,7 +303,7 @@
         0,
         255
       ],
-      "sha256": "19dee0aaa469d3969a6be922e5b8a671717cc0609d3e7e24e4723543d8d5f2b3"
+      "sha256": "0277d5388f582cb681a5fce0478d73eb214b45e573e6a7c69e5ffe996b389d35"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/message/illustrations/illustration_message_lunchbox_notice.png",
@@ -319,7 +319,7 @@
         0,
         255
       ],
-      "sha256": "aeb66a65dd67352a1ded27a8a17a7b4a984e27520995b82c24cc577f67b2d0a9"
+      "sha256": "fad84eacdd35bdb30295c19a43b0f0ce39d711fc06db6d3167cb265fe297ed79"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_lunchbox.png",
@@ -335,7 +335,7 @@
         0,
         255
       ],
-      "sha256": "8c6e3951a788f038eb88be8a02114e70fd0682e4931803cd93fe443a03490dc1"
+      "sha256": "e452bf53ea8fe104af34602b628254b64ed30963776cc607ba0c6cb718e0fb6f"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_scarf.png",
@@ -351,7 +351,7 @@
         0,
         255
       ],
-      "sha256": "a1f863717a3af7f40431e143438e4e6cdf4ae20c266a8a30edbdbf476cabef89"
+      "sha256": "18b527ff49bbc88cfde3668837fbfa8afa186e5105966035d92520bcc5b6d845"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_umbrella.png",
@@ -367,7 +367,7 @@
         0,
         255
       ],
-      "sha256": "9d73e6594f9c081fbe0a440d18d72c82213d6b86198e2d94c922d7d0bf925dbb"
+      "sha256": "38a4f8e863744e1ef4cc38aa7e0812a927a9e47ceebb1e3b63d16d28317d1dea"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_cup.png",
@@ -383,7 +383,7 @@
         0,
         255
       ],
-      "sha256": "a24e64c05db0b2b0e484043b8989959dbdb5b012dcfd0a5913a3577f1b0a9b08"
+      "sha256": "ae329e1f623bc7a9c166d3597539ea2c4e5dfa21efcacc7735ce4f825240e9e0"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_ticket.png",
@@ -399,7 +399,7 @@
         0,
         255
       ],
-      "sha256": "74ec82ef9061e0302eefd274925fad02ea6a82cd597e838e5c84abee36098d57"
+      "sha256": "5b9f53773230f1c6c22384d7e80dcc90bb975a08139e3d6cb639bdc6db65185b"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_tiger.png",
@@ -415,7 +415,7 @@
         0,
         255
       ],
-      "sha256": "e33452d41c44a7466202091ad6523826a7281191cfc83005a1b6f913de0c7852"
+      "sha256": "10f5f032f663c27ab1f4c54231addb7f5ed86bebfb835857563bfc19746b19dd"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_camera.png",
@@ -447,7 +447,7 @@
         0,
         255
       ],
-      "sha256": "c4438da112c7d5e6bda9caa8278db2ba7ed4971ccb3acaf664de37aa8007d708"
+      "sha256": "8357d26c53894a260a65eec76890ec225966d22379496e14c0b36d745df7a196"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_shoes.png",
@@ -479,7 +479,7 @@
         0,
         255
       ],
-      "sha256": "93f5da077c69a14863983ca23d3bf593dff9a81fd3e74cdea0bf5d2466e3e2f7"
+      "sha256": "54640aa41ab0b4c4fd59d7976852514c9c3b9222e1aa77c1f9cd245626bc1d9c"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_paper.png",
@@ -495,7 +495,7 @@
         0,
         255
       ],
-      "sha256": "086cf414aee801ae1d05fbe2799af780ac0b81fb7316da064ee66d9617fd74af"
+      "sha256": "6f09336fa2601fa058e7640b0820437cfa7716f3a1c895fdd7a3d1a5d8d462b5"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_paper.png",
@@ -511,7 +511,7 @@
         0,
         255
       ],
-      "sha256": "5ec2701b4970390a09a4590289a18332a05b91725c4c42a8058c2e55e8de484f"
+      "sha256": "19daa3c11e0e75bd72031491797401f01b86b4048f1946355f592b1657d2703d"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_paper.png",
@@ -527,7 +527,7 @@
         0,
         255
       ],
-      "sha256": "376bfd21bd457744937a06df0a258bf82bdd4c918e5443d76d5b59943098d881"
+      "sha256": "60b7e491125e72002393b1aab1121bb8ec16acbcf12b848aadcb204e4963d1aa"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_paper.png",
@@ -543,7 +543,7 @@
         0,
         255
       ],
-      "sha256": "f9849926ea13afd14db41c826ff75af4282596b7f91007aebc5845ace5aaf4e2"
+      "sha256": "76b1a0987d3c4a5fd709b3c596ddfdb2394a1a80091a57db11c2634cbaee9e00"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/cards/card_collection_relic.png",
@@ -559,7 +559,7 @@
         0,
         255
       ],
-      "sha256": "c8b84858ec483fedb8fd08ddef4351805a9e1201b4bb31c4f205729ecf3ecfc0"
+      "sha256": "5e274f9ce372fb455a774c8624cab989b778a89949c548025f9656ae470bb168"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_unlocked.png",
@@ -575,7 +575,7 @@
         0,
         255
       ],
-      "sha256": "62b68be75166c51bc638a543758ba2138939b38b6b41c7963591b8eafc6d7ea3"
+      "sha256": "98eea3e3b80681f5074ccfb8fa4da0c8602102a9f45d2d22208d7fbb516fc39a"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_locked.png",
@@ -591,7 +591,7 @@
         0,
         255
       ],
-      "sha256": "aaec72a917c8c72efdd5b11e7d9c5721688b9e16577eb8b2d3b1162a16d84c8b"
+      "sha256": "4b47ae3afe31f5736eb8c8432c81916aad7e7a6334085370938ea8ef097a490f"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_daily.png",
@@ -607,7 +607,7 @@
         0,
         255
       ],
-      "sha256": "df7c120bf0613d24be0d4a06c6a46492c9e5eb4663fc43f334799906be22477d"
+      "sha256": "3b39a14f666f5062af4e9da401ff21d62df2f7df3b080f4866cd633325ebb1d5"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/effects/fx_signin_today_frame.png",
@@ -623,7 +623,7 @@
         0,
         255
       ],
-      "sha256": "b934a167b61829d1530190df8a01b098e14f20c7d3a29bafa614e3a57db325fa"
+      "sha256": "8b40f1b0666f217e6e7ba5d24e6608aa590873e4b1b9ca9bacc3dd5e4f3c042c"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_day_seven.png",
@@ -639,7 +639,7 @@
         0,
         255
       ],
-      "sha256": "290db2a30ad8dc981a9c40e8553fb4f95dbdee23ccfe4e9542b9837a8e4e0208"
+      "sha256": "c84a9113aa100503b53d962156a4c9bf06a393d44804949fe097fab866b5fc90"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_coins.png",
@@ -655,7 +655,7 @@
         0,
         255
       ],
-      "sha256": "0b45151bff7a41cd52598ef8fcc5c84c51feabaae0a1716d6aca1010eee48e18"
+      "sha256": "754c6d022ba51511ec603ea5d33bdb7d445382c4d27f02641a19902a6b34d9f5"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_hint_ticket.png",
@@ -671,7 +671,7 @@
         0,
         255
       ],
-      "sha256": "8edc5b982f794fc138237d94addc4a15af90026a858133ec09d3817f42ec4239"
+      "sha256": "4158521ce48b7e640e805a91fbc11bc5020c92a2f3da9f206dae0adaadf8a003"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_coins_backing.png",
@@ -687,7 +687,7 @@
         0,
         255
       ],
-      "sha256": "3648e477f8d4ce491c49e454e2dd90b6b3a68e8c7c37a95fc8cbff3b110159e8"
+      "sha256": "5fb6c79b690396162f8105d80b8c297109d57fce94e907ac8614554c7605a774"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_hint_ticket_backing.png",
@@ -703,7 +703,7 @@
         0,
         255
       ],
-      "sha256": "e51f7d99343a923d6bb9b4c0c5f7d1ce3f70352fc71c602f85ebf746cbcf1968"
+      "sha256": "ac2a9cb5c6832e0ab1af5a05d9d56a4bc8f93898868ef2bb9792cd6d3d64c740"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_status.png",
@@ -719,7 +719,7 @@
         0,
         255
       ],
-      "sha256": "01ae23eaa97ac679598eac1c84e09ecccf23e3e6eb352c9a287f2c13a49a581c"
+      "sha256": "cc5c18a3807a4e3be956f462d1367cbe1402c7d47b93107cc59ae652c5154bcb"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_status_dividers.png",
@@ -735,7 +735,7 @@
         0,
         255
       ],
-      "sha256": "300b658f725e69e13f72e48b02de3933bddfd648290a321f8ef822eeb61c134c"
+      "sha256": "2b179571bd618c22a87d0291add019129887c515811760acea17828686ea0a37"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_name_underline.png",
@@ -751,7 +751,7 @@
         41,
         255
       ],
-      "sha256": "214974a8c7ae6b2106ba63fcee3082d042de823151084c4c684dec633c98337b"
+      "sha256": "2475363a667affc6773765739978807467d71c55e8d3ab7cfccc5d4a7383207f"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_stage_title.png",
@@ -767,7 +767,7 @@
         0,
         255
       ],
-      "sha256": "4245aa7961f6c21f33ea534df7698078b8a70d9ab9319b3107f6e13b9871b70f"
+      "sha256": "7bf98e6ff51d0a44039f3217cc729be8ec3bec56af4f713d19a02d9e84f711b6"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/buttons/btn_home_start.png",
@@ -783,7 +783,7 @@
         0,
         255
       ],
-      "sha256": "03d0d5a54e1a2f5256095734cce1a939f442d503759dfe04f7a90d94f6c21578"
+      "sha256": "f49677cd4db552d9858b70a8256e73bf87c8c6381cb17c8bbd98e2bb71aca777"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_navigation.png",
@@ -799,7 +799,7 @@
         0,
         255
       ],
-      "sha256": "daf339c9f09c25ee3bd396f95599afa5445509b76cfca5bd7cf84cf254f5efb8"
+      "sha256": "36c56cc002a184abd91a616743a121dc5a1f7f374c5c4763a095daec8233aee9"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_top.png",
@@ -815,7 +815,7 @@
         60,
         168
       ],
-      "sha256": "6784bdb7ef728d5123ad6e8bbb26afdcdc1ef32045042e7a7ff44060d465fd10"
+      "sha256": "f945ef9a3067919df1791a1b07664ff09c85a0630aac493cdfddbfc16c5b7533"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_dividers.png",
@@ -831,7 +831,7 @@
         0,
         245
       ],
-      "sha256": "88e355537777e0c15d5480af6b5b16b63dfcf6febf389744a2c3d8966886dcd8"
+      "sha256": "bf2a2552d3226fa5bf1f66e3c4f2b0e4697cb6342a89bff31863ec86253a4a5b"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_header.png",
@@ -847,7 +847,7 @@
         0,
         255
       ],
-      "sha256": "b12d62154f48fee0246767a59fb54ce3b3aafc6659a5d908c52732e38343e7e5"
+      "sha256": "da5b887dabf4501b312db1de6968c49f195e88f83607241985776ac9a92b5a27"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_header.png",
@@ -863,7 +863,7 @@
         0,
         255
       ],
-      "sha256": "a511902e22863a26fd28dcc164b90978e80aa3dfa1028a92193046f9076ae69f"
+      "sha256": "20048ccbf820ee73dfacc246d0437211ef40ab9b39673c7d51a3bccd626cfbd0"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_header.png",
@@ -879,7 +879,7 @@
         0,
         255
       ],
-      "sha256": "6f8f5e30d016831220c559b7215ce9efcc0ffe435f808fd96a59845334d778c1"
+      "sha256": "0d04b6a199a791efe779e39a1b045efcfc7b417bb82a43d59ebfd6fdea4c86e6"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/buttons/btn_signin_claim.png",
@@ -895,7 +895,7 @@
         0,
         255
       ],
-      "sha256": "729fbb8d67b84258877d87306e936ec511e3a9b23e1192a942d94418ce4b4640"
+      "sha256": "adce656c09f60c286f7d97e0e8d6f87dd0e7276f6cf7a611d1dcd7f72bc9e5d2"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/buttons/btn_subscribe_claim.png",
@@ -911,7 +911,7 @@
         0,
         255
       ],
-      "sha256": "8539fc47e9f61a668c9744b1dfd423a0e5636ee6da1463681aa397ceaa1f87eb"
+      "sha256": "c47b8e9640f46077751dad59a0307c2dde647dae187cb5c3a5cd3248072efd4a"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_primary.png",
@@ -927,7 +927,7 @@
         0,
         255
       ],
-      "sha256": "57dd9a2ae0f8921db0ed00fed63f92c99391a521e8479052aef000b79b5e4d1d"
+      "sha256": "e326c2008649d4cb10f89d383942ed55fee45480c1cbcab3f5db6c124577e349"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_secondary.png",
@@ -943,7 +943,7 @@
         0,
         255
       ],
-      "sha256": "4b9e42ed386dd115e85b98638c49b7bc5d8e0e5b05f9983e70128b0cebb9e012"
+      "sha256": "931357612b18449a171d46556ee08ef0cf2ff918b2ba5b4d32c6570db112bd7b"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_navigation.png",
@@ -959,7 +959,7 @@
         0,
         255
       ],
-      "sha256": "21e09d134d6cc9105cd95214045561dbc1e81403de68d996f8ab187235773286"
+      "sha256": "80235add413c9e08b09a830ad1d43b259b12c35f7f245c05aee4227096588ca3"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_track.png",
@@ -975,7 +975,7 @@
         0,
         255
       ],
-      "sha256": "48325b6d57ce3b4d1fa4a437395459d65fe33d79eeaec5435eccd6404f390447"
+      "sha256": "97a0b22a95755cdb90b56879631e2fac6a0b82654eb657c7d5d7f9ca9eab75ff"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_fill.png",
@@ -991,7 +991,7 @@
         160,
         255
       ],
-      "sha256": "38e1c522999a1530611c541c7771220cf53a3d5e654ae145e1fe8b6ed3de663b"
+      "sha256": "86d5bfa7dd147c8241595e642a0b23e95261fc8bca75dbdc2c909f8837b68cbf"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_selected.png",
@@ -1007,7 +1007,7 @@
         0,
         255
       ],
-      "sha256": "3340d6b256a3a4156a237a6daa36f2e3b397fd80e00b272daba976e2608f60d4"
+      "sha256": "fdd4afa38e6dce33d180b5cea54d208b9cdfa8d9903f2e7e33a6a9d9985341ff"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_unselected.png",
@@ -1023,7 +1023,7 @@
         0,
         255
       ],
-      "sha256": "d184eec3822b450de6afc10403502028630f9318ddd2629ba64ab16b9bc3421f"
+      "sha256": "ba76fe556120c516d8faa653222c3d45becbeb7f7737d760908b43612f94d7b7"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/decorations/line_collection_tab_underline.png",
@@ -1039,7 +1039,7 @@
         74,
         255
       ],
-      "sha256": "da04eae6ab82593e526f24d4e9547080bad3d50be9c3cd06d6bb23fef71bfe30"
+      "sha256": "2a1304245c39f6403570afd99fa41d20e401616d67786117a7432506fdbecc58"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_previous.png",
@@ -1055,7 +1055,7 @@
         0,
         255
       ],
-      "sha256": "bd2c42dec7329f1158ac8a2f20586b7994336b46c4e285822343d0a20b7fedc6"
+      "sha256": "16ef965c0f8f2bf288e5ea937d41c47de58600a88c270bfb824d6527fbeb23b6"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_next.png",
@@ -1071,7 +1071,7 @@
         0,
         255
       ],
-      "sha256": "799aa6f96207892023bde0bfb419175e282288eb6b23bfc602a73c9c9e9329d6"
+      "sha256": "25bb9423b80a5fa9fa1656a6d9df06c867e5c5af2403a1984907e879d607e2b1"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_unlocked.png",
@@ -1087,7 +1087,7 @@
         0,
         255
       ],
-      "sha256": "462fd1ea93e8ac39a56587b6ad658a9d061e3723e7e764a512b0649a440f9919"
+      "sha256": "b22174e949ef55f03cef599b40323b7b6963769d85e0cf905a129f90cee53cd7"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_locked.png",
@@ -1103,7 +1103,7 @@
         0,
         255
       ],
-      "sha256": "2e210e9c4f54434e7085c0a830a55e4e5e6ba9373c1fc9148a4ffaac119e966d"
+      "sha256": "444cb0076340f912509560ecd5068d088247c7480855051de39ba69104a46f04"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_title.png",
@@ -1119,7 +1119,7 @@
         0,
         255
       ],
-      "sha256": "290a08bbbcb982a43eaf747f8d15edf60117a577e0975792ec3348ed0deea74e"
+      "sha256": "2a162dbd434dcbfafde7801dc03ba9766f17c818146a55d2df022cda41ee58a4"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_note.png",
@@ -1135,7 +1135,7 @@
         0,
         255
       ],
-      "sha256": "9cf902dd7ece05aee81f73b04703d1ff95488c53c1066439b5b82d996a95be9b"
+      "sha256": "3096bd773a456e1d6bf4faf87995c7cc7930f88884ecd5c18ba066ff9f3a2f63"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_day_label.png",
@@ -1151,7 +1151,7 @@
         0,
         255
       ],
-      "sha256": "8e3c20c56f8bd30daf1262591600723770c596958cd5dd58fa450b1329fa535d"
+      "sha256": "aba9ba134c0d58c92541e83cbc4def45c67aefa050d76c5d3fde924d12644be3"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_back.png",
@@ -1231,7 +1231,7 @@
         0,
         255
       ],
-      "sha256": "85799a965c4390ec4592e0d482b6abb83df88604d25136dcfaf847ae09dda2c8"
+      "sha256": "1621f3723b570c2fef7a2014a591d1d1b4d03f40dd277c7a9152aacb8052a265"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_close.png",
@@ -1295,7 +1295,7 @@
         0,
         255
       ],
-      "sha256": "6fa31b8d926bccc7e70c889ffcb4ebbe102114f1476115a515edb9ee41ed3818"
+      "sha256": "142f9480d2d7c35b1f372baefcc87380c99f8cf3f4be00f3b90228d1caadd3b5"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_reward_coins.png",
@@ -1311,7 +1311,7 @@
         0,
         255
       ],
-      "sha256": "518631bea2cde8a58f8efa04fa9dd378ac7cb3ef00b6837a020ec79ffabbe446"
+      "sha256": "ae49b392114308a95f6a9a55b935fac052f21161b27fc72f6c4d75161667d90b"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_today_tag.png",
@@ -1327,7 +1327,7 @@
         0,
         255
       ],
-      "sha256": "f1a44aea118b961df82ed2162a980fbf23860a518c3dda8baf3dbc0549e0707e"
+      "sha256": "692dbb7f2de6b1560ecb9abdfb7a83dce0564a5e889b2132055a6d223abdc319"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_claimed.png",
@@ -1375,7 +1375,7 @@
         0,
         255
       ],
-      "sha256": "45c4c391d480ce975554e0d4356ad794bd9a0e16ba9aa7910aa6fe62f3f691d3"
+      "sha256": "7ba229644b0173adae391e9b98eb8f095ba44b21f6b965fce67c45d3dddb6daf"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_help.png",
@@ -1407,7 +1407,7 @@
         0,
         255
       ],
-      "sha256": "8a6124fcd3ffee87d1dd9f6498a92850cd73b8378c4a8d332702f1916f88a228"
+      "sha256": "14bfc018f42b67c2b85a996c473c9ffcc66454200701e30974250fd67924722e"
     },
     {
       "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_temple_key.png",
@@ -1423,7 +1423,7 @@
         0,
         255
       ],
-      "sha256": "ad4ca1540b18f4a5054ceb64a843223b1ad79f7ea486c0a96e24b2a8d10fd84b"
+      "sha256": "0da07daa2d88f1cd7e332f0e7f706ab8ff3647a816e28038a2d829bde9024ce7"
     }
   ],
   "preserved": "original dimensions, meta UUIDs, authored prefab geometry and text bindings",

@@ -1,0 +1,2694 @@
+{
+  "pngCount": 172,
+  "jpgBackgroundCount": 6,
+  "beforeBytes": 27753800,
+  "afterBytes": 16450015,
+  "jpegPreset": {
+    "backgrounds": {
+      "assets/bundles/LevelPart/level-livestream/textures/backgrounds/直播客厅_背景.png": "assets/bundles/LevelPart/level-livestream/textures/backgrounds/直播客厅_背景.jpg",
+      "assets/bundles/LevelPart/level-restaurant/textures/backgrounds/打烊餐馆_空场景.png": "assets/bundles/LevelPart/level-restaurant/textures/backgrounds/打烊餐馆_空场景.jpg",
+      "assets/bundles/LevelPart/level-warehouse/textures/shared/backgrounds/空房背景.png": "assets/bundles/LevelPart/level-warehouse/textures/shared/backgrounds/空房背景.jpg",
+      "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.png": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.jpg",
+      "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.png": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.jpg",
+      "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.png": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.jpg"
+    },
+    "jpegPreset": "high",
+    "jpegEncoder": "Pillow/libjpeg; Photoshop-compatible High tables, not native Photoshop export",
+    "requestedPhotoshopQuality": 8,
+    "png": "lossless optimize level 9"
+  },
+  "assets": [
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/01_recite.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/01_recite.png",
+      "uuid": "1d3405fe-427b-5fd9-95e0-f37c388cd3ff",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 235142,
+      "afterBytes": 235142,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "a93e99405a91318c58a7b8522193064a25b1cc0959269ce0b4738c4c0331b7a9"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/02_confused.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/02_confused.png",
+      "uuid": "606d61eb-fac4-5b81-9d13-b975813bd055",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 227558,
+      "afterBytes": 227558,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0c98ead8cc195b88f760dd6e5b1983b3d42a9cc8e40602e1be446eed39b8ce75"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/03_stop.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/03_stop.png",
+      "uuid": "5cc1b56f-b5ad-5894-97c4-2e8cc22e19ec",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 233347,
+      "afterBytes": 233347,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "3ee5e1c0cf8b05cc64c1c8c76a8564bd1223111e02b74cc3e687c4d49c5f5ce2"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/04_read_rulebook.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/04_read_rulebook.png",
+      "uuid": "430b81d2-36d8-5d50-b932-ddaed285ba22",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 240571,
+      "afterBytes": 240571,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e62c1af7e64c628ac6f304044dbac7bbc059624f0f9aeeca8813ab8e049c6dd8"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/05_panic.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/05_panic.png",
+      "uuid": "7fc507c4-8c55-524c-bb3a-a40ad9918c5a",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 218715,
+      "afterBytes": 218715,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "c5b20b0cafd666faaa56785949405656798c3a9f8664ff180ee2b2729142a95f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/06_tissue.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/06_tissue.png",
+      "uuid": "5ea8e5b5-ada5-5d1a-8136-72811fe76a49",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 234961,
+      "afterBytes": 234961,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "d7b6363c0c3949b8d03d9c770c9977c5e2b13c29224d02b1f8708162ce81cb9f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/07_encourage.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/07_encourage.png",
+      "uuid": "c1fcf6a4-f0b7-5fb4-90f7-8a1f34071e5b",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 219192,
+      "afterBytes": 219192,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "3e562c88a44db0cba6a6bd8db3ca5dcaca8b2053923b079efe0be7060c3a7a43"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/08_stamp.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/bull-head/expressions/08_stamp.png",
+      "uuid": "c792bb67-4f59-564b-9868-4031bebbea2d",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 220433,
+      "afterBytes": 220433,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "a3e24645f922a86eadb920f476ec9d6b42e7c1347ebe9323a3266b9a137f8b13"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/01_hungry.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/01_hungry.png",
+      "uuid": "d948a45b-ddc6-5e58-866c-7dcad5b6264f",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 217468,
+      "afterBytes": 217468,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "f632c8b44bfa9000917b7d80385fcb27cc11050e70914e5da5f2fb6b05fc7c63"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/02_wave.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/02_wave.png",
+      "uuid": "b507a01b-60a5-5e81-aa0b-50e41fe93dfa",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 215062,
+      "afterBytes": 215062,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "8c93328bcaa06509e44471dce0a5a0a44da52bedf35155a73dbab873f1948012"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/03_scolded.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/03_scolded.png",
+      "uuid": "378855d5-3d84-5eba-847b-dfbad93f0517",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 203689,
+      "afterBytes": 203689,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "a6f6f09b024e15858c77b2dbbe1a061d254408b1d01e06c043d9e337c78c83ac"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/04_sleepy.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/04_sleepy.png",
+      "uuid": "1d7eeab6-938e-5a37-ad70-f4891cc1d4ec",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 207372,
+      "afterBytes": 207372,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "872339a2860400bfd6cf69e021e71c7bef466f0d33b7ac4de6f75b7c2f1bbeb0"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/05_smug.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/05_smug.png",
+      "uuid": "760c32c3-1f5c-5de9-bbf5-080304a35661",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 218928,
+      "afterBytes": 218928,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e207bf7360c0164424f4fe48c0bc5190a6cc2f21b1964804c24d66cc40d612d0"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/06_disdain.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/06_disdain.png",
+      "uuid": "09da4739-970f-57b8-91a9-f3a68cf998a5",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 194366,
+      "afterBytes": 194366,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b448172654bfc0f21a3422a17ec94e21140395953210fcd0b930b9fedb462810"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/07_peek_box.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/07_peek_box.png",
+      "uuid": "b5d3d9d6-e4ac-5d79-b64d-3304a0b5b6af",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 221030,
+      "afterBytes": 221030,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "2460a9576829fa31f8033eb3ef4c4b296396b11efdd7c370c72a106dc1b84fef"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/08_scared.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/ghost-service/expressions/08_scared.png",
+      "uuid": "4f5a7a33-463a-5699-8535-39b8e0ebd424",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 225336,
+      "afterBytes": 225336,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "40f70295d2bc44ea41e3f41aff0574fb2c58a5a91e447353024f7a1ab6462681"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/01_helping.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/01_helping.png",
+      "uuid": "8eb44d59-e72d-5aa7-a2d2-6d2b8bb287e3",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 219871,
+      "afterBytes": 219871,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "dc22ae1b8e656251934911d273dbccf4bea97f3d1191745881d9b8a35b95a9ff"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/02_fist.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/02_fist.png",
+      "uuid": "7a15be99-1bb0-5e1f-b693-42b15ea122fe",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 210860,
+      "afterBytes": 210860,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "d774bf965bad5fce39991149a8fd22769ff368c728276b89feb1aaaaf7d34c22"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/03_scratch_head.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/03_scratch_head.png",
+      "uuid": "7a523c42-de53-58c3-9fe7-182b127b70d2",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 215721,
+      "afterBytes": 215721,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "4cfa542e1f89ba41db759e31a95077b7ac8f3ef04a0f111e5f456af8ea313d34"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/04_stifled_laugh.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/04_stifled_laugh.png",
+      "uuid": "088cd541-a474-5f81-926f-6f1db4d9bd0b",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 209802,
+      "afterBytes": 209802,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "1c7a3f00652baaedc9e44b697588971710d2720dbd82026aec9d8e1706bbc97c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/05_shock.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/05_shock.png",
+      "uuid": "58e7a1b8-dc06-539f-9786-7df76d9037f4",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 230639,
+      "afterBytes": 230639,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0204834fa7e9c19e440b8657615b239533012a9a8c5bbae2e7a086a746de68f2"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/06_thumbs_up.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/06_thumbs_up.png",
+      "uuid": "1f17d600-9277-535f-917d-3da19bef5950",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 214337,
+      "afterBytes": 214337,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "3c1b90fe023e76b18c793c1b3d10ecf7b56c7dd26cb936576e9ef7726e44399b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/07_eavesdrop.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/07_eavesdrop.png",
+      "uuid": "68767534-e19e-5546-8203-3d9ec04f234e",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 222052,
+      "afterBytes": 222052,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "d28551ed13e20383759059ac5cbe671a22bea633bcdb021b13df82f2a2845352"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/08_facepalm.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/horse-face/expressions/08_facepalm.png",
+      "uuid": "fd33a148-1b89-59c6-9dec-737196367a6b",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 211140,
+      "afterBytes": 211140,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "ab6907b48195efd30e166ace8b2fe63aaf2a94e6fe3fde1342e5659914f0e3c9"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/01_shrug.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/01_shrug.png",
+      "uuid": "a8f4257d-e480-5f97-9c38-3069b582d5c2",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 227696,
+      "afterBytes": 227696,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e8f12996d9525f37bd2d296056f2147c7fc6759858c4487bb2a0fdff65bd755c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/02_tear.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/02_tear.png",
+      "uuid": "60d803f4-be2f-5d26-9341-4c140d3eef7d",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 214360,
+      "afterBytes": 214360,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "5b202654bb00e2e892513fa1ec061b3d99abf6acc377c069533d8beddb2c04d8"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/03_check_order.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/03_check_order.png",
+      "uuid": "faa9da4f-69a0-58c2-90a9-25367308e207",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 204397,
+      "afterBytes": 204397,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "9e1690c7147086e04526f880a273c789bbc06c215c34acc53cc2fe66c1ed6213"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/04_point_self.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/04_point_self.png",
+      "uuid": "ed7d3792-e4f9-5549-a36e-255844076459",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 216426,
+      "afterBytes": 216426,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "076e6ddaf1f192b99652d8c0ea32b9b20672134d6ca69f07aee077014413c330"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/05_awkward.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/05_awkward.png",
+      "uuid": "d6d647f7-961b-5a10-9f0a-42891126b38b",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 216559,
+      "afterBytes": 216559,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "ec4e84e2fcf8d0cfde8bcb7b34d53c3f6aabd6d5bd83a8de6c1355680793c2bf"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/06_surprised.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/06_surprised.png",
+      "uuid": "25f60c62-4573-5a7e-aad6-0335d849baa7",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 226984,
+      "afterBytes": 226984,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "4eab00d58fa6c84e080b28e8153b0cbd7df80d7f0d40f1dd7d77ae8562a5e2b8"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/07_happy.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/07_happy.png",
+      "uuid": "135f1abc-4965-5af3-b94a-1d7af2c0d218",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 224698,
+      "afterBytes": 224698,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "bf8beae2ff14ccef8e528ed497ca5a75051bafa22028c6d96c939122c2c9edb9"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/expressions/08_ready.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/expressions/08_ready.png",
+      "uuid": "f93f2a4c-e7e8-50fa-9a56-05e713da2d05",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 211045,
+      "afterBytes": 211045,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b0db9fa16fb5df272d51beba2caf7dd9f4e14987eb6cdab35d19b883baa7b9c9"
+    },
+    {
+      "before": "assets/bundles/Main_UI/characters/textures/player/portraits/default.png",
+      "asset": "assets/bundles/Main_UI/characters/textures/player/portraits/default.png",
+      "uuid": "5caa008c-348f-5ba8-ac40-677c21a306d9",
+      "size": [
+        512,
+        512
+      ],
+      "beforeBytes": 213574,
+      "afterBytes": 213574,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "2416644b9aa9fc6be3997e0e0a5075e821169e7a4de0c7f8774b763496bac029"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_fill.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_fill.png",
+      "uuid": "3e12435d-7af3-56dd-b170-87e159f5a06b",
+      "size": [
+        88,
+        26
+      ],
+      "beforeBytes": 2936,
+      "afterBytes": 2732,
+      "savedBytes": 204,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "86d5bfa7dd147c8241595e642a0b23e95261fc8bca75dbdc2c909f8837b68cbf"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_track.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/bars/bar_collection_progress_track.png",
+      "uuid": "868e14e5-f5d8-5788-a0f1-95b7d01513eb",
+      "size": [
+        357,
+        30
+      ],
+      "beforeBytes": 13292,
+      "afterBytes": 12596,
+      "savedBytes": 696,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "97a0b22a95755cdb90b56879631e2fac6a0b82654eb657c7d5d7f9ca9eab75ff"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/cards/card_collection_relic.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/cards/card_collection_relic.png",
+      "uuid": "e0fd5cc0-9fbf-5915-a095-126c991940af",
+      "size": [
+        226,
+        259
+      ],
+      "beforeBytes": 89317,
+      "afterBytes": 86323,
+      "savedBytes": 2994,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "5e274f9ce372fb455a774c8624cab989b778a89949c548025f9656ae470bb168"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/decorations/line_collection_tab_underline.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/decorations/line_collection_tab_underline.png",
+      "uuid": "b83ab087-5fc1-5446-b3b9-26224e4f1cb4",
+      "size": [
+        169,
+        7
+      ],
+      "beforeBytes": 1963,
+      "afterBytes": 1774,
+      "savedBytes": 189,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "2a1304245c39f6403570afd99fa41d20e401616d67786117a7432506fdbecc58"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_back.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_back.png",
+      "uuid": "b58dd241-152b-56eb-8707-c93828a14c35",
+      "size": [
+        72,
+        64
+      ],
+      "beforeBytes": 8226,
+      "afterBytes": 8226,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "57648f2797c699fa77f02c0b666f73738044e41f275ac8ab45b8a26b9a1c352c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_bell.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_bell.png",
+      "uuid": "1537b713-d7ce-5f86-af8b-876085a5c77e",
+      "size": [
+        157,
+        145
+      ],
+      "beforeBytes": 35110,
+      "afterBytes": 34721,
+      "savedBytes": 389,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "54640aa41ab0b4c4fd59d7976852514c9c3b9222e1aa77c1f9cd245626bc1d9c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_camera.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_camera.png",
+      "uuid": "7078eb0d-d677-5976-8a5c-f2f5266aa493",
+      "size": [
+        173,
+        101
+      ],
+      "beforeBytes": 38699,
+      "afterBytes": 38699,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "c54eee211e87ff82c7209e07b0799c4bfe35d67b2216c9ecb0e6fe64b307b63a"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_collected.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_collected.png",
+      "uuid": "fc1b12a6-aadd-566e-a57b-ac7f0a29f7a1",
+      "size": [
+        44,
+        36
+      ],
+      "beforeBytes": 2773,
+      "afterBytes": 2773,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "643288cbe36ac65f1c9c4deee399b3e46219fa276cc4f441924b22be082b3d53"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_comb.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_comb.png",
+      "uuid": "a1709239-8269-57b2-bae7-1168e61687fa",
+      "size": [
+        169,
+        108
+      ],
+      "beforeBytes": 38252,
+      "afterBytes": 37985,
+      "savedBytes": 267,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "8357d26c53894a260a65eec76890ec225966d22379496e14c0b36d745df7a196"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_cup.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_cup.png",
+      "uuid": "dea5d3ed-8b3e-542e-9851-68e2b5d6a760",
+      "size": [
+        145,
+        122
+      ],
+      "beforeBytes": 35005,
+      "afterBytes": 34565,
+      "savedBytes": 440,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "ae329e1f623bc7a9c166d3597539ea2c4e5dfa21efcacc7735ce4f825240e9e0"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_feeder.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_feeder.png",
+      "uuid": "0e338933-9d87-50f0-8346-57e82a7d22bc",
+      "size": [
+        138,
+        170
+      ],
+      "beforeBytes": 45902,
+      "afterBytes": 45494,
+      "savedBytes": 408,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "14bfc018f42b67c2b85a996c473c9ffcc66454200701e30974250fd67924722e"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_locked.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_locked.png",
+      "uuid": "35ce0e7b-6e72-5af3-9651-2dee27d49ef3",
+      "size": [
+        29,
+        35
+      ],
+      "beforeBytes": 2714,
+      "afterBytes": 2714,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "35cb83b5d0651a5527ff2d2967598297dee431df2f595f4a133ba9c9848f3055"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_lunchbox.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_lunchbox.png",
+      "uuid": "532158be-6bab-56d0-a42e-f5cab835f703",
+      "size": [
+        155,
+        130
+      ],
+      "beforeBytes": 45055,
+      "afterBytes": 44798,
+      "savedBytes": 257,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e452bf53ea8fe104af34602b628254b64ed30963776cc607ba0c6cb718e0fb6f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_scarf.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_scarf.png",
+      "uuid": "b12e17ec-c8ca-5957-81f4-c7515f3c13e7",
+      "size": [
+        176,
+        137
+      ],
+      "beforeBytes": 44741,
+      "afterBytes": 44062,
+      "savedBytes": 679,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "18b527ff49bbc88cfde3668837fbfa8afa186e5105966035d92520bcc5b6d845"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_shoes.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_shoes.png",
+      "uuid": "ae51414a-cdc0-5568-8ab2-94026f867265",
+      "size": [
+        169,
+        117
+      ],
+      "beforeBytes": 39313,
+      "afterBytes": 39313,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "669b244004f289942b4a0262ddd850f78506357a1e0946a7b4dedcb52623c4cf"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_temple_key.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_temple_key.png",
+      "uuid": "f5261549-dfb7-5a08-b786-5af29a39a995",
+      "size": [
+        159,
+        170
+      ],
+      "beforeBytes": 35458,
+      "afterBytes": 34892,
+      "savedBytes": 566,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0da07daa2d88f1cd7e332f0e7f706ab8ff3647a816e28038a2d829bde9024ce7"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_ticket.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_ticket.png",
+      "uuid": "fa183646-3620-52c4-ab63-84e216a90b35",
+      "size": [
+        187,
+        121
+      ],
+      "beforeBytes": 46210,
+      "afterBytes": 46157,
+      "savedBytes": 53,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "5b9f53773230f1c6c22384d7e80dcc90bb975a08139e3d6cb639bdc6db65185b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_tiger.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_tiger.png",
+      "uuid": "07295364-17ed-5bf1-9dfe-942ab9f0ebee",
+      "size": [
+        153,
+        121
+      ],
+      "beforeBytes": 41965,
+      "afterBytes": 41468,
+      "savedBytes": 497,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "10f5f032f663c27ab1f4c54231addb7f5ed86bebfb835857563bfc19746b19dd"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_umbrella.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/icons/icon_collection_umbrella.png",
+      "uuid": "0b4e8992-9c12-57ed-a212-a84bb4469dfc",
+      "size": [
+        178,
+        150
+      ],
+      "beforeBytes": 44641,
+      "afterBytes": 44256,
+      "savedBytes": 385,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "38a4f8e863744e1ef4cc38aa7e0812a927a9e47ceebb1e3b63d16d28317d1dea"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/illustrations/illustration_collection_keepsakes_box.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/illustrations/illustration_collection_keepsakes_box.png",
+      "uuid": "d0cd8cdc-40bb-5db9-af17-54fdbadac199",
+      "size": [
+        155,
+        124
+      ],
+      "beforeBytes": 37913,
+      "afterBytes": 37651,
+      "savedBytes": 262,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "48635650a4506e3d70bcbab605f3dc0ea72345b62d6492123a5a4f75de0f2b7e"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_navigation.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_navigation.png",
+      "uuid": "b8badc9c-5831-50fd-9a9b-7a176b1da828",
+      "size": [
+        750,
+        113
+      ],
+      "beforeBytes": 90167,
+      "afterBytes": 84211,
+      "savedBytes": 5956,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "80235add413c9e08b09a830ad1d43b259b12c35f7f245c05aee4227096588ca3"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_paper.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/panels/panel_collection_paper.png",
+      "uuid": "20f90859-d099-5de8-9f2b-762c8f2f6899",
+      "size": [
+        733,
+        1223
+      ],
+      "beforeBytes": 847565,
+      "afterBytes": 779754,
+      "savedBytes": 67811,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "6f09336fa2601fa058e7640b0820437cfa7716f3a1c895fdd7a3d1a5d8d462b5"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_selected.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_selected.png",
+      "uuid": "ac617f1e-f079-55ce-af6d-4d761c771230",
+      "size": [
+        239,
+        90
+      ],
+      "beforeBytes": 30612,
+      "afterBytes": 29219,
+      "savedBytes": 1393,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "fdd4afa38e6dce33d180b5cea54d208b9cdfa8d9903f2e7e33a6a9d9985341ff"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_unselected.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/tabs/tab_collection_unselected.png",
+      "uuid": "819e023e-b61b-5e8b-9681-444af6902724",
+      "size": [
+        226,
+        72
+      ],
+      "beforeBytes": 25529,
+      "afterBytes": 24884,
+      "savedBytes": 645,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "ba76fe556120c516d8faa653222c3d45becbeb7f7737d760908b43612f94d7b7"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/buttons/btn_home_start.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/buttons/btn_home_start.png",
+      "uuid": "235d7d94-20d7-5dc6-acfb-45f7dc2b1ace",
+      "size": [
+        521,
+        156
+      ],
+      "beforeBytes": 135869,
+      "afterBytes": 126881,
+      "savedBytes": 8988,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "f49677cd4db552d9858b70a8256e73bf87c8c6381cb17c8bbd98e2bb71aca777"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_ghost_mover.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_ghost_mover.png",
+      "uuid": "ee7b6615-4570-5135-81b2-827b992d70e8",
+      "size": [
+        232,
+        410
+      ],
+      "beforeBytes": 147926,
+      "afterBytes": 145582,
+      "savedBytes": 2344,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "090435925de29c11eecadbf48c7b881b9fdf6f2d431c909e88d332318b041b11"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_player.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/characters/character_home_player.png",
+      "uuid": "43244224-6608-5b48-b02e-37dcd9c06c1f",
+      "size": [
+        312,
+        466
+      ],
+      "beforeBytes": 204071,
+      "afterBytes": 201338,
+      "savedBytes": 2733,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "7603556cdc124a656577ee3d936ec020c70c7d57f3da75bfeda824927f5fe630"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_name_underline.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_name_underline.png",
+      "uuid": "4bdde4c6-e2bc-523f-bd8b-982ed8ad4cf7",
+      "size": [
+        271,
+        3
+      ],
+      "beforeBytes": 1915,
+      "afterBytes": 1898,
+      "savedBytes": 17,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "2475363a667affc6773765739978807467d71c55e8d3ab7cfccc5d4a7383207f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_dividers.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_dividers.png",
+      "uuid": "68df1cbe-802c-5601-9f25-e17fa461c72d",
+      "size": [
+        401,
+        193
+      ],
+      "beforeBytes": 7383,
+      "afterBytes": 6755,
+      "savedBytes": 628,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "bf2a2552d3226fa5bf1f66e3c4f2b0e4697cb6342a89bff31863ec86253a4a5b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_top.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_navigation_top.png",
+      "uuid": "fc7da6c9-1b39-583d-9571-9fea544c5220",
+      "size": [
+        750,
+        2
+      ],
+      "beforeBytes": 2679,
+      "afterBytes": 2477,
+      "savedBytes": 202,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "f945ef9a3067919df1791a1b07664ff09c85a0630aac493cdfddbfc16c5b7533"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_status_dividers.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/decorations/line_home_status_dividers.png",
+      "uuid": "d543fa89-2b6b-546a-8629-882723239c8e",
+      "size": [
+        295,
+        53
+      ],
+      "beforeBytes": 1737,
+      "afterBytes": 1625,
+      "savedBytes": 112,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "2b179571bd618c22a87d0291add019129887c515811760acea17828686ea0a37"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/effects/fx_home_player_shadow.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/effects/fx_home_player_shadow.png",
+      "uuid": "e7775b1f-409d-587d-9404-0eabe17ffce4",
+      "size": [
+        409,
+        71
+      ],
+      "beforeBytes": 20211,
+      "afterBytes": 19789,
+      "savedBytes": 422,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "246d2313aed993cd3de31b6377f0963ce5f3fcfecd941db112e71bbc99737725"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_calendar.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_calendar.png",
+      "uuid": "e898e49e-6cf5-541d-b543-a25fde889d19",
+      "size": [
+        111,
+        111
+      ],
+      "beforeBytes": 24714,
+      "afterBytes": 24370,
+      "savedBytes": 344,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "fe1bc905779bafd4cfbfbe221ea723ed6e1e977e399f06bde1c4f02edab7b31a"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_coin.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_coin.png",
+      "uuid": "78e5bd0a-7111-5c0a-89d4-09e75dbc47b9",
+      "size": [
+        61,
+        61
+      ],
+      "beforeBytes": 9056,
+      "afterBytes": 8985,
+      "savedBytes": 71,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "9f4935120100c77a97ceb101a78b333a4a87482192fd958683191b858e2743cb"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_favorite.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_favorite.png",
+      "uuid": "f0cc83c9-75fc-55e1-bd6f-3322c7bfc00b",
+      "size": [
+        114,
+        105
+      ],
+      "beforeBytes": 17221,
+      "afterBytes": 16971,
+      "savedBytes": 250,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "383c94a71a6527f017c5d1422f4404cfc83d0dc8a76ae57a02303e2bc5af6d41"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_level_map.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_level_map.png",
+      "uuid": "ca40758b-b7a7-587c-adc8-2cdcc3deeeb9",
+      "size": [
+        186,
+        147
+      ],
+      "beforeBytes": 47826,
+      "afterBytes": 47299,
+      "savedBytes": 527,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "d779bbdbb5790e6df00499f13c64ef05f8088d6060009564bce20bee4cc6a98e"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_ranking_trophy.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_ranking_trophy.png",
+      "uuid": "30510011-2a05-51b3-a899-a653496da460",
+      "size": [
+        199,
+        145
+      ],
+      "beforeBytes": 54430,
+      "afterBytes": 53349,
+      "savedBytes": 1081,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "6b72edd29bd7ec7650383488847b2a7df4dc65637a5749b453dfb433583c8ac1"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_relic_chest.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_relic_chest.png",
+      "uuid": "ee61e850-9d77-515b-9bee-f1b67bc88748",
+      "size": [
+        193,
+        147
+      ],
+      "beforeBytes": 52744,
+      "afterBytes": 52665,
+      "savedBytes": 79,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "7599e14a1fa431722c3e73ecf8556e62fbda6e7fcebb55b58f11c83b146e4d1b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_settings.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_settings.png",
+      "uuid": "106d0a97-5614-5173-b67c-d46555304f1c",
+      "size": [
+        68,
+        71
+      ],
+      "beforeBytes": 10019,
+      "afterBytes": 10019,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0df4db7755934a2630f2871c0f2f9dff9a2d36fb6a62d652128277550d748702"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_share.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_share.png",
+      "uuid": "5b5b6e62-23dc-5f2a-94e3-990541689c72",
+      "size": [
+        99,
+        99
+      ],
+      "beforeBytes": 13920,
+      "afterBytes": 13831,
+      "savedBytes": 89,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "663010588ce0cc01034db7c1a03ccdc81dfddada81b95890f38bda453bef03fe"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_subscribe_gift.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/icons/icon_home_subscribe_gift.png",
+      "uuid": "3a698a54-77bc-5a08-9fcd-af057c071d2f",
+      "size": [
+        123,
+        121
+      ],
+      "beforeBytes": 30164,
+      "afterBytes": 29640,
+      "savedBytes": 524,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "d27e8905eba3b282bbdb48a488f481d4501b1bfd32a076c5bd6ced34e825e38b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_navigation.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_navigation.png",
+      "uuid": "803ad4c7-b575-588a-943c-ffc930d40ccf",
+      "size": [
+        750,
+        149
+      ],
+      "beforeBytes": 127378,
+      "afterBytes": 120152,
+      "savedBytes": 7226,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "36c56cc002a184abd91a616743a121dc5a1f7f374c5c4763a095daec8233aee9"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_stage_title.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_stage_title.png",
+      "uuid": "85508919-82f5-5c53-9577-8bc062d5d202",
+      "size": [
+        492,
+        80
+      ],
+      "beforeBytes": 65651,
+      "afterBytes": 61554,
+      "savedBytes": 4097,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "7bf98e6ff51d0a44039f3217cc729be8ec3bec56af4f713d19a02d9e84f711b6"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_status.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/panels/panel_home_status.png",
+      "uuid": "6bc60161-b137-5e7b-85cd-682dc58261ab",
+      "size": [
+        427,
+        51
+      ],
+      "beforeBytes": 30818,
+      "afterBytes": 29186,
+      "savedBytes": 1632,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "cc5c18a3807a4e3be956f462d1367cbe1402c7d47b93107cc59ae652c5154bcb"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/portraits/portrait_home_player.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/portraits/portrait_home_player.png",
+      "uuid": "52664893-aeb9-5041-bb8d-d8a9da4d679c",
+      "size": [
+        223,
+        222
+      ],
+      "beforeBytes": 89588,
+      "afterBytes": 89262,
+      "savedBytes": 326,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b573b617f6ead9a5c3f860f75e4852b7840a10bb7f9222ab85f95e3185f02000"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_next.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_next.png",
+      "uuid": "2d615f55-08cf-5c1f-a4d0-b33a5b4f292d",
+      "size": [
+        257,
+        90
+      ],
+      "beforeBytes": 36281,
+      "afterBytes": 34581,
+      "savedBytes": 1700,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "25bb9423b80a5fa9fa1656a6d9df06c867e5c5af2403a1984907e879d607e2b1"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_previous.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/buttons/btn_levels_previous.png",
+      "uuid": "26c107cb-81ee-5cba-832b-42ca3bb6b514",
+      "size": [
+        257,
+        90
+      ],
+      "beforeBytes": 37457,
+      "afterBytes": 36459,
+      "savedBytes": 998,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "16ef965c0f8f2bf288e5ea937d41c47de58600a88c270bfb824d6527fbeb23b6"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_locked.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_locked.png",
+      "uuid": "c4e6936e-e1e5-5e62-b8f6-e8855ac64589",
+      "size": [
+        259,
+        251
+      ],
+      "beforeBytes": 100051,
+      "afterBytes": 97024,
+      "savedBytes": 3027,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "4b47ae3afe31f5736eb8c8432c81916aad7e7a6334085370938ea8ef097a490f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_unlocked.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/cards/card_levels_unlocked.png",
+      "uuid": "ffc18a87-a100-52f4-8205-a86d94508979",
+      "size": [
+        259,
+        251
+      ],
+      "beforeBytes": 104645,
+      "afterBytes": 101578,
+      "savedBytes": 3067,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "98eea3e3b80681f5074ccfb8fa4da0c8602102a9f45d2d22208d7fbb516fc39a"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_back.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_back.png",
+      "uuid": "afb51a4f-d7da-521c-bd81-b25219a94ea0",
+      "size": [
+        70,
+        59
+      ],
+      "beforeBytes": 7202,
+      "afterBytes": 7202,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "dbbbc26fc3297e0f733f68b2601bc7577f9932bc1d04ae68101b9e09c7ccfe47"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_help.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_help.png",
+      "uuid": "767707d6-c74e-511c-a5c3-5c30d3b32708",
+      "size": [
+        54,
+        53
+      ],
+      "beforeBytes": 6841,
+      "afterBytes": 6841,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0d4304e7fb713085bc3ce4b725893d9947c594e839b98cf85f4896727f8325e3"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_locked.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/icons/icon_levels_locked.png",
+      "uuid": "48fc9473-3c44-52c4-b868-697d62cf3c00",
+      "size": [
+        50,
+        60
+      ],
+      "beforeBytes": 6663,
+      "afterBytes": 6663,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "50e4489568f1dd65d2f200651c1ef4d5a0d5f9c1fdf199e1175ea690ecfe8caa"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_locked.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_locked.png",
+      "uuid": "23ccce84-d3ed-552c-becd-d20e9ce30379",
+      "size": [
+        153,
+        58
+      ],
+      "beforeBytes": 13098,
+      "afterBytes": 12480,
+      "savedBytes": 618,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "444cb0076340f912509560ecd5068d088247c7480855051de39ba69104a46f04"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_unlocked.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_label_unlocked.png",
+      "uuid": "af7548a1-0f57-55a8-bb1a-e1e44c0d578a",
+      "size": [
+        153,
+        58
+      ],
+      "beforeBytes": 12368,
+      "afterBytes": 11753,
+      "savedBytes": 615,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b22174e949ef55f03cef599b40323b7b6963769d85e0cf905a129f90cee53cd7"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_title.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/panels/panel_levels_title.png",
+      "uuid": "80c6a710-5a69-5951-8e2d-bc86f4d95776",
+      "size": [
+        430,
+        124
+      ],
+      "beforeBytes": 72955,
+      "afterBytes": 68778,
+      "savedBytes": 4177,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "2a162dbd434dcbfafde7801dc03ba9766f17c818146a55d2df022cda41ee58a4"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_primary.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_primary.png",
+      "uuid": "e491ea57-e5db-520f-9715-0ad3933b7037",
+      "size": [
+        275,
+        84
+      ],
+      "beforeBytes": 41945,
+      "afterBytes": 40480,
+      "savedBytes": 1465,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e326c2008649d4cb10f89d383942ed55fee45480c1cbcab3f5db6c124577e349"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_secondary.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/buttons/btn_message_secondary.png",
+      "uuid": "37189f36-a759-5d0b-a6d2-d8d261c87d37",
+      "size": [
+        250,
+        86
+      ],
+      "beforeBytes": 38188,
+      "afterBytes": 36895,
+      "savedBytes": 1293,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "931357612b18449a171d46556ee08ef0cf2ff918b2ba5b4d32c6570db112bd7b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/message/icons/icon_message_close.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/icons/icon_message_close.png",
+      "uuid": "5309a137-df9a-5f3c-84df-b5c34bf0722a",
+      "size": [
+        55,
+        50
+      ],
+      "beforeBytes": 5879,
+      "afterBytes": 5879,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "9a7539ace49682ca067f6c0613433bc3c7e46f7d53300ce3223888013c563962"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/message/illustrations/illustration_message_lunchbox_notice.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/illustrations/illustration_message_lunchbox_notice.png",
+      "uuid": "7d0a7909-394a-5071-9ac0-3162aa6e2e13",
+      "size": [
+        197,
+        149
+      ],
+      "beforeBytes": 47931,
+      "afterBytes": 47257,
+      "savedBytes": 674,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "fad84eacdd35bdb30295c19a43b0f0ce39d711fc06db6d3167cb265fe297ed79"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_header.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_header.png",
+      "uuid": "fd97f85e-4084-5491-8750-9364a3319348",
+      "size": [
+        636,
+        87
+      ],
+      "beforeBytes": 90183,
+      "afterBytes": 84394,
+      "savedBytes": 5789,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0d04b6a199a791efe779e39a1b045efcfc7b417bb82a43d59ebfd6fdea4c86e6"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_paper.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/message/panels/panel_message_paper.png",
+      "uuid": "8e35f3a1-00b2-52f3-a361-956d648033e5",
+      "size": [
+        595,
+        421
+      ],
+      "beforeBytes": 316030,
+      "afterBytes": 300973,
+      "savedBytes": 15057,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "76b1a0987d3c4a5fd709b3c596ddfdb2394a1a80091a57db11c2634cbaee9e00"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/buttons/btn_settings_continue.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/buttons/btn_settings_continue.png",
+      "uuid": "6f6e72a8-17f0-5f91-9011-f40974751ae1",
+      "size": [
+        273,
+        94
+      ],
+      "beforeBytes": 31495,
+      "afterBytes": 29712,
+      "savedBytes": 1783,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "026483c7a08f001e1275e370a898dad2df88a7d03ef8d635ef513612d6280292"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/buttons/btn_settings_home.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/buttons/btn_settings_home.png",
+      "uuid": "50f22b6c-7099-5a52-a9e6-92b2b53304b2",
+      "size": [
+        258,
+        94
+      ],
+      "beforeBytes": 27837,
+      "afterBytes": 26241,
+      "savedBytes": 1596,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "c71e2aad2c20403716cedc7adc01b91333dcfd2a819735d92f238969304b9381"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_continue.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_continue.png",
+      "uuid": "d088723f-2be4-566e-bf28-02042186380e",
+      "size": [
+        27,
+        37
+      ],
+      "beforeBytes": 2296,
+      "afterBytes": 2287,
+      "savedBytes": 9,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0a8a75b9ed65bc3c925bfc6a745943d5e638cc2999fd7bdf98ab1bca87127f83"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_gear.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_gear.png",
+      "uuid": "1b68f75a-a91c-5af2-8fa3-2056d00c2abf",
+      "size": [
+        52,
+        52
+      ],
+      "beforeBytes": 6252,
+      "afterBytes": 6252,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "aa0a701111a317358ee044a8766c419890104ce3fb29de7fba319bffdbc3922f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_music.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_music.png",
+      "uuid": "40ffbcd5-3814-5829-963e-ee24913bf12d",
+      "size": [
+        54,
+        52
+      ],
+      "beforeBytes": 4315,
+      "afterBytes": 4232,
+      "savedBytes": 83,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e4a4bff3ef06c3341add8b6ff0580c2616c8447abf6220b8f2202ef3c4872b9d"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_sound.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/icons/icon_settings_sound.png",
+      "uuid": "19409ab7-9a20-56e4-8aaa-422a490ebf94",
+      "size": [
+        62,
+        47
+      ],
+      "beforeBytes": 5880,
+      "afterBytes": 5871,
+      "savedBytes": 9,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "2add7cc133ea6ed14f23c5f93c35e467026f698e645adbce58ecf3690538ed36"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/overlays/overlay_settings_dim.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/overlays/overlay_settings_dim.png",
+      "uuid": "70b89577-90e5-53f3-bd50-231839a70f47",
+      "size": [
+        750,
+        1668
+      ],
+      "beforeBytes": 8643,
+      "afterBytes": 7241,
+      "savedBytes": 1402,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b8d26e9d3fe0ea42c0f289de958e519735ae8798b4880438fea6cdc8e8be3d5f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/panels/panel_settings_header.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/panels/panel_settings_header.png",
+      "uuid": "eaf0f5e5-113f-5a62-9775-9c22d41b82d1",
+      "size": [
+        631,
+        92
+      ],
+      "beforeBytes": 73974,
+      "afterBytes": 69900,
+      "savedBytes": 4074,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e0e1c46d05aae08a223131f9ef0d96fe30477b835051d918939872cbab1058bc"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/panels/panel_settings_paper.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/panels/panel_settings_paper.png",
+      "uuid": "f07ddd5a-6de2-5615-981e-2e195064c0d2",
+      "size": [
+        616,
+        570
+      ],
+      "beforeBytes": 398411,
+      "afterBytes": 377711,
+      "savedBytes": 20700,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "1b738e78dbe4004b2c2e85fb0543a9a13263527c465042e09a2b8a8d580460f8"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_off_knob.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_off_knob.png",
+      "uuid": "9f7dd9e1-5d5d-586e-9988-7d97146d7ad4",
+      "size": [
+        52,
+        52
+      ],
+      "beforeBytes": 6108,
+      "afterBytes": 6060,
+      "savedBytes": 48,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "4602683df4d764d8b1295d8ad0a510b86344173b1f25a9c5ffa8adbf15a7594c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_off_track.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_off_track.png",
+      "uuid": "4198dcfb-a70f-5920-8cbf-2a38dd887bb7",
+      "size": [
+        125,
+        60
+      ],
+      "beforeBytes": 7091,
+      "afterBytes": 6899,
+      "savedBytes": 192,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "1c1ad56180d91405fa4dd613e0d4f40756a40a07d9e332a5b85374aa5074ddae"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_on_knob.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_on_knob.png",
+      "uuid": "975a6dc4-14e4-50b2-ae00-d41d8749cf9a",
+      "size": [
+        52,
+        52
+      ],
+      "beforeBytes": 6108,
+      "afterBytes": 6060,
+      "savedBytes": 48,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "4602683df4d764d8b1295d8ad0a510b86344173b1f25a9c5ffa8adbf15a7594c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_on_track.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_music_on_track.png",
+      "uuid": "310774a8-4ba3-5c2e-b6ba-289711cd7604",
+      "size": [
+        125,
+        60
+      ],
+      "beforeBytes": 8339,
+      "afterBytes": 8047,
+      "savedBytes": 292,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "dcfff8cf2540720d5f10bb19dbf721c45d1ae0a883ba9e3889d7a3898812bda3"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_off_knob.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_off_knob.png",
+      "uuid": "bffe0850-6260-51c2-a7b6-11456b672de2",
+      "size": [
+        52,
+        52
+      ],
+      "beforeBytes": 6125,
+      "afterBytes": 6094,
+      "savedBytes": 31,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "812d68dad72a843e42010fe31347e2e68967aeb1b12e04a23042a31d9dec439f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_off_track.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_off_track.png",
+      "uuid": "33bacad0-b2e9-5177-a50a-6eb7cef6fb9a",
+      "size": [
+        125,
+        60
+      ],
+      "beforeBytes": 7141,
+      "afterBytes": 6958,
+      "savedBytes": 183,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "1b68a0cb103344f2a1d8f7d81c1fd390767e7295b7ea855b136cc3fceb69576c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_on_knob.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_on_knob.png",
+      "uuid": "28bcbd11-52a4-51d2-ad8a-075919014e02",
+      "size": [
+        52,
+        52
+      ],
+      "beforeBytes": 6125,
+      "afterBytes": 6094,
+      "savedBytes": 31,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "812d68dad72a843e42010fe31347e2e68967aeb1b12e04a23042a31d9dec439f"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_on_track.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settings/toggles/toggle_settings_sound_on_track.png",
+      "uuid": "055d38c0-5708-588e-9983-d2f2f9653334",
+      "size": [
+        125,
+        60
+      ],
+      "beforeBytes": 8306,
+      "afterBytes": 8013,
+      "savedBytes": 293,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "33bdab3a609b1a60545cbb8a350ce71cda8157203c4a60b49a73c7adc756e5f2"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_failure_home.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_failure_home.png",
+      "uuid": "1419475d-ef60-53ae-956c-488641bad42f",
+      "size": [
+        661,
+        89
+      ],
+      "beforeBytes": 87898,
+      "afterBytes": 83221,
+      "savedBytes": 4677,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "962f4cb79404dd6127cd8f9b55d6efec0a36a157f43beec2e92df65e7cf56c79"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_failure_retry.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_failure_retry.png",
+      "uuid": "c596f1d9-dc01-5dfa-b464-4ec75f0c0172",
+      "size": [
+        651,
+        101
+      ],
+      "beforeBytes": 101526,
+      "afterBytes": 96158,
+      "savedBytes": 5368,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "e250cbee067beb1e22f38d38eef41452b43746f2329b3bcbf6274a89b6990dba"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_home.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_home.png",
+      "uuid": "c3161961-6255-51c0-8d90-4a9a86bab1f8",
+      "size": [
+        321,
+        89
+      ],
+      "beforeBytes": 41607,
+      "afterBytes": 39730,
+      "savedBytes": 1877,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "769e07314460d6f2a34630abf6d68fb5f02f3aa25b9780735ab6b182d179b6d4"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_next.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_next.png",
+      "uuid": "21230fe7-e2a9-5fff-babf-43e31878f796",
+      "size": [
+        649,
+        101
+      ],
+      "beforeBytes": 101506,
+      "afterBytes": 96151,
+      "savedBytes": 5355,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "04d0514831933155448f51f573b61235c0e7b44c249e1db33a1ab5d154228578"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_replay.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/buttons/btn_settlement_success_replay.png",
+      "uuid": "5816e474-a63d-5d97-9638-7a8907337ddc",
+      "size": [
+        321,
+        89
+      ],
+      "beforeBytes": 41607,
+      "afterBytes": 39730,
+      "savedBytes": 1877,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "769e07314460d6f2a34630abf6d68fb5f02f3aa25b9780735ab6b182d179b6d4"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/characters/character_settlement_failure_player.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/characters/character_settlement_failure_player.png",
+      "uuid": "01fc32ae-1004-586a-9d37-b2bb24e44159",
+      "size": [
+        378,
+        510
+      ],
+      "beforeBytes": 248765,
+      "afterBytes": 241367,
+      "savedBytes": 7398,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "9e6a8831629e8d545c54c8bb2f8d0bf195ed90c42f86fa591053095398985599"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/characters/character_settlement_success_player.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/characters/character_settlement_success_player.png",
+      "uuid": "90068e14-15dd-5689-a48c-20f96db0b34d",
+      "size": [
+        367,
+        510
+      ],
+      "beforeBytes": 259926,
+      "afterBytes": 252775,
+      "savedBytes": 7151,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "7023f32a5f4da3bbbda941b900a4068d34223e5d7e6fcd32ad605b15ca2e175c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/decorations/line_settlement_time_left.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/decorations/line_settlement_time_left.png",
+      "uuid": "0965e12a-bc3c-5a30-ac52-0c387f9dddb0",
+      "size": [
+        55,
+        4
+      ],
+      "beforeBytes": 183,
+      "afterBytes": 181,
+      "savedBytes": 2,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "c6fc7bd30e9a241e47a4e7cbebb990b2eb1d3e7dca9bc6c4723ee01839d8597b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/decorations/line_settlement_time_right.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/decorations/line_settlement_time_right.png",
+      "uuid": "c5fe3358-9d36-5c84-a72d-417d78bc4789",
+      "size": [
+        57,
+        4
+      ],
+      "beforeBytes": 183,
+      "afterBytes": 181,
+      "savedBytes": 2,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "150a23339c35b3012c7ec4c9ea44d51348d53fe689c88cae35b4f855856d5d7d"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/effects/fx_settlement_failure_glow.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/effects/fx_settlement_failure_glow.png",
+      "uuid": "180fe581-86c5-5a18-a532-0f2f488b92ec",
+      "size": [
+        605,
+        602
+      ],
+      "beforeBytes": 123564,
+      "afterBytes": 123564,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "49ece3f5fa1e045453453f8427445b042d7fec7b72e015c5aec39c7b614607b4"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/effects/fx_settlement_success_glow.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/effects/fx_settlement_success_glow.png",
+      "uuid": "b2db780a-b725-54c3-9563-aa44b26cb8d5",
+      "size": [
+        605,
+        602
+      ],
+      "beforeBytes": 131122,
+      "afterBytes": 128355,
+      "savedBytes": 2767,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "9feb8f358183342947107613a7dc6aeef336ca8d88fd22774e304aaa666af779"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_failure_star_01.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_failure_star_01.png",
+      "uuid": "c5582386-2551-5776-b8ab-bc9d0efa9791",
+      "size": [
+        90,
+        89
+      ],
+      "beforeBytes": 11633,
+      "afterBytes": 11415,
+      "savedBytes": 218,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b633ee973576f2bdb1fdabf1f0524da6bada5f36677710d9bdaff3ac725f1342"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_failure_star_02.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_failure_star_02.png",
+      "uuid": "54287fc4-7b05-5d30-a1ad-d3414010d037",
+      "size": [
+        98,
+        97
+      ],
+      "beforeBytes": 13426,
+      "afterBytes": 13074,
+      "savedBytes": 352,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "58cc9058fcf9e0a6f11233d6c14dae1ca127bf4a513cf433612e49a69219ba73"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_reward_coin.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_reward_coin.png",
+      "uuid": "259da60c-7377-5dd4-838c-8f23595558e8",
+      "size": [
+        99,
+        98
+      ],
+      "beforeBytes": 20343,
+      "afterBytes": 20114,
+      "savedBytes": 229,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "6ad248646718326bfd94e7d82194dfa0595a4730ec97d8f31a292f8e21d64aa9"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_success_star_01.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_success_star_01.png",
+      "uuid": "bd44f181-5e8b-5e87-a4b4-86391ed7bb2f",
+      "size": [
+        90,
+        89
+      ],
+      "beforeBytes": 11833,
+      "afterBytes": 11474,
+      "savedBytes": 359,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "aba197faa633ed5628b14dece428672faabb33a45970101c57c676ec0f028316"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_success_star_02.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/icons/icon_settlement_success_star_02.png",
+      "uuid": "f635074d-3136-5f6b-80ed-50ca30435135",
+      "size": [
+        98,
+        97
+      ],
+      "beforeBytes": 13639,
+      "afterBytes": 13083,
+      "savedBytes": 556,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "cc1964f8c7663d363fa849f10796b5003f7c697d98c5805a6a93507e2b959a76"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_failure_reason.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_failure_reason.png",
+      "uuid": "7bab4ca8-5f1b-5f5e-9542-ad917dcc5f61",
+      "size": [
+        240,
+        55
+      ],
+      "beforeBytes": 20423,
+      "afterBytes": 19288,
+      "savedBytes": 1135,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "75e9b4fc426aa86c17ea16f2b1cd098184464f96addd03fd762db51e3fc3393e"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_result_title.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_result_title.png",
+      "uuid": "ba3423d0-1267-5c85-963c-a6ae86cb49a8",
+      "size": [
+        581,
+        152
+      ],
+      "beforeBytes": 127234,
+      "afterBytes": 119128,
+      "savedBytes": 8106,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0f401e51c1eb9e8bd570e20e9ca6c7842c88ed57db7258439c42e98e59a03a89"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_reward.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_reward.png",
+      "uuid": "47439f12-f0b1-5f13-959e-362836f3495b",
+      "size": [
+        678,
+        250
+      ],
+      "beforeBytes": 225571,
+      "afterBytes": 213400,
+      "savedBytes": 12171,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "f2727a3d21da70b65d151bf2ce3d585ac4d38be982e940766280ece9793cfc37"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_stage_title.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/settlement/panels/panel_settlement_stage_title.png",
+      "uuid": "0f3b7dc6-c871-5256-bd8e-25304dec7840",
+      "size": [
+        546,
+        72
+      ],
+      "beforeBytes": 52293,
+      "afterBytes": 48813,
+      "savedBytes": 3480,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "5b69e2313464701ef6b6f48321ac0ac9b2a25cdc2d397ebbfb0970e2070e9cf7"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/buttons/btn_signin_claim.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/buttons/btn_signin_claim.png",
+      "uuid": "2ea36dce-afd1-53a8-af64-6e3d48864eaf",
+      "size": [
+        364,
+        91
+      ],
+      "beforeBytes": 60622,
+      "afterBytes": 58556,
+      "savedBytes": 2066,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "adce656c09f60c286f7d97e0e8d6f87dd0e7276f6cf7a611d1dcd7f72bc9e5d2"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_daily.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_daily.png",
+      "uuid": "64ef3f9a-c7c3-5025-8cea-8b19855e1ddb",
+      "size": [
+        174,
+        191
+      ],
+      "beforeBytes": 49118,
+      "afterBytes": 47738,
+      "savedBytes": 1380,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "3b39a14f666f5062af4e9da401ff21d62df2f7df3b080f4866cd633325ebb1d5"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_day_seven.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/cards/card_signin_day_seven.png",
+      "uuid": "509e3326-9126-53f1-9926-834197a46c42",
+      "size": [
+        503,
+        172
+      ],
+      "beforeBytes": 115141,
+      "afterBytes": 110315,
+      "savedBytes": 4826,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "c84a9113aa100503b53d962156a4c9bf06a393d44804949fe097fab866b5fc90"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/effects/fx_signin_today_frame.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/effects/fx_signin_today_frame.png",
+      "uuid": "54d703d3-4d72-5a3f-9b2d-6cc86d4a61f3",
+      "size": [
+        174,
+        191
+      ],
+      "beforeBytes": 10568,
+      "afterBytes": 9832,
+      "savedBytes": 736,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "8b40f1b0666f217e6e7ba5d24e6608aa590873e4b1b9ca9bacc3dd5e4f3c042c"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_claimed.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_claimed.png",
+      "uuid": "5fb62974-125c-5cd5-987f-5b08520e0cef",
+      "size": [
+        46,
+        41
+      ],
+      "beforeBytes": 3157,
+      "afterBytes": 3157,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0c916aae709dd58874240433b1b7fd40822bbfb55a67e516bf05b297188e9735"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_close.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_close.png",
+      "uuid": "c09dcbfb-b2f5-5c66-a531-29c67c109ad2",
+      "size": [
+        48,
+        45
+      ],
+      "beforeBytes": 4919,
+      "afterBytes": 4919,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "7f6d31e10ce3dbbcd9151a1f71bc0e27b57d1177f327f6adfd26fca63be1e153"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_locked.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_locked.png",
+      "uuid": "299a528f-cb83-51c8-97d6-0d9155ad0d8e",
+      "size": [
+        33,
+        40
+      ],
+      "beforeBytes": 3397,
+      "afterBytes": 3396,
+      "savedBytes": 1,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "1621f3723b570c2fef7a2014a591d1d1b4d03f40dd277c7a9152aacb8052a265"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_reward_coins.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/icons/icon_signin_reward_coins.png",
+      "uuid": "b1a9c1a5-44d1-5945-81d6-8bad56e7dac6",
+      "size": [
+        90,
+        69
+      ],
+      "beforeBytes": 13854,
+      "afterBytes": 13807,
+      "savedBytes": 47,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "142f9480d2d7c35b1f372baefcc87380c99f8cf3f4be00f3b90228d1caadd3b5"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/illustrations/illustration_signin_reward_gift.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/illustrations/illustration_signin_reward_gift.png",
+      "uuid": "4867290e-9f0d-5dde-828c-2e16f0a1e3e9",
+      "size": [
+        185,
+        164
+      ],
+      "beforeBytes": 59838,
+      "afterBytes": 58470,
+      "savedBytes": 1368,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b3ddf0bc14340c5f52553337e3305cbee2eada2412ac3e98ebde6811f04aa33a"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_day_label.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_day_label.png",
+      "uuid": "c1a4251e-16e1-5d34-9649-3b93933afd4f",
+      "size": [
+        149,
+        42
+      ],
+      "beforeBytes": 8776,
+      "afterBytes": 8377,
+      "savedBytes": 399,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "aba9ba134c0d58c92541e83cbc4def45c67aefa050d76c5d3fde924d12644be3"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_header.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_header.png",
+      "uuid": "477b2e7f-5861-5c97-adaa-6fc3d2286943",
+      "size": [
+        603,
+        86
+      ],
+      "beforeBytes": 86140,
+      "afterBytes": 80615,
+      "savedBytes": 5525,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "da5b887dabf4501b312db1de6968c49f195e88f83607241985776ac9a92b5a27"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_paper.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_paper.png",
+      "uuid": "eb57fc4c-0cde-54df-a5ef-92efa4110931",
+      "size": [
+        575,
+        805
+      ],
+      "beforeBytes": 550227,
+      "afterBytes": 520237,
+      "savedBytes": 29990,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "19daa3c11e0e75bd72031491797401f01b86b4048f1946355f592b1657d2703d"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_today_tag.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/signin/panels/panel_signin_today_tag.png",
+      "uuid": "077dc06c-1634-5db4-b62e-5fdf9473502e",
+      "size": [
+        75,
+        54
+      ],
+      "beforeBytes": 8745,
+      "afterBytes": 8740,
+      "savedBytes": 5,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "692dbb7f2de6b1560ecb9abdfb7a83dce0564a5e889b2132055a6d223abdc319"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/buttons/btn_subscribe_claim.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/buttons/btn_subscribe_claim.png",
+      "uuid": "b72c8215-b100-5dcd-a8cc-410de6441a38",
+      "size": [
+        349,
+        82
+      ],
+      "beforeBytes": 51878,
+      "afterBytes": 50036,
+      "savedBytes": 1842,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "c47b8e9640f46077751dad59a0307c2dde647dae187cb5c3a5cd3248072efd4a"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_coins.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_coins.png",
+      "uuid": "ee67f799-40b0-5b7d-a05c-87383f797055",
+      "size": [
+        215,
+        216
+      ],
+      "beforeBytes": 65588,
+      "afterBytes": 63336,
+      "savedBytes": 2252,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "754c6d022ba51511ec603ea5d33bdb7d445382c4d27f02641a19902a6b34d9f5"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_hint_ticket.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/cards/card_subscribe_hint_ticket.png",
+      "uuid": "db07e826-e637-5415-94e8-50c5d54f39bf",
+      "size": [
+        216,
+        216
+      ],
+      "beforeBytes": 65821,
+      "afterBytes": 63692,
+      "savedBytes": 2129,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "4158521ce48b7e640e805a91fbc11bc5020c92a2f3da9f206dae0adaadf8a003"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_close.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_close.png",
+      "uuid": "f08c962d-089e-5080-9ab3-b65ef9a25843",
+      "size": [
+        52,
+        48
+      ],
+      "beforeBytes": 5446,
+      "afterBytes": 5446,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "566cbe8414df6cf48936aaafe6c23d6dff07150944ba1c0889eeeda908e6eeb1"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_hint_ticket.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_hint_ticket.png",
+      "uuid": "a57dfda7-0ef7-5d7a-ad2e-69716733e99e",
+      "size": [
+        159,
+        116
+      ],
+      "beforeBytes": 32509,
+      "afterBytes": 32280,
+      "savedBytes": 229,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "7ba229644b0173adae391e9b98eb8f095ba44b21f6b965fce67c45d3dddb6daf"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_reward_coins.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/icons/icon_subscribe_reward_coins.png",
+      "uuid": "966ef3e8-142a-5756-9388-fff4b1a1afca",
+      "size": [
+        122,
+        120
+      ],
+      "beforeBytes": 24391,
+      "afterBytes": 24277,
+      "savedBytes": 114,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "ae49b392114308a95f6a9a55b935fac052f21161b27fc72f6c4d75161667d90b"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/illustrations/illustration_subscribe_ghost_letter.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/illustrations/illustration_subscribe_ghost_letter.png",
+      "uuid": "00fb5bf2-af99-5fcd-a865-9358e0a0edc4",
+      "size": [
+        385,
+        217
+      ],
+      "beforeBytes": 115500,
+      "afterBytes": 112287,
+      "savedBytes": 3213,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "0277d5388f582cb681a5fce0478d73eb214b45e573e6a7c69e5ffe996b389d35"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_coins_backing.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_coins_backing.png",
+      "uuid": "7152dcad-df83-57a8-9e44-229c25087bf1",
+      "size": [
+        187,
+        147
+      ],
+      "beforeBytes": 33479,
+      "afterBytes": 31533,
+      "savedBytes": 1946,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "5fb6c79b690396162f8105d80b8c297109d57fce94e907ac8614554c7605a774"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_header.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_header.png",
+      "uuid": "595e329a-4a5a-53ac-941b-1c410022891d",
+      "size": [
+        611,
+        87
+      ],
+      "beforeBytes": 87685,
+      "afterBytes": 81860,
+      "savedBytes": 5825,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "20048ccbf820ee73dfacc246d0437211ef40ab9b39673c7d51a3bccd626cfbd0"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_hint_ticket_backing.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_hint_ticket_backing.png",
+      "uuid": "76833618-1528-52a3-916f-f1c21f2ec7f0",
+      "size": [
+        188,
+        147
+      ],
+      "beforeBytes": 33722,
+      "afterBytes": 31797,
+      "savedBytes": 1925,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "ac2a9cb5c6832e0ab1af5a05d9d56a4bc8f93898868ef2bb9792cd6d3d64c740"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_note.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_note.png",
+      "uuid": "7c8d46de-7df4-54f9-a029-aed4c93c15a5",
+      "size": [
+        496,
+        55
+      ],
+      "beforeBytes": 39256,
+      "afterBytes": 37452,
+      "savedBytes": 1804,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "3096bd773a456e1d6bf4faf87995c7cc7930f88884ecd5c18ba066ff9f3a2f63"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_paper.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/subscribe/panels/panel_subscribe_paper.png",
+      "uuid": "cb381d59-7f00-56d7-a7da-db4b3273c024",
+      "size": [
+        578,
+        727
+      ],
+      "beforeBytes": 518822,
+      "afterBytes": 493701,
+      "savedBytes": 25121,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "60b7e491125e72002393b1aab1121bb8ec16acbcf12b848aadcb204e4963d1aa"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/common/solid.png",
+      "asset": "assets/bundles/ui-gameplay/textures/common/solid.png",
+      "uuid": "a9bfb879-9dcb-5396-81e4-e8911639d083",
+      "size": [
+        2,
+        2
+      ],
+      "beforeBytes": 78,
+      "afterBytes": 78,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "8573341c79fa72fc8ae638efe7f2be5f5b1c59b0af3e679d3f812126a21c76ca"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/dialogue/对白框_空白纸底.png",
+      "asset": "assets/bundles/ui-gameplay/textures/dialogue/对白框_空白纸底.png",
+      "uuid": "6fd9b323-a96a-52bb-9f0e-0c7147010af3",
+      "size": [
+        724,
+        227
+      ],
+      "beforeBytes": 17378,
+      "afterBytes": 17378,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "900b197a6a0d63422d37d53b913912f6ce33bbfa93812d4b09eda5fcf6d568e6"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/dialogue/对话_全屏轻透暗层.png",
+      "asset": "assets/bundles/ui-gameplay/textures/dialogue/对话_全屏轻透暗层.png",
+      "uuid": "9d174465-3507-5449-b1ce-ba827704f7ec",
+      "size": [
+        750,
+        1668
+      ],
+      "beforeBytes": 2342,
+      "afterBytes": 2342,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "45891d363c873ccf24486d32443cb8b7cebb93884089c596cfb78f74cf363fca"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/dialogue/对话_牛头独立立绘.png",
+      "asset": "assets/bundles/ui-gameplay/textures/dialogue/对话_牛头独立立绘.png",
+      "uuid": "cf235cb5-ae4d-5711-87df-1e7372d36876",
+      "size": [
+        441,
+        415
+      ],
+      "beforeBytes": 32129,
+      "afterBytes": 32129,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "6c6b026033bb9b158769f327958bf2832e305afa55c4fbdcb24a745ab98825c7"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/dialogue/继续_红色倒三角.png",
+      "asset": "assets/bundles/ui-gameplay/textures/dialogue/继续_红色倒三角.png",
+      "uuid": "cc292835-3b8c-5ea9-83a9-1f8db6572839",
+      "size": [
+        24,
+        17
+      ],
+      "beforeBytes": 1276,
+      "afterBytes": 763,
+      "savedBytes": 513,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "5ae08149e78b82c9899935cc20b092953e4aa5836987a2ef68e24ae4d1d5ac03"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/dialogue/说话人_无字红刷牌.png",
+      "asset": "assets/bundles/ui-gameplay/textures/dialogue/说话人_无字红刷牌.png",
+      "uuid": "fbd695d9-8c65-529f-a7cf-f403dfc6e350",
+      "size": [
+        242,
+        57
+      ],
+      "beforeBytes": 3563,
+      "afterBytes": 3563,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "b5990cd4100928278a23dd4fd314a84148169100bad623a4d6231c72f709571b"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/关卡名_无字刷纹.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/关卡名_无字刷纹.png",
+      "uuid": "fd82c1f3-72b1-5f38-b0fc-5430fa24a2f4",
+      "size": [
+        226,
+        65
+      ],
+      "beforeBytes": 2381,
+      "afterBytes": 2381,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "c4c55b6580091d38caf71e1d4a44626ed6c7fac078c7c2727ade91fbeaf8ccc2"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/暂存栏_无格子纸底.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/暂存栏_无格子纸底.png",
+      "uuid": "c979f887-2edc-50dc-bbdd-c6f3cd9d3d7e",
+      "size": [
+        739,
+        138
+      ],
+      "beforeBytes": 13557,
+      "afterBytes": 13557,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "99c5200563fcd332dcd01d30a19c0921def3094d82c70b17c437edcc048d8532"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/暂存格07_视频解锁图标.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/暂存格07_视频解锁图标.png",
+      "uuid": "da447cfb-3b7c-5f0d-a6e2-40f777721099",
+      "size": [
+        43,
+        35
+      ],
+      "beforeBytes": 1619,
+      "afterBytes": 1619,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "d737d40f4c1aa15bd1db86614d318df640c07fabe4b912982c3fb19db57108d1"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/暂存格_01_空白.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/暂存格_01_空白.png",
+      "uuid": "1412c767-f3c8-5137-ac92-677755581e8e",
+      "size": [
+        89,
+        93
+      ],
+      "beforeBytes": 2900,
+      "afterBytes": 2900,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "8878636a721e51e37424f47e945f88337e26297e70e9e854ce0f67733b0eef2d"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/牛头_订单员立绘.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/牛头_订单员立绘.png",
+      "uuid": "03a54e62-ebcf-52d1-9ebc-27310ad823f5",
+      "size": [
+        226,
+        256
+      ],
+      "beforeBytes": 15271,
+      "afterBytes": 15271,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "01d16896ceeeef71116b4c62f47ae1f91cc7cb344a4b3bc6b580619989d9abe7"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/订单_右_锁定灰纸板.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/订单_右_锁定灰纸板.png",
+      "uuid": "282f8610-d859-59f7-ad8f-b1d8b16870e0",
+      "size": [
+        236,
+        87
+      ],
+      "beforeBytes": 3596,
+      "afterBytes": 3596,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "66d3484b4db6b052c640bc58d01df9701ef77dca4ef714ac08fd983af2c0751c"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/订单_左_无字纸板.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/订单_左_无字纸板.png",
+      "uuid": "74206d4e-f801-511c-920d-2710dfca90ae",
+      "size": [
+        240,
+        87
+      ],
+      "beforeBytes": 4616,
+      "afterBytes": 4616,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "9904fd182889f8b24fbccddd828e94a560cd9729b47921b7e03e7f6c96425e34"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/设置_齿轮.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/设置_齿轮.png",
+      "uuid": "f755bca3-f160-5dd3-8ad5-d28883fbfc3b",
+      "size": [
+        54,
+        55
+      ],
+      "beforeBytes": 2260,
+      "afterBytes": 2260,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "ed4f6db838ab7815f0df3f4ec85858a53300fb4281518de3c122430bf4caf775"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/金币_数值底板.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/金币_数值底板.png",
+      "uuid": "d9c488e5-5659-5215-afff-d3cb47734627",
+      "size": [
+        110,
+        46
+      ],
+      "beforeBytes": 1996,
+      "afterBytes": 1996,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "1e363e58d471f1c3bca502972ae63de41d7afebac19b12b115db1116f4d39dbc"
+    },
+    {
+      "before": "assets/bundles/ui-gameplay/textures/hud/金币_顶部.png",
+      "asset": "assets/bundles/ui-gameplay/textures/hud/金币_顶部.png",
+      "uuid": "3eb41958-9489-52d0-9e66-c5fcd6dc3827",
+      "size": [
+        48,
+        49
+      ],
+      "beforeBytes": 2507,
+      "afterBytes": 2507,
+      "savedBytes": 0,
+      "lossless": true,
+      "psnr": null,
+      "sha256": "bd195fe67dfaab219289f8abc6100d0b75b51a8d0eafe1d27e54bb1adbd1151e"
+    },
+    {
+      "before": "assets/bundles/LevelPart/level-livestream/textures/backgrounds/直播客厅_背景.png",
+      "asset": "assets/bundles/LevelPart/level-livestream/textures/backgrounds/直播客厅_背景.jpg",
+      "uuid": "6d0b82c5-da5a-553c-b350-63ae693d7be4",
+      "size": [
+        1800,
+        1800
+      ],
+      "beforeBytes": 3557957,
+      "afterBytes": 330870,
+      "savedBytes": 3227087,
+      "lossless": false,
+      "psnr": 44.281798953338274,
+      "sha256": "2f2ade5b30f80b26a2e499e4f8b967ef63b721bb5baa50692adf8677fa4e7376"
+    },
+    {
+      "before": "assets/bundles/LevelPart/level-restaurant/textures/backgrounds/打烊餐馆_空场景.png",
+      "asset": "assets/bundles/LevelPart/level-restaurant/textures/backgrounds/打烊餐馆_空场景.jpg",
+      "uuid": "1b6a86b8-9ddc-5e67-b93f-0cebd9575b69",
+      "size": [
+        1600,
+        1600
+      ],
+      "beforeBytes": 1236892,
+      "afterBytes": 316757,
+      "savedBytes": 920135,
+      "lossless": false,
+      "psnr": 41.83160052521914,
+      "sha256": "518a749b9e59f2824dcd1bf4f561c58658e9ca43220d84b787d25088d8460877"
+    },
+    {
+      "before": "assets/bundles/LevelPart/level-warehouse/textures/shared/backgrounds/空房背景.png",
+      "asset": "assets/bundles/LevelPart/level-warehouse/textures/shared/backgrounds/空房背景.jpg",
+      "uuid": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079",
+      "size": [
+        1254,
+        1254
+      ],
+      "beforeBytes": 2200028,
+      "afterBytes": 284251,
+      "savedBytes": 1915777,
+      "lossless": false,
+      "psnr": 41.37760392693625,
+      "sha256": "cc3ec0bb7d4ab47d80c29592eee8327caa202bc9a9444192f66aff2cd2636d59"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.jpg",
+      "uuid": "490628ae-9412-594b-be70-38b257c3f188",
+      "size": [
+        750,
+        1668
+      ],
+      "beforeBytes": 1682910,
+      "afterBytes": 167513,
+      "savedBytes": 1515397,
+      "lossless": false,
+      "psnr": 41.94688031173135,
+      "sha256": "f3342f7c104f15f4bb6244a1327105f94431a9503899f0b98ce392970d81cbe5"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.jpg",
+      "uuid": "5f14c370-1688-5bac-8632-77572b115981",
+      "size": [
+        750,
+        1976
+      ],
+      "beforeBytes": 2352512,
+      "afterBytes": 330853,
+      "savedBytes": 2021659,
+      "lossless": false,
+      "psnr": 39.8837321724906,
+      "sha256": "650b2a2a2ea04a5b189a26592860154a07126c5540353f955ab85a87f7831b47"
+    },
+    {
+      "before": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.png",
+      "asset": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.jpg",
+      "uuid": "475c9008-73c5-5f51-9e48-058e2d62652e",
+      "size": [
+        750,
+        1668
+      ],
+      "beforeBytes": 1418979,
+      "afterBytes": 56622,
+      "savedBytes": 1362357,
+      "lossless": false,
+      "psnr": 44.49194448123385,
+      "sha256": "84c8153e665486999a51cacddef4020bafadb30ef3d23eec6961656cf9974105"
+    }
+  ],
+  "backup": ".tmp/image-compression-originals",
+  "savedPercent": 40.73
+}

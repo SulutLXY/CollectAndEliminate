@@ -2,16 +2,16 @@
   "ver": "1.0.27",
   "importer": "image",
   "imported": true,
-  "uuid": "5f14c370-1688-5bac-8632-77572b115981",
+  "uuid": "490628ae-9412-594b-be70-38b257c3f188",
   "files": [
-    ".json",
-    ".png"
+    ".jpg",
+    ".json"
   ],
   "subMetas": {
     "6c48a": {
       "importer": "texture",
-      "uuid": "5f14c370-1688-5bac-8632-77572b115981@6c48a",
-      "displayName": "bg_home_warehouse",
+      "uuid": "490628ae-9412-594b-be70-38b257c3f188@6c48a",
+      "displayName": "bg_collection_warehouse",
       "id": "6c48a",
       "name": "texture",
       "userData": {
@@ -22,7 +22,7 @@
         "mipfilter": "none",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "5f14c370-1688-5bac-8632-77572b115981",
+        "imageUuidOrDatabaseUri": "490628ae-9412-594b-be70-38b257c3f188",
         "premultiplyAlpha": false,
         "visible": false
       },
@@ -35,8 +35,8 @@
     },
     "f9941": {
       "importer": "sprite-frame",
-      "uuid": "5f14c370-1688-5bac-8632-77572b115981@f9941",
-      "displayName": "bg_home_warehouse",
+      "uuid": "490628ae-9412-594b-be70-38b257c3f188@f9941",
+      "displayName": "bg_collection_warehouse",
       "id": "f9941",
       "name": "spriteFrame",
       "userData": {
@@ -44,19 +44,19 @@
         "trimThreshold": 1,
         "rotated": false,
         "offsetX": 0,
-        "offsetY": 154,
+        "offsetY": 0,
         "trimX": 0,
         "trimY": 0,
         "width": 750,
         "height": 1668,
         "rawWidth": 750,
-        "rawHeight": 1976,
-        "borderTop": 0,
-        "borderBottom": 0,
+        "rawHeight": 1668,
+        "borderTop": 468,
+        "borderBottom": 113,
         "borderLeft": 0,
         "borderRight": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "5f14c370-1688-5bac-8632-77572b115981@6c48a",
+        "imageUuidOrDatabaseUri": "490628ae-9412-594b-be70-38b257c3f188@6c48a",
         "atlasUuid": "",
         "packable": false,
         "pixelsToUnit": 100,
@@ -88,19 +88,19 @@
           ],
           "uv": [
             0,
-            1976,
+            1668,
             750,
-            1976,
+            1668,
             0,
-            308,
+            0,
             750,
-            308
+            0
           ],
           "nuv": [
             0,
-            0.15587044534412955,
+            0,
             1,
-            0.15587044534412955,
+            0,
             0,
             1,
             1,
@@ -128,8 +128,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "hasAlpha": true,
-    "redirect": "5f14c370-1688-5bac-8632-77572b115981@6c48a",
+    "hasAlpha": false,
+    "redirect": "490628ae-9412-594b-be70-38b257c3f188@6c48a",
     "fixAlphaTransparencyArtifacts": false
   }
 }

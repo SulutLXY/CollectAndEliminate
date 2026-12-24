@@ -27,7 +27,7 @@ def export(l,key,category):
  im=layer_image(l);assert im.size==l.size and im.getchannel('A').getbbox(),l.name
  digest=hashlib.sha256(im.tobytes()+str(im.size).encode()).hexdigest()
  if digest in byhash:return byhash[digest],im
- byhash[digest]=key;png=B/'textures'/category/(key.split('/')[-1]+'.png');dirs(png.parent);im.save(png,optimize=True);frame=image_meta(png,im.size)
+ byhash[digest]=key;png=resolve_ui_asset(B/'textures'/category/(key.split('/')[-1]+'.png'));dirs(png.parent);save_runtime_image(im,png);frame=image_meta(png,im.size)
  m=read(Path(str(png)+'.meta'));m['userData']['fixAlphaTransparencyArtifacts']=True;m['subMetas']['f9941']['userData']['packable']=False;m['subMetas']['6c48a']['userData']['mipfilter']='linear';write(Path(str(png)+'.meta'),m)
  assets[key]=dict(assetKey=key,path=png.relative_to(B).with_suffix('').as_posix(),spriteFrame=frame,nativePsdLayer=l.name,textureSize=list(im.size),pixelSHA256=digest,instances=[]);images[key]=im;return key,im
 bgkey,bgim=export(bg,'backgrounds/直播客厅_背景','backgrounds')

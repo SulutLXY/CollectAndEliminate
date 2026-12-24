@@ -2,16 +2,16 @@
   "ver": "1.0.27",
   "importer": "image",
   "imported": true,
-  "uuid": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079",
+  "uuid": "6d0b82c5-da5a-553c-b350-63ae693d7be4",
   "files": [
-    ".json",
-    ".png"
+    ".jpg",
+    ".json"
   ],
   "subMetas": {
     "6c48a": {
       "importer": "texture",
-      "uuid": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079@6c48a",
-      "displayName": "空房背景",
+      "uuid": "6d0b82c5-da5a-553c-b350-63ae693d7be4@6c48a",
+      "displayName": "直播客厅_背景",
       "id": "6c48a",
       "name": "texture",
       "userData": {
@@ -22,7 +22,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079",
+        "imageUuidOrDatabaseUri": "6d0b82c5-da5a-553c-b350-63ae693d7be4",
         "premultiplyAlpha": false,
         "visible": false
       },
@@ -35,8 +35,8 @@
     },
     "f9941": {
       "importer": "sprite-frame",
-      "uuid": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079@f9941",
-      "displayName": "空房背景",
+      "uuid": "6d0b82c5-da5a-553c-b350-63ae693d7be4@f9941",
+      "displayName": "直播客厅_背景",
       "id": "f9941",
       "name": "spriteFrame",
       "userData": {
@@ -47,16 +47,16 @@
         "offsetY": 0,
         "trimX": 0,
         "trimY": 0,
-        "width": 1254,
-        "height": 1254,
-        "rawWidth": 1254,
-        "rawHeight": 1254,
+        "width": 1800,
+        "height": 1800,
+        "rawWidth": 1800,
+        "rawHeight": 1800,
         "borderTop": 0,
         "borderBottom": 0,
         "borderLeft": 0,
         "borderRight": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079@6c48a",
+        "imageUuidOrDatabaseUri": "6d0b82c5-da5a-553c-b350-63ae693d7be4@6c48a",
         "atlasUuid": "",
         "packable": false,
         "pixelsToUnit": 100,
@@ -65,17 +65,17 @@
         "meshType": 0,
         "vertices": {
           "rawPosition": [
-            -627,
-            -627,
+            -900,
+            -900,
             0,
-            627,
-            -627,
+            900,
+            -900,
             0,
-            -627,
-            627,
+            -900,
+            900,
             0,
-            627,
-            627,
+            900,
+            900,
             0
           ],
           "indexes": [
@@ -88,12 +88,12 @@
           ],
           "uv": [
             0,
-            1254,
-            1254,
-            1254,
+            1800,
+            1800,
+            1800,
             0,
             0,
-            1254,
+            1800,
             0
           ],
           "nuv": [
@@ -107,13 +107,13 @@
             1
           ],
           "minPos": [
-            -627,
-            -627,
+            -900,
+            -900,
             0
           ],
           "maxPos": [
-            627,
-            627,
+            900,
+            900,
             0
           ]
         }
@@ -128,8 +128,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "hasAlpha": true,
-    "redirect": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079@6c48a",
+    "hasAlpha": false,
+    "redirect": "6d0b82c5-da5a-553c-b350-63ae693d7be4@6c48a",
     "fixAlphaTransparencyArtifacts": true
   }
 }

@@ -24,7 +24,7 @@
           ],
           "targets": [
             {
-              "asset": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.png",
+              "asset": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.jpg",
               "size": [
                 750,
                 1976
@@ -38,7 +38,7 @@
               "uuid": "5f14c370-1688-5bac-8632-77572b115981",
               "sha256Before": "4f56d7914c3bec086413c95a7c5d3fbcaf0e631447df59e89aa746fecaf594ed",
               "metaHash": "095c82aa422571bad4ce4443a4d436803554231e2e7c343686986fd076743af9",
-              "metaHashStable": "55b11bffd25dd280a71aecf098b05b3b5528df4f7e2e55b63fb64e553cdceab9"
+              "metaHashStable": "c33b85fe6d865a5a661cfa6fa2f75c95f6b71469bcf212e1d5b27428897666f8"
             }
           ]
         }
@@ -68,7 +68,7 @@
           ],
           "targets": [
             {
-              "asset": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.png",
+              "asset": "assets/bundles/Main_UI/UI/textures/levels/backgrounds/bg_levels_warehouse_wall.jpg",
               "size": [
                 750,
                 1668
@@ -82,7 +82,7 @@
               "uuid": "475c9008-73c5-5f51-9e48-058e2d62652e",
               "sha256Before": "3d1fa21dafba5335e4672cdb9c802c64778daebf7d35db5dcd85ff21f6437b2d",
               "metaHash": "b243be62aae8f4319c6c388bf8b5157eed6272e75488dd73cdc5a94f9e9f888e",
-              "metaHashStable": "eaa20c1bfe25b591c25cac3e6e141d529e28401136cc58e804242c6d1a588faf"
+              "metaHashStable": "28f6ec59859afb1dace3e1b48f3e2118812700dcb7a046ba1d04fe763d11aebf"
             }
           ]
         }
@@ -112,7 +112,7 @@
           ],
           "targets": [
             {
-              "asset": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.png",
+              "asset": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.jpg",
               "size": [
                 750,
                 1668
@@ -126,7 +126,7 @@
               "uuid": "490628ae-9412-594b-be70-38b257c3f188",
               "sha256Before": "2d39fe61650682c0f6e838fe892505837e51737f20212b4be026f7eb423b1160",
               "metaHash": "9e68c83732c712fd06333476147ec9cc6920af3c14a0fe69afc90ee50558a8e8",
-              "metaHashStable": "7081cc05712740e130ab7150a06ca3f6585c706c0d4f401d04e52fec476c54c8"
+              "metaHashStable": "ff9a332cc68da5e91d285b5fa49cf66ddd1fda786abaeca343a78bdfc670a761"
             }
           ]
         }

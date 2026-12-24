@@ -19,7 +19,8 @@ for(const bundle of bundles){
  const dir=enabled.get(bundle).dir,m=JSON.parse(fs.readFileSync(dir+'.meta','utf8'));
  assert.equal(m.userData.isBundle,true);assert.equal(m.userData.bundleConfigID,'local-subpackage');
  for(const p of files(dir)){
-  assert(!/\.(psd|jpg|jpeg)$/i.test(p),`source/editor-only asset in bundle ${p}`);
+  assert(!/\.psd$/i.test(p),`source/editor-only asset in bundle ${p}`);
+  if(/\.(jpg|jpeg)$/i.test(p))assert(p.split(path.sep).includes('backgrounds'),'Only opaque backgrounds use JPEG');
   if(p.endsWith('.prefab')){
    count++;const data=JSON.parse(fs.readFileSync(p,'utf8'));
    assert.equal(data[0].__type__,'cc.Prefab');

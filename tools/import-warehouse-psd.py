@@ -74,6 +74,7 @@ for key in used_keys:
  old_png=B/(ref['path']+'.png');png=old_png
  if key.startswith('props/'):
   kind=next(r['kind'] for r in rows if r['assetKey']==key);png=B/'textures/shared/props'/kind/(key.split('/')[-1]+'.png')
+ png=resolve_ui_asset(png);old_png=resolve_ui_asset(old_png)
  dirs(png.parent)
  if old_png!=png:
   assert old_png.resolve().is_relative_to((B/'textures/shared').resolve())
@@ -81,7 +82,7 @@ for key in used_keys:
   old_meta=Path(str(old_png)+'.meta')
   if old_meta.exists():old_meta.replace(Path(str(png)+'.meta'))
   relocated[old_png.relative_to(ROOT).as_posix()]=png.relative_to(ROOT).as_posix()
- im.save(png,optimize=True,compress_level=9)
+ save_runtime_image(im,png)
  generated=image_meta(png,im.size);frame=ref['spriteFrame'];mp=Path(str(png)+'.meta')
  # Moving a shared PNG must preserve its UUID and all existing prefab references.
  m=json.loads(mp.read_text(encoding='utf-8').replace(generated.split('@')[0],frame.split('@')[0]))

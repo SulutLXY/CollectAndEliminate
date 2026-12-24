@@ -5,6 +5,7 @@ import numpy as np
 import cv2
 from PIL import Image,ImageDraw,ImageFont
 from asset_locations import resolve_ui_asset
+from compress_ui_images import save_runtime_image
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'outputs/UI_结算重绘图集_v2'
 BASE=ROOT/'assets/bundles/Main_UI/ui-settlement/textures'
@@ -108,7 +109,7 @@ def apply():
    scale=min(max(1,size[0]-2)/cut.width,max(1,size[1]-2)/cut.height)
    cut=cut.resize((max(1,round(cut.width*scale)),max(1,round(cut.height*scale))),Image.Resampling.LANCZOS)
    canvas.alpha_composite(cut,((size[0]-cut.width)//2,(size[1]-cut.height)//2))
-   canvas.save(p);assert meta.read_bytes()==before_meta
+   save_runtime_image(canvas,p);assert meta.read_bytes()==before_meta
    assert Image.open(p).size==size
    report.append({'asset':p.relative_to(ROOT).as_posix(),'cell':row['name'],'size':list(size),'uuidPreserved':True,'alpha':list(canvas.getchannel('A').getextrema()),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
  final.save(OUT/'素材图集_修复完成.png')

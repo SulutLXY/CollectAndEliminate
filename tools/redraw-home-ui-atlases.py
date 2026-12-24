@@ -5,6 +5,7 @@ import numpy as np
 import cv2
 from PIL import Image,ImageDraw,ImageFont
 from asset_locations import legacy_ui_texture,ui_texture_dir
+from compress_ui_images import save_runtime_image
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'assets/bundles/Main_UI'
 OUT=ROOT/'outputs/UI_主页关联页面重绘_v3'
@@ -126,7 +127,7 @@ def apply(names):
     if row['kind'] in ('background','surface'):art=cut.resize((bw,bh),Image.Resampling.LANCZOS)
     else:
      scale=min(bw/cut.width,bh/cut.height);art=cut.resize((max(1,round(cut.width*scale)),max(1,round(cut.height*scale))),Image.Resampling.LANCZOS)
-    result.alpha_composite(art,(l+(bw-art.width)//2,t+(bh-art.height)//2));result.save(p);assert meta.read_bytes()==before_meta,p
+    result.alpha_composite(art,(l+(bw-art.width)//2,t+(bh-art.height)//2));save_runtime_image(result,p);assert meta.read_bytes()==before_meta,p
     report.append({'asset':target['asset'],'group':group['name'],'cell':row['name'],'size':target['size'],'uuid':target['uuid'],'metaPreserved':True,'alpha':list(result.getchannel('A').getextrema()),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
   final.save(folder/'repaired-atlas.png')
  previous=read(OUT/'replacement-report.json') if (OUT/'replacement-report.json').exists() else {'assets':[]}
