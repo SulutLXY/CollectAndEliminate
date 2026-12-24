@@ -1,61 +1,10 @@
 {
-  "pages": [
-    {
-      "page": "success",
-      "prefab": "assets/bundles/Main_UI/ui-settlement/prefabs/SuccessSettlement.prefab",
-      "actions": [
-        "next",
-        "replay",
-        "home"
-      ],
-      "editableLabels": [
-        "text_stage_name",
-        "text_result_title",
-        "text_elapsed",
-        "text_reward_heading",
-        "text_reward_value",
-        "text_reward_explanation",
-        "text_action_next",
-        "text_action_replay",
-        "text_action_home"
-      ]
-    },
-    {
-      "page": "failure",
-      "prefab": "assets/bundles/Main_UI/ui-settlement/prefabs/FailureSettlement.prefab",
-      "actions": [
-        "retry",
-        "home"
-      ],
-      "editableLabels": [
-        "text_stage_name",
-        "text_result_title",
-        "text_failure_reason",
-        "text_elapsed",
-        "text_reward_heading",
-        "text_reward_value",
-        "text_reward_explanation",
-        "text_action_retry",
-        "text_action_home"
-      ]
-    },
-    {
-      "page": "settings",
-      "prefab": "assets/bundles/Main_UI/ui-settings/prefabs/SettingsDialog.prefab",
-      "actions": [
-        "home",
-        "continue",
-        "music",
-        "sound"
-      ],
-      "editableLabels": [
-        "text_settings_title",
-        "text_paused",
-        "text_music",
-        "text_sound",
-        "text_action_home",
-        "text_action_continue"
-      ]
-    }
-  ]
+  "prefab": "assets/bundles/Main_UI/ui-settlement/prefabs/SuccessSettlement.prefab",
+  "states": [
+    "success",
+    "failure"
+  ],
+  "authoring": "Creator",
+  "obsoleteFailurePrefabRemoved": true,
+  "cleanup": "docs/generated/settlement-merge-cleanup.json"
 }

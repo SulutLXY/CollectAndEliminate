@@ -5,7 +5,7 @@ export const UI_WIDTH = 750;
 export const UI_HEIGHT = 1668;
 export const ROUTES = {
     success: { bundle: 'MainUI', prefab: 'ui-settlement/prefabs/SuccessSettlement' },
-    failure: { bundle: 'MainUI', prefab: 'ui-settlement/prefabs/FailureSettlement' },
+    failure: { bundle: 'MainUI', prefab: 'ui-settlement/prefabs/SuccessSettlement' },
     settings: { bundle: 'MainUI', prefab: 'ui-settings/prefabs/SettingsDialog' },
     home: { bundle: 'MainUI', prefab: 'ui-home/prefabs/home/HomePage' },
     collection: { bundle: 'MainUI', prefab: 'ui-collection/prefabs/collection/CollectionPage' },

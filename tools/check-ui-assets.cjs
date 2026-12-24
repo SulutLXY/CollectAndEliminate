@@ -1,4 +1,5 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+require('./check-settlement-prefabs.cjs');
 const root=path.resolve(__dirname,'..');
 const locations=require('./lib/asset-locations.cjs'),enabled=locations.bundles(),builtin=locations.builtinAssets();
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);}

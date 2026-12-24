@@ -1,0 +1,35 @@
+{
+  "removed": [
+    "assets\\bundles\\Main_UI\\ui-settlement\\prefabs\\FailureSettlement.prefab",
+    "assets\\bundles\\Main_UI\\ui-settlement\\prefabs\\FailureSettlement.prefab.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\configs\\failure-layout.json",
+    "assets\\bundles\\Main_UI\\ui-settlement\\configs\\failure-layout.json.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\configs\\success-layout.json",
+    "assets\\bundles\\Main_UI\\ui-settlement\\configs\\success-layout.json.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\fullscreen_scrim.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\fullscreen_scrim.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\result_banner_failure.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\result_banner_failure.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\stage_banner.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\stage_banner.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\star_failure_3.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\star_failure_3.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\warehouse_background.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\failure\\warehouse_background.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\fullscreen_scrim.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\fullscreen_scrim.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\star_success_3.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\star_success_3.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\warehouse_background.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\warehouse_background.png.meta",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\reward_panel_blank.png",
+    "assets\\bundles\\Main_UI\\ui-settlement\\textures\\success\\reward_panel_blank.png.meta"
+  ],
+  "backup": ".tmp\\settlement-merge-before",
+  "prefab": "SuccessSettlement",
+  "pngRemoved": 9,
+  "reusedFailureAssets": [
+    "glow_failure",
+    "reward_panel_blank"
+  ]
+}

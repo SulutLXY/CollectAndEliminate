@@ -10,6 +10,7 @@
     "replay grants no duplicate first reward",
     "next level",
     "real tray overflow failure",
+    "shared prefab variants and nonoverlapping failure time",
     "retry resets board",
     "last-level next hidden",
     "settlement home"
