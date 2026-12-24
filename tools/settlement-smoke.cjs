@@ -12,7 +12,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
  const page=await browser.newPage({viewport:{width:375,height:834},deviceScaleFactor:1}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
  const state=()=>page.evaluate(()=>globalThis.__RELIC_DEBUG__?.state());
  async function ready(route,dialog=null){await page.waitForFunction(({route,dialog})=>{const s=globalThis.__RELIC_DEBUG__?.state();return s?.route===route&&s.dialog===dialog&&!s.loading;},{route,dialog},{timeout:30000});}
- async function xy(x,y){const b=await page.locator('canvas').boundingBox();return {x:b.x+x/750*b.width,y:b.y+y/1668*b.height};}
+ async function xy(x,y){const b=await page.locator('canvas').boundingBox();return {x:Math.round(b.x+x/750*b.width),y:Math.round(b.y+y/1668*b.height)};}
  async function click(x,y){const p=await xy(x,y);await page.mouse.click(p.x,p.y);}
  async function menuAction(key){if(key==='hint'||key==='undo'){await page.evaluate(key=>globalThis.__RELIC_DEBUG__.gameplayAction(key),key);return;}const s=await state(),p=s.gameplay.ui.settings;await click(p.x,p.y);await page.waitForFunction(()=>globalThis.__RELIC_DEBUG__.state().gameplay.settingsOpen);const target=(await state()).settings[key==='back'?'home':key==='continue'?'resume':key];assert(target,'menu action '+key);await click(target.x,target.y);await page.waitForFunction(()=>!globalThis.__RELIC_DEBUG__.state().gameplay.settingsOpen);}
  async function drag(x,y,dx,dy){const a=await xy(x,y),b=await xy(x+dx,y+dy);await page.mouse.move(a.x,a.y);await page.mouse.down();await page.mouse.move(b.x,b.y,{steps:15});await page.mouse.up();}
@@ -23,11 +23,12 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
  async function waitDialog(id){await page.waitForFunction(id=>{const s=globalThis.__RELIC_DEBUG__.state();return s.dialog===id&&!s.loading;},id);await page.waitForTimeout(230);}
  async function pick(model,target){
   await page.evaluate(()=>globalThis.__RELIC_DEBUG__.gameplayAction('hint'));
-  const safe=p=>[[0,0],[2,0],[-2,0],[0,2],[0,-2]].every(([dx,dy])=>model.pick({x:p.x+dx,y:p.y+dy})?.id===target.id);let point=safe(target)?target:null;
+  const mapping=(await state()).gameplay.boardToUi;const snap=p=>({x:(Math.round((mapping.offsetX+p.x*mapping.scaleX)/2)*2-mapping.offsetX)/mapping.scaleX,y:(Math.round((mapping.offsetY+p.y*mapping.scaleY)/2)*2-mapping.offsetY)/mapping.scaleY});
+  const safe=p=>model.pick(snap(p))?.id===target.id&&[[0,0],[2,0],[-2,0],[0,2],[0,-2]].every(([dx,dy])=>model.pick({x:p.x+dx,y:p.y+dy})?.id===target.id);let point=safe(target)?target:null;
   for(const poly of target.polygons){if(point)break;const xs=poly.map(p=>p.x),ys=poly.map(p=>p.y);for(let y=Math.min(...ys)+2;y<Math.max(...ys)&&!point;y+=2)for(let x=Math.min(...xs)+2;x<Math.max(...xs);x+=2)if(safe({x,y})){point={x,y};break;}}
   assert(point,'click point '+target.id);
-  for(let i=0;i<12;i++){const g=(await state()).gameplay,m=g.boardToUi,a=g.ui.scene,x=m.offsetX+point.x,y=m.offsetY+point.y,cy=a.y+a.height/2;if(x>=35&&x<=715&&y>=a.y+25&&y<=a.y+a.height-25)break;await drag(375,cy,Math.max(-230,Math.min(230,375-x)),Math.max(-230,Math.min(230,cy-y)));await page.waitForTimeout(35);}
-  const g=(await state()).gameplay;await click(g.boardToUi.offsetX+point.x,g.boardToUi.offsetY+point.y);assert(model.collect(target.id).ok);
+  for(let i=0;i<12;i++){const g=(await state()).gameplay,m=g.boardToUi,a=g.ui.scene,x=m.offsetX+point.x*m.scaleX,y=m.offsetY+point.y*m.scaleY,cy=a.y+a.height/2;if(!g.viewport||(x>=35&&x<=715&&y>=a.y+25&&y<=a.y+a.height-25))break;await drag(375,cy,Math.max(-230,Math.min(230,375-x)),Math.max(-230,Math.min(230,cy-y)));await page.waitForTimeout(35);}
+  const g=(await state()).gameplay;await click(g.boardToUi.offsetX+point.x*g.boardToUi.scaleX,g.boardToUi.offsetY+point.y*g.boardToUi.scaleY);assert(model.collect(target.id).ok);
   await page.waitForFunction(n=>{const g=globalThis.__RELIC_DEBUG__.state().gameplay;return g.steps===n&&!g.busy;},model.steps);await drain();
  }
  async function clear(){let g=(await state()).gameplay;const model=new CollectionModel(g.board,g.orderDefinitions);while(model.status==='playing')await pick(model,model.hint());assert.equal(model.status,'won');await waitDialog('success');}

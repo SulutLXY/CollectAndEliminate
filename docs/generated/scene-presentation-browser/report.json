@@ -1,0 +1,435 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "id": 1,
+      "ui": {
+        "background": {
+          "left": -375,
+          "right": 375,
+          "top": 97.14300000000003,
+          "bottom": 1668
+        },
+        "settings": {
+          "x": 49.476,
+          "y": 44.5
+        },
+        "orders": [
+          {
+            "text": "工牌 0/4",
+            "locked": false,
+            "target": {
+              "x": 130,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          },
+          {
+            "text": "手套 0/5",
+            "locked": false,
+            "target": {
+              "x": 375,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          },
+          {
+            "text": "已搬完",
+            "locked": true,
+            "target": {
+              "x": 620,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          }
+        ],
+        "tray": [
+          {
+            "x": 76.69400000000002,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 175.684,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 274.673,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 373.662,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 472.652,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 571.6410000000001,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 670.6300000000001,
+            "y": 425.87249999999995
+          }
+        ],
+        "trayIcons": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "trayFits": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "scene": {
+          "x": 0,
+          "y": 494.5545000000001,
+          "width": 750,
+          "height": 1173.4455
+        },
+        "menu": {}
+      },
+      "scale": {
+        "offsetX": 0,
+        "offsetY": 706.27725,
+        "scaleX": 0.5980861244019025,
+        "scaleY": 0.5980861244019025
+      },
+      "sceneSize": [
+        1254,
+        1254
+      ],
+      "viewport": null,
+      "npcTop": 97.14300000000003,
+      "decorativeBindings": 0,
+      "backgroundCount": 1
+    },
+    {
+      "id": 2,
+      "ui": {
+        "background": {
+          "left": -375,
+          "right": 375,
+          "top": 97.14300000000003,
+          "bottom": 1668
+        },
+        "settings": {
+          "x": 49.476,
+          "y": 44.5
+        },
+        "orders": [
+          {
+            "text": "餐具 0/6",
+            "locked": false,
+            "target": {
+              "x": 130,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          },
+          {
+            "text": "外卖包装 0/5",
+            "locked": false,
+            "target": {
+              "x": 375,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          },
+          {
+            "text": "已搬完",
+            "locked": true,
+            "target": {
+              "x": 620,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          }
+        ],
+        "tray": [
+          {
+            "x": 76.69400000000002,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 175.684,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 274.673,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 373.662,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 472.652,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 571.6410000000001,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 670.6300000000001,
+            "y": 425.87249999999995
+          }
+        ],
+        "trayIcons": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "trayFits": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "scene": {
+          "x": 0,
+          "y": 494.5545000000001,
+          "width": 750,
+          "height": 1173.4455
+        },
+        "menu": {}
+      },
+      "scale": {
+        "offsetX": 0,
+        "offsetY": 706.27725,
+        "scaleX": 0.46875,
+        "scaleY": 0.46875
+      },
+      "sceneSize": [
+        1600,
+        1600
+      ],
+      "viewport": null,
+      "npcTop": 97.14300000000003,
+      "decorativeBindings": 0,
+      "backgroundCount": 1
+    },
+    {
+      "id": 3,
+      "ui": {
+        "background": {
+          "left": -375,
+          "right": 375,
+          "top": 97.14300000000003,
+          "bottom": 1668
+        },
+        "settings": {
+          "x": 49.476,
+          "y": 44.5
+        },
+        "orders": [
+          {
+            "text": "摄影设备 0/6",
+            "locked": false,
+            "target": {
+              "x": 130,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          },
+          {
+            "text": "生活杂物 0/5",
+            "locked": false,
+            "target": {
+              "x": 375,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          },
+          {
+            "text": "已搬完",
+            "locked": true,
+            "target": {
+              "x": 620,
+              "y": 301.943
+            },
+            "receipt": {
+              "plays": 0,
+              "queued": 0,
+              "playing": false,
+              "pending": false,
+              "scale": {
+                "x": 0.4,
+                "y": 0.4,
+                "z": 1
+              }
+            }
+          }
+        ],
+        "tray": [
+          {
+            "x": 76.69400000000002,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 175.684,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 274.673,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 373.662,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 472.652,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 571.6410000000001,
+            "y": 425.87249999999995
+          },
+          {
+            "x": 670.6300000000001,
+            "y": 425.87249999999995
+          }
+        ],
+        "trayIcons": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "trayFits": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "scene": {
+          "x": 0,
+          "y": 494.5545000000001,
+          "width": 750,
+          "height": 1173.4455
+        },
+        "menu": {}
+      },
+      "scale": {
+        "offsetX": 0,
+        "offsetY": 706.27725,
+        "scaleX": 0.41666666666662877,
+        "scaleY": 0.41666666666662877
+      },
+      "sceneSize": [
+        1800,
+        1800
+      ],
+      "viewport": null,
+      "npcTop": 97.14300000000003,
+      "decorativeBindings": 0,
+      "backgroundCount": 1
+    }
+  ],
+  "errors": []
+}

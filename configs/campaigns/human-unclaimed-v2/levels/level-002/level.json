@@ -34,7 +34,7 @@
     "registryId": "chapter-02",
     "bundle": "level-restaurant",
     "scene": "prefabs/chapters/Level002",
-    "scenePresentation": "native-pan"
+    "scenePresentation": "contain"
   },
   "orderWaves": [
     {

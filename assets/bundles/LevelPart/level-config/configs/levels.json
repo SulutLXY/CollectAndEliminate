@@ -33,7 +33,7 @@
         1254,
         1254
       ],
-      "scenePresentation": "native-pan"
+      "scenePresentation": "contain"
     },
     {
       "id": "chapter-02",
@@ -55,7 +55,7 @@
         1600,
         1600
       ],
-      "scenePresentation": "native-pan"
+      "scenePresentation": "contain"
     },
     {
       "id": "chapter-03",
@@ -77,7 +77,7 @@
         1800,
         1800
       ],
-      "scenePresentation": "native-pan"
+      "scenePresentation": "contain"
     }
   ],
   "campaign": {
