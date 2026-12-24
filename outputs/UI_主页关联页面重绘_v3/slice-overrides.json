@@ -1,0 +1,132 @@
+{
+  "home-characters": {
+    "player_shadow": {
+      "opening": false,
+      "erosion": 0
+    }
+  },
+  "paper-panels": {
+    "collection_paper": {
+      "box": [
+        97,
+        18,
+        483,
+        655
+      ],
+      "erosion": 2
+    },
+    "signin_paper": {
+      "box": [
+        642,
+        18,
+        1096,
+        655
+      ],
+      "erosion": 2
+    },
+    "subscribe_paper": {
+      "box": [
+        37,
+        697,
+        541,
+        1337
+      ],
+      "erosion": 2
+    },
+    "message_paper": {
+      "box": [
+        608,
+        828,
+        1137,
+        1207
+      ],
+      "erosion": 2
+    }
+  },
+  "controls-a": {
+    "info_dividers": {
+      "regions": [
+        [
+          652,
+          43,
+          670,
+          164
+        ],
+        [
+          1210,
+          43,
+          1232,
+          164
+        ]
+      ],
+      "opening": false,
+      "erosion": 0
+    },
+    "name_underline": {
+      "box": [
+        27,
+        308,
+        600,
+        318
+      ],
+      "opening": false,
+      "erosion": 0
+    },
+    "navigation_top_line": {
+      "box": [
+        27,
+        725,
+        600,
+        735
+      ],
+      "opening": false,
+      "erosion": 0
+    },
+    "navigation_dividers": {
+      "regions": [
+        [
+          774,
+          645,
+          789,
+          819
+        ],
+        [
+          1096,
+          645,
+          1112,
+          819
+        ]
+      ],
+      "opening": false,
+      "erosion": 0
+    }
+  },
+  "controls-b": {
+    "progress_fill": {
+      "box": [
+        674,
+        26,
+        1209,
+        183
+      ]
+    },
+    "tab_underline": {
+      "box": [
+        29,
+        518,
+        600,
+        533
+      ],
+      "opening": false,
+      "erosion": 0
+    },
+    "subscription_note_strip": {
+      "box": [
+        29,
+        1119,
+        598,
+        1184
+      ]
+    }
+  }
+}

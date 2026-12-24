@@ -64,6 +64,8 @@ ACTIONS={
  'levels':{'back':(50,200,110,100),'help':(707,200,100,100),'prev':(60,1560,272,120),'next':(510,1560,275,120)}
 }
 manifest=[]
+repaint_report=ROOT/'outputs/UI_主页关联页面重绘_v3/replacement-report.json'
+repainted={str((ROOT/row['asset']).resolve()) for row in json.loads(repaint_report.read_text(encoding='utf-8'))['assets']} if repaint_report.exists() else set()
 for key,title,psd_path,prefab_name in PAGES:
  bundle=feature_dir('ui-'+key);dirs(bundle)
  current_layout=bundle/'configs'/f'{key}-layout.json'
@@ -87,13 +89,15 @@ for key,title,psd_path,prefab_name in PAGES:
    if max(im.size)>512:im=im.resize(target,Image.Resampling.LANCZOS)
    if im.getchannel('A').getextrema()==(255,255):q=im.convert('RGB').quantize(colors=256,method=Image.Quantize.MEDIANCUT)
    else:q=im.quantize(colors=256,method=Image.Quantize.FASTOCTREE)
-   q.save(dest,optimize=True,compress_level=9)
+   if str(dest.resolve()) not in repainted:q.save(dest,optimize=True,compress_level=9)
    if im.getchannel('A').getextrema()[0]<255:
     assert Image.open(dest).convert('RGBA').getchannel('A').getextrema()[0]<255,layer.name
    frame=image_meta(dest,im.size)
    box=[round(layer.left*sx,3),round(layer.top*sy,3),round(layer.width*sx,3),round(layer.height*sy,3)]
    prefab.sprite(layer.name,g,box,frame)
    rows.append({'name':layer.name,'group':group.name,'path':dest.relative_to(bundle).with_suffix('').as_posix(),'spriteFrame':frame,'box':box,'sourceLayerBounds':[layer.left,layer.top,layer.width,layer.height]})
+ # Keep new hand-bound relics which have no layer in the archived source PSD.
+ rows.extend(row for row in retained.values() if row.get('source','').startswith('outputs/UI_主页关联页面重绘_v3/') and not any(r['name']==row['name'] for r in rows))
  for action,rect in ACTIONS[key].items():prefab.action('Action_'+action,[rect[0]*sx,rect[1]*sy,rect[2]*sx,rect[3]*sy])
  if key=='collection':
   for i in range(12):

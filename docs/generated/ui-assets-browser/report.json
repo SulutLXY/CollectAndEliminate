@@ -1,6 +1,15 @@
 {
   "passed": true,
   "embeddedFonts": true,
+  "checks": [
+    "six pages and dialogs",
+    "12 relic illustrations with independent ownership states",
+    "8 daily and 4 odd category filtering",
+    "editable today caption",
+    "sign-in claim once and marker hides",
+    "all owned relics show color and checks",
+    "bell has no embedded-lock mask"
+  ],
   "text": [
     {
       "page": "home",
@@ -534,11 +543,11 @@
           "size": 22
         },
         {
-          "name": "FallbackName",
+          "name": "Title",
           "text": "自动喂食器",
-          "font": "RelicUISans-Regular",
+          "font": "noto-serif-sc",
           "system": false,
-          "size": 27
+          "size": 28
         },
         {
           "name": "Status",
@@ -618,11 +627,11 @@
           "size": 22
         },
         {
-          "name": "FallbackName",
+          "name": "Title",
           "text": "城隍庙钥匙",
-          "font": "RelicUISans-Regular",
+          "font": "noto-serif-sc",
           "system": false,
-          "size": 27
+          "size": 28
         },
         {
           "name": "Status",
@@ -742,6 +751,13 @@
           "size": 20
         },
         {
+          "name": "TodayCaption",
+          "text": "今日",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 22
+        },
+        {
           "name": "laber_Day",
           "text": "第2天",
           "font": "RelicUISans-Regular",
@@ -842,12 +858,143 @@
       ]
     },
     {
+      "page": "signin-claimed",
+      "labels": [
+        {
+          "name": "七日签到_标题",
+          "text": "七日签到",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 40
+        },
+        {
+          "name": "已签到2天_文字",
+          "text": "已签到1天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 26
+        },
+        {
+          "name": "laber_Day",
+          "text": "第1天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×100",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第2天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×150",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第3天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×200",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第4天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×250",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第5天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×300",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第6天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "金币×350",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "laber_Day",
+          "text": "第7天",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "laber",
+          "text": "搬家礼箱×1",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "每日登录提示",
+          "text": "每日登录即可领取奖励",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
+        },
+        {
+          "name": "领取奖励_文字",
+          "text": "今日已领取",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 38
+        }
+      ]
+    },
+    {
       "page": "subscribe",
       "labels": [
         {
           "name": "订阅有礼_标题",
           "text": "订阅有礼",
-          "font": "RelicUISerif-ExtraBold",
+          "font": "noto-serif-sc",
           "system": false,
           "size": 42
         },
@@ -896,7 +1043,7 @@
         {
           "name": "订阅领取_文字",
           "text": "订阅领取",
-          "font": "RelicUISerif-ExtraBold",
+          "font": "noto-serif-sc",
           "system": false,
           "size": 39
         }
@@ -925,6 +1072,249 @@
           "font": "RelicUISans-Regular",
           "system": false,
           "size": 30
+        }
+      ]
+    },
+    {
+      "page": "collection-owned",
+      "labels": [
+        {
+          "name": "页面标题_收集道具",
+          "text": "收集道具",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 50
+        },
+        {
+          "name": "副标题_每一件旧物都有故事",
+          "text": "每一件旧物，都有一段未完的故事",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 26
+        },
+        {
+          "name": "收藏册_操作提示",
+          "text": "点击已收集道具，查看委托故事",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 25
+        },
+        {
+          "name": "遗物收藏册_文字",
+          "text": "遗物收藏册",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 29
+        },
+        {
+          "name": "返回_文字",
+          "text": "返回",
+          "font": "RelicUISerif-ExtraBold",
+          "system": false,
+          "size": 33
+        },
+        {
+          "name": "Title",
+          "text": "旧饭盒",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "红围巾",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "自动喂食器",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧雨伞",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "搪瓷杯",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧车票",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "布老虎",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧相机",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "城隍庙钥匙",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "木梳",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "旧布鞋",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Title",
+          "text": "铜铃",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 28
+        },
+        {
+          "name": "Status",
+          "text": "已收集",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 22
+        },
+        {
+          "name": "Caption",
+          "text": "全部",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 31
+        },
+        {
+          "name": "Caption",
+          "text": "日常旧物",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 31
+        },
+        {
+          "name": "Caption",
+          "text": "奇趣物件",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 31
+        },
+        {
+          "name": "Count",
+          "text": "已收集 12/12",
+          "font": "noto-serif-sc",
+          "system": false,
+          "size": 30
+        },
+        {
+          "name": "Percent",
+          "text": "100%",
+          "font": "RelicUISans-Regular",
+          "system": false,
+          "size": 20
         }
       ]
     }

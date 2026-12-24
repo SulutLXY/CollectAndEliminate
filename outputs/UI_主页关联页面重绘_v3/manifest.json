@@ -1,0 +1,3004 @@
+{
+  "groups": [
+    {
+      "name": "home-background",
+      "canvas": [
+        750,
+        1976
+      ],
+      "cells": [
+        {
+          "name": "home_background",
+          "kind": "background",
+          "cell": [
+            0,
+            0,
+            750,
+            1976
+          ],
+          "placed": [
+            0,
+            0,
+            750,
+            1976
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/backgrounds/000_背景_移除全部UI及人物_补绘.png",
+              "size": [
+                750,
+                1976
+              ],
+              "bounds": [
+                0,
+                0,
+                750,
+                1976
+              ],
+              "uuid": "5f14c370-1688-5bac-8632-77572b115981",
+              "sha256Before": "4f56d7914c3bec086413c95a7c5d3fbcaf0e631447df59e89aa746fecaf594ed",
+              "metaHash": "095c82aa422571bad4ce4443a4d436803554231e2e7c343686986fd076743af9",
+              "metaHashStable": "fd653d22730f896bfd494cb3eb7ca31553900b40ce71212e28f71b03733b5cf6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "levels-background",
+      "canvas": [
+        750,
+        1668
+      ],
+      "cells": [
+        {
+          "name": "levels_background",
+          "kind": "background",
+          "cell": [
+            0,
+            0,
+            750,
+            1668
+          ],
+          "placed": [
+            0,
+            0,
+            750,
+            1668
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/backgrounds/000_关卡列表背景_移除全部UI.png",
+              "size": [
+                750,
+                1668
+              ],
+              "bounds": [
+                0,
+                0,
+                750,
+                1668
+              ],
+              "uuid": "475c9008-73c5-5f51-9e48-058e2d62652e",
+              "sha256Before": "3d1fa21dafba5335e4672cdb9c802c64778daebf7d35db5dcd85ff21f6437b2d",
+              "metaHash": "b243be62aae8f4319c6c388bf8b5157eed6272e75488dd73cdc5a94f9e9f888e",
+              "metaHashStable": "41d09828d10986fd0752f09ffe6d7113bb132640bd81b2b3a2cd2f3aaa6ec440"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "collection-background",
+      "canvas": [
+        750,
+        1668
+      ],
+      "cells": [
+        {
+          "name": "collection_background",
+          "kind": "background",
+          "cell": [
+            0,
+            0,
+            750,
+            1668
+          ],
+          "placed": [
+            0,
+            0,
+            750,
+            1668
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/backgrounds/000_收藏室背景_移除全部UI.png",
+              "size": [
+                750,
+                1668
+              ],
+              "bounds": [
+                0,
+                0,
+                750,
+                1668
+              ],
+              "uuid": "490628ae-9412-594b-be70-38b257c3f188",
+              "sha256Before": "2d39fe61650682c0f6e838fe892505837e51737f20212b4be026f7eb423b1160",
+              "metaHash": "9e68c83732c712fd06333476147ec9cc6920af3c14a0fe69afc90ee50558a8e8",
+              "metaHashStable": "60e0f41ff96639016b6c8f766bcb7493762b0ab61aecaed12777b766638632fe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "home-characters",
+      "canvas": [
+        1024,
+        1280
+      ],
+      "cells": [
+        {
+          "name": "player_shadow",
+          "kind": "sprite",
+          "cell": [
+            0,
+            0,
+            512,
+            640
+          ],
+          "placed": [
+            36,
+            282,
+            440,
+            76
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/001_主角_脚底柔影.png",
+              "size": [
+                409,
+                71
+              ],
+              "bounds": [
+                0,
+                0,
+                409,
+                71
+              ],
+              "uuid": "e7775b1f-409d-587d-9404-0eabe17ffce4",
+              "sha256Before": "3ca7096af8928c87a312d405841b4699e2e99fc389356c99bcb1c980aa61e923",
+              "metaHash": "c495092f05ba3fd855209929fb20f0426e01561fd65b3e3c04a97f27c3dc6db0",
+              "metaHashStable": "093caf7f2be3d27e641e7fd77a73178e10de4974e449f3ae0b33f8b46ce03715"
+            }
+          ]
+        },
+        {
+          "name": "bull_mover",
+          "kind": "sprite",
+          "cell": [
+            512,
+            0,
+            512,
+            640
+          ],
+          "placed": [
+            605,
+            32,
+            326,
+            576
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/002_年糕_举箱搬运.png",
+              "size": [
+                232,
+                410
+              ],
+              "bounds": [
+                0,
+                0,
+                232,
+                410
+              ],
+              "uuid": "ee7b6615-4570-5135-81b2-827b992d70e8",
+              "sha256Before": "a7cb8235982bd41c9ea216feb3fe87a09fc864494f422627f2add00fc05d46bb",
+              "metaHash": "d6d8b95c9d31ab0b45c99716f6286ea71b3b1fc3ad2de177ecd05c01e985437e",
+              "metaHashStable": "37e776431b13ee38f1751e6e3f55c9807a9fa4bbf60ce0e2be46fc11f4c1fb6e"
+            }
+          ]
+        },
+        {
+          "name": "player_full",
+          "kind": "sprite",
+          "cell": [
+            0,
+            640,
+            512,
+            640
+          ],
+          "placed": [
+            63,
+            672,
+            386,
+            576
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/003_主角_主页全身立绘.png",
+              "size": [
+                312,
+                466
+              ],
+              "bounds": [
+                0,
+                0,
+                312,
+                466
+              ],
+              "uuid": "43244224-6608-5b48-b02e-37dcd9c06c1f",
+              "sha256Before": "e9598b6e8ceb1d49a70cb16a998af3b1a46f8bbbb3943a54b8a39c3f89a4bff7",
+              "metaHash": "0fe6e0f6425b7aabe11dfbc551fd969114be39925ba8b87000c54c9e0d64e82b",
+              "metaHashStable": "570b1e10240afefc6c1c22ae913596a154677ca481175c5ce0b081038f7ca621"
+            }
+          ]
+        },
+        {
+          "name": "player_avatar",
+          "kind": "sprite",
+          "cell": [
+            512,
+            640,
+            512,
+            640
+          ],
+          "placed": [
+            548,
+            741,
+            440,
+            438
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/005_头像_人物及石框.png",
+              "size": [
+                223,
+                222
+              ],
+              "bounds": [
+                0,
+                0,
+                223,
+                222
+              ],
+              "uuid": "52664893-aeb9-5041-bb8d-d8a9da4d679c",
+              "sha256Before": "0b1eeb7bf64463956806cf811356b867134e37887b5541ed5fae00b195f1a39f",
+              "metaHash": "44b05ab1698a1f660fc26debc9ba07482c0b5d299cebb6c51734af120fa5480b",
+              "metaHashStable": "26b7294a60b7b984cc23c5335f65807ff7633eb46312fbe76b079cc3a2154d4c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "home-illustrations",
+      "canvas": [
+        1536,
+        1536
+      ],
+      "cells": [
+        {
+          "name": "share",
+          "kind": "sprite",
+          "cell": [
+            0,
+            0,
+            384,
+            384
+          ],
+          "placed": [
+            36,
+            36,
+            312,
+            312
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/015_分享_图标.png",
+              "size": [
+                99,
+                99
+              ],
+              "bounds": [
+                0,
+                0,
+                99,
+                99
+              ],
+              "uuid": "5b5b6e62-23dc-5f2a-94e3-990541689c72",
+              "sha256Before": "c107ecf86878fc81b488aa1c71905b55e30f5fedd81a63ebf58f104cf603b15d",
+              "metaHash": "8a699f5cadbef913778870bc18e77505e6c42b58f941665c5ef14bb27546c68d",
+              "metaHashStable": "fcea2302b903e16aae340b28b0b7b97f59ce921e95957245c9af959a8bd42164"
+            }
+          ]
+        },
+        {
+          "name": "favorite",
+          "kind": "sprite",
+          "cell": [
+            384,
+            0,
+            384,
+            384
+          ],
+          "placed": [
+            420,
+            48,
+            312,
+            287
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/016_收藏_图标.png",
+              "size": [
+                114,
+                105
+              ],
+              "bounds": [
+                0,
+                0,
+                114,
+                105
+              ],
+              "uuid": "f0cc83c9-75fc-55e1-bd6f-3322c7bfc00b",
+              "sha256Before": "85b1228c672872ddc81c9d779f0ce6b7f7848ee387e6bf002b6f602028885f68",
+              "metaHash": "866118690aac6c95a81d98b846d31afded21223b5ce93fc8c1389750de58da6d",
+              "metaHashStable": "10b7d6e5a914faec556002ae13c0e68642722d4197f59ca987087ecb5bb253c0"
+            }
+          ]
+        },
+        {
+          "name": "calendar",
+          "kind": "sprite",
+          "cell": [
+            768,
+            0,
+            384,
+            384
+          ],
+          "placed": [
+            804,
+            36,
+            312,
+            312
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/017_签到_图标.png",
+              "size": [
+                111,
+                111
+              ],
+              "bounds": [
+                0,
+                0,
+                111,
+                111
+              ],
+              "uuid": "e898e49e-6cf5-541d-b543-a25fde889d19",
+              "sha256Before": "9afa7fc123f8a5c06650fbce6f473bea0f48f4d79b829242f12f99bc50db0a1c",
+              "metaHash": "9ac785131e18fefb7a2343f13517c6cc37a0a317adc185a6562066dae312f51a",
+              "metaHashStable": "d6242126f3ba75d8213f8fe08b635a277b93edd43da3b2c877821b68f7d35ea0"
+            }
+          ]
+        },
+        {
+          "name": "subscribe_gift",
+          "kind": "sprite",
+          "cell": [
+            1152,
+            0,
+            384,
+            384
+          ],
+          "placed": [
+            1188,
+            38,
+            312,
+            307
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/021_订阅礼包_图标.png",
+              "size": [
+                123,
+                121
+              ],
+              "bounds": [
+                0,
+                0,
+                123,
+                121
+              ],
+              "uuid": "3a698a54-77bc-5a08-9fcd-af057c071d2f",
+              "sha256Before": "2b5c895e8637c4ccc96e27a22fb6915b365659473ab93dfa7915dd9fcc6e670f",
+              "metaHash": "84715807a57e12ef023cc362061b6bc3b9eb56189046003d8fa548ba268dafa5",
+              "metaHashStable": "50e3f1e138b2597f8183d26c8e4122dae8826dfae9cb1124e750f65dba18cb5f"
+            }
+          ]
+        },
+        {
+          "name": "ranking_trophy",
+          "kind": "sprite",
+          "cell": [
+            0,
+            384,
+            384,
+            384
+          ],
+          "placed": [
+            36,
+            462,
+            312,
+            227
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/028_排行榜_奖杯图标.png",
+              "size": [
+                199,
+                145
+              ],
+              "bounds": [
+                0,
+                0,
+                199,
+                145
+              ],
+              "uuid": "30510011-2a05-51b3-a899-a653496da460",
+              "sha256Before": "05aaec302eac922c64f2e11d9a386d97cf6798e3b3649da46d8f5b8d5682820b",
+              "metaHash": "01cb8c3448d3741afc42265e1b23d326bc6d2f7f4e1e5b5b2645a4022942216c",
+              "metaHashStable": "486f796377e889d240785474ef4be300698598b81ce11b9d0c989ee112148836"
+            }
+          ]
+        },
+        {
+          "name": "relic_chest",
+          "kind": "sprite",
+          "cell": [
+            384,
+            384,
+            384,
+            384
+          ],
+          "placed": [
+            420,
+            457,
+            312,
+            238
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/029_收集道具_箱子图标.png",
+              "size": [
+                193,
+                147
+              ],
+              "bounds": [
+                0,
+                0,
+                193,
+                147
+              ],
+              "uuid": "ee61e850-9d77-515b-9bee-f1b67bc88748",
+              "sha256Before": "121c1e5d0ddb0261bcc792f78755fe14423b145c9270efc984bb856962eb3073",
+              "metaHash": "fa98f8b77546b5f90a79bb0f8b13bdfcf61f4d623997f4622393686ed8651af2",
+              "metaHashStable": "b17596ffd8e63de53a3a819d8ccb7681606c40a05aabbe2f1727a24ea7d8d35d"
+            }
+          ]
+        },
+        {
+          "name": "level_map",
+          "kind": "sprite",
+          "cell": [
+            768,
+            384,
+            384,
+            384
+          ],
+          "placed": [
+            804,
+            452,
+            312,
+            247
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/030_关卡列表_地图图标.png",
+              "size": [
+                186,
+                147
+              ],
+              "bounds": [
+                0,
+                0,
+                186,
+                147
+              ],
+              "uuid": "ca40758b-b7a7-587c-adc8-2cdcc3deeeb9",
+              "sha256Before": "55745d3ccf1ee53eaef1ef42c18142d28aa42e8730f2caf2c57bada207c00983",
+              "metaHash": "24df6180426d9da0a24a7114a45ae1f44055634937ff552256488be3dd57131e",
+              "metaHashStable": "f5b7b9efd9d4f18fdb5248a54829b3f5034b83fb343a5e86e1e9773155eec97a"
+            }
+          ]
+        },
+        {
+          "name": "coin",
+          "kind": "sprite",
+          "cell": [
+            1152,
+            384,
+            384,
+            384
+          ],
+          "placed": [
+            1188,
+            420,
+            312,
+            312
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/008_金币图标.png",
+              "size": [
+                61,
+                61
+              ],
+              "bounds": [
+                0,
+                0,
+                61,
+                61
+              ],
+              "uuid": "78e5bd0a-7111-5c0a-89d4-09e75dbc47b9",
+              "sha256Before": "78cb25545c55fa0853c12bf5f9a9f74be009faabe2763c0e58453c793e421dba",
+              "metaHash": "f78bd784ca8f0a702c523f42c6b6ac888ca4cc74c96672ac1c6ff997bc5481fb",
+              "metaHashStable": "fca1b8d31f55f4ea720df3879a3bad20d78b2daf6e5cef56014496615e4a7536"
+            }
+          ]
+        },
+        {
+          "name": "level_badge",
+          "kind": "sprite",
+          "cell": [
+            0,
+            768,
+            384,
+            384
+          ],
+          "placed": [
+            39,
+            800,
+            306,
+            320
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/010_设置_齿轮.png",
+              "size": [
+                68,
+                71
+              ],
+              "bounds": [
+                0,
+                0,
+                68,
+                71
+              ],
+              "uuid": "106d0a97-5614-5173-b67c-d46555304f1c",
+              "sha256Before": "ebcb26c6f9e03e13fc94ffbce561e76ea9d6e35f048edba63158d0342cb94d30",
+              "metaHash": "d182c28dacd49365f407b61a135f3c2c90969e53f31801aa0bec191d5615dce9",
+              "metaHashStable": "36bbac8b9e799db97cd27acaf07e45c4aa7f31f5fbb130ff2c170695911ed0de"
+            }
+          ]
+        },
+        {
+          "name": "collection_box",
+          "kind": "sprite",
+          "cell": [
+            384,
+            768,
+            384,
+            384
+          ],
+          "placed": [
+            420,
+            835,
+            312,
+            250
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/004_收藏箱_插画.png",
+              "size": [
+                155,
+                124
+              ],
+              "bounds": [
+                0,
+                0,
+                155,
+                124
+              ],
+              "uuid": "d0cd8cdc-40bb-5db9-af17-54fdbadac199",
+              "sha256Before": "4a9345cdafeb84282becea6fce6f481419270f836b819dd71f760579342d7085",
+              "metaHash": "75c99ce366f8485f0e8c5ce128b513624dfcf1ad8133f7c5aaea43c235dd7b95",
+              "metaHashStable": "db4cb3a7f196319787453ea7db2e77942dc25390e0da1942798339512ddad1d3"
+            }
+          ]
+        },
+        {
+          "name": "signin_gift",
+          "kind": "sprite",
+          "cell": [
+            768,
+            768,
+            384,
+            384
+          ],
+          "placed": [
+            804,
+            821,
+            312,
+            277
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/045_第7天_搬家礼箱图标.png",
+              "size": [
+                185,
+                164
+              ],
+              "bounds": [
+                0,
+                0,
+                185,
+                164
+              ],
+              "uuid": "4867290e-9f0d-5dde-828c-2e16f0a1e3e9",
+              "sha256Before": "c345b082bc17328cf1242b0283c4d8b8e2d475f35a4a326068d82c2d2f077266",
+              "metaHash": "7fd33a76b35d15920f9129ed5b8e266f8109315248034d5018de2983bd7f90a2",
+              "metaHashStable": "ebefc3ace68953056b51d99707225f6cdc905b4904625f9ea27301e5bb67f928"
+            }
+          ]
+        },
+        {
+          "name": "subscribe_letter",
+          "kind": "sprite",
+          "cell": [
+            1152,
+            768,
+            384,
+            384
+          ],
+          "placed": [
+            1188,
+            872,
+            312,
+            176
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/004_年糕_寄信及礼物插画.png",
+              "size": [
+                385,
+                217
+              ],
+              "bounds": [
+                0,
+                0,
+                385,
+                217
+              ],
+              "uuid": "00fb5bf2-af99-5fcd-a865-9358e0a0edc4",
+              "sha256Before": "ba8431141e8de65e05fd4b3f71ad7fbb4f9eb831536e4b5ff2b21f90921dfb67",
+              "metaHash": "94410895ba367df9ec351363f4afa0d454c00510e5e3d1723f92143e24812876",
+              "metaHashStable": "434110d08d446ca0f7722fccab3f3b2e3d484976ec418bcf1ac2d6c5e07cc6b3"
+            }
+          ]
+        },
+        {
+          "name": "message_lunchbox",
+          "kind": "sprite",
+          "cell": [
+            0,
+            1152,
+            384,
+            384
+          ],
+          "placed": [
+            36,
+            1226,
+            312,
+            236
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-message/textures/illustrations/004_旧饭盒_发现插画.png",
+              "size": [
+                197,
+                149
+              ],
+              "bounds": [
+                0,
+                0,
+                197,
+                149
+              ],
+              "uuid": "7d0a7909-394a-5071-9ac0-3162aa6e2e13",
+              "sha256Before": "a7e19cd22a97f0ae18d5b952ced55b96a597fc15068b4ef0e29d48270ea3f2e5",
+              "metaHash": "db0bcf1679c08fa0ebbacc6e86b5eb2783ba096dd359f5f6d55303e7d1e92a10",
+              "metaHashStable": "81a2577f92f1d254ab312eb53d85e11782615aa950f08e9d2085f27d0ab8866f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "relics",
+      "canvas": [
+        1536,
+        1536
+      ],
+      "cells": [
+        {
+          "name": "lunchbox",
+          "kind": "sprite",
+          "cell": [
+            0,
+            0,
+            384,
+            512
+          ],
+          "placed": [
+            36,
+            125,
+            312,
+            262
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/018_旧饭盒_图标.png",
+              "size": [
+                155,
+                130
+              ],
+              "bounds": [
+                0,
+                0,
+                155,
+                130
+              ],
+              "uuid": "532158be-6bab-56d0-a42e-f5cab835f703",
+              "sha256Before": "512b829637cbac3d7a46143a74a5d87f3ff442c7870aedbe66e3f193548c5ab6",
+              "metaHash": "41a6d4a54c69ad3564e00b11a2db3e7827e382406f307aadbe872260ddb2bd29",
+              "metaHashStable": "e73722b28f3a6c86e4a253a472ee48ded1eaf377f88afff9386a09dfd7507b6f"
+            }
+          ]
+        },
+        {
+          "name": "scarf",
+          "kind": "sprite",
+          "cell": [
+            384,
+            0,
+            384,
+            512
+          ],
+          "placed": [
+            420,
+            134,
+            312,
+            243
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/023_红围巾_图标.png",
+              "size": [
+                176,
+                137
+              ],
+              "bounds": [
+                0,
+                0,
+                176,
+                137
+              ],
+              "uuid": "b12e17ec-c8ca-5957-81f4-c7515f3c13e7",
+              "sha256Before": "ee0a5374c44d3cffe9ac587999d73bfea9586cb92f4f7687aafb0570d0ccc456",
+              "metaHash": "8019e36735c216f2c59c7404075a017519adbbaad3c25a0fa6246be440ca9575",
+              "metaHashStable": "0b90e3128e47d19ae30fcb13a35656cff72bbb5d4191cf489fecce60b0205608"
+            }
+          ]
+        },
+        {
+          "name": "umbrella",
+          "kind": "sprite",
+          "cell": [
+            768,
+            0,
+            384,
+            512
+          ],
+          "placed": [
+            804,
+            124,
+            312,
+            263
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/033_旧雨伞_图标.png",
+              "size": [
+                178,
+                150
+              ],
+              "bounds": [
+                0,
+                0,
+                178,
+                150
+              ],
+              "uuid": "0b4e8992-9c12-57ed-a212-a84bb4469dfc",
+              "sha256Before": "ef6d09295a59c9c677ac4e4afea76ecd40a1954b55ac56e16846a2d740009f4f",
+              "metaHash": "2764552d064b6086365661ef41a8dc01f17c6fd9a6783a7140c54d02682f517c",
+              "metaHashStable": "05404792248f7ecb052fc7694896428ec6637cc18c48274b1c8f49f58de72555"
+            }
+          ]
+        },
+        {
+          "name": "cup",
+          "kind": "sprite",
+          "cell": [
+            1152,
+            0,
+            384,
+            512
+          ],
+          "placed": [
+            1188,
+            124,
+            312,
+            263
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/038_搪瓷杯_图标.png",
+              "size": [
+                145,
+                122
+              ],
+              "bounds": [
+                0,
+                0,
+                145,
+                122
+              ],
+              "uuid": "dea5d3ed-8b3e-542e-9851-68e2b5d6a760",
+              "sha256Before": "a938f8724f94d71022a56b3d5ee4dda4fbc292d763bd990c4a17f5be3c0388df",
+              "metaHash": "868994e9cf4065feb3897e9b428b9638b7d2c9beddc822f27ee4628b9eba0dfb",
+              "metaHashStable": "d5be22bdfa290315513666bc421f641f2d6e48c42bad4ce5a9c4559dc4894bdb"
+            }
+          ]
+        },
+        {
+          "name": "ticket",
+          "kind": "sprite",
+          "cell": [
+            0,
+            512,
+            384,
+            512
+          ],
+          "placed": [
+            36,
+            667,
+            312,
+            202
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/043_旧车票_图标.png",
+              "size": [
+                187,
+                121
+              ],
+              "bounds": [
+                0,
+                0,
+                187,
+                121
+              ],
+              "uuid": "fa183646-3620-52c4-ab63-84e216a90b35",
+              "sha256Before": "6661d1dfd23d63f2c2ec98d1e006fdc7a0a825eda2f2816d5bde3be7ccebeb71",
+              "metaHash": "d1ab23f4067afd245c03bf0cd3024ebd4eb62ea35e0501eaed27f7cb4b300bd3",
+              "metaHashStable": "d87e5dd33c8de37b7a29717515db5f4f43755b5cdae577247e29282a757db8b2"
+            }
+          ]
+        },
+        {
+          "name": "tiger",
+          "kind": "sprite",
+          "cell": [
+            384,
+            512,
+            384,
+            512
+          ],
+          "placed": [
+            420,
+            644,
+            312,
+            247
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/048_布老虎_图标.png",
+              "size": [
+                153,
+                121
+              ],
+              "bounds": [
+                0,
+                0,
+                153,
+                121
+              ],
+              "uuid": "07295364-17ed-5bf1-9dfe-942ab9f0ebee",
+              "sha256Before": "35ac75978bf7ceaffddebc653bc46403e27ffc248a773fbd5a3b4aeeaedc426d",
+              "metaHash": "4b15f8c350614b4cbe42214e35b1c0c6e09caa5548a871deb743a75b8862573f",
+              "metaHashStable": "b9cc40b80b0fe99c05fa076c30ef3d509525c2432fc943ae00723f2c37bdccd7"
+            }
+          ]
+        },
+        {
+          "name": "camera",
+          "kind": "sprite",
+          "cell": [
+            768,
+            512,
+            384,
+            512
+          ],
+          "placed": [
+            804,
+            677,
+            312,
+            182
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/053_旧相机_图标.png",
+              "size": [
+                173,
+                101
+              ],
+              "bounds": [
+                0,
+                0,
+                173,
+                101
+              ],
+              "uuid": "7078eb0d-d677-5976-8a5c-f2f5266aa493",
+              "sha256Before": "e19011a80e5d90ab74d3197f313baf778c573346ff6a4ef916d339df33ed4d9b",
+              "metaHash": "334e6e4a4098c50c9319112616e8e64a7ae4c9219c701be5c418856c0ad900f6",
+              "metaHashStable": "23dcc104fb1f2143a77fc6bb69a83c3c49277badd11140e9caed366cd2387b73"
+            }
+          ]
+        },
+        {
+          "name": "comb",
+          "kind": "sprite",
+          "cell": [
+            1152,
+            512,
+            384,
+            512
+          ],
+          "placed": [
+            1188,
+            668,
+            312,
+            199
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/063_木梳_图标.png",
+              "size": [
+                169,
+                108
+              ],
+              "bounds": [
+                0,
+                0,
+                169,
+                108
+              ],
+              "uuid": "a1709239-8269-57b2-bae7-1168e61687fa",
+              "sha256Before": "c6304dc9317d11b1e745bd86cfc39df62f29c61f34b2e604592863c4769b7a73",
+              "metaHash": "3552280ffb42e94b2d492a869c3af7df77f620f95ae1c1b658d98ffe8ad3953c",
+              "metaHashStable": "5e1d2b8e0811c49409c115f530268d6d3a5de89a9a6784685fe3f7f68869525e"
+            }
+          ]
+        },
+        {
+          "name": "shoes",
+          "kind": "sprite",
+          "cell": [
+            0,
+            1024,
+            384,
+            512
+          ],
+          "placed": [
+            36,
+            1172,
+            312,
+            216
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/068_旧布鞋_图标.png",
+              "size": [
+                169,
+                117
+              ],
+              "bounds": [
+                0,
+                0,
+                169,
+                117
+              ],
+              "uuid": "ae51414a-cdc0-5568-8ab2-94026f867265",
+              "sha256Before": "afbe97bb047331eef1ad103f22685427af4cd84050e4c92a1b977e189dc6682e",
+              "metaHash": "dd7f73a7d2efd44ac34e4358c04fdb3882f0d71637a55a51c303f66f0ecd4f4c",
+              "metaHashStable": "1c1404075673e80f499fe5f6c5f83f343c8f716279eee2e80fe7328bf688c07d"
+            }
+          ]
+        },
+        {
+          "name": "bell",
+          "kind": "sprite",
+          "cell": [
+            384,
+            1024,
+            384,
+            512
+          ],
+          "placed": [
+            420,
+            1136,
+            312,
+            288
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/073_铜铃_图标.png",
+              "size": [
+                157,
+                145
+              ],
+              "bounds": [
+                0,
+                0,
+                157,
+                145
+              ],
+              "uuid": "1537b713-d7ce-5f86-af8b-876085a5c77e",
+              "sha256Before": "03db9e45edf3636642d39f0f4b334b745f4683d1916a059ec8ee0a5465b909ce",
+              "metaHash": "34f83aed371b2fae0b5a6a44847f8f7e23077d9a5545eaf442bc8a37435b056c",
+              "metaHashStable": "6700e7c44212043ed5db46e73b50a895f385da387c4137dcbbd62da176809f97"
+            }
+          ]
+        },
+        {
+          "name": "feeder",
+          "kind": "sprite",
+          "cell": [
+            768,
+            1024,
+            384,
+            512
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/080_自动喂食器_图标.png",
+              "size": [
+                138,
+                170
+              ],
+              "bounds": [
+                0,
+                0,
+                138,
+                170
+              ],
+              "uuid": "0e338933-9d87-50f0-8346-57e82a7d22bc",
+              "metaHash": "65fce0ee10ae22e965ff7eadaab04004982ff71a1cd67898436464a308d14eb7",
+              "created": true,
+              "metaHashStable": "9cfff89472358c5fb089bf607abf54843066f3ce9cad46f193c28513f62817ef"
+            }
+          ]
+        },
+        {
+          "name": "temple_key",
+          "kind": "sprite",
+          "cell": [
+            1152,
+            1024,
+            384,
+            512
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/081_城隍庙钥匙_图标.png",
+              "size": [
+                159,
+                170
+              ],
+              "bounds": [
+                0,
+                0,
+                159,
+                170
+              ],
+              "uuid": "f5261549-dfb7-5a08-b786-5af29a39a995",
+              "metaHash": "3ce18d878fa493c7703e043c62f9830bb9f9fd01b89a0f072b5dc3a11736f0be",
+              "created": true,
+              "metaHashStable": "281132779c0de4341b0bb2efd8ef67bc4cd84458bf41925600f4b71f91416418"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "paper-panels",
+      "canvas": [
+        1536,
+        1792
+      ],
+      "cells": [
+        {
+          "name": "collection_paper",
+          "kind": "surface",
+          "cell": [
+            0,
+            0,
+            768,
+            896
+          ],
+          "placed": [
+            134,
+            32,
+            499,
+            832
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/panels/009_收藏册_空白纸底.png",
+              "size": [
+                733,
+                1223
+              ],
+              "bounds": [
+                0,
+                0,
+                733,
+                1223
+              ],
+              "uuid": "20f90859-d099-5de8-9f2b-762c8f2f6899",
+              "sha256Before": "1e47a1aca904160b8d309b147d83fc2d7be8e478e27a002ccfee9e663d2918fc",
+              "metaHash": "bd2e15c0b2147dfbded8af60a5c0989c25d19760376162aae1b5d189b251d904",
+              "metaHashStable": "c63793624d0c174e98932474ae4374c65f0ee4819a5d18320002c671afc0357e"
+            }
+          ]
+        },
+        {
+          "name": "signin_paper",
+          "kind": "surface",
+          "cell": [
+            768,
+            0,
+            768,
+            896
+          ],
+          "placed": [
+            855,
+            32,
+            594,
+            832
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/000_签到弹窗_空白纸底.png",
+              "size": [
+                575,
+                805
+              ],
+              "bounds": [
+                0,
+                0,
+                575,
+                805
+              ],
+              "uuid": "eb57fc4c-0cde-54df-a5ef-92efa4110931",
+              "sha256Before": "3fa8053bc93230289b9b05605b9e0cd1b6be503545a6c0ed1ce6aabe8dd7b0ec",
+              "metaHash": "3727bc0e9028b4e6225d5471aac26bbdcce2dc5267af4404725c55020b44c768",
+              "metaHashStable": "ae32ec4a350572b195bc0a97bd0368bcf8ca9e14fd69147f83bef9c0f8663686"
+            }
+          ]
+        },
+        {
+          "name": "subscribe_paper",
+          "kind": "surface",
+          "cell": [
+            0,
+            896,
+            768,
+            896
+          ],
+          "placed": [
+            53,
+            928,
+            661,
+            832
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/000_订阅弹窗_空白纸底.png",
+              "size": [
+                578,
+                727
+              ],
+              "bounds": [
+                0,
+                0,
+                578,
+                727
+              ],
+              "uuid": "cb381d59-7f00-56d7-a7da-db4b3273c024",
+              "sha256Before": "42759cf40edb7b25f9330d6be5119dd22ef01317e452acfb62928440cbbf49a8",
+              "metaHash": "7d7d2c82c2158dc7f5419564015877bd7930c92954921136917c031b894ae007",
+              "metaHashStable": "22960b2f79fc4e821170f4f441a07065da878e98af59849cac6d013d3400283b"
+            }
+          ]
+        },
+        {
+          "name": "message_paper",
+          "kind": "surface",
+          "cell": [
+            768,
+            896,
+            768,
+            896
+          ],
+          "placed": [
+            804,
+            1098,
+            696,
+            492
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-message/textures/panels/000_消息弹窗_空白纸底.png",
+              "size": [
+                595,
+                421
+              ],
+              "bounds": [
+                0,
+                0,
+                595,
+                421
+              ],
+              "uuid": "8e35f3a1-00b2-52f3-a361-956d648033e5",
+              "sha256Before": "f030b8426480a43ba8bfb324a6fd153e36d230652e93c741a57f979b60fd0f1a",
+              "metaHash": "fff2fcaf2be628fdde96caf803e3d2822d7f72958d8f0e76c60b1c0d4f5567ea",
+              "metaHashStable": "70723cd37d1eb3debc6135800a667dc24a385fa1f0dc368193def4e79bbf6c9e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cards",
+      "canvas": [
+        1536,
+        1536
+      ],
+      "cells": [
+        {
+          "name": "relic_card",
+          "kind": "surface",
+          "cell": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "placed": [
+            60,
+            32,
+            391,
+            448
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/017_旧饭盒_卡片空白底板.png",
+              "size": [
+                226,
+                259
+              ],
+              "bounds": [
+                0,
+                0,
+                226,
+                259
+              ],
+              "uuid": "e0fd5cc0-9fbf-5915-a095-126c991940af",
+              "sha256Before": "a453721b5f271ae116bd27e34cf8f950b9315213bee05ec847379ce570c20c84",
+              "metaHash": "a748d431c8c586b494f8bf3536345fd483eaa7748808f4c43dbe76ea3fccd5f1",
+              "metaHashStable": "7cab7d4375e64ee06bc7571b1ad538155bd9c313a88dc215438c7cb5b8502178"
+            }
+          ]
+        },
+        {
+          "name": "level_card",
+          "kind": "surface",
+          "cell": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "placed": [
+            548,
+            43,
+            440,
+            426
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/005_第1关_空白卡片.png",
+              "size": [
+                259,
+                251
+              ],
+              "bounds": [
+                0,
+                0,
+                259,
+                251
+              ],
+              "uuid": "ffc18a87-a100-52f4-8205-a86d94508979",
+              "sha256Before": "f499aca7cfdbd8a5b3ecaa8d352931fb27b2897d9e3fd8c15cbe849109c98ed6",
+              "metaHash": "dd0d5a0610d44826b7eec9b816bc5964cd602d1ddfceef0011d680ac1645b39d",
+              "metaHashStable": "d32b8d0b65b2767d31e5b5c056bd22276c16d1e6760d752b9a7be7118e9a8204"
+            }
+          ]
+        },
+        {
+          "name": "locked_level_card",
+          "kind": "surface",
+          "cell": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "placed": [
+            1060,
+            43,
+            440,
+            426
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/086_第9关_空白卡片.png",
+              "size": [
+                259,
+                251
+              ],
+              "bounds": [
+                0,
+                0,
+                259,
+                251
+              ],
+              "uuid": "c4e6936e-e1e5-5e62-b8f6-e8855ac64589",
+              "sha256Before": "453b3a26448f0b3d22acac563d4bcf158a1f46a25bd5d213aa9c2986acc76c68",
+              "metaHash": "4f0bf609c6465145f96a6e147b34d578d5e98cb992f4c4fbd1a49a7b96242608",
+              "metaHashStable": "061956685af4a56980af111db46eae8ab30044f54b58524467a94f1396a6ed0a"
+            }
+          ]
+        },
+        {
+          "name": "signin_card",
+          "kind": "surface",
+          "cell": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "placed": [
+            52,
+            544,
+            408,
+            448
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/005_第1天_空白奖励卡.png",
+              "size": [
+                174,
+                191
+              ],
+              "bounds": [
+                0,
+                0,
+                174,
+                191
+              ],
+              "uuid": "64ef3f9a-c7c3-5025-8cea-8b19855e1ddb",
+              "sha256Before": "dc2ddae7a31f1aa4fda56b8c8fe1f02409f9e783bdcb911189bfee2bd4693d20",
+              "metaHash": "db54addc593b1fb6c27cbbb303474e9c4394b18f0a2c55540c64d547f9b936e8",
+              "metaHashStable": "777aff3ebaef3640404dd4defd20cd63580a0c83c8f552c6af32d5d89318586f"
+            }
+          ]
+        },
+        {
+          "name": "signin_today_card",
+          "kind": "surface",
+          "cell": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "placed": [
+            564,
+            544,
+            408,
+            448
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/018_第3天_今日金色描边.png",
+              "size": [
+                174,
+                191
+              ],
+              "bounds": [
+                0,
+                0,
+                174,
+                191
+              ],
+              "uuid": "54d703d3-4d72-5a3f-9b2d-6cc86d4a61f3",
+              "sha256Before": "5be0779a6d02307782515f05772db781b88411a13c3c512b8ab0753c409a10d4",
+              "metaHash": "91af1c0092cd724431c54815aaef765feab9d4b874cfdd94128b36af78239cd3",
+              "metaHashStable": "09af73300c6ca7fd5ed329e48c3817277f5253944d8e56ded396b166c3919c79"
+            }
+          ]
+        },
+        {
+          "name": "signin_day7_card",
+          "kind": "surface",
+          "cell": [
+            1024,
+            512,
+            512,
+            512
+          ],
+          "placed": [
+            1060,
+            693,
+            440,
+            150
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/042_第7天_空白横卡.png",
+              "size": [
+                503,
+                172
+              ],
+              "bounds": [
+                0,
+                0,
+                503,
+                172
+              ],
+              "uuid": "509e3326-9126-53f1-9926-834197a46c42",
+              "sha256Before": "65428d081f54fba7cc82a7462d775c189e2fa57a6aee22f98ef919b4cd62a255",
+              "metaHash": "8828f04790aa8738200e9c2900729163f22b4e35102061ced458ffe44eca6064",
+              "metaHashStable": "287b29fb1f76d681fdc6d7a883aeff92727c64b6c0069d1713b07d3ebf256a48"
+            }
+          ]
+        },
+        {
+          "name": "subscription_card",
+          "kind": "surface",
+          "cell": [
+            0,
+            1024,
+            512,
+            512
+          ],
+          "placed": [
+            36,
+            1059,
+            440,
+            442
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/008_金币_空白奖励卡.png",
+              "size": [
+                215,
+                216
+              ],
+              "bounds": [
+                0,
+                0,
+                215,
+                216
+              ],
+              "uuid": "ee67f799-40b0-5b7d-a05c-87383f797055",
+              "sha256Before": "4d1827f0dc1a7c07757e4c67316ac44468bccca8bacf7f7c64b1d5c5fb5ade86",
+              "metaHash": "e5f87ae012a98396277e9ead72ff79baecd943a854afe98cc17ffd9e1657b109",
+              "metaHashStable": "cd866e760903e60c33552647df0e67697346e6d60523cb7500305de448fda22f"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/012_提示券_空白奖励卡.png",
+              "size": [
+                216,
+                216
+              ],
+              "bounds": [
+                0,
+                0,
+                216,
+                216
+              ],
+              "uuid": "db07e826-e637-5415-94e8-50c5d54f39bf",
+              "sha256Before": "d4543dd0ca24b0d2eea74de99a3bafdb116eec1eb17c2c9f1fea90322ac4a19f",
+              "metaHash": "24954db3fbb360f261b2e22b0e5c47e7f22dd5ec1d6103eec708505289f3924e",
+              "metaHashStable": "24053f0deead326e45371c1d456d71b18f7c5d9f99b716dfe3cda46c14b30e36"
+            }
+          ]
+        },
+        {
+          "name": "reward_icon_backing",
+          "kind": "surface",
+          "cell": [
+            512,
+            1024,
+            512,
+            512
+          ],
+          "placed": [
+            548,
+            1107,
+            440,
+            346
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/009_金币_图标浅蓝底.png",
+              "size": [
+                187,
+                147
+              ],
+              "bounds": [
+                0,
+                0,
+                187,
+                147
+              ],
+              "uuid": "7152dcad-df83-57a8-9e44-229c25087bf1",
+              "sha256Before": "c62158168878a03534b6c18189450c0f3a2e3b65f551d2841fec64003d537e98",
+              "metaHash": "8ef0eee0222906bf4cf78f21f465472e849156e37b8664d2402835037e968a90",
+              "metaHashStable": "f43f19a4268dfbbc99263d7ac2d29348522b24425957b31f65228a8c42a9ff5a"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/013_提示券_图标浅蓝底.png",
+              "size": [
+                188,
+                147
+              ],
+              "bounds": [
+                0,
+                0,
+                188,
+                147
+              ],
+              "uuid": "76833618-1528-52a3-916f-f1c21f2ec7f0",
+              "sha256Before": "0306acd82bdea51ae5064c8aa6f7de23f4688d4c9c2e99a5d15d0db3f6ec3d42",
+              "metaHash": "2243d4282846e9165122769c08ebe7af89409610eabe7b37ae7379644bcfbd96",
+              "metaHashStable": "8d50454b0686491aa0d56889a04e2f02260c054aad1a6fe61d18858864034a75"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "controls-a",
+      "canvas": [
+        1536,
+        1536
+      ],
+      "cells": [
+        {
+          "name": "info_strip",
+          "kind": "surface",
+          "cell": [
+            0,
+            0,
+            768,
+            256
+          ],
+          "placed": [
+            36,
+            86,
+            696,
+            83
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/004_信息条_暗色底.png",
+              "size": [
+                427,
+                51
+              ],
+              "bounds": [
+                0,
+                0,
+                427,
+                51
+              ],
+              "uuid": "6bc60161-b137-5e7b-85cd-682dc58261ab",
+              "sha256Before": "d6c269f448a14dee6aa7700c412f57ee4acf344fbe45223afecffff99ee752f8",
+              "metaHash": "0e17647aa1707347dbda8cffb1bbdeb388ea426f4cc7efa5d44cc9cc123bd4b5",
+              "metaHashStable": "8ce00cdf9029c1b2c269ef4834fea07295468c82d672138008f9ecb49bbddf4a"
+            }
+          ]
+        },
+        {
+          "name": "info_dividers",
+          "kind": "surface",
+          "cell": [
+            768,
+            0,
+            768,
+            256
+          ],
+          "placed": [
+            804,
+            65,
+            696,
+            125
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/011_信息分隔线.png",
+              "size": [
+                295,
+                53
+              ],
+              "bounds": [
+                0,
+                0,
+                295,
+                53
+              ],
+              "uuid": "d543fa89-2b6b-546a-8629-882723239c8e",
+              "sha256Before": "27d9e9aa9f61e874cb895b0ca13595fb4b1bf459e35224b70adaa4a4fdc7937d",
+              "metaHash": "de04a089bf7ae99c5fd8019015d909b4d6cad3038352fd132a661226f0c0586a",
+              "metaHashStable": "0e49be3e0d5c8f18175af3e077dd03aa554553e071353af4e31fae1bd9c70c3e"
+            }
+          ]
+        },
+        {
+          "name": "name_underline",
+          "kind": "surface",
+          "cell": [
+            0,
+            256,
+            768,
+            256
+          ],
+          "placed": [
+            36,
+            380,
+            696,
+            8
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/012_称号下划线.png",
+              "size": [
+                271,
+                3
+              ],
+              "bounds": [
+                0,
+                0,
+                271,
+                3
+              ],
+              "uuid": "4bdde4c6-e2bc-523f-bd8b-982ed8ad4cf7",
+              "sha256Before": "525c24880a2cc6e6aceaa505248d9800d79e87ac7ffe62907a0190dff77fec8e",
+              "metaHash": "95615713db0b9f3213c24b11809356a6a13496cca6025e1d831d5bcfffedca26",
+              "metaHashStable": "ee761d0dff309821da38b390da59782e6cd0eb60dbfeb2d399dbc2ddac9c4277"
+            }
+          ]
+        },
+        {
+          "name": "stage_banner",
+          "kind": "surface",
+          "cell": [
+            768,
+            256,
+            768,
+            256
+          ],
+          "placed": [
+            804,
+            327,
+            696,
+            113
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/panels/013_关卡横幅_空白红刷底.png",
+              "size": [
+                492,
+                80
+              ],
+              "bounds": [
+                0,
+                0,
+                492,
+                80
+              ],
+              "uuid": "85508919-82f5-5c53-9577-8bc062d5d202",
+              "sha256Before": "d5eef758ec298d088356bbe8ff6aaa60c671b2e9dc49716297484a07170be4c8",
+              "metaHash": "5e679485b5738315ab13a7489e4d79af9a332f6c32785d6cfdbb7c47546c8a32",
+              "metaHashStable": "c4ef2240651b1d7971b28cdfd54a5e52a20bbae22cfb61fa089bc1d5688c893a"
+            }
+          ]
+        },
+        {
+          "name": "start_brush",
+          "kind": "surface",
+          "cell": [
+            0,
+            512,
+            768,
+            256
+          ],
+          "placed": [
+            63,
+            544,
+            641,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/023_开始游戏_空白红刷底.png",
+              "size": [
+                521,
+                156
+              ],
+              "bounds": [
+                0,
+                0,
+                521,
+                156
+              ],
+              "uuid": "235d7d94-20d7-5dc6-acfb-45f7dc2b1ace",
+              "sha256Before": "1a5d998aa51dd125bf1a19ac1b3123a718aef512a73dbce3f85b7c59952c4b84",
+              "metaHash": "f0423f0107261f16664380b80af1eae49e35a73f423954838c9773c7af1a7f81",
+              "metaHashStable": "3bcf2831d594a3991986c5a5dd1d7e69e71caec7bb7e1b51ae9dfb7ae1ed5b16"
+            }
+          ]
+        },
+        {
+          "name": "navigation_bar",
+          "kind": "surface",
+          "cell": [
+            768,
+            512,
+            768,
+            256
+          ],
+          "placed": [
+            804,
+            571,
+            696,
+            138
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/025_导航栏_深蓝底板.png",
+              "size": [
+                750,
+                149
+              ],
+              "bounds": [
+                0,
+                0,
+                750,
+                149
+              ],
+              "uuid": "803ad4c7-b575-588a-943c-ffc930d40ccf",
+              "sha256Before": "b7ad52e92f4887c054cb573561c88b410b398caa644396c7c5a5219d23940bf9",
+              "metaHash": "b6e255f584f089f10607329b5b62a6f80363a9b60913acd63db86be38faabef2",
+              "metaHashStable": "b99028f59feb43a4203804341acc4dcfb50e14b011e8bec2897079f48e83eb1a"
+            }
+          ]
+        },
+        {
+          "name": "navigation_top_line",
+          "kind": "surface",
+          "cell": [
+            0,
+            768,
+            768,
+            256
+          ],
+          "placed": [
+            36,
+            895,
+            696,
+            2
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/026_导航栏_上边线.png",
+              "size": [
+                750,
+                2
+              ],
+              "bounds": [
+                0,
+                0,
+                750,
+                2
+              ],
+              "uuid": "fc7da6c9-1b39-583d-9571-9fea544c5220",
+              "sha256Before": "d4f2ac6ea81b3be8854da2b23af155d2c5fc5923c57472f2659c17aaa578440d",
+              "metaHash": "55aee27bee02ee2e0623eb0a51f83046140c0e0d9d91140b82645b32521aabb9",
+              "metaHashStable": "dcdd367e2d50f67aeac36fb5f3094cb9cfaa140de0748e74a9c9b217f4e272eb"
+            }
+          ]
+        },
+        {
+          "name": "navigation_dividers",
+          "kind": "surface",
+          "cell": [
+            768,
+            768,
+            768,
+            256
+          ],
+          "placed": [
+            952,
+            800,
+            399,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/027_导航栏_两条分隔线.png",
+              "size": [
+                401,
+                193
+              ],
+              "bounds": [
+                0,
+                0,
+                401,
+                193
+              ],
+              "uuid": "68df1cbe-802c-5601-9f25-e17fa461c72d",
+              "sha256Before": "1b4c936278cc719a9d98d33e69296c55b0d272eb563949ed7bb3ce420a3b86a9",
+              "metaHash": "3b5c12f0a4d9dcd1df76828cecddded6ff27c7caf7abfd715c8c2fc1d8351908",
+              "metaHashStable": "c12cd2f274975de39d3358d4a2d2f33917a9c1bd1b086c8814b77028b9882b3a"
+            }
+          ]
+        },
+        {
+          "name": "dialog_header",
+          "kind": "surface",
+          "cell": [
+            0,
+            1024,
+            768,
+            256
+          ],
+          "placed": [
+            36,
+            1102,
+            696,
+            99
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/001_签到弹窗_无字标题条.png",
+              "size": [
+                603,
+                86
+              ],
+              "bounds": [
+                0,
+                0,
+                603,
+                86
+              ],
+              "uuid": "477b2e7f-5861-5c97-adaa-6fc3d2286943",
+              "sha256Before": "81a6a015c7c62ff57c942d03322b5f1c6e72cffae868ec911671cdaf756c6ff5",
+              "metaHash": "878b104868d50e67bbe835f6e50d0560bdb63584ce2b4ac31a7a47a81628f87b",
+              "metaHashStable": "b15a1d2a9dadf7eed02277a5f6bb451c6455fc63964be6c8b95bd135892c1660"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/001_订阅弹窗_无字标题条.png",
+              "size": [
+                611,
+                87
+              ],
+              "bounds": [
+                0,
+                0,
+                611,
+                87
+              ],
+              "uuid": "595e329a-4a5a-53ac-941b-1c410022891d",
+              "sha256Before": "f72fceb2bdd67b5023f518de8fe4f47b2249cfdac5dc1152bf1d10f93b1616a0",
+              "metaHash": "f36ce6359582670f248151e552458991a9b6b97f9be77d274d725b9aa1e34061",
+              "metaHashStable": "13034684a8fff045b45698217c3cfc34bbc8ec48b9d06ee5b0c3aaacfebf3d8b"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-message/textures/panels/001_消息弹窗_无字标题条.png",
+              "size": [
+                636,
+                87
+              ],
+              "bounds": [
+                0,
+                0,
+                636,
+                87
+              ],
+              "uuid": "fd97f85e-4084-5491-8750-9364a3319348",
+              "sha256Before": "517b6a8bdac8c68070b7f7bff7871180fe9e4db5953c12def3ed312082373263",
+              "metaHash": "16a4fd2fac24745022a9c1b22330d0e5bb95384e34b7c36ae3ef3f4b445e2aa7",
+              "metaHashStable": "f605d66a562e898be7fe1df5b7bacca84404bce46d33fbd51377744338235664"
+            }
+          ]
+        },
+        {
+          "name": "primary_button",
+          "kind": "surface",
+          "cell": [
+            768,
+            1024,
+            768,
+            256
+          ],
+          "placed": [
+            804,
+            1065,
+            696,
+            174
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/buttons/048_领取奖励_空白红按钮.png",
+              "size": [
+                364,
+                91
+              ],
+              "bounds": [
+                0,
+                0,
+                364,
+                91
+              ],
+              "uuid": "2ea36dce-afd1-53a8-af64-6e3d48864eaf",
+              "sha256Before": "4fb78c642b0e743981242ce399c2d05340d89e67d33454aeb3323bb39abea2b5",
+              "metaHash": "446d5b6d6ab3edfe3f32d330979a97914084271b8736956dde254037da56d2d2",
+              "metaHashStable": "438c79eed4d0ed0dc1ba6d9c04063f7f1056fe1fa7beaee65d7302389880ccea"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/buttons/017_订阅领取_空白红按钮.png",
+              "size": [
+                349,
+                82
+              ],
+              "bounds": [
+                0,
+                0,
+                349,
+                82
+              ],
+              "uuid": "b72c8215-b100-5dcd-a8cc-410de6441a38",
+              "sha256Before": "8bfe0d4cabc54140c969481bdd4cfe9d006fa746a3bca3689230369c5f54ac47",
+              "metaHash": "8292f3c50c409f20e90477d2d81648fef82cd169f1b75320faacbe9411fc39b4",
+              "metaHashStable": "ff05bb5a87c8f7dac31f30e0df097011286ef06a116043cf23becc4c95c1c71a"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-message/textures/buttons/008_前往查看_空白红按钮.png",
+              "size": [
+                275,
+                84
+              ],
+              "bounds": [
+                0,
+                0,
+                275,
+                84
+              ],
+              "uuid": "e491ea57-e5db-520f-9715-0ad3933b7037",
+              "sha256Before": "0e4897c5b05004852fc33909a9e41aa422172ef4f74aa3f358e112ab60318ffb",
+              "metaHash": "5cef6e71e38097bd409a507b6e10f2737855c331b1f31fda32a99bbeb0e1b977",
+              "metaHashStable": "e6a074701a16fb781730181f124d9c7f612ae8fef3885c12764849731326d265"
+            }
+          ]
+        },
+        {
+          "name": "secondary_button",
+          "kind": "surface",
+          "cell": [
+            0,
+            1280,
+            768,
+            256
+          ],
+          "placed": [
+            105,
+            1312,
+            558,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-message/textures/buttons/006_稍后再说_空白蓝按钮.png",
+              "size": [
+                250,
+                86
+              ],
+              "bounds": [
+                0,
+                0,
+                250,
+                86
+              ],
+              "uuid": "37189f36-a759-5d0b-a6d2-d8d261c87d37",
+              "sha256Before": "1756830cae8d5812633e2a455febefcafbf67416060a916d4789be50a71cb503",
+              "metaHash": "b066f8c7a342fc51797e431d932803800e7e6bfdeeb28b38f750dcc882a552f9",
+              "metaHashStable": "559b100ad1afe95dac93de3d6c88474d3304ee3b1fd9cb2abfbeeb00ca3c713f"
+            }
+          ]
+        },
+        {
+          "name": "collection_navigation_bar",
+          "kind": "surface",
+          "cell": [
+            768,
+            1280,
+            768,
+            256
+          ],
+          "placed": [
+            804,
+            1355,
+            696,
+            105
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/buttons/078_返回栏_深色底板.png",
+              "size": [
+                750,
+                113
+              ],
+              "bounds": [
+                0,
+                0,
+                750,
+                113
+              ],
+              "uuid": "b8badc9c-5831-50fd-9a9b-7a176b1da828",
+              "sha256Before": "fcf66f21834882c11036c49bb9e74ebb51b14f51bfe024c1eb2ef242c3cfc435",
+              "metaHash": "6f1200d7acae246bb6c2c13524ee6d4b259a4020693662548a2235319d0c0772",
+              "metaHashStable": "4122a3ca5fd862ec475c5c54e0ca0efcc97e0734ca36f463343e463e15ed1200"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "controls-b",
+      "canvas": [
+        1536,
+        1536
+      ],
+      "cells": [
+        {
+          "name": "progress_track",
+          "kind": "surface",
+          "cell": [
+            0,
+            0,
+            768,
+            256
+          ],
+          "placed": [
+            36,
+            99,
+            696,
+            58
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/006_进度条_空槽.png",
+              "size": [
+                357,
+                30
+              ],
+              "bounds": [
+                0,
+                0,
+                357,
+                30
+              ],
+              "uuid": "868e14e5-f5d8-5788-a0f1-95b7d01513eb",
+              "sha256Before": "d50536ff2baa94f321de256808d44c3e6ce305caa3351d43c6042efaf0fbd5f9",
+              "metaHash": "e7ce86080e8629b3d84e8c9df4c0bde0bd1ee7646a42c21c47a39630b968ce07",
+              "metaHashStable": "abd788dd2d2d8f9ea962bb169b4ceda387f1804168189e4df5f8eb55cab98493"
+            }
+          ]
+        },
+        {
+          "name": "progress_fill",
+          "kind": "surface",
+          "cell": [
+            768,
+            0,
+            768,
+            256
+          ],
+          "placed": [
+            827,
+            32,
+            650,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/007_进度条_填充25百分比.png",
+              "size": [
+                88,
+                26
+              ],
+              "bounds": [
+                0,
+                0,
+                88,
+                26
+              ],
+              "uuid": "3e12435d-7af3-56dd-b170-87e159f5a06b",
+              "sha256Before": "172f2a0ec70b89b7a74ae35ab05dc0028f8e4a7120412a801c276b3ed6b97a07",
+              "metaHash": "c74eda82eca890d1f58abdd214dbb72f3519c789b337d173bfd5c716c1337e6b",
+              "metaHashStable": "5d9e3090cc7faa744c2c021d542fc286cd6e0075b0ec3613d4615c3bfefe6bb1"
+            }
+          ]
+        },
+        {
+          "name": "tab_selected",
+          "kind": "surface",
+          "cell": [
+            0,
+            256,
+            768,
+            256
+          ],
+          "placed": [
+            129,
+            288,
+            510,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/010_全部_选中刷纹底板.png",
+              "size": [
+                239,
+                90
+              ],
+              "bounds": [
+                0,
+                0,
+                239,
+                90
+              ],
+              "uuid": "ac617f1e-f079-55ce-af6d-4d761c771230",
+              "sha256Before": "c73d5d93ca4c7cd0b7a6ecba496076b7da8725a872955a57ecbc7020c0370a97",
+              "metaHash": "d96450c70d628eec144d836a0ef4442e4fb03c46fc1ae94295d883f3352ebebd",
+              "metaHashStable": "b77a879f03d78a9eec4da3ed28b0ebc2de0a20293c8633d3ae281e4bb3e3b7cf"
+            }
+          ]
+        },
+        {
+          "name": "tab_unselected",
+          "kind": "surface",
+          "cell": [
+            768,
+            256,
+            768,
+            256
+          ],
+          "placed": [
+            850,
+            288,
+            603,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/011_日常旧物_未选中底板.png",
+              "size": [
+                226,
+                72
+              ],
+              "bounds": [
+                0,
+                0,
+                226,
+                72
+              ],
+              "uuid": "819e023e-b61b-5e8b-9681-444af6902724",
+              "sha256Before": "b5a4433ec8fca6b5ff254889998811cc6cec77e2d87f0e3aaf930ae14cba2349",
+              "metaHash": "05abf44833ab31fb6339b0cd5c9075419acc043a9ca33d3866b6224696dffa30",
+              "metaHashStable": "036deb52d7cd1ef699530f79c2840772652efb7ebaebcc6cd824fe44032a81bc"
+            }
+          ]
+        },
+        {
+          "name": "tab_underline",
+          "kind": "surface",
+          "cell": [
+            0,
+            512,
+            768,
+            256
+          ],
+          "placed": [
+            36,
+            625,
+            696,
+            29
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/016_全部_红色下划线.png",
+              "size": [
+                169,
+                7
+              ],
+              "bounds": [
+                0,
+                0,
+                169,
+                7
+              ],
+              "uuid": "b83ab087-5fc1-5446-b3b9-26224e4f1cb4",
+              "sha256Before": "ec07c8111c57b0c675efdcb7a4a92752f158589a8a206a5e776d1d342fae5344",
+              "metaHash": "a592862c2ed976c4de8a6a064f1b1d8aa7c116225654ae1b3dca09096a6ea825",
+              "metaHashStable": "01da75179337222072b742117ac8f3f1a6f3ebed0b3145d5351733afaf8260f9"
+            }
+          ]
+        },
+        {
+          "name": "previous_button",
+          "kind": "surface",
+          "cell": [
+            768,
+            512,
+            768,
+            256
+          ],
+          "placed": [
+            878,
+            544,
+            548,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/buttons/107_上一页_禁用空白底板.png",
+              "size": [
+                257,
+                90
+              ],
+              "bounds": [
+                0,
+                0,
+                257,
+                90
+              ],
+              "uuid": "26c107cb-81ee-5cba-832b-42ca3bb6b514",
+              "sha256Before": "cb4f4924fe18f081bdfdb3bcfcde0aa301b6afd4cc95503dc745cc21c1ef03c9",
+              "metaHash": "96d3d544b83520649d4951955401a786d82164a16ae8631ae1adadeeca3f396c",
+              "metaHashStable": "494a8bff40d41705b804105e8b6d3064bb4c03c3f8efa19730d7f22e6f4e1240"
+            }
+          ]
+        },
+        {
+          "name": "next_button",
+          "kind": "surface",
+          "cell": [
+            0,
+            768,
+            768,
+            256
+          ],
+          "placed": [
+            110,
+            800,
+            548,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/buttons/109_下一页_空白红底板.png",
+              "size": [
+                257,
+                90
+              ],
+              "bounds": [
+                0,
+                0,
+                257,
+                90
+              ],
+              "uuid": "2d615f55-08cf-5c1f-a4d0-b33a5b4f292d",
+              "sha256Before": "4b40ce3d5d29153e23b67ac2bdd59cba8a3614e378099b95e1e4671dfb0d3a40",
+              "metaHash": "0e3c0fa11366e8cbafec8c9eabb32b6f38310687b1e9439daa4b60ec6d1a2983",
+              "metaHashStable": "5354dddc5fcc28589dea18887d607856fec49cbc4b66e90778958683d7f9e2a1"
+            }
+          ]
+        },
+        {
+          "name": "level_red_label",
+          "kind": "surface",
+          "cell": [
+            768,
+            768,
+            768,
+            256
+          ],
+          "placed": [
+            899,
+            800,
+            506,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/006_第1关_空白红色编号签.png",
+              "size": [
+                153,
+                58
+              ],
+              "bounds": [
+                0,
+                0,
+                153,
+                58
+              ],
+              "uuid": "af7548a1-0f57-55a8-bb1a-e1e44c0d578a",
+              "sha256Before": "e2cdf8e478c96c397fc157c0a4fdbd7d5f20bbd97293e4d65f16d81225f62441",
+              "metaHash": "d791976ac5a67f1e9a5b853307e79e274bf9506626c921c425a8bfbc939fa15c",
+              "metaHashStable": "ae928fa61717e0dda73e0ebf230b4df2af4c11989a9d8c8998567d336d94d434"
+            }
+          ]
+        },
+        {
+          "name": "level_gray_label",
+          "kind": "surface",
+          "cell": [
+            0,
+            1024,
+            768,
+            256
+          ],
+          "placed": [
+            131,
+            1056,
+            506,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/087_第9关_空白灰色编号签.png",
+              "size": [
+                153,
+                58
+              ],
+              "bounds": [
+                0,
+                0,
+                153,
+                58
+              ],
+              "uuid": "23ccce84-d3ed-552c-becd-d20e9ce30379",
+              "sha256Before": "591125bb70c0c1924d541eb11c658e611fe47119fec084d287c74d3bf8899f50",
+              "metaHash": "b00ddbd8d2ce1102a5a2b87fe7cb4a3b20837800c5f6f3d79854585a37160d32",
+              "metaHashStable": "fe530a3a251a631552820aff917b63a178205bc640314861162626997a6d0751"
+            }
+          ]
+        },
+        {
+          "name": "levels_header",
+          "kind": "surface",
+          "cell": [
+            768,
+            1024,
+            768,
+            256
+          ],
+          "placed": [
+            819,
+            1056,
+            666,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/001_关卡列表_空白刷纹底板.png",
+              "size": [
+                430,
+                124
+              ],
+              "bounds": [
+                0,
+                0,
+                430,
+                124
+              ],
+              "uuid": "80c6a710-5a69-5951-8e2d-bc86f4d95776",
+              "sha256Before": "6a7cb4bfb9750b56b48eafedd41c1ab8e25c06d16888cc13875ac9339b357197",
+              "metaHash": "dec3b10f9e789c9ead821e0fc5f4ab4526fc5c47eff65282d25bb28fd7615c53",
+              "metaHashStable": "b70cde9ef29e1e3febe231fd823e05785993f2c21570ffd091a67289ab68fe12"
+            }
+          ]
+        },
+        {
+          "name": "subscription_note_strip",
+          "kind": "surface",
+          "cell": [
+            0,
+            1280,
+            768,
+            256
+          ],
+          "placed": [
+            36,
+            1369,
+            696,
+            77
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/006_首次订阅_浅蓝刷纹底板.png",
+              "size": [
+                496,
+                55
+              ],
+              "bounds": [
+                0,
+                0,
+                496,
+                55
+              ],
+              "uuid": "7c8d46de-7df4-54f9-a029-aed4c93c15a5",
+              "sha256Before": "68f54dd3625fb230d7ff06b1d732919f58eaa950352bf57b906867468ce326cc",
+              "metaHash": "9181b5edee9508871e6d5cafd5ebac7e6616984f23e5501c56c14c1d517014c1",
+              "metaHashStable": "333f728ac7dd419612795d139dd9a0c993bb55d701f3898cc10439aa67ad82ea"
+            }
+          ]
+        },
+        {
+          "name": "signin_day_label",
+          "kind": "surface",
+          "cell": [
+            768,
+            1280,
+            768,
+            256
+          ],
+          "placed": [
+            811,
+            1312,
+            681,
+            192
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/006_第1天_无字日签.png",
+              "size": [
+                149,
+                42
+              ],
+              "bounds": [
+                0,
+                0,
+                149,
+                42
+              ],
+              "uuid": "c1a4251e-16e1-5d34-9649-3b93933afd4f",
+              "sha256Before": "1e25fe5ffe36ea69c0f5eea52c2fd6d0226e719e8f050cd9805ff23ca2af77b5",
+              "metaHash": "a533cab33352f569e3028f278be768279f844276516cfcd0e7a27c3047e01213",
+              "metaHashStable": "35f23276efe6895431a3a333a142de9dd836ced5217e009a53f559bb202e747d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "small-icons",
+      "canvas": [
+        1152,
+        1152
+      ],
+      "cells": [
+        {
+          "name": "back_arrow",
+          "kind": "sprite",
+          "cell": [
+            0,
+            0,
+            384,
+            384
+          ],
+          "placed": [
+            36,
+            53,
+            312,
+            277
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/buttons/079_返回_箭头.png",
+              "size": [
+                72,
+                64
+              ],
+              "bounds": [
+                0,
+                0,
+                72,
+                64
+              ],
+              "uuid": "b58dd241-152b-56eb-8707-c93828a14c35",
+              "sha256Before": "03de6f4137e8d55ede75d351059100cc56c184481424fdb6e601b0659db1af7f",
+              "metaHash": "a12749a77349d643095ccf41d6391358daaf4f5b0845ee9757a8e8cf570ce703",
+              "metaHashStable": "77301de16acb3379f1866d32b822b11e295a9946a3f1629adc3c7bb9f9fcea5d"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/003_返回_箭头.png",
+              "size": [
+                70,
+                59
+              ],
+              "bounds": [
+                0,
+                0,
+                70,
+                59
+              ],
+              "uuid": "afb51a4f-d7da-521c-bd81-b25219a94ea0",
+              "sha256Before": "d3f0e46c44fae6dfca4e9bf32d97cd67f90ee9692a4b40cb80fd9aad6894d7c7",
+              "metaHash": "345e713c886eeeeb7be472738ec98e0a0353c2f6e980c42b0aaebf63fb729725",
+              "metaHashStable": "e0100e58cb568682e936226978e07fa8524d2ce096d27fb5e9413ce3695b8df5"
+            }
+          ]
+        },
+        {
+          "name": "lock",
+          "kind": "sprite",
+          "cell": [
+            384,
+            0,
+            384,
+            384
+          ],
+          "placed": [
+            443,
+            32,
+            265,
+            320
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/051_布老虎_锁定图标.png",
+              "size": [
+                29,
+                35
+              ],
+              "bounds": [
+                0,
+                0,
+                29,
+                35
+              ],
+              "uuid": "35ce0e7b-6e72-5af3-9651-2dee27d49ef3",
+              "sha256Before": "11c40d5bc37d7335f1462d65ef851f1d3bd3a473b17980b8ae8d2429dd8a9903",
+              "metaHash": "d3545a4be77ea7c3afc02ed0af271a568a1352ef90560d5833998dfc95be4109",
+              "metaHashStable": "55d23c9f8cabfa107a24a9989a22ac007f2b54cbd62baee3a6b7a10f9d989880"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/089_第9关_锁定图标.png",
+              "size": [
+                50,
+                60
+              ],
+              "bounds": [
+                0,
+                0,
+                50,
+                60
+              ],
+              "uuid": "48fc9473-3c44-52c4-b868-697d62cf3c00",
+              "sha256Before": "6badd90d686ead02c295a3393cd4048fcd29884458e085f8a279a6277993ea74",
+              "metaHash": "e41b9e1b35ef92a1b525624b7032e2b4e011f5a3bc48ead762d6378a01bd27f3",
+              "metaHashStable": "ec0c6ef51ad855681087d12fa14b4655f31757a66a2ed8f59fffb03f517f89e8"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/028_第4天_锁定图标.png",
+              "size": [
+                33,
+                40
+              ],
+              "bounds": [
+                0,
+                0,
+                33,
+                40
+              ],
+              "uuid": "299a528f-cb83-51c8-97d6-0d9155ad0d8e",
+              "sha256Before": "bf48928145bade76771b244d9744e901902678231e55727a66ab16127f11b011",
+              "metaHash": "80534ae6864e31b4421191524e61ac9984cf68a690db6ebab6ac66bf40ade5ca",
+              "metaHashStable": "c0f8170e517396b339cbb553262b87167d60c051f8b39cde0ae531ce665cb201"
+            }
+          ]
+        },
+        {
+          "name": "close_cross",
+          "kind": "sprite",
+          "cell": [
+            768,
+            0,
+            384,
+            384
+          ],
+          "placed": [
+            804,
+            46,
+            312,
+            292
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/003_签到弹窗_关闭叉.png",
+              "size": [
+                48,
+                45
+              ],
+              "bounds": [
+                0,
+                0,
+                48,
+                45
+              ],
+              "uuid": "c09dcbfb-b2f5-5c66-a531-29c67c109ad2",
+              "sha256Before": "d74fafe068dea2f065968f3fba741840752dce216aab32f760d34840eee03bf4",
+              "metaHash": "f8d02e08b906251c592bcb25dfaecbdf9d765eb41cae6d6658a0bfe5cd02c395",
+              "metaHashStable": "5cb35a006bbb734a018970a387d5db8928d58dac8084ad98523889db088e8d57"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/003_订阅弹窗_关闭叉.png",
+              "size": [
+                52,
+                48
+              ],
+              "bounds": [
+                0,
+                0,
+                52,
+                48
+              ],
+              "uuid": "f08c962d-089e-5080-9ab3-b65ef9a25843",
+              "sha256Before": "c23375eea68b7f857219775979715a5b790a4ef205a9edeb121dcf23dad1d6ed",
+              "metaHash": "0c9c3538b55fed647f6bfde3db442865f5e4b10f9a79d5d3a3f85cb00bec2a41",
+              "metaHashStable": "e890e4c1556f99198df41c1b32451bbc65d1ce6d6b44caac3fa91af0992e9724"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-message/textures/panels/003_消息弹窗_关闭叉.png",
+              "size": [
+                55,
+                50
+              ],
+              "bounds": [
+                0,
+                0,
+                55,
+                50
+              ],
+              "uuid": "5309a137-df9a-5f3c-84df-b5c34bf0722a",
+              "sha256Before": "afe6747c50358c5459595b9d8997401f872f116a8aab943c63fbda898d10088c",
+              "metaHash": "917e13c5f15d6e5f324fb9844c8625270552634508c9ccfe3ebbf273f4fd12c9",
+              "metaHashStable": "e131047daad74e787252c0fee973f6c3735aa565f7934f54bb669d32575800f4"
+            }
+          ]
+        },
+        {
+          "name": "reward_coins",
+          "kind": "sprite",
+          "cell": [
+            0,
+            384,
+            384,
+            384
+          ],
+          "placed": [
+            36,
+            456,
+            312,
+            239
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/008_第1天_金币图标.png",
+              "size": [
+                90,
+                69
+              ],
+              "bounds": [
+                0,
+                0,
+                90,
+                69
+              ],
+              "uuid": "b1a9c1a5-44d1-5945-81d6-8bad56e7dac6",
+              "sha256Before": "9e8412472b10bcd16e7add112a42e88f0fe8391a1a8def3dc753046efda2c549",
+              "metaHash": "0243dafbaf092df4670b2d28f4f87d6d6121b34c91a4fca84de414cf9cf5bbff",
+              "metaHashStable": "40c95d16fc3e625b1d46e3d1bfee4752ba5e9be5f795fdd51e7c31dcf53f8a23"
+            },
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/010_金币_奖励图标.png",
+              "size": [
+                122,
+                120
+              ],
+              "bounds": [
+                0,
+                0,
+                122,
+                120
+              ],
+              "uuid": "966ef3e8-142a-5756-9388-fff4b1a1afca",
+              "sha256Before": "463081de6fe0fa2ccc22cc87109b1d3655aa920b703f10fb8c6addbf6c9f0a7e",
+              "metaHash": "933de3c62023528386a97ded699e661395db6460aea44cf1ef4f6ce04af0bec0",
+              "metaHashStable": "d8ad8a24f2f7aa3d20a866f220ea764e552d9a3f9cd14982501c151c20e0ad73"
+            }
+          ]
+        },
+        {
+          "name": "today_tag",
+          "kind": "sprite",
+          "cell": [
+            384,
+            384,
+            384,
+            384
+          ],
+          "placed": [
+            420,
+            463,
+            312,
+            225
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/illustrations/041_今日_纸签.png",
+              "size": [
+                75,
+                54
+              ],
+              "bounds": [
+                0,
+                0,
+                75,
+                54
+              ],
+              "uuid": "077dc06c-1634-5db4-b62e-5fdf9473502e",
+              "sha256Before": "7f8eb8ffbea25a346d7eb313d1ca228f1bc54762584570fbfcaca9657966e94a",
+              "metaHash": "b8677c03994bf9acd476ded68c2469b38657ed33bcf88b3ea507ff56fe68e322",
+              "metaHashStable": "47c4cac1e503d54f1451035526b074635b476fa5f882143ce3838e3f908c4d1b"
+            }
+          ]
+        },
+        {
+          "name": "signin_check",
+          "kind": "sprite",
+          "cell": [
+            768,
+            384,
+            384,
+            384
+          ],
+          "placed": [
+            804,
+            437,
+            312,
+            278
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/010_第1天_已领取对勾.png",
+              "size": [
+                46,
+                41
+              ],
+              "bounds": [
+                0,
+                0,
+                46,
+                41
+              ],
+              "uuid": "5fb62974-125c-5cd5-987f-5b08520e0cef",
+              "sha256Before": "d8995de2ec7bafb8279516d0f000846862c6dbc0d4bea017283b288ebd26a9a0",
+              "metaHash": "bfd6beb5e44258a825cf159915bcf260c03010f1f3d8d5896c6c7eb3f83a8192",
+              "metaHashStable": "a1a6a6b2722d9f82301a2a8ffbdba4fe8cbf4ac0e16ba429733844b6e3db804d"
+            }
+          ]
+        },
+        {
+          "name": "collection_check",
+          "kind": "sprite",
+          "cell": [
+            0,
+            768,
+            384,
+            384
+          ],
+          "placed": [
+            36,
+            832,
+            312,
+            255
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/021_旧饭盒_绿色对勾.png",
+              "size": [
+                44,
+                36
+              ],
+              "bounds": [
+                0,
+                0,
+                44,
+                36
+              ],
+              "uuid": "fc1b12a6-aadd-566e-a57b-ac7f0a29f7a1",
+              "sha256Before": "3b87e07f2ac916a412ba4fc3fc6b8fc889e855e77b655d63aa96cd8adc58c969",
+              "metaHash": "088b7f9cd24fc606aeaf92b0e9fcefe2f86556f748fd1ad8149f94670b6b55d3",
+              "metaHashStable": "e1c45fe4d621110b32e586b92183801961dfdded4e6546c5b8f6d1b2f223e7cf"
+            }
+          ]
+        },
+        {
+          "name": "hint_ticket",
+          "kind": "sprite",
+          "cell": [
+            384,
+            768,
+            384,
+            384
+          ],
+          "placed": [
+            420,
+            846,
+            312,
+            228
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/014_提示券_奖励图标.png",
+              "size": [
+                159,
+                116
+              ],
+              "bounds": [
+                0,
+                0,
+                159,
+                116
+              ],
+              "uuid": "a57dfda7-0ef7-5d7a-ad2e-69716733e99e",
+              "sha256Before": "9139e5cd44a6074f0625fe96e6b5190e6d73c7cd3d94e34b10e0e9ab9a1734f9",
+              "metaHash": "71ad3c04ff48ba5c5e0f18d93bcc321bc26de08fc44e66a3b54ceb9a6452bf4d",
+              "metaHashStable": "37f891596be8f983d64782408556f674334d1399deeb7585a58c8378faebf4a6"
+            }
+          ]
+        },
+        {
+          "name": "help",
+          "kind": "sprite",
+          "cell": [
+            768,
+            768,
+            384,
+            384
+          ],
+          "placed": [
+            804,
+            807,
+            312,
+            306
+          ],
+          "targets": [
+            {
+              "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/004_帮助_问号.png",
+              "size": [
+                54,
+                53
+              ],
+              "bounds": [
+                0,
+                0,
+                54,
+                53
+              ],
+              "uuid": "767707d6-c74e-511c-a5c3-5c30d3b32708",
+              "sha256Before": "95fe66b9d41f30a84887ff71e7e93e3f6082b99c32eb526f7149135b775f5056",
+              "metaHash": "70c260630b4ef6ca6e8b140e3343d9bce4e6e415a9103dfa628e4a9f02d889f3",
+              "metaHashStable": "1db98bdc621dbf0b068f5362f16ab285dddcf1d80e1ec595b4e4f1218a024799"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "textureCount": 89,
+  "prefabHashes": {
+    "assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab": "85f9d50fbc819408b5aae8b0c6ddfb8e64ef95790919bf4fed7a70d89bb7b0c6",
+    "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelCard.prefab": "8c0847c745ec3fa2c4e677c1f2a398bc2922dcf0a99dbe42579fa7a6087c4bfb",
+    "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelsPage.prefab": "c0524c11ccd11f19a8c96bfcdd31676aa0f1a805bc1db48b29d5a16a13b8f77d",
+    "assets/bundles/Main_UI/ui-levels/prefabs/levels/PaginationBar.prefab": "296ec39e19d488f886de9df8a0092215ecdf67682664af7cdddebbe151d5a36d",
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionPage.prefab": "1ddd18eea8db23153c2d7fa1b938542300bc2d0083d13700f9179cfe0b665d7b",
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionProgress.prefab": "1c9b5fbf94b45fa2365601aa58d2cfaf2e7dbc50896da03d15bec403f8141b79",
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionTabs.prefab": "802fd1e9d39094296c3e6715206ce4c5a4a2b653889fea4182b391768c07aa6d",
+    "assets/bundles/Main_UI/ui-collection/prefabs/collection/RelicCard.prefab": "0818c93a5de86db231d471a28e9da2694a9e19fbc1b9387983240f15bf4e9da3",
+    "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab": "017511152037ca04b12a3a3e26079817d790b6a26b06bf162d40bd9a15b0cb41",
+    "assets/bundles/Main_UI/ui-subscribe/prefabs/subscribe/SubscribeDialog.prefab": "8942945ef5b56cf585d2f201e83b9583d64992ab24ecd17d069cf3dc962304db",
+    "assets/bundles/Main_UI/ui-message/prefabs/message/MessageDialog.prefab": "b9cfede2fffb480eaffa1d6acbe9385005964dd834d43e5627eedff4755847cf"
+  }
+}

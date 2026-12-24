@@ -1,0 +1,1431 @@
+{
+  "count": 89,
+  "assets": [
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/backgrounds/000_背景_移除全部UI及人物_补绘.png",
+      "group": "home-background",
+      "cell": "home_background",
+      "size": [
+        750,
+        1976
+      ],
+      "uuid": "5f14c370-1688-5bac-8632-77572b115981",
+      "metaPreserved": true,
+      "alpha": [
+        255,
+        255
+      ],
+      "sha256": "3833a9c1c3f5f2b67ef2afb1d4cba77b831280c7cc344d71aa9d99eef0e84043"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/backgrounds/000_关卡列表背景_移除全部UI.png",
+      "group": "levels-background",
+      "cell": "levels_background",
+      "size": [
+        750,
+        1668
+      ],
+      "uuid": "475c9008-73c5-5f51-9e48-058e2d62652e",
+      "metaPreserved": true,
+      "alpha": [
+        255,
+        255
+      ],
+      "sha256": "a8970728a89fc847ee27abf4daa5eac830e7079898907d052ff9c8619204fa28"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/backgrounds/000_收藏室背景_移除全部UI.png",
+      "group": "collection-background",
+      "cell": "collection_background",
+      "size": [
+        750,
+        1668
+      ],
+      "uuid": "490628ae-9412-594b-be70-38b257c3f188",
+      "metaPreserved": true,
+      "alpha": [
+        255,
+        255
+      ],
+      "sha256": "e1e18f3d1cd868e7a96b00207b67f2f20c7ca9ed9d7f350692edf57f4535bfde"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/001_主角_脚底柔影.png",
+      "group": "home-characters",
+      "cell": "player_shadow",
+      "size": [
+        409,
+        71
+      ],
+      "uuid": "e7775b1f-409d-587d-9404-0eabe17ffce4",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        61
+      ],
+      "sha256": "599deef656fb5863f01b19a04c7f6aebc2b0f89d9f90f6bce3f6cc0c18ed0f1b"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/002_年糕_举箱搬运.png",
+      "group": "home-characters",
+      "cell": "bull_mover",
+      "size": [
+        232,
+        410
+      ],
+      "uuid": "ee7b6615-4570-5135-81b2-827b992d70e8",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "be8b804be5489e0235d4e95f0af600a493287037e50546b1b8bbfaf7cd938dce"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/003_主角_主页全身立绘.png",
+      "group": "home-characters",
+      "cell": "player_full",
+      "size": [
+        312,
+        466
+      ],
+      "uuid": "43244224-6608-5b48-b02e-37dcd9c06c1f",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "9676f0dd4310682e6d4c7bc75b36fbd2e6edaa04c97c80ad9bd5513a111f2e23"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/005_头像_人物及石框.png",
+      "group": "home-characters",
+      "cell": "player_avatar",
+      "size": [
+        223,
+        222
+      ],
+      "uuid": "52664893-aeb9-5041-bb8d-d8a9da4d679c",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "2b3526d3c6de5e4c9d143439569c5d2af252669a3710e272d091e826bc16c4cc"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/015_分享_图标.png",
+      "group": "home-illustrations",
+      "cell": "share",
+      "size": [
+        99,
+        99
+      ],
+      "uuid": "5b5b6e62-23dc-5f2a-94e3-990541689c72",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "7856db7a85b805a3edfe48c9df068587f0a8b303e9d026367d3890f80f21c400"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/016_收藏_图标.png",
+      "group": "home-illustrations",
+      "cell": "favorite",
+      "size": [
+        114,
+        105
+      ],
+      "uuid": "f0cc83c9-75fc-55e1-bd6f-3322c7bfc00b",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "c8ee242630f2dc030e1cf627851d1aed17aa7b69a64be4c3f6d762ebf26981bd"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/017_签到_图标.png",
+      "group": "home-illustrations",
+      "cell": "calendar",
+      "size": [
+        111,
+        111
+      ],
+      "uuid": "e898e49e-6cf5-541d-b543-a25fde889d19",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "5f42729db4b5dc64a2c30b6af61e07a7606ba6d553b5e5993c7f422c3730115b"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/021_订阅礼包_图标.png",
+      "group": "home-illustrations",
+      "cell": "subscribe_gift",
+      "size": [
+        123,
+        121
+      ],
+      "uuid": "3a698a54-77bc-5a08-9fcd-af057c071d2f",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "3fec8df2cd04200623910836ef830245206cd58b702f70b05916642b7b4f01d6"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/028_排行榜_奖杯图标.png",
+      "group": "home-illustrations",
+      "cell": "ranking_trophy",
+      "size": [
+        199,
+        145
+      ],
+      "uuid": "30510011-2a05-51b3-a899-a653496da460",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "e9e801ff1b6a2bd47c61e3960741a457b1779316f22801a239bfeb7755f19afc"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/029_收集道具_箱子图标.png",
+      "group": "home-illustrations",
+      "cell": "relic_chest",
+      "size": [
+        193,
+        147
+      ],
+      "uuid": "ee61e850-9d77-515b-9bee-f1b67bc88748",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "b99d82aef3e4b378167093e10a682b88512cb2ced48b1341056ddc47f95f4d12"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/030_关卡列表_地图图标.png",
+      "group": "home-illustrations",
+      "cell": "level_map",
+      "size": [
+        186,
+        147
+      ],
+      "uuid": "ca40758b-b7a7-587c-adc8-2cdcc3deeeb9",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "ebc762156b6ff18dc8cde08a8027615b184e3511db6324f90d457e0a540db0c4"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/008_金币图标.png",
+      "group": "home-illustrations",
+      "cell": "coin",
+      "size": [
+        61,
+        61
+      ],
+      "uuid": "78e5bd0a-7111-5c0a-89d4-09e75dbc47b9",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "65b5ced72d6c653f50aec8381f4ca788f2c3f892218d211ee8c467f92ec00173"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/010_设置_齿轮.png",
+      "group": "home-illustrations",
+      "cell": "level_badge",
+      "size": [
+        68,
+        71
+      ],
+      "uuid": "106d0a97-5614-5173-b67c-d46555304f1c",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "0df4db7755934a2630f2871c0f2f9dff9a2d36fb6a62d652128277550d748702"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/004_收藏箱_插画.png",
+      "group": "home-illustrations",
+      "cell": "collection_box",
+      "size": [
+        155,
+        124
+      ],
+      "uuid": "d0cd8cdc-40bb-5db9-af17-54fdbadac199",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "6cd3bee785ba0498b3dba80aa5d27a654c7d0b1d0d897519e1044a5ab58d9b74"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/045_第7天_搬家礼箱图标.png",
+      "group": "home-illustrations",
+      "cell": "signin_gift",
+      "size": [
+        185,
+        164
+      ],
+      "uuid": "4867290e-9f0d-5dde-828c-2e16f0a1e3e9",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "1d412067be03b2ad5e6917a31d5e791958f4553a5257ca5b31625d9cbdf242e6"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/004_年糕_寄信及礼物插画.png",
+      "group": "home-illustrations",
+      "cell": "subscribe_letter",
+      "size": [
+        385,
+        217
+      ],
+      "uuid": "00fb5bf2-af99-5fcd-a865-9358e0a0edc4",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "19dee0aaa469d3969a6be922e5b8a671717cc0609d3e7e24e4723543d8d5f2b3"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-message/textures/illustrations/004_旧饭盒_发现插画.png",
+      "group": "home-illustrations",
+      "cell": "message_lunchbox",
+      "size": [
+        197,
+        149
+      ],
+      "uuid": "7d0a7909-394a-5071-9ac0-3162aa6e2e13",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "aeb66a65dd67352a1ded27a8a17a7b4a984e27520995b82c24cc577f67b2d0a9"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/018_旧饭盒_图标.png",
+      "group": "relics",
+      "cell": "lunchbox",
+      "size": [
+        155,
+        130
+      ],
+      "uuid": "532158be-6bab-56d0-a42e-f5cab835f703",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "8c6e3951a788f038eb88be8a02114e70fd0682e4931803cd93fe443a03490dc1"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/023_红围巾_图标.png",
+      "group": "relics",
+      "cell": "scarf",
+      "size": [
+        176,
+        137
+      ],
+      "uuid": "b12e17ec-c8ca-5957-81f4-c7515f3c13e7",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "a1f863717a3af7f40431e143438e4e6cdf4ae20c266a8a30edbdbf476cabef89"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/033_旧雨伞_图标.png",
+      "group": "relics",
+      "cell": "umbrella",
+      "size": [
+        178,
+        150
+      ],
+      "uuid": "0b4e8992-9c12-57ed-a212-a84bb4469dfc",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "9d73e6594f9c081fbe0a440d18d72c82213d6b86198e2d94c922d7d0bf925dbb"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/038_搪瓷杯_图标.png",
+      "group": "relics",
+      "cell": "cup",
+      "size": [
+        145,
+        122
+      ],
+      "uuid": "dea5d3ed-8b3e-542e-9851-68e2b5d6a760",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "a24e64c05db0b2b0e484043b8989959dbdb5b012dcfd0a5913a3577f1b0a9b08"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/043_旧车票_图标.png",
+      "group": "relics",
+      "cell": "ticket",
+      "size": [
+        187,
+        121
+      ],
+      "uuid": "fa183646-3620-52c4-ab63-84e216a90b35",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "74ec82ef9061e0302eefd274925fad02ea6a82cd597e838e5c84abee36098d57"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/048_布老虎_图标.png",
+      "group": "relics",
+      "cell": "tiger",
+      "size": [
+        153,
+        121
+      ],
+      "uuid": "07295364-17ed-5bf1-9dfe-942ab9f0ebee",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "e33452d41c44a7466202091ad6523826a7281191cfc83005a1b6f913de0c7852"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/053_旧相机_图标.png",
+      "group": "relics",
+      "cell": "camera",
+      "size": [
+        173,
+        101
+      ],
+      "uuid": "7078eb0d-d677-5976-8a5c-f2f5266aa493",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "c54eee211e87ff82c7209e07b0799c4bfe35d67b2216c9ecb0e6fe64b307b63a"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/063_木梳_图标.png",
+      "group": "relics",
+      "cell": "comb",
+      "size": [
+        169,
+        108
+      ],
+      "uuid": "a1709239-8269-57b2-bae7-1168e61687fa",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "c4438da112c7d5e6bda9caa8278db2ba7ed4971ccb3acaf664de37aa8007d708"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/068_旧布鞋_图标.png",
+      "group": "relics",
+      "cell": "shoes",
+      "size": [
+        169,
+        117
+      ],
+      "uuid": "ae51414a-cdc0-5568-8ab2-94026f867265",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "669b244004f289942b4a0262ddd850f78506357a1e0946a7b4dedcb52623c4cf"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/073_铜铃_图标.png",
+      "group": "relics",
+      "cell": "bell",
+      "size": [
+        157,
+        145
+      ],
+      "uuid": "1537b713-d7ce-5f86-af8b-876085a5c77e",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "93f5da077c69a14863983ca23d3bf593dff9a81fd3e74cdea0bf5d2466e3e2f7"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/panels/009_收藏册_空白纸底.png",
+      "group": "paper-panels",
+      "cell": "collection_paper",
+      "size": [
+        733,
+        1223
+      ],
+      "uuid": "20f90859-d099-5de8-9f2b-762c8f2f6899",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "086cf414aee801ae1d05fbe2799af780ac0b81fb7316da064ee66d9617fd74af"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/000_签到弹窗_空白纸底.png",
+      "group": "paper-panels",
+      "cell": "signin_paper",
+      "size": [
+        575,
+        805
+      ],
+      "uuid": "eb57fc4c-0cde-54df-a5ef-92efa4110931",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "5ec2701b4970390a09a4590289a18332a05b91725c4c42a8058c2e55e8de484f"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/000_订阅弹窗_空白纸底.png",
+      "group": "paper-panels",
+      "cell": "subscribe_paper",
+      "size": [
+        578,
+        727
+      ],
+      "uuid": "cb381d59-7f00-56d7-a7da-db4b3273c024",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "376bfd21bd457744937a06df0a258bf82bdd4c918e5443d76d5b59943098d881"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-message/textures/panels/000_消息弹窗_空白纸底.png",
+      "group": "paper-panels",
+      "cell": "message_paper",
+      "size": [
+        595,
+        421
+      ],
+      "uuid": "8e35f3a1-00b2-52f3-a361-956d648033e5",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "f9849926ea13afd14db41c826ff75af4282596b7f91007aebc5845ace5aaf4e2"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/017_旧饭盒_卡片空白底板.png",
+      "group": "cards",
+      "cell": "relic_card",
+      "size": [
+        226,
+        259
+      ],
+      "uuid": "e0fd5cc0-9fbf-5915-a095-126c991940af",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "c8b84858ec483fedb8fd08ddef4351805a9e1201b4bb31c4f205729ecf3ecfc0"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/005_第1关_空白卡片.png",
+      "group": "cards",
+      "cell": "level_card",
+      "size": [
+        259,
+        251
+      ],
+      "uuid": "ffc18a87-a100-52f4-8205-a86d94508979",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "62b68be75166c51bc638a543758ba2138939b38b6b41c7963591b8eafc6d7ea3"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/086_第9关_空白卡片.png",
+      "group": "cards",
+      "cell": "locked_level_card",
+      "size": [
+        259,
+        251
+      ],
+      "uuid": "c4e6936e-e1e5-5e62-b8f6-e8855ac64589",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "aaec72a917c8c72efdd5b11e7d9c5721688b9e16577eb8b2d3b1162a16d84c8b"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/005_第1天_空白奖励卡.png",
+      "group": "cards",
+      "cell": "signin_card",
+      "size": [
+        174,
+        191
+      ],
+      "uuid": "64ef3f9a-c7c3-5025-8cea-8b19855e1ddb",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "df7c120bf0613d24be0d4a06c6a46492c9e5eb4663fc43f334799906be22477d"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/018_第3天_今日金色描边.png",
+      "group": "cards",
+      "cell": "signin_today_card",
+      "size": [
+        174,
+        191
+      ],
+      "uuid": "54d703d3-4d72-5a3f-9b2d-6cc86d4a61f3",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "b934a167b61829d1530190df8a01b098e14f20c7d3a29bafa614e3a57db325fa"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/042_第7天_空白横卡.png",
+      "group": "cards",
+      "cell": "signin_day7_card",
+      "size": [
+        503,
+        172
+      ],
+      "uuid": "509e3326-9126-53f1-9926-834197a46c42",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "290db2a30ad8dc981a9c40e8553fb4f95dbdee23ccfe4e9542b9837a8e4e0208"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/008_金币_空白奖励卡.png",
+      "group": "cards",
+      "cell": "subscription_card",
+      "size": [
+        215,
+        216
+      ],
+      "uuid": "ee67f799-40b0-5b7d-a05c-87383f797055",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "0b45151bff7a41cd52598ef8fcc5c84c51feabaae0a1716d6aca1010eee48e18"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/012_提示券_空白奖励卡.png",
+      "group": "cards",
+      "cell": "subscription_card",
+      "size": [
+        216,
+        216
+      ],
+      "uuid": "db07e826-e637-5415-94e8-50c5d54f39bf",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "8edc5b982f794fc138237d94addc4a15af90026a858133ec09d3817f42ec4239"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/009_金币_图标浅蓝底.png",
+      "group": "cards",
+      "cell": "reward_icon_backing",
+      "size": [
+        187,
+        147
+      ],
+      "uuid": "7152dcad-df83-57a8-9e44-229c25087bf1",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "3648e477f8d4ce491c49e454e2dd90b6b3a68e8c7c37a95fc8cbff3b110159e8"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/013_提示券_图标浅蓝底.png",
+      "group": "cards",
+      "cell": "reward_icon_backing",
+      "size": [
+        188,
+        147
+      ],
+      "uuid": "76833618-1528-52a3-916f-f1c21f2ec7f0",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "e51f7d99343a923d6bb9b4c0c5f7d1ce3f70352fc71c602f85ebf746cbcf1968"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/004_信息条_暗色底.png",
+      "group": "controls-a",
+      "cell": "info_strip",
+      "size": [
+        427,
+        51
+      ],
+      "uuid": "6bc60161-b137-5e7b-85cd-682dc58261ab",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "01ae23eaa97ac679598eac1c84e09ecccf23e3e6eb352c9a287f2c13a49a581c"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/011_信息分隔线.png",
+      "group": "controls-a",
+      "cell": "info_dividers",
+      "size": [
+        295,
+        53
+      ],
+      "uuid": "d543fa89-2b6b-546a-8629-882723239c8e",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "300b658f725e69e13f72e48b02de3933bddfd648290a321f8ef822eeb61c134c"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/illustrations/012_称号下划线.png",
+      "group": "controls-a",
+      "cell": "name_underline",
+      "size": [
+        271,
+        3
+      ],
+      "uuid": "4bdde4c6-e2bc-523f-bd8b-982ed8ad4cf7",
+      "metaPreserved": true,
+      "alpha": [
+        41,
+        255
+      ],
+      "sha256": "214974a8c7ae6b2106ba63fcee3082d042de823151084c4c684dec633c98337b"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/panels/013_关卡横幅_空白红刷底.png",
+      "group": "controls-a",
+      "cell": "stage_banner",
+      "size": [
+        492,
+        80
+      ],
+      "uuid": "85508919-82f5-5c53-9577-8bc062d5d202",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "4245aa7961f6c21f33ea534df7698078b8a70d9ab9319b3107f6e13b9871b70f"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/023_开始游戏_空白红刷底.png",
+      "group": "controls-a",
+      "cell": "start_brush",
+      "size": [
+        521,
+        156
+      ],
+      "uuid": "235d7d94-20d7-5dc6-acfb-45f7dc2b1ace",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "03d0d5a54e1a2f5256095734cce1a939f442d503759dfe04f7a90d94f6c21578"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/025_导航栏_深蓝底板.png",
+      "group": "controls-a",
+      "cell": "navigation_bar",
+      "size": [
+        750,
+        149
+      ],
+      "uuid": "803ad4c7-b575-588a-943c-ffc930d40ccf",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "daf339c9f09c25ee3bd396f95599afa5445509b76cfca5bd7cf84cf254f5efb8"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/026_导航栏_上边线.png",
+      "group": "controls-a",
+      "cell": "navigation_top_line",
+      "size": [
+        750,
+        2
+      ],
+      "uuid": "fc7da6c9-1b39-583d-9571-9fea544c5220",
+      "metaPreserved": true,
+      "alpha": [
+        60,
+        168
+      ],
+      "sha256": "6784bdb7ef728d5123ad6e8bbb26afdcdc1ef32045042e7a7ff44060d465fd10"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-home/textures/buttons/027_导航栏_两条分隔线.png",
+      "group": "controls-a",
+      "cell": "navigation_dividers",
+      "size": [
+        401,
+        193
+      ],
+      "uuid": "68df1cbe-802c-5601-9f25-e17fa461c72d",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        245
+      ],
+      "sha256": "88e355537777e0c15d5480af6b5b16b63dfcf6febf389744a2c3d8966886dcd8"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/001_签到弹窗_无字标题条.png",
+      "group": "controls-a",
+      "cell": "dialog_header",
+      "size": [
+        603,
+        86
+      ],
+      "uuid": "477b2e7f-5861-5c97-adaa-6fc3d2286943",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "b12d62154f48fee0246767a59fb54ce3b3aafc6659a5d908c52732e38343e7e5"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/001_订阅弹窗_无字标题条.png",
+      "group": "controls-a",
+      "cell": "dialog_header",
+      "size": [
+        611,
+        87
+      ],
+      "uuid": "595e329a-4a5a-53ac-941b-1c410022891d",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "a511902e22863a26fd28dcc164b90978e80aa3dfa1028a92193046f9076ae69f"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-message/textures/panels/001_消息弹窗_无字标题条.png",
+      "group": "controls-a",
+      "cell": "dialog_header",
+      "size": [
+        636,
+        87
+      ],
+      "uuid": "fd97f85e-4084-5491-8750-9364a3319348",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "6f8f5e30d016831220c559b7215ce9efcc0ffe435f808fd96a59845334d778c1"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/buttons/048_领取奖励_空白红按钮.png",
+      "group": "controls-a",
+      "cell": "primary_button",
+      "size": [
+        364,
+        91
+      ],
+      "uuid": "2ea36dce-afd1-53a8-af64-6e3d48864eaf",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "729fbb8d67b84258877d87306e936ec511e3a9b23e1192a942d94418ce4b4640"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/buttons/017_订阅领取_空白红按钮.png",
+      "group": "controls-a",
+      "cell": "primary_button",
+      "size": [
+        349,
+        82
+      ],
+      "uuid": "b72c8215-b100-5dcd-a8cc-410de6441a38",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "8539fc47e9f61a668c9744b1dfd423a0e5636ee6da1463681aa397ceaa1f87eb"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-message/textures/buttons/008_前往查看_空白红按钮.png",
+      "group": "controls-a",
+      "cell": "primary_button",
+      "size": [
+        275,
+        84
+      ],
+      "uuid": "e491ea57-e5db-520f-9715-0ad3933b7037",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "57dd9a2ae0f8921db0ed00fed63f92c99391a521e8479052aef000b79b5e4d1d"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-message/textures/buttons/006_稍后再说_空白蓝按钮.png",
+      "group": "controls-a",
+      "cell": "secondary_button",
+      "size": [
+        250,
+        86
+      ],
+      "uuid": "37189f36-a759-5d0b-a6d2-d8d261c87d37",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "4b9e42ed386dd115e85b98638c49b7bc5d8e0e5b05f9983e70128b0cebb9e012"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/buttons/078_返回栏_深色底板.png",
+      "group": "controls-a",
+      "cell": "collection_navigation_bar",
+      "size": [
+        750,
+        113
+      ],
+      "uuid": "b8badc9c-5831-50fd-9a9b-7a176b1da828",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "21e09d134d6cc9105cd95214045561dbc1e81403de68d996f8ab187235773286"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/006_进度条_空槽.png",
+      "group": "controls-b",
+      "cell": "progress_track",
+      "size": [
+        357,
+        30
+      ],
+      "uuid": "868e14e5-f5d8-5788-a0f1-95b7d01513eb",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "48325b6d57ce3b4d1fa4a437395459d65fe33d79eeaec5435eccd6404f390447"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/007_进度条_填充25百分比.png",
+      "group": "controls-b",
+      "cell": "progress_fill",
+      "size": [
+        88,
+        26
+      ],
+      "uuid": "3e12435d-7af3-56dd-b170-87e159f5a06b",
+      "metaPreserved": true,
+      "alpha": [
+        160,
+        255
+      ],
+      "sha256": "38e1c522999a1530611c541c7771220cf53a3d5e654ae145e1fe8b6ed3de663b"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/010_全部_选中刷纹底板.png",
+      "group": "controls-b",
+      "cell": "tab_selected",
+      "size": [
+        239,
+        90
+      ],
+      "uuid": "ac617f1e-f079-55ce-af6d-4d761c771230",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "3340d6b256a3a4156a237a6daa36f2e3b397fd80e00b272daba976e2608f60d4"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/011_日常旧物_未选中底板.png",
+      "group": "controls-b",
+      "cell": "tab_unselected",
+      "size": [
+        226,
+        72
+      ],
+      "uuid": "819e023e-b61b-5e8b-9681-444af6902724",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "d184eec3822b450de6afc10403502028630f9318ddd2629ba64ab16b9bc3421f"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/illustrations/016_全部_红色下划线.png",
+      "group": "controls-b",
+      "cell": "tab_underline",
+      "size": [
+        169,
+        7
+      ],
+      "uuid": "b83ab087-5fc1-5446-b3b9-26224e4f1cb4",
+      "metaPreserved": true,
+      "alpha": [
+        74,
+        255
+      ],
+      "sha256": "da04eae6ab82593e526f24d4e9547080bad3d50be9c3cd06d6bb23fef71bfe30"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/buttons/107_上一页_禁用空白底板.png",
+      "group": "controls-b",
+      "cell": "previous_button",
+      "size": [
+        257,
+        90
+      ],
+      "uuid": "26c107cb-81ee-5cba-832b-42ca3bb6b514",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "bd2c42dec7329f1158ac8a2f20586b7994336b46c4e285822343d0a20b7fedc6"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/buttons/109_下一页_空白红底板.png",
+      "group": "controls-b",
+      "cell": "next_button",
+      "size": [
+        257,
+        90
+      ],
+      "uuid": "2d615f55-08cf-5c1f-a4d0-b33a5b4f292d",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "799aa6f96207892023bde0bfb419175e282288eb6b23bfc602a73c9c9e9329d6"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/006_第1关_空白红色编号签.png",
+      "group": "controls-b",
+      "cell": "level_red_label",
+      "size": [
+        153,
+        58
+      ],
+      "uuid": "af7548a1-0f57-55a8-bb1a-e1e44c0d578a",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "462fd1ea93e8ac39a56587b6ad658a9d061e3723e7e764a512b0649a440f9919"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/087_第9关_空白灰色编号签.png",
+      "group": "controls-b",
+      "cell": "level_gray_label",
+      "size": [
+        153,
+        58
+      ],
+      "uuid": "23ccce84-d3ed-552c-becd-d20e9ce30379",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "2e210e9c4f54434e7085c0a830a55e4e5e6ba9373c1fc9148a4ffaac119e966d"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/001_关卡列表_空白刷纹底板.png",
+      "group": "controls-b",
+      "cell": "levels_header",
+      "size": [
+        430,
+        124
+      ],
+      "uuid": "80c6a710-5a69-5951-8e2d-bc86f4d95776",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "290a08bbbcb982a43eaf747f8d15edf60117a577e0975792ec3348ed0deea74e"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/illustrations/006_首次订阅_浅蓝刷纹底板.png",
+      "group": "controls-b",
+      "cell": "subscription_note_strip",
+      "size": [
+        496,
+        55
+      ],
+      "uuid": "7c8d46de-7df4-54f9-a029-aed4c93c15a5",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "9cf902dd7ece05aee81f73b04703d1ff95488c53c1066439b5b82d996a95be9b"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/006_第1天_无字日签.png",
+      "group": "controls-b",
+      "cell": "signin_day_label",
+      "size": [
+        149,
+        42
+      ],
+      "uuid": "c1a4251e-16e1-5d34-9649-3b93933afd4f",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "8e3c20c56f8bd30daf1262591600723770c596958cd5dd58fa450b1329fa535d"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/buttons/079_返回_箭头.png",
+      "group": "small-icons",
+      "cell": "back_arrow",
+      "size": [
+        72,
+        64
+      ],
+      "uuid": "b58dd241-152b-56eb-8707-c93828a14c35",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "57648f2797c699fa77f02c0b666f73738044e41f275ac8ab45b8a26b9a1c352c"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/003_返回_箭头.png",
+      "group": "small-icons",
+      "cell": "back_arrow",
+      "size": [
+        70,
+        59
+      ],
+      "uuid": "afb51a4f-d7da-521c-bd81-b25219a94ea0",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "dbbbc26fc3297e0f733f68b2601bc7577f9932bc1d04ae68101b9e09c7ccfe47"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/051_布老虎_锁定图标.png",
+      "group": "small-icons",
+      "cell": "lock",
+      "size": [
+        29,
+        35
+      ],
+      "uuid": "35ce0e7b-6e72-5af3-9651-2dee27d49ef3",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "35cb83b5d0651a5527ff2d2967598297dee431df2f595f4a133ba9c9848f3055"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/cards/089_第9关_锁定图标.png",
+      "group": "small-icons",
+      "cell": "lock",
+      "size": [
+        50,
+        60
+      ],
+      "uuid": "48fc9473-3c44-52c4-b868-697d62cf3c00",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "50e4489568f1dd65d2f200651c1ef4d5a0d5f9c1fdf199e1175ea690ecfe8caa"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/028_第4天_锁定图标.png",
+      "group": "small-icons",
+      "cell": "lock",
+      "size": [
+        33,
+        40
+      ],
+      "uuid": "299a528f-cb83-51c8-97d6-0d9155ad0d8e",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "85799a965c4390ec4592e0d482b6abb83df88604d25136dcfaf847ae09dda2c8"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/panels/003_签到弹窗_关闭叉.png",
+      "group": "small-icons",
+      "cell": "close_cross",
+      "size": [
+        48,
+        45
+      ],
+      "uuid": "c09dcbfb-b2f5-5c66-a531-29c67c109ad2",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "7f6d31e10ce3dbbcd9151a1f71bc0e27b57d1177f327f6adfd26fca63be1e153"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/panels/003_订阅弹窗_关闭叉.png",
+      "group": "small-icons",
+      "cell": "close_cross",
+      "size": [
+        52,
+        48
+      ],
+      "uuid": "f08c962d-089e-5080-9ab3-b65ef9a25843",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "566cbe8414df6cf48936aaafe6c23d6dff07150944ba1c0889eeeda908e6eeb1"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-message/textures/panels/003_消息弹窗_关闭叉.png",
+      "group": "small-icons",
+      "cell": "close_cross",
+      "size": [
+        55,
+        50
+      ],
+      "uuid": "5309a137-df9a-5f3c-84df-b5c34bf0722a",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "9a7539ace49682ca067f6c0613433bc3c7e46f7d53300ce3223888013c563962"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/008_第1天_金币图标.png",
+      "group": "small-icons",
+      "cell": "reward_coins",
+      "size": [
+        90,
+        69
+      ],
+      "uuid": "b1a9c1a5-44d1-5945-81d6-8bad56e7dac6",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "6fa31b8d926bccc7e70c889ffcb4ebbe102114f1476115a515edb9ee41ed3818"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/010_金币_奖励图标.png",
+      "group": "small-icons",
+      "cell": "reward_coins",
+      "size": [
+        122,
+        120
+      ],
+      "uuid": "966ef3e8-142a-5756-9388-fff4b1a1afca",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "518631bea2cde8a58f8efa04fa9dd378ac7cb3ef00b6837a020ec79ffabbe446"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/illustrations/041_今日_纸签.png",
+      "group": "small-icons",
+      "cell": "today_tag",
+      "size": [
+        75,
+        54
+      ],
+      "uuid": "077dc06c-1634-5db4-b62e-5fdf9473502e",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "f1a44aea118b961df82ed2162a980fbf23860a518c3dda8baf3dbc0549e0707e"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-signin/textures/cards/010_第1天_已领取对勾.png",
+      "group": "small-icons",
+      "cell": "signin_check",
+      "size": [
+        46,
+        41
+      ],
+      "uuid": "5fb62974-125c-5cd5-987f-5b08520e0cef",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "0c916aae709dd58874240433b1b7fd40822bbfb55a67e516bf05b297188e9735"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/021_旧饭盒_绿色对勾.png",
+      "group": "small-icons",
+      "cell": "collection_check",
+      "size": [
+        44,
+        36
+      ],
+      "uuid": "fc1b12a6-aadd-566e-a57b-ac7f0a29f7a1",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "643288cbe36ac65f1c9c4deee399b3e46219fa276cc4f441924b22be082b3d53"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-subscribe/textures/cards/014_提示券_奖励图标.png",
+      "group": "small-icons",
+      "cell": "hint_ticket",
+      "size": [
+        159,
+        116
+      ],
+      "uuid": "a57dfda7-0ef7-5d7a-ad2e-69716733e99e",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "45c4c391d480ce975554e0d4356ad794bd9a0e16ba9aa7910aa6fe62f3f691d3"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-levels/textures/panels/004_帮助_问号.png",
+      "group": "small-icons",
+      "cell": "help",
+      "size": [
+        54,
+        53
+      ],
+      "uuid": "767707d6-c74e-511c-a5c3-5c30d3b32708",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "0d4304e7fb713085bc3ce4b725893d9947c594e839b98cf85f4896727f8325e3"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/080_自动喂食器_图标.png",
+      "group": "relics",
+      "cell": "feeder",
+      "size": [
+        138,
+        170
+      ],
+      "uuid": "0e338933-9d87-50f0-8346-57e82a7d22bc",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "8a6124fcd3ffee87d1dd9f6498a92850cd73b8378c4a8d332702f1916f88a228"
+    },
+    {
+      "asset": "assets/bundles/Main_UI/ui-collection/textures/cards/081_城隍庙钥匙_图标.png",
+      "group": "relics",
+      "cell": "temple_key",
+      "size": [
+        159,
+        170
+      ],
+      "uuid": "f5261549-dfb7-5a08-b786-5af29a39a995",
+      "metaPreserved": true,
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "ad4ca1540b18f4a5054ceb64a843223b1ad79f7ea486c0a96e24b2a8d10fd84b"
+    }
+  ],
+  "preserved": "original dimensions, meta UUIDs, authored prefab geometry and text bindings",
+  "backup": ".tmp/home-ui-redraw-v3"
+}
