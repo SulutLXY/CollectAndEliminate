@@ -1,21 +1,40 @@
 {
   "scene": "Level002",
+  "revision": "restaurant-redesign-complete-v3",
   "sceneSize": [
     1600,
     1600
   ],
-  "browserReport": "docs/generated/restaurant-browser/report.json",
+  "collectibleInstances": 84,
+  "runtimePNGCount": 85,
+  "sourcePSD": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd",
+  "sourceMode": "redesigned-restaurant-complete-atlases",
+  "assetReplacementCompleted": true,
+  "partialArtworkCount": 0,
+  "backgroundUnmodified": true,
+  "centersPreserved": true,
+  "collectionIDsPreserved": true,
+  "hierarchyPreserved": true,
   "assetReport": "docs/generated/restaurant-asset-check.json",
-  "sourcePSD": "outputs/Level002_打烊餐馆_1600场景入库_20261218/Level002_打烊餐馆_1600入库拼图.psd",
+  "layoutReport": "docs/generated/restaurant-layout-check.json",
+  "browserReport": "docs/generated/restaurant-browser/report.json",
   "builds": {
     "web-mobile": "succeeded",
-    "bytedance-mini-game": "succeeded-with-test-appid"
+    "bytedance-mini-game": "not-retested-in-this-revision"
   },
-  "subpackage": "level-restaurant",
-  "restaurantSubpackageBytes": 6022912,
-  "totalPackageBytes": 33921267,
-  "mainPackageBytes": 1809105,
-  "existingProjectBudgetBytes": 20971520,
-  "packageBudgetPassed": false,
-  "productionStoryStatus": "outline retained; short scene-integration dialogue only"
+  "packageBudgetStatus": "not-retested-in-this-revision",
+  "browserFullClearPassed": false,
+  "knownIssues": [
+    {
+      "id": "restaurant-v2-002",
+      "reason": "Top-shelf condiment bottle remains behind the HUD input area",
+      "collectedBeforeBlock": 15,
+      "uiPoint": [
+        376,
+        218
+      ]
+    }
+  ],
+  "localArtDeliveryDirectory": "outputs/Level002_新版餐厅_全道具重绘",
+  "rawArtCommitted": false
 }

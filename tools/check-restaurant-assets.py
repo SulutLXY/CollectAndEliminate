@@ -4,6 +4,12 @@ import json,sys,hashlib
 import numpy as np
 from PIL import Image
 R=Path(__file__).resolve().parents[1];sys.path.append(str(R/'.tmp/ui_psd_libs'))
+if json.loads((R/'docs/generated/restaurant-import.json').read_text(encoding='utf-8')).get('sourceMode')=='user-resized-layered-psd':
+ import runpy
+ runpy.run_path(str(R/'tools/check-restaurant-v2-assets.py'),run_name='__main__');sys.exit(0)
+if json.loads((R/'docs/generated/restaurant-import.json').read_text(encoding='utf-8')).get('sourceMode')=='redesigned-restaurant-complete-atlases':
+ import runpy
+ runpy.run_path(str(R/'tools/check-restaurant-v2-complete.py'),run_name='__main__');sys.exit(0)
 from psd_tools import PSDImage
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 r=read(R/'docs/generated/restaurant-import.json');p=PSDImage.open(R/r['sourcePSD']);p[0].visible=True;layers={l.name:l for l in p[0]};assets=r['assets'];checks=[]

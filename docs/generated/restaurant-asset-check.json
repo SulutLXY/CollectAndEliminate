@@ -1,17 +1,20 @@
 {
   "passed": true,
-  "psdSize": [
+  "sceneSize": [
     1600,
     1600
   ],
-  "masterPNGPixelParity": 96,
-  "uniformProportionInstances": 99,
-  "collectibles": 99,
-  "uniqueTextures": 96,
-  "redrawnMasters": 95,
-  "redrawnInstances": 99,
-  "sharedAliases": 7,
-  "mergedFragments": 2,
-  "textureBytes": 7241277,
-  "sourceHashMatches": true
+  "masterPNGPixelParity": 85,
+  "completeCutPixelParity": 84,
+  "actualNewReferences": 84,
+  "oldReferencesRemaining": 0,
+  "centersPreserved": 84,
+  "hierarchyPreserved": true,
+  "collectionIDsPreserved": 84,
+  "uniformProportionInstances": 84,
+  "partialArtworkCount": 0,
+  "backgroundPixelParity": true,
+  "sourceHashMatches": true,
+  "scenePixelMeanError": 0.10700533854166666,
+  "textureBytes": 14054370
 }

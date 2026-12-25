@@ -1,18 +1,7 @@
 {
-  "passed": true,
-  "nativeSceneScale": 1,
-  "sourceSize": [
-    1600,
-    1600
-  ],
-  "collectibleInstances": 99,
-  "pickups": 99,
-  "remaining": 0,
-  "peakTray": 4,
-  "miscCollectibles": 0,
-  "dragSuppressesPick": true,
-  "hintRevealsOffscreenTarget": true,
-  "undo": true,
-  "firstClearUnlock": 3,
+  "passed": false,
+  "collectibleInstances": 84,
+  "steps": 15,
+  "error": "{\"id\":\"restaurant-v2-002\",\"point\":{\"x\":828.5185522933932,\"y\":123.099174527006},\"ui\":{\"x\":376,\"y\":218},\"expected\":16,\"actual\":{\"steps\":15,\"busy\":false,\"dialogue\":null,\"viewport\":{\"position\":{\"x\":-26.999104687499994,\"y\":0},\"scale\":0.981785625,\"baseScale\":0.981785625,\"zoom\":1,\"maxZoom\":2,\"topInset\":397.41149999999993,\"viewportSize\":[750,1570.857]}}}",
   "errors": []
 }

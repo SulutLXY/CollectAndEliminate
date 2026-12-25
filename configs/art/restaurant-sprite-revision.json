@@ -1,8 +1,8 @@
 {
-  "version": "restaurant-complete-v2-onepiece",
-  "sourcePSD": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
-  "sourceMode": "complete-independent-object-masters",
-  "redrawnMasters": 95,
-  "originalPixelsPastedIntoRedraws": 0,
+  "version": "restaurant-redesign-complete-v3",
+  "sourcePSD": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd",
+  "sourceSHA256": "733152ecffc18af1e8068c7cefa9963a2ae966bd5cf6be3a713d1430d04cbb29",
+  "sourceMode": "redesigned-restaurant-complete-atlases",
+  "redrawnMasters": 84,
   "partialOriginalSlicesAllowed": false
 }

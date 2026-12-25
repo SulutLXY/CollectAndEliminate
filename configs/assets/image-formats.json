@@ -1,7 +1,6 @@
 {
   "backgrounds": {
     "assets/bundles/LevelPart/level-livestream/textures/backgrounds/直播客厅_背景.png": "assets/bundles/LevelPart/level-livestream/textures/backgrounds/直播客厅_背景.jpg",
-    "assets/bundles/LevelPart/level-restaurant/textures/backgrounds/打烊餐馆_空场景.png": "assets/bundles/LevelPart/level-restaurant/textures/backgrounds/打烊餐馆_空场景.jpg",
     "assets/bundles/LevelPart/level-warehouse/textures/shared/backgrounds/空房背景.png": "assets/bundles/LevelPart/level-warehouse/textures/shared/backgrounds/空房背景.jpg",
     "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.png": "assets/bundles/Main_UI/UI/textures/collection/backgrounds/bg_collection_warehouse.jpg",
     "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.png": "assets/bundles/Main_UI/UI/textures/home/backgrounds/bg_home_warehouse.jpg",

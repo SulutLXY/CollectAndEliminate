@@ -1,14 +1,14 @@
 {
-  "version": 1,
+  "version": 2,
   "sceneSize": [
     1600,
     1600
   ],
   "sourceSize": [
-    1254,
-    1254
+    1600,
+    1600
   ],
-  "sourceCoordinateFactor": 1.2759170653907497,
+  "sourceCoordinateFactor": 1,
   "rootScale": [
     1,
     1,
@@ -19,85 +19,72 @@
     "max": 7
   },
   "orderQuantities": {
-    "dish": [
+    "misc": [
+      5,
+      5,
       6,
-      6,
-      6,
-      7
+      6
+    ],
+    "condiment": [
+      3,
+      3
     ],
     "package": [
+      6,
+      6
+    ],
+    "dish": [
+      5,
+      6,
+      6
+    ],
+    "cleaning": [
       5,
       5,
       5
     ],
     "cookware": [
-      5,
-      5,
-      5
-    ],
-    "cleaning": [
       6,
-      6,
-      6
-    ],
-    "condiment": [
-      5,
-      5
-    ],
-    "document": [
-      5,
-      5,
       6
     ]
   },
   "categories": [
     {
-      "kind": "dish",
-      "name": "餐具"
-    },
-    {
-      "kind": "package",
-      "name": "外卖包装"
-    },
-    {
-      "kind": "cookware",
-      "name": "厨具"
-    },
-    {
-      "kind": "cleaning",
-      "name": "清洁用品"
+      "kind": "misc",
+      "name": "杂物"
     },
     {
       "kind": "condiment",
       "name": "调味用品"
     },
     {
-      "kind": "document",
-      "name": "单据杂物"
+      "kind": "package",
+      "name": "外卖包装"
+    },
+    {
+      "kind": "dish",
+      "name": "餐具"
+    },
+    {
+      "kind": "cleaning",
+      "name": "清洁用品"
+    },
+    {
+      "kind": "cookware",
+      "name": "厨具"
     }
   ],
-  "aliases": {
-    "38": 4,
-    "48": 88,
-    "55": 84,
-    "75": 39,
-    "78": 88,
-    "91": 32,
-    "96": 88
-  },
-  "mergedInstances": {
-    "35": 31,
-    "73": 72
-  },
-  "sourcePSD": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
-  "originalPSD": "outputs/Level002_打烊餐馆_双图分层PSD_20261218/Level002_打烊餐馆_原位拆分与家具对齐.psd",
+  "aliases": {},
+  "mergedInstances": {},
+  "sourcePSD": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd",
   "layoutAuthority": "scene-prefab",
+  "partialArtworkCount": 0,
   "orderPriority": [
-    "dish",
-    "package",
-    "cleaning",
+    "misc",
     "condiment",
-    "cookware",
-    "document"
+    "package",
+    "dish",
+    "cleaning",
+    "cookware"
   ]
 }

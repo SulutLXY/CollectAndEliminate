@@ -10,7 +10,7 @@
   ],
   "designSizeStatus": "confirmed",
   "prefabAssetId": "level-002-scene-prefab",
-  "backgroundAssetId": "restaurant-7f22e3e2-ca0",
+  "backgroundAssetId": "restaurant-973509aa-dec",
   "variantAssetIds": [],
   "reuseCandidates": [],
   "requiredRoots": [
@@ -21,6 +21,6 @@
     "StoryAnchors",
     "Effects"
   ],
-  "sourcePsd": "outputs/Level002_完整性返修/Level002_完整对象与一体筷筒.psd",
+  "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd",
   "layoutAuthority": "scene-prefab"
 }
