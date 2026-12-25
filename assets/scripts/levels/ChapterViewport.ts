@@ -1,4 +1,5 @@
 import { _decorator, Component, Node, EventTouch, EventMouse, UITransform, Vec3 } from 'cc';
+import { scenePanExtent } from '../ui/gameplay/SceneSpan';
 const { ccclass } = _decorator;
 /** One transform for the complete authored chapter: background, props and hotspots. */
 @ccclass('ChapterViewport')
@@ -69,8 +70,9 @@ export class ChapterViewport extends Component {
     }
     moveTo(x:number,y:number):void {
         const view=this.node.getComponent(UITransform)!,scene=this.scenes[0],content=scene.getComponent(UITransform)!;
-        const bx=Math.max(0,(content.width*scene.scale.x-view.width)/2),by=Math.max(0,(content.height*scene.scale.y-view.height)/2);
-        this.scenes.forEach(s=>s.setPosition(Math.max(-bx,Math.min(bx,x)),Math.max(-by-this.topInset,Math.min(by,y))));
+        const bx=scenePanExtent(content.width*scene.scale.x,view.width),by=scenePanExtent(content.height*scene.scale.y,view.height);
+        // HUD insets constrain input/focus only. They must never enlarge pan limits.
+        this.scenes.forEach(s=>s.setPosition(bx?Math.max(-bx,Math.min(bx,x)):0,by?Math.max(-by,Math.min(by,y)):0));
     }
     reveal(target:Node):void {
         const t=this.node.getComponent(UITransform)!,p=t.convertToNodeSpaceAR(target.getWorldPosition()),pos=this.scenes[0].position;

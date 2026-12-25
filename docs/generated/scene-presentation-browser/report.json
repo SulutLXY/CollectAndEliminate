@@ -123,9 +123,9 @@
         ],
         "scene": {
           "x": 0,
-          "y": 494.55449999999996,
+          "y": 97.14300000000003,
           "width": 750,
-          "height": 1173.4455
+          "height": 1570.857
         },
         "menu": {}
       },
@@ -157,6 +157,32 @@
       "npcTop": 97.14300000000003,
       "sceneItemBindings": 42,
       "backgroundCount": 1,
+      "limits": [
+        {
+          "zoom": 1,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 1,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 2,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 2,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        }
+      ],
       "aligned": {
         "before": {
           "delta": [
@@ -324,9 +350,9 @@
         ],
         "scene": {
           "x": 0,
-          "y": 494.55449999999996,
+          "y": 97.14300000000003,
           "width": 750,
-          "height": 1173.4455
+          "height": 1570.857
         },
         "menu": {}
       },
@@ -358,6 +384,32 @@
       "npcTop": 97.14300000000003,
       "sceneItemBindings": 99,
       "backgroundCount": 1,
+      "limits": [
+        {
+          "zoom": 1,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 1,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 2,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 2,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        }
+      ],
       "aligned": {
         "before": {
           "delta": [
@@ -395,7 +447,7 @@
         "min": 1,
         "focus": {
           "x": 0,
-          "y": 183.83064354066983,
+          "y": 581.2421435406698,
           "z": 0
         },
         "base": 0.981785625
@@ -525,9 +577,9 @@
         ],
         "scene": {
           "x": 0,
-          "y": 494.55449999999996,
+          "y": 97.14300000000003,
           "width": 750,
-          "height": 1173.4455
+          "height": 1570.857
         },
         "menu": {}
       },
@@ -559,6 +611,32 @@
       "npcTop": 97.14300000000003,
       "sceneItemBindings": 119,
       "backgroundCount": 1,
+      "limits": [
+        {
+          "zoom": 1,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 1,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 2,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        },
+        {
+          "zoom": 2,
+          "covered": true,
+          "lockedX": true,
+          "lockedY": true
+        }
+      ],
       "aligned": {
         "before": {
           "delta": [
@@ -596,7 +674,7 @@
         "min": 1,
         "focus": {
           "x": 0,
-          "y": -198.70574999999985,
+          "y": -198.70575000000008,
           "z": 0
         },
         "base": 0.8726983333333334
