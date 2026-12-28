@@ -43,7 +43,7 @@
         {
           "id": "restaurant-misc-1",
           "kind": "misc",
-          "required": 5
+          "required": 3
         },
         {
           "id": "restaurant-dish-1",
@@ -53,12 +53,12 @@
         {
           "id": "restaurant-cleaning-1",
           "kind": "cleaning",
-          "required": 5
+          "required": 4
         },
         {
           "id": "restaurant-misc-2",
           "kind": "misc",
-          "required": 5
+          "required": 3
         },
         {
           "id": "restaurant-condiment-1",
@@ -73,17 +73,17 @@
         {
           "id": "restaurant-misc-3",
           "kind": "misc",
-          "required": 6
+          "required": 3
         },
         {
           "id": "restaurant-dish-2",
           "kind": "dish",
-          "required": 6
+          "required": 5
         },
         {
           "id": "restaurant-cleaning-2",
           "kind": "cleaning",
-          "required": 5
+          "required": 4
         },
         {
           "id": "restaurant-cookware-1",
@@ -93,7 +93,7 @@
         {
           "id": "restaurant-misc-4",
           "kind": "misc",
-          "required": 6
+          "required": 4
         },
         {
           "id": "restaurant-condiment-2",

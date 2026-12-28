@@ -1,18 +1,20 @@
 {
   "passed": true,
-  "nativeSceneScale": 1,
+  "sceneScale": 0.7854285,
+  "scenePresentation": "cover-pan",
   "sourceSize": [
-    1800,
-    1800
+    2000,
+    2000
   ],
-  "collectibleInstances": 119,
-  "pickups": 119,
+  "collectibleInstances": 117,
+  "pickups": 117,
   "remaining": 0,
   "peakTray": 0,
-  "miscCollectibles": 23,
+  "miscCollectibles": 0,
   "dragSuppressesPick": true,
   "hintRevealsOffscreenTarget": true,
   "undo": true,
   "lastPlayableLevel": 3,
-  "errors": []
+  "errors": [],
+  "artRevision": "complete-livingroom-atlases-v3"
 }

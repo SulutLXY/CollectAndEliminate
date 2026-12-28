@@ -33,7 +33,7 @@ def bbox(im):
 
 
 def preview(images, path):
-    canvas = Image.new('RGB', (1200, 1600), (39, 45, 53))
+    canvas = Image.new('RGB', (1200, max(1600, ((len(images) + 5) // 6) * 250)), (39, 45, 53))
     draw = ImageDraw.Draw(canvas)
     font = ImageFont.truetype('C:/Windows/Fonts/msyh.ttc', 16)
     for index, (name, im) in enumerate(images):
@@ -111,8 +111,13 @@ def cut(sheet_index, generated):
             continue
         cell = item['cell']
         x, y = cell % SIDE, cell // SIDE
-        tile = sheet.crop((round(x * sheet.width / SIDE), round(y * sheet.height / SIDE),
-                           round((x + 1) * sheet.width / SIDE), round((y + 1) * sheet.height / SIDE)))
+        cell_bounds = (round(x * sheet.width / SIDE), round(y * sheet.height / SIDE),
+                       round((x + 1) * sheet.width / SIDE), round((y + 1) * sheet.height / SIDE))
+        if 'cell_box' in globals():
+            cell_bounds = cell_box(sheet, x, y)
+        tile = sheet.crop(cell_bounds)
+        if 'prepare_tile' in globals():
+            tile = prepare_tile(tile)
         box = bbox(tile)
         assert box, item['name']
         assert box[0] > 4 and box[1] > 4 and box[2] < tile.width - 4 and box[3] < tile.height - 4, ('Clipped cell', item['name'], box)
@@ -190,7 +195,7 @@ def verify():
     write(OUT / 'verification.json', {'passed': True, 'icons': len(checked), 'instances': manifest['instances'],
           'originalCanvasSizesPreserved': True, 'uniformScalingOnly': True, 'transparentBackgrounds': True,
           'metaFilesUnchanged': True, 'prefabAndConfigsUnchanged': True, 'installed': manifest.get('installed', False)})
-    print('PASS: 36 icons, original canvases, transparency, UUID metadata and scene/config hashes verified.')
+    print(f'PASS: {len(checked)} icons, original canvases, transparency, UUID metadata and scene/config hashes verified.')
 
 
 if __name__ == '__main__':

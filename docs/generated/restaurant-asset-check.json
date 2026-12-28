@@ -1,20 +1,91 @@
 {
   "passed": true,
-  "sceneSize": [
-    1600,
-    1600
+  "authority": "current-scene-prefab",
+  "activeProps": 72,
+  "runtimePNGs": 73,
+  "unusedRuntimeProps": 0,
+  "prefabConfigIDsMatch": true,
+  "stock": {
+    "misc": 13,
+    "condiment": 6,
+    "package": 12,
+    "dish": 16,
+    "cleaning": 13,
+    "cookware": 12
+  },
+  "demand": {
+    "misc": 13,
+    "dish": 16,
+    "cleaning": 13,
+    "condiment": 6,
+    "package": 12,
+    "cookware": 12
+  },
+  "sourcePNGPixelParity": 73,
+  "originalPSDSizeReferencesMatched": 67,
+  "existingSizeDifferencesPreserved": [
+    {
+      "id": "restaurant-v2-006",
+      "currentPNG": [
+        74,
+        58
+      ],
+      "originalPSD": [
+        45,
+        38
+      ],
+      "disposition": "existing used artwork preserved during unused-asset cleanup"
+    },
+    {
+      "id": "restaurant-v2-072",
+      "currentPNG": [
+        82,
+        64
+      ],
+      "originalPSD": [
+        40,
+        38
+      ],
+      "disposition": "existing used artwork preserved during unused-asset cleanup"
+    },
+    {
+      "id": "restaurant-v2-078",
+      "currentPNG": [
+        60,
+        54
+      ],
+      "originalPSD": [
+        43,
+        41
+      ],
+      "disposition": "existing used artwork preserved during unused-asset cleanup"
+    },
+    {
+      "id": "restaurant-v2-030",
+      "currentPNG": [
+        60,
+        68
+      ],
+      "originalPSD": [
+        47,
+        62
+      ],
+      "disposition": "existing used artwork preserved during unused-asset cleanup"
+    },
+    {
+      "id": "restaurant-v2-033",
+      "currentPNG": [
+        104,
+        122
+      ],
+      "originalPSD": [
+        37,
+        45
+      ],
+      "disposition": "existing used artwork preserved during unused-asset cleanup"
+    }
   ],
-  "masterPNGPixelParity": 85,
-  "completeCutPixelParity": 84,
-  "actualNewReferences": 84,
-  "oldReferencesRemaining": 0,
-  "centersPreserved": 84,
-  "hierarchyPreserved": true,
-  "collectionIDsPreserved": 84,
-  "uniformProportionInstances": 84,
-  "partialArtworkCount": 0,
-  "backgroundPixelParity": true,
-  "sourceHashMatches": true,
-  "scenePixelMeanError": 0.10700533854166666,
-  "textureBytes": 14054370
+  "prefabUnmodified": true,
+  "removedUnusedPNGs": 12,
+  "textureBytes": 4326957
 }

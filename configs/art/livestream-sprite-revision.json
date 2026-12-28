@@ -1,9 +1,13 @@
 {
-  "version": "livestream-complete-v2",
-  "sourcePSD": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd",
-  "sourceSHA256": "970177541b41d8e34251335f89605b899b569685b350fa2ece2959022702f5a0",
-  "sourceMode": "full-redraw-atlases",
+  "version": "livingroom-complete-v3",
+  "sourcePSD": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd",
+  "sourceSHA256": "c901bb56bee5b7883fd634230740f49f5314e821420615ac970616d2fe93fc53",
+  "sourceMode": "complete-livingroom-atlases-v3",
   "hiddenPartsRedrawn": true,
-  "redrawnMasters": 119,
-  "originalPixelsPasted": 0
+  "redrawnMasters": 117,
+  "originalPixelsPasted": 0,
+  "designSize": [
+    2000,
+    2000
+  ]
 }

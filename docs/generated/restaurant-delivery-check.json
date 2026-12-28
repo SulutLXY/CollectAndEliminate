@@ -1,14 +1,14 @@
 {
   "scene": "Level002",
-  "revision": "restaurant-redesign-complete-v3",
+  "revision": "restaurant-psd-size-v4",
   "sceneSize": [
     1600,
     1600
   ],
-  "collectibleInstances": 84,
-  "runtimePNGCount": 85,
-  "sourcePSD": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd",
-  "sourceMode": "redesigned-restaurant-complete-atlases",
+  "collectibleInstances": 72,
+  "runtimePNGCount": 73,
+  "sourcePSD": "outputs/Level002_按原PSD尺寸校正_20261225/Level002_1600_原PSD尺寸校正.psd",
+  "sourceMode": "complete-redraw-sized-from-reference-psd",
   "assetReplacementCompleted": true,
   "partialArtworkCount": 0,
   "backgroundUnmodified": true,
@@ -19,7 +19,7 @@
   "layoutReport": "docs/generated/restaurant-layout-check.json",
   "browserReport": "docs/generated/restaurant-browser/report.json",
   "builds": {
-    "web-mobile": "succeeded",
+    "web-mobile": "succeeded-after-unused-asset-cleanup",
     "bytedance-mini-game": "not-retested-in-this-revision"
   },
   "packageBudgetStatus": "not-retested-in-this-revision",
@@ -35,6 +35,26 @@
       ]
     }
   ],
-  "localArtDeliveryDirectory": "outputs/Level002_新版餐厅_全道具重绘",
-  "rawArtCommitted": false
+  "localArtDeliveryDirectory": "outputs/Level002_按原PSD尺寸校正_20261225",
+  "rawArtCommitted": false,
+  "sizeReferencePSD": "outputs/Level002_新版餐厅_双图分层PSD/Level002_新版餐厅_原位切图.psd",
+  "resizedPropPNGs": 84,
+  "placedInstances": 72,
+  "runtimePixelToScene": 1,
+  "originalPSDUnmodified": true,
+  "originalArtworkOnly": false,
+  "assetSizeCheckPassed": true,
+  "existingUnplacedConfigIDs": [],
+  "globalAssetReferenceCheckPassed": true,
+  "approvedArtworkEdits": [
+    "restaurant-v2-011"
+  ],
+  "closedCookerAssetCheck": "passed",
+  "resourceAuthority": "scene-prefab",
+  "cleanupReport": "docs/generated/restaurant-unused-assets-cleanup.json",
+  "removedUnusedPropPNGs": 12,
+  "modelFullClearPassed": true,
+  "modelPeakTray": 0,
+  "resourceCleanupCheckPassed": true,
+  "unusedRuntimePropPNGs": 0
 }

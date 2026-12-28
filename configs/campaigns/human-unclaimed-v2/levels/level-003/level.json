@@ -42,29 +42,24 @@
       "id": "staggered-schedule",
       "orders": [
         {
-          "id": "livestream-equipment-1",
-          "kind": "equipment",
+          "id": "livestream-package-1",
+          "kind": "package",
           "required": 6
-        },
-        {
-          "id": "livestream-misc-1",
-          "kind": "misc",
-          "required": 5
         },
         {
           "id": "livestream-paper-1",
           "kind": "paper",
-          "required": 6
-        },
-        {
-          "id": "livestream-equipment-2",
-          "kind": "equipment",
           "required": 7
         },
         {
-          "id": "livestream-misc-2",
-          "kind": "misc",
-          "required": 6
+          "id": "livestream-textile-1",
+          "kind": "textile",
+          "required": 5
+        },
+        {
+          "id": "livestream-kitchen-1",
+          "kind": "kitchen",
+          "required": 5
         },
         {
           "id": "livestream-tool-1",
@@ -72,29 +67,29 @@
           "required": 6
         },
         {
-          "id": "livestream-equipment-3",
-          "kind": "equipment",
+          "id": "livestream-pet-1",
+          "kind": "pet",
           "required": 7
         },
         {
-          "id": "livestream-lighting-1",
-          "kind": "lighting",
-          "required": 4
-        },
-        {
-          "id": "livestream-misc-3",
-          "kind": "misc",
+          "id": "livestream-package-2",
+          "kind": "package",
           "required": 6
-        },
-        {
-          "id": "livestream-equipment-4",
-          "kind": "equipment",
-          "required": 7
         },
         {
           "id": "livestream-paper-2",
           "kind": "paper",
+          "required": 7
+        },
+        {
+          "id": "livestream-textile-2",
+          "kind": "textile",
           "required": 6
+        },
+        {
+          "id": "livestream-kitchen-2",
+          "kind": "kitchen",
+          "required": 5
         },
         {
           "id": "livestream-tool-2",
@@ -102,34 +97,24 @@
           "required": 6
         },
         {
-          "id": "livestream-equipment-5",
-          "kind": "equipment",
+          "id": "livestream-package-3",
+          "kind": "package",
           "required": 7
-        },
-        {
-          "id": "livestream-pet-1",
-          "kind": "pet",
-          "required": 5
-        },
-        {
-          "id": "livestream-lighting-2",
-          "kind": "lighting",
-          "required": 5
-        },
-        {
-          "id": "livestream-equipment-6",
-          "kind": "equipment",
-          "required": 7
-        },
-        {
-          "id": "livestream-misc-4",
-          "kind": "misc",
-          "required": 6
         },
         {
           "id": "livestream-paper-3",
           "kind": "paper",
+          "required": 7
+        },
+        {
+          "id": "livestream-textile-3",
+          "kind": "textile",
           "required": 6
+        },
+        {
+          "id": "livestream-kitchen-3",
+          "kind": "kitchen",
+          "required": 5
         },
         {
           "id": "livestream-tool-3",
@@ -137,9 +122,19 @@
           "required": 6
         },
         {
-          "id": "livestream-pet-2",
-          "kind": "pet",
-          "required": 5
+          "id": "livestream-package-4",
+          "kind": "package",
+          "required": 7
+        },
+        {
+          "id": "livestream-paper-4",
+          "kind": "paper",
+          "required": 7
+        },
+        {
+          "id": "livestream-textile-4",
+          "kind": "textile",
+          "required": 6
         }
       ]
     }
@@ -148,15 +143,15 @@
   "completion": {
     "type": "all-orders",
     "requiredCategories": [
-      "livestream-category-equipment",
-      "livestream-category-lighting",
-      "livestream-category-misc",
+      "livestream-category-package",
       "livestream-category-paper",
+      "livestream-category-textile",
+      "livestream-category-kitchen",
       "livestream-category-tool",
       "livestream-category-pet"
     ],
     "keyPropAssetIds": [],
-    "collectibleCount": 119
+    "collectibleCount": 117
   },
   "production": {
     "scene": "assembled",

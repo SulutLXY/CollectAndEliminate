@@ -1,8 +1,17 @@
 {
-  "version": "restaurant-redesign-complete-v3",
-  "sourcePSD": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd",
-  "sourceSHA256": "733152ecffc18af1e8068c7cefa9963a2ae966bd5cf6be3a713d1430d04cbb29",
-  "sourceMode": "redesigned-restaurant-complete-atlases",
-  "redrawnMasters": 84,
-  "partialOriginalSlicesAllowed": false
+  "version": "restaurant-psd-size-v4",
+  "sourcePSD": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd",
+  "sourceSHA256": "62a25d2a3dfad43f8a096ed16a008e199724aea70465264ef2f8e322bc2445bb",
+  "sourceMode": "complete-redraw-sized-from-reference-psd",
+  "sizeReferencePSD": "outputs/Level002_新版餐厅_双图分层PSD/Level002_新版餐厅_原位切图.psd",
+  "sizeReferenceSHA256": "970e692cbaae8ee2bd69a4cbed33ca095dec4a04823470de60adf0970a8c774a",
+  "sizingManifest": "configs/art/restaurant-size-reference.json",
+  "runtimePixelToScene": 1,
+  "redrawnMasters": 72,
+  "newlyRedrawnThisPass": 1,
+  "partialOriginalSlicesAllowed": false,
+  "artworkOverrides": "configs/art/restaurant-prop-art-overrides.json",
+  "resourceAuthority": "scene-prefab",
+  "activeProps": 72,
+  "cleanupInventory": "configs/art/restaurant-prefab-inventory.json"
 }

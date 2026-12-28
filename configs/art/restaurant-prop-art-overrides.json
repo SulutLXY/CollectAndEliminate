@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "restaurant-v2-011",
+      "name": "白色闭盖电饭煲",
+      "state": "lid-closed",
+      "sourcePNG": "outputs/Level002_011电饭煲闭盖/011_闭盖_122x137.png",
+      "sourceSHA256": "6c0376d96da0851a8579d4d8f275ec131f3967f0514addd9c717878f649104b5",
+      "masterPNG": "outputs/Level002_011电饭煲闭盖/011_闭盖高分辨率母版.png",
+      "promptFile": "outputs/Level002_011电饭煲闭盖/imagegen-prompt.md",
+      "canvasSize": [
+        122,
+        137
+      ],
+      "placementWithinCanvas": [
+        2,
+        32
+      ]
+    }
+  ]
+}

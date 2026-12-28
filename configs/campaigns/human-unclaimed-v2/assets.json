@@ -14511,1446 +14511,6 @@
       "sourcePsd": "outputs/新仓库_四类整套重绘_20261218/Level001_四类整套重绘.psd"
     },
     {
-      "id": "livestream-8a472b0f-b07",
-      "kind": "livestream-texture",
-      "name": "backgrounds/直播客厅_背景",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/backgrounds/直播客厅_背景.jpg",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "assembled",
-      "spriteFrame": "6d0b82c5-da5a-553c-b350-63ae693d7be4@f9941",
-      "sourcePsd": "outputs/Level003_直播客厅_原图分层PSD/Level003_直播客厅_原图裁切分层.psd"
-    },
-    {
-      "id": "livestream-cb4d8895-724",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/001_摄影背包",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/001_摄影背包.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "745f28b1-f0c6-59b5-9063-f10f2243cfcd@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-018c1860-984",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/003_后方设备航空箱",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/003_后方设备航空箱.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b9669ac8-13f2-5444-989d-18202f35aa14@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-ed80990e-071",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/004_航空箱顶小红配件",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/004_航空箱顶小红配件.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e1e185b6-21c3-5fbc-88e2-e6a2cf118313@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-8978d5f7-2c1",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/005_后方黑灰工具箱",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/005_后方黑灰工具箱.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "0859bae6-63a6-55c3-a3e0-363235266381@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-1f167175-c40",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/006_折叠红色三脚架",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/006_折叠红色三脚架.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "7f513109-c290-5846-a648-772f408a4a64@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-1bb541f7-802",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/007_蓝灯电源箱",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/007_蓝灯电源箱.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "bfbf70f5-e6dc-5af3-b1b6-2d60a84c5ca0@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-f97856e5-f4c",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/016_灯带引出线",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/016_灯带引出线.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "356055d1-b50d-5cfe-b250-0664d2d5b70d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-a826b518-620",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/019_沙发旁竖立设备箱",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/019_沙发旁竖立设备箱.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e75ad668-9c03-5e93-b558-477bd06f2522@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-9179cb25-ede",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/020_八爪小脚架",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/020_八爪小脚架.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "20973e5e-a1a9-5ef8-90ce-793160a12724@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-bb6bec0f-6e6",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/024_头戴耳机",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/024_头戴耳机.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "9426dc4c-fb70-5ccd-849b-fadea778a385@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-d3e8b00d-4dd",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/026_沙发运动相机含底座",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/026_沙发运动相机含底座.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "aeddb983-5765-5307-a270-c2f0ff9b2191@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-159727d9-16f",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/027_相机右侧小电池盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/027_相机右侧小电池盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "0cc67a90-de19-5b42-9c7d-c9f1073e4287@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-3f0ff4e4-ebc",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/028_耳机旁黑色电池",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/028_耳机旁黑色电池.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e3084ae3-9bb5-5e1f-8494-b82ecc5d811c@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-d1e83bbe-dad",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/029_后方双圈线缆",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/029_后方双圈线缆.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d508bd8a-4b41-5fac-b3cb-2dadf7fd8b28@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-d750bc4a-dab",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/030_地面小线缆圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/030_地面小线缆圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e8bf9a7e-9588-5a78-92b1-734c6a7ec17d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-85a002ca-b44",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/031_地面红色小配件包",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/031_地面红色小配件包.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "c03923c5-578b-5494-9f3e-381edc667351@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-f3aa90fd-211",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/037_桌后黑设备盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/037_桌后黑设备盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "6e42749b-690c-5c17-a4bf-6222ad9c6316@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-5db14a41-ff9",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/038_银色笔记本电脑",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/038_银色笔记本电脑.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "40ed5407-ec85-5de3-9227-aed83760c795@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-608054fe-515",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/040_黑色麦克风含桌面架",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/040_黑色麦克风含桌面架.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "83dfa130-4565-5016-b0a9-03b285e46aad@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-51209160-2ae",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/042_麦克风右侧小云台",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/042_麦克风右侧小云台.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "a1f1a5ec-9653-58d2-97df-33452f2b4347@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-c4af05ec-90e",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/045_桌面调音台",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/045_桌面调音台.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "2247df35-9ab4-528b-9b87-3eff2a054fcf@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-2b3b142e-426",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/046_桌面快捷键控制器",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/046_桌面快捷键控制器.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "2600093d-0e29-57b8-87a2-04e602dcb3a5@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-02bc587e-49c",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/047_单反相机含镜头",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/047_单反相机含镜头.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "daa55bb5-2d1c-581d-a49a-e154d2004439@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-bb850e6a-558",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/048_桌面独立长镜头",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/048_桌面独立长镜头.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "1dd5e1d1-8c70-5df5-8903-b46a3944b28f@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-ae51027f-f7b",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/049_桌面镜头盖",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/049_桌面镜头盖.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "78438d02-a17e-5174-a89b-6b302277fd51@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-9dd877da-40b",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/050_桌面长方形电源盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/050_桌面长方形电源盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "ed5a4a9e-39be-5eeb-b306-10851878976c@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-02b4c69c-bf3",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/051_桌面红色充电宝",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/051_桌面红色充电宝.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d5c98d2c-5ddf-5606-b984-7d65a35a134d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-6a9fd889-fed",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/052_桌面小红电池",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/052_桌面小红电池.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "929575d2-9c8c-59d0-bf2b-fd4dcccdad9e@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-f66b1b41-61c",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/053_桌面黑色电池",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/053_桌面黑色电池.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d9e3d574-57a8-52bc-866d-2ef7c7a2bca2@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-ce3ed0a6-5e1",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/054_桌面金色电池一",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/054_桌面金色电池一.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "779888d1-c97c-5be8-8fa1-48a1c90048cf@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-aff9b044-a34",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/055_桌面金色电池二",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/055_桌面金色电池二.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "5c37e7b4-885e-5958-a1d1-c455512339d7@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-6c28d482-3bd",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/056_桌面银色电池",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/056_桌面银色电池.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "772209bc-9dd0-59ae-bb63-22653a3fae40@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-d9dedb75-3c8",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/057_黑色存储卡",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/057_黑色存储卡.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e00dfccd-4d77-5967-9ae2-fb3cb3f979fd@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-4d11d921-df3",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/058_小金色存储卡",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/058_小金色存储卡.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "1eb9c29b-9b02-5620-98d4-a06baea0bc3d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-67477c4b-3ce",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/063_桌面相机旁线圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/063_桌面相机旁线圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "2e5072d9-12ea-5098-82cb-403adcfe6ea3@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-a7a26968-1c3",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/064_桌面调音台左线圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/064_桌面调音台左线圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "3f3cb1c2-c2da-54f0-b2b0-c775e263eb2e@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-63a960c8-3fb",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/065_桌左地面粗线圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/065_桌左地面粗线圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "f682d602-aaee-5755-be52-f418d4a636ea@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-789a0ea6-b8f",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/066_电脑下线圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/066_电脑下线圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "3e8e508a-c6d0-53f9-a275-9af911a5a455@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-96d14af9-1c0",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/079_电钻旁红黑电池",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/079_电钻旁红黑电池.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b67d2919-1d87-5bbd-a142-caa26fa9c2b2@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-55d1741a-cb4",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/100_白色插线板与电线",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/100_白色插线板与电线.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "38790c71-16ed-5e1a-907b-f59c3187c302@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-c0e78501-298",
-      "kind": "livestream-texture",
-      "name": "props/equipment/full-redraw/101_插线板弯曲电源线",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/equipment/full-redraw/101_插线板弯曲电源线.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b0c35d48-ede2-58b5-aafa-23b0e37d7c68@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-7df96042-c0a",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/002_方形摄影补光灯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/002_方形摄影补光灯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "24b72ef2-7add-5443-b33a-42cd979acb3a@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-54fab5c7-0a6",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/013_月球灯含底座",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/013_月球灯含底座.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "3340bc47-f90a-54c9-b9c0-69ebbbb8380a@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-76b0a014-b6d",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/014_星光玻璃罐",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/014_星光玻璃罐.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "dc40f512-9368-5d85-a76f-2567116735cf@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-cd8b5afb-748",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/015_地面蓝色灯带盘",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/015_地面蓝色灯带盘.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "c2cff64c-9efe-59ce-b442-3a26d7edf3c9@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-319b9951-980",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/025_沙发方形补光灯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/025_沙发方形补光灯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "672c635f-71ad-5388-9589-dde58ace5daf@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-2871021e-76a",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/039_桌面独立环形补光灯含支架",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/039_桌面独立环形补光灯含支架.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "a1ab9008-f880-5644-99bb-c767a9fff638@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-75dd8b8f-95a",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/115_暖色露营提灯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/115_暖色露营提灯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d8387d87-44ef-5992-9986-88cff3a3e569@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-ac800a86-87e",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/116_红色手电筒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/116_红色手电筒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "c9ed008d-9fa4-52c4-b6f1-501f109de06d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-77fcfcd9-2ec",
-      "kind": "livestream-texture",
-      "name": "props/lighting/full-redraw/117_蓝色发光棒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/lighting/full-redraw/117_蓝色发光棒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "5587398a-41a2-5cc9-b816-305d32d75e85@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-094deb8f-e31",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/067_猫抓柱含底座",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/067_猫抓柱含底座.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "ddb8e79b-c562-5800-85db-fe023160252b@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-dd8c8970-d9b",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/068_灰色宠物窝",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/068_灰色宠物窝.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "912b5810-e68d-5789-8dd1-95487f325da8@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-314b4dce-fbe",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/069_金属宠物水碗",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/069_金属宠物水碗.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "0c095052-45c7-55c4-b091-0cf54ce3cefe@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-79d1a051-dfb",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/070_红色宠物粮碗",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/070_红色宠物粮碗.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "8a4f6058-aea6-55f9-9505-fc2443173351@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-b9842f53-c6d",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/071_红色宠物项圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/071_红色宠物项圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "5f530c08-335c-5719-9b21-5d656651c1ea@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-47aee9be-f68",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/072_红色镂空玩具球",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/072_红色镂空玩具球.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e9f8e2ee-dc7e-57aa-a94e-90a1c245f3bc@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-8fcbd5b2-b18",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/073_逗猫杆",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/073_逗猫杆.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "c0f1becc-1590-5739-b081-677e1a3ac5dc@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-e44aea1f-f09",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/074_逗猫羽毛",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/074_逗猫羽毛.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "ec731f4b-8fe4-57b8-94af-94d146c005db@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-c871402e-8bf",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/075_红色鱼玩具",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/075_红色鱼玩具.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "bf5110aa-1a2b-581d-ab70-685a00f36687@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-5a466efd-44f",
-      "kind": "livestream-texture",
-      "name": "props/pet/full-redraw/076_编织绳结玩具",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/full-redraw/076_编织绳结玩具.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "09f38b6c-b81c-5e57-aca0-ea8a9b24a617@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-4f6fe98f-a02",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/034_脚架旁黄色扳手",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/034_脚架旁黄色扳手.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "629479c8-c38a-5bf3-8907-e7a3d3f9b55f@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-4c8ce14a-4ea",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/077_透明分格工具盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/077_透明分格工具盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b35133fc-4669-5999-8a17-534282b6ce3f@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-8e957651-efb",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/080_红色电钻含电池",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/080_红色电钻含电池.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "141166e6-3c25-5c6e-8e81-0cff0a9b2241@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-33d7c062-c30",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/081_两把开口扳手",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/081_两把开口扳手.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "aba63b13-56fc-5386-aa49-7511da9ca525@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-0421e2f9-8d4",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/082_黄色卷尺",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/082_黄色卷尺.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "74a0ecd5-23d7-5870-8b75-3f740443a0d9@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-e9da3e76-2f9",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/083_深色胶带圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/083_深色胶带圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "059fc31f-9f1e-5e20-b238-dd06b3325dac@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-5cb85180-f51",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/084_银色胶带圈",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/084_银色胶带圈.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "f6d6c928-fafb-5c9c-a33f-cb11baef371d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-76540340-0e6",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/085_挂扣",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/085_挂扣.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b416db18-b1de-5f68-8ed4-59dafcfe722d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-b4b3a4f9-3d4",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/086_红色尖嘴钳",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/086_红色尖嘴钳.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e65dcd1e-23ad-5c0c-9d0a-9b5cee2afc54@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-68ffc6a1-997",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/087_红柄内六角扳手组",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/087_红柄内六角扳手组.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "55887c35-cf37-5e6c-833f-d202ef13272d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-2c7e65e5-ea6",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/088_长金属扳手",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/088_长金属扳手.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "c9896640-5818-5274-b0fa-17ec35c45ecd@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-e68a9199-939",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/089_左侧螺栓组",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/089_左侧螺栓组.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b9b79d0b-59a9-590a-9173-97cd0b4c544d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-d499adcd-a94",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/090_右侧螺栓组",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/090_右侧螺栓组.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "3024ac28-e1e8-5a9a-928c-ec4174118a4f@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-e23d3c99-4f6",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/091_金属齿轮",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/091_金属齿轮.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "1e3392e9-6f58-5427-976f-406d32ac825c@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-2aa9f8f5-43f",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/092_地毯上细小螺丝",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/092_地毯上细小螺丝.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "87505c3f-c795-558c-a07c-6e466a14213e@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-5b79e5fc-4bc",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/093_银色套筒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/093_银色套筒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "30656bd7-feff-54f3-9fec-adcba7127d27@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-3f7175c1-657",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/094_地面订书机",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/094_地面订书机.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "bf77d5b8-bb1e-5bda-9296-3b3a9c019a25@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-4206b1ca-7d1",
-      "kind": "livestream-texture",
-      "name": "props/tool/full-redraw/095_灰红工作手套一双",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/full-redraw/095_灰红工作手套一双.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "6e340528-a239-5fa0-b9e6-87a3fa3c094d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-9549e0c5-2cc",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/032_脚架旁上方杂志",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/032_脚架旁上方杂志.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d6894c0e-dceb-5f8b-bf77-da31ab67886a@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-20cdf1e3-89e",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/033_脚架旁下方杂志",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/033_脚架旁下方杂志.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "7c091fb8-213a-58a9-933b-8747fc860867@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-3e1b0e53-d00",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/036_桌左叠放书本",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/036_桌左叠放书本.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "ac02ef54-1a9c-5aea-8e1c-e9f759aba611@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-bdc4c1b8-0f8",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/059_桌面左小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/059_桌面左小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "82963ef2-4697-5e38-8cf4-b0b1f21693d9@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-ac31e8fd-f20",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/060_桌面中小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/060_桌面中小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "a263bad1-e1b9-5fe1-b8bc-e85d78a51f9b@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-278fdbdc-ef8",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/061_桌面右横单据",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/061_桌面右横单据.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e0dd2f15-042e-5ace-a2a8-03caa9ef5d59@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-acae3004-8a2",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/062_单据长尾夹",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/062_单据长尾夹.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d37dc5f5-9d2b-59e1-ab0c-ed942b30a70d@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-9912b805-118",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/103_牛皮纸信封",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/103_牛皮纸信封.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b6eafc93-97b0-5fd0-86c1-a385c6b40cfd@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-163a86df-8ea",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/104_信封后小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/104_信封后小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "6fba9ee0-cfb0-5e27-bc0d-97a1282a6977@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-847a6efd-44c",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/105_信封下小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/105_信封下小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "1a8d5829-1d0e-510e-8487-454081698a3b@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-bf1733b3-065",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/106_红色硬皮本",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/106_红色硬皮本.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "ac11db79-e679-5f29-9aa5-ec76d1c9382e@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-add25ae7-a05",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/107_地面点单夹板",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/107_地面点单夹板.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "8594cd78-4440-59f8-a4ae-5cb3bb4bc469@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-ff26ecdb-c13",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/108_夹板上二维码小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/108_夹板上二维码小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "a9fbecd8-03e0-5887-90dc-aa3c6ed829a8@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-bd53d41a-cc4",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/109_夹板垂落长小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/109_夹板垂落长小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d07e6a76-8257-5e82-80fe-d7c717c2b9d6@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-6cfd7647-c1e",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/110_地面上方卷曲小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/110_地面上方卷曲小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "cbe57730-3671-5f1d-91f9-93e87ea8e515@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-8ff618dc-1b4",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/111_泡面旁小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/111_泡面旁小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "79b3e7e1-dd09-527f-a376-3e07c13887a9@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-ae0cc00d-202",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/118_提灯左下小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/118_提灯左下小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "365b1d28-7638-55e1-8759-334e2ecf3517@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-e1038365-9b9",
-      "kind": "livestream-texture",
-      "name": "props/paper/full-redraw/119_提灯右下小票",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/full-redraw/119_提灯右下小票.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d51fe7fe-6468-5f69-92fc-47cd7d6a31dd@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-e163448c-470",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/008_电热水壶",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/008_电热水壶.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "d2d09d4e-7bae-578a-8701-90379c4ed167@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-f80abf01-de3",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/009_摩卡壶",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/009_摩卡壶.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e327987e-046d-59d7-9b67-cefb87723a2b@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-7d63f72a-275",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/010_红色带盖小锅",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/010_红色带盖小锅.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b3b6794e-67df-5f70-8ef0-0c2e1a567873@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-eb4dd453-a4b",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/011_白色马克杯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/011_白色马克杯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "4253cd34-7f85-58e2-a41d-07e85af79298@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-324c3669-892",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/012_蓝黑马克杯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/012_蓝黑马克杯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "6b308506-312c-5c2d-b660-39377d9d7380@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-1e97ed74-637",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/017_灰色收纳箱",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/017_灰色收纳箱.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "efee3258-af5e-5edc-8188-d3c7c6d570b2@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-1c4a0f7d-45c",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/018_红色镂空收纳筐",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/018_红色镂空收纳筐.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "254b32d5-d2a5-5187-bb9d-f05c47645438@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-44e5bac9-bb7",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/021_沙发手柄",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/021_沙发手柄.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "9b73f443-a9b9-5299-80c9-627433bd1a2b@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-a1396514-83b",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/022_红色棒球帽",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/022_红色棒球帽.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "416f29b2-ebb9-58f0-afe6-4e33e3143b06@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-8bbaa449-5cf",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/023_红色格子外套",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/023_红色格子外套.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "a438b435-3b5c-54ac-bfe0-66a12345e6ac@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-51b90634-ee9",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/035_后方高钢杯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/035_后方高钢杯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "f74bed91-fe27-563c-917a-d93ae680de0a@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-b66369b2-8a0",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/041_麦克风左侧细钢瓶",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/041_麦克风左侧细钢瓶.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "128413d5-fe50-5fd3-8cde-29cd8dd037df@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-701c703d-78c",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/043_桌面红色马克杯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/043_桌面红色马克杯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "52881789-d3ac-5c70-92eb-fc42c6388358@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-d9ab4b84-2ab",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/044_桌面大保温杯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/044_桌面大保温杯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "6fb765d4-b335-5b10-ab4f-b4e90a312b7e@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-8868ef9e-7a3",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/078_金属饭盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/078_金属饭盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "98adfe09-7995-5b64-8a89-3528cdefc00e@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-4a4ddbfd-f53",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/096_落地红盖保温杯",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/096_落地红盖保温杯.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "5e0e6174-c4ea-5a69-a36c-3e17637dbab7@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-9a0cad16-3ac",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/097_右侧透明红盖盒组",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/097_右侧透明红盖盒组.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "df4a1c33-a37d-5a27-b64e-eb7987b0995a@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-b4fa2868-43a",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/098_右侧下层透明盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/098_右侧下层透明盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "4cd7c785-c7bc-5a81-8b93-bab3d2d366c8@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-3c175c55-50c",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/099_泡面杯含筷子",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/099_泡面杯含筷子.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "fc9dd0b0-9b55-58d8-9452-5088637832bc@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-8cd0650f-e86",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/102_透明购物袋",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/102_透明购物袋.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "73ba18b6-65dc-5cde-a516-2f98358d7914@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-a81d09f9-37d",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/112_右侧大透明盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/112_右侧大透明盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "9d60a6d1-32d6-50a9-aaff-204ab27ba542@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-0e06081d-b15",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/113_前景红盖收纳盒",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/113_前景红盖收纳盒.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "357997e2-fd6d-5bd8-83e5-3fab3a4e6e42@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
-      "id": "livestream-9e926ab5-c33",
-      "kind": "livestream-texture",
-      "name": "props/misc/full-redraw/114_透明矿泉水瓶",
-      "path": "assets/bundles/LevelPart/level-livestream/textures/props/misc/full-redraw/114_透明矿泉水瓶.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "5ec24093-fec2-591a-8ab4-7c2a015e5b9a@f9941",
-      "sourcePsd": "outputs/Level003_完整道具重绘/Level003_1800_完整道具重绘.psd"
-    },
-    {
       "id": "restaurant-973509aa-dec",
       "kind": "restaurant-texture",
       "name": "backgrounds/restaurant_v2_1600",
@@ -15958,9 +14518,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "120956ea-5537-5f17-97dd-2bc9c05271d2@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-e0da7c61-57c",
@@ -15970,9 +14530,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "062e7c6b-c5f3-5e40-868e-bbe29d0eb470@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-a1c71d6c-a03",
@@ -15982,9 +14542,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "33d29534-5511-5d46-9c07-dd2615909b8a@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-4128eec6-f4e",
@@ -15994,9 +14554,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "a48f10e6-ee3d-5e5a-b8ea-3492602b3da8@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-8548cc65-652",
@@ -16006,9 +14566,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "341d36f9-8b44-5212-9c12-db03f6adc802@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-988fe90a-98b",
@@ -16018,9 +14578,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "9f9d1753-ed14-5acf-86a0-81943271358e@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-6247056b-b3a",
@@ -16030,9 +14590,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "361c8f6e-aff8-5954-81e7-9057dd37b4ec@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-03e418f7-530",
@@ -16042,9 +14602,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "e7f60686-7677-58f1-a37c-9c633ce85d2c@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-8bddbd65-825",
@@ -16054,9 +14614,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "c5845d47-24b8-5456-9e4d-954bb5477fe9@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-ed2ea79a-56f",
@@ -16066,21 +14626,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "c3eefe82-f538-51b4-b7f5-a7ea314947a4@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-50d9b9b5-01d",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/024",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/024.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "1a0cd2bc-5426-50de-a06b-18a73f9015dd@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-7e92c785-c4b",
@@ -16090,9 +14638,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "982ee6b8-62c3-5ef6-b5f6-565f14b41160@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-709a9258-368",
@@ -16102,9 +14650,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "806f8d85-6cca-5b81-a269-5f8484d349fa@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-f20bcd9c-69e",
@@ -16114,33 +14662,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "479483b9-1745-5d00-8222-86a3bfe5801a@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-b0ad195e-8a5",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/028",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/028.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "a3a39bc0-a471-55d3-ab12-5ba3945d093b@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-4d147598-7d3",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/029",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/029.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "e60dd676-c28c-595f-a476-842d8f0a8a08@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-40e711db-307",
@@ -16150,33 +14674,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "7d085aed-959e-5295-9755-e0804126aa78@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-49cd1fae-981",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/031",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/031.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "29e9341d-a549-5378-8f63-96da527bd317@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-e738dcf1-dbe",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/032",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/032.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "92ca35a2-7b75-50a1-89b3-6987761d23ce@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-31baf3dc-150",
@@ -16186,9 +14686,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "1680d4b4-2c24-5513-a8a4-e3987fe3077f@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-4fe91aa0-acf",
@@ -16198,9 +14698,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "cc82e328-068f-5ed9-a51e-7967d9d40950@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-25043693-73c",
@@ -16210,33 +14710,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "d39a7a0c-d0c6-59f4-97a0-b47d00612090@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-a4bde56a-e6b",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/065",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/065.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "bf2d074b-8c7b-523e-b3d0-56390a06a611@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-957769a1-8e3",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/066",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/066.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "5e99dfb5-2a40-579f-895f-3b291d0f2ef7@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-f5a4fb50-5a7",
@@ -16246,33 +14722,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "633b90b6-6690-5015-98b0-682d20293b27@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-99342160-b2a",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/070",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/070.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "2ebae5e8-1c00-5969-b546-54057077487b@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-b9d72678-76b",
-      "kind": "restaurant-texture",
-      "name": "props/misc/complete-v2/080",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/080.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "df89be91-3272-520d-bfb6-eba7d8e3e34a@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-84f7a3bc-dbf",
@@ -16282,9 +14734,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "5190a929-b91f-5485-bfcd-ed85f27f775a@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-a4ad44ea-f14",
@@ -16294,9 +14746,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "5d82e10f-9250-5dbd-a7fc-b9efebf0f0b8@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-875fd601-19a",
@@ -16306,9 +14758,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "5faf2d0a-486b-532b-9660-3677b3d1f5bc@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-11a83169-dcf",
@@ -16318,9 +14770,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "da329cfe-0426-51ea-a843-276f2235b6d9@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-0677cbcf-90c",
@@ -16330,9 +14782,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "8fe39f0b-bf8a-5d5b-9faf-7e6305234f7b@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-4594f39b-dfc",
@@ -16342,9 +14794,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "e81645b3-76b4-5c9f-a553-be575263a6ca@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-bc79e809-e0e",
@@ -16354,9 +14806,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "7d22e9dd-f0be-5c40-b306-407c814406be@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-66af1df1-543",
@@ -16366,9 +14818,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "651ed5c9-c392-5767-8e2b-f808f4100616@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-95d6d68d-f2b",
@@ -16378,9 +14830,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "fae60a28-873e-544b-b938-7385f2bf3e1c@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-d6e30925-5ef",
@@ -16390,9 +14842,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "31bc6167-616b-530a-9289-600e219097fc@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-6aca694d-504",
@@ -16402,9 +14854,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "3a3d7d1d-7280-5d73-869e-d332ed6dea06@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-39ee702a-51e",
@@ -16414,9 +14866,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "4043843d-825e-5869-9bba-d8ab0e6df812@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-fdc93018-269",
@@ -16426,9 +14878,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "13cec974-cdce-503b-8d62-6220ca34d301@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-60dea7f5-6ae",
@@ -16438,9 +14890,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "d1e274b4-6c62-5352-99ee-3fe1d9472e79@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-6f8dd12e-ddd",
@@ -16450,9 +14902,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "a7c6740d-5a3f-597d-b305-22d3f36dc255@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-7ebacbb9-1ac",
@@ -16462,9 +14914,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "498d92b4-3293-5a8a-8748-bc12d7a7d6c9@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-132d441f-719",
@@ -16474,9 +14926,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "d072ec37-9a8d-54da-8e79-f63e26bda318@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-2ed5d2b9-6fe",
@@ -16486,21 +14938,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "40545f44-be2e-5689-8080-26f3e64d9090@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-6004efce-c52",
-      "kind": "restaurant-texture",
-      "name": "props/dish/complete-v2/082",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/082.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "b67f1384-5f59-5d90-b7a4-f65650cc6aa9@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-6a3c4b52-f36",
@@ -16510,9 +14950,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "c5bf96c9-f96d-5b99-a075-5ffc0ba6461b@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-b6982e31-964",
@@ -16522,9 +14962,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "ba58b1fd-4bc3-5d59-91f5-40397026d433@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-043242e7-1a1",
@@ -16534,9 +14974,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "fda9fb36-1309-5e7e-86cd-f60d3b65a3dc@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-aac035b3-137",
@@ -16546,9 +14986,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "e275a419-7c3f-542e-bd92-a72268fde987@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-83a62aaa-380",
@@ -16558,9 +14998,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "c4f5b152-e591-521f-94bc-0dd0c7c2f630@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-7ce17c82-e46",
@@ -16570,9 +15010,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "ae7cee1f-1914-5100-93ab-2191a2359604@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-60da7044-a3e",
@@ -16582,9 +15022,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "2bf1f7dc-be43-5dbb-adc7-0b3c34ca4a68@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-839c7e18-db5",
@@ -16594,9 +15034,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "6f884f9a-9a66-595d-8f95-310a26b51699@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-6364cc07-f1b",
@@ -16606,9 +15046,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "b507728c-0b88-58ff-8614-f8f5ec9947f8@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-1ba1ab9f-4e1",
@@ -16618,9 +15058,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "c0317886-6690-5fed-a43f-baf52852caad@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-49a749c0-88e",
@@ -16630,9 +15070,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "44e0fa17-5fe5-5ec3-879d-2742afcaba50@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-0a9f9c58-4ce",
@@ -16642,9 +15082,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "4bc1d9e0-3a1a-525f-aa5c-c897b07f7ef5@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-0ab03397-585",
@@ -16654,9 +15094,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "f9aad787-b7a6-5f0a-b449-7c7a6ffff6d9@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-67aa9f72-093",
@@ -16666,9 +15106,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "585af8e6-3666-5609-8c14-447636868d93@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-6890811d-d60",
@@ -16678,9 +15118,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "d640b4f0-7616-51a4-adb8-e8250f00f972@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-d7f1d2f5-288",
@@ -16690,9 +15130,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "f30e5d8a-a3f2-5c7c-a524-57bd6b140dcb@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-153d0b30-ac3",
@@ -16702,9 +15142,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "d255825a-0aab-53bd-bfad-786d3e9994b1@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-3e1dae9d-f3c",
@@ -16714,9 +15154,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "0221db4e-8743-513b-ba87-145bd59b3a77@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-c75e57ea-b8f",
@@ -16726,9 +15166,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "48dece3c-ced4-509e-9dab-648a23fe3801@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-a925fcd3-9a9",
@@ -16738,9 +15178,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "b9b1c52a-a23c-5b6b-906e-8860e772fa45@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-31de61c2-18a",
@@ -16750,9 +15190,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "eaea2bed-2f13-5daa-81fd-b0198358c39c@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-c90be84a-259",
@@ -16762,9 +15202,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "be1d8a1c-1190-50ac-8b53-696b5227cae5@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-b9f0354b-375",
@@ -16774,9 +15214,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "1a105a8a-2fb5-5010-a34a-420a173dd48d@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-27a870ad-c34",
@@ -16786,21 +15226,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "ecf1b25a-cf1c-562b-85e5-0aed2e44eea4@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
-    },
-    {
-      "id": "restaurant-6539cf05-a92",
-      "kind": "restaurant-texture",
-      "name": "props/cleaning/complete-v2/007",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/007.png",
-      "status": "imported",
-      "required": true,
-      "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "00e843a8-3d2c-50ec-8f5d-350856545a28@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-1b8874be-2e9",
@@ -16810,9 +15238,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "cc2dfbb5-ba3a-5352-879b-b280945f8331@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-f3d9ad5f-66e",
@@ -16822,9 +15250,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "b68bc013-fc7c-54fd-a623-709a7cba00c2@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-673e0ec5-afe",
@@ -16834,9 +15262,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "207ef323-18eb-589f-8906-b23a44189c1b@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-685441f4-e7d",
@@ -16846,9 +15274,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "609e1adb-0484-5c74-9aba-6786c857e979@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-276b221e-52d",
@@ -16858,9 +15286,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "53483ee3-fc7d-5046-9e51-a67757048d10@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-6b90aff6-3a7",
@@ -16870,9 +15298,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "5e053253-8a34-5de1-8edb-5edda18566ea@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-b35af0ee-11e",
@@ -16882,9 +15310,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "c558e71e-30a8-5bb2-b2ed-eb1f1abdcafb@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-f8057801-a79",
@@ -16894,9 +15322,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "27a92750-ff85-5fa5-a189-de7aba972a85@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-7bc719e1-c03",
@@ -16906,9 +15334,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "140f2441-7a90-56df-b75f-3e3b3cc4f7e4@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-5bd2f8ef-ca5",
@@ -16918,9 +15346,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "80c475a3-1d07-56fe-b2f5-31132361f8db@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-513f2e86-a14",
@@ -16930,9 +15358,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "5e69ea19-d3ab-5a5d-860d-a42b5fefdbc1@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-b9cbfdc7-b11",
@@ -16942,9 +15370,9 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "ea6b3a2d-420f-57b0-b0be-cf7698cbddf0@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
       "id": "restaurant-8ca0bb30-4df",
@@ -16954,21 +15382,1425 @@
       "status": "imported",
       "required": true,
       "reuseOf": null,
-      "reviewStatus": "complete-redraw-reviewed",
+      "reviewStatus": "complete-redraw-PSD-size-matched",
       "spriteFrame": "db9dec2d-0497-58ef-99fc-2ff7bf77a5ef@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd"
     },
     {
-      "id": "restaurant-6a06abec-0b9",
-      "kind": "restaurant-texture",
-      "name": "props/cleaning/complete-v2/079",
-      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/079.png",
+      "id": "livestream-804532a1-f38",
+      "kind": "livestream-texture",
+      "name": "backgrounds/livingroom-v2",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/backgrounds/livingroom-v2.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "assembled",
+      "spriteFrame": "7c66c1f0-d8ec-5598-a036-e58f80cbf8a6@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_双图切图/Level003_新版客厅_原尺寸分层.psd"
+    },
+    {
+      "id": "livestream-3fcf464e-7b0",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/001_后排左封口纸箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/001_后排左封口纸箱.png",
       "status": "imported",
       "required": true,
       "reuseOf": null,
       "reviewStatus": "complete-redraw-reviewed",
-      "spriteFrame": "91d1f1a7-d364-53f6-9f08-06b26db77c78@f9941",
-      "sourcePsd": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd"
+      "spriteFrame": "763f3c0b-1689-5b0e-a361-bc035d3dfcbc@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-42e12278-e73",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/004_后排右侧纸箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/004_后排右侧纸箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "50a53d28-86ae-5c7f-98b5-ef913a8df342@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-ab040db1-250",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/005_后排透明收纳箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/005_后排透明收纳箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "9a3cb1b6-1362-5489-9aef-6da0bf2407cc@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-e9a24a83-794",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/009_后排小花纹收纳盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/009_后排小花纹收纳盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "11940c1c-266b-54cf-8a1c-95e09d322719@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-0e601eea-de9",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/015_后排绿色手提布袋",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/015_后排绿色手提布袋.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "4e089b67-3e8f-5267-8cee-9090089d1638@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-42a21908-e0b",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/016_后排花纹束口袋",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/016_后排花纹束口袋.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "4b825831-7024-5c32-9906-297bfc6b98f3@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-67122eb1-db5",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/017_中后小花纹收纳盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/017_中后小花纹收纳盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "bbf824ef-c9e5-51a7-b1e5-e09c2e2d7217@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-17665f5a-6dc",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/018_茶几后小封口纸箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/018_茶几后小封口纸箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "4b504958-f60f-56c3-a92e-47a5fd2b0ce6@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-0f9d9275-384",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/024_左侧木纹纸箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/024_左侧木纹纸箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "9e93907a-4e23-57be-8fe3-d5a4242a276c@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-0c122238-785",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/035_保温罐后小纸箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/035_保温罐后小纸箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "c6b19d88-c1ef-5ab8-83c5-c03d6ec9ecf9@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-476c896a-703",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/037_右后大封口纸箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/037_右后大封口纸箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d974add7-8bc7-5627-91c5-7f4db36a2567@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-e47c8567-1d8",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/040_右后格纹收纳盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/040_右后格纹收纳盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "1fe65d53-461f-5089-87b5-c3b1a0d38b6a@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-ed919f5b-f22",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/041_落地灯后封口纸箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/041_落地灯后封口纸箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "086c0e7e-256a-58d5-9442-b4920ecb4e14@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-1760bd17-dc0",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/042_右后灰色高收纳盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/042_右后灰色高收纳盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "8c5a3dc1-643c-5ba3-875f-c2af6e202da2@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-1ecb8e6c-664",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/047_后排蓝条纹手提袋",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/047_后排蓝条纹手提袋.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "cf8c8574-5033-5c14-87da-b9b87642dde2@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-e81b9e75-14a",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/048_右侧米色餐具布袋",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/048_右侧米色餐具布袋.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "024fdba4-79f7-51a3-bd19-e7d470a42239@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-4bfb0e52-5df",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/062_椅后透明收纳箱",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/062_椅后透明收纳箱.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "5173fb3b-fe1b-5226-9d82-7f9210ec9518@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-17900251-94c",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/070_沙发侧深蓝花纹小包",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/070_沙发侧深蓝花纹小包.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "74e17913-12de-5c74-a8ac-60916236d850@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-220de61e-ca5",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/074_左下花纹方罐",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/074_左下花纹方罐.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e39a99bd-ecc7-533c-96e3-76bf9fcf2478@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-d96b49da-91f",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/075_左下蓝花圆罐",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/075_左下蓝花圆罐.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "85961112-5211-502a-b462-36803904be21@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a086f4f4-e18",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/078_地面红色束口袋",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/078_地面红色束口袋.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "9d468cbf-848a-534c-8198-a3835ad2a859@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-0ff9b70f-6ad",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/081_地面灰色工具肩包",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/081_地面灰色工具肩包.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "3caf5f51-5778-5ec3-b430-14c76dbf170e@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-dc4f8b42-3cc",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/084_前景棕色小收纳盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/084_前景棕色小收纳盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "137e132c-7618-5c4b-964a-28f9485b337f@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-5888f9b7-aa0",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/088_前景米色花纹手提包",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/088_前景米色花纹手提包.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "2b375319-dc08-58cc-8aef-aace2980d9cf@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-143fab1a-9c6",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/090_前景深蓝花纹拉链包",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/090_前景深蓝花纹拉链包.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e2e63426-3727-5df6-8a32-e1185ba78326@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-291c8d31-c3e",
+      "kind": "livestream-texture",
+      "name": "props/package/complete-v3/116_左侧灰色圆形收纳盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/116_左侧灰色圆形收纳盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "727b0439-b747-5582-9315-dce9e310d46e@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-1f54aede-dfd",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/002_后排竖放书册组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/002_后排竖放书册组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "3d08ebfb-2b85-52e6-bcbf-aa527430cb29@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-1007cd57-166",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/003_毛毯后竖放书册",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/003_毛毯后竖放书册.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "5bb21191-5f18-5fcb-ac52-8564c4b167b8@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a9b1059c-f64",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/010_透明箱顶棕红书本",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/010_透明箱顶棕红书本.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "46b1a0d9-5994-57cd-b2c7-4c0e160ee41f@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-c51a8c5d-342",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/011_左后横叠书本组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/011_左后横叠书本组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "cc5cd0d8-2135-5e21-8d9f-0a1730db859b@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-f8076797-ea8",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/019_茶几后横叠书本",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/019_茶几后横叠书本.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "6dec4294-befe-56f5-8f37-222b6ea508c8@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-6789ba87-d26",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/031_左地面锅下纸件组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/031_左地面锅下纸件组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "9e60d257-9584-5407-b738-1e299779dd71@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-87c54114-15c",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/034_保温罐后竖放书册",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/034_保温罐后竖放书册.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d40fbcb2-723b-59c9-9ed0-845824129b98@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-5364e359-00f",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/038_右后灰色竖放书册",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/038_右后灰色竖放书册.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "99454270-7429-55d9-b3d9-3943ffda8e79@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-faa5b0a4-fea",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/039_右后横叠书本组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/039_右后横叠书本组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "17836abf-2df8-5c49-8da0-1bfc181e1e5c@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-c42a24e9-49f",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/044_右侧地面竖放书册组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/044_右侧地面竖放书册组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d97e32bf-d278-565b-b36c-76c1539610eb@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-d295bcb8-1e3",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/046_后排合照相框",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/046_后排合照相框.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "24e51f36-e265-515a-87dc-e43f15f7f4b1@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-ff7dd460-48e",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/050_沙发后斜放厚书",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/050_沙发后斜放厚书.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d1975997-8060-5a82-a2c6-77e4bce28263@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-103f7d2f-1ff",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/051_茶几左角叠书组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/051_茶几左角叠书组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "9b1322e6-b0f4-56fc-8e55-eac76ebc8b53@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-444a3586-dbe",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/054_相机后绿色封面书",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/054_相机后绿色封面书.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d50f7d92-84ff-5d62-98bb-05737de918e3@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-af15bc5d-e57",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/059_茶几前小卡片",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/059_茶几前小卡片.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "f9d8e2a7-fe52-5277-abd7-491427e4fac1@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-003fcdab-75f",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/063_透明箱上红皮书",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/063_透明箱上红皮书.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "7ed03b67-ecad-57f5-b9b5-bfc37664de95@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-53631392-d04",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/064_透明箱上蓝皮书",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/064_透明箱上蓝皮书.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "b58a7555-459d-5c7e-a6ea-6823561f00c5@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-b2f81d3a-589",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/065_透明箱前线圈笔记本",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/065_透明箱前线圈笔记本.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "f0dad76b-9a25-5794-b55f-7866801a1104@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-504686c7-e62",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/069_沙发侧后灰色叠书",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/069_沙发侧后灰色叠书.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "79e7ceaa-860f-5c33-a04f-5e4257354548@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-64e6f59c-44e",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/071_左地面被绿植遮挡纸页",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/071_左地面被绿植遮挡纸页.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "873ff190-6bf3-568f-bdcd-451891512ed9@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a01132e5-295",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/072_左下被绿植遮挡叠书",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/072_左下被绿植遮挡叠书.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "338d49f0-0168-542a-806b-c8c607bee099@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-8a3dff10-2cb",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/076_椅下灰色书本组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/076_椅下灰色书本组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e99f4bab-bbaa-5324-9a4a-41cf6eba11f9@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-e5dbd006-3dd",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/077_左下横叠书本组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/077_左下横叠书本组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "5c52a581-766c-58d7-92fe-b6e372b4a715@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a10cab5d-c15",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/085_前景红封面小书",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/085_前景红封面小书.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "bef5c7e0-b4c7-5964-a1fb-bb63853c2afb@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-16f46e94-448",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/091_前景植物封面笔记本",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/091_前景植物封面笔记本.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "51a999a1-81d4-572d-8f24-00bc9a65aca9@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-f42bdd0b-00d",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/094_落地灯旁票据组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/094_落地灯旁票据组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "dbcfe5b8-cbce-5466-b204-03807bc9dc60@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-9c62d135-44f",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/095_右侧电线下纸片",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/095_右侧电线下纸片.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "dbf03f73-3e0d-5f7d-aa15-444d7ad928ea@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-108005d8-34f",
+      "kind": "livestream-texture",
+      "name": "props/paper/complete-v3/107_右前报纸单据组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/107_右前报纸单据组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "ce1c99e8-9d9c-5a9b-97bb-59e09412855e@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-1dfdd19a-95b",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/006_后排底层米色毛毯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/006_后排底层米色毛毯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "1e7d6787-2adf-50e6-b378-4c0320fb7c9f@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-5e1ec6a9-bf3",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/007_后排中层米色毛毯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/007_后排中层米色毛毯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "f36e7b5a-ce6b-535b-b013-3eb200a87fb6@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-d7241904-1e0",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/008_后排红格毛毯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/008_后排红格毛毯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "dc7a70cf-92ca-5a63-b2ba-d50be04e6cfe@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-1714691e-e0c",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/012_书堆旁灰色手套一双",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/012_书堆旁灰色手套一双.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "ba53d714-8294-50a0-933f-75147ca9c2d4@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-2b6d2530-075",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/013_红格隔热手套",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/013_红格隔热手套.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e9781085-f036-5dad-a86d-05ab0cd71be5@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-ddc07574-63c",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/014_灰色隔热手套",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/014_灰色隔热手套.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "2c98c883-1c21-5fd2-a07d-450994c215f0@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-ae162eb0-e47",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/020_左后小卷红布",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/020_左后小卷红布.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "eae67dbc-072b-5fcd-99fc-db3b759590b1@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-cbd9fe5c-a91",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/023_左侧叠放衣物组",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/023_左侧叠放衣物组.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "bc2b49b4-22ee-59c2-8b38-d0425e088004@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-8df03320-c15",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/025_左地面花纹棉被",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/025_左地面花纹棉被.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "1f5e5e26-7534-5875-90a7-ef05fdb08de0@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-631b6e1c-5da",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/043_右后箱上红色毯子",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/043_右后箱上红色毯子.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "a531c238-2372-5581-babc-17234652923f@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-e7d74cb5-250",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/066_沙发左底层米色卷毯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/066_沙发左底层米色卷毯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "75ddfff0-c6b2-5d8c-8297-0e37be710ac9@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-29ba8d79-b64",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/067_沙发左蓝色卷毯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/067_沙发左蓝色卷毯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "f9367214-1eed-5243-aa69-a3b82c159329@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-7c03ba65-1eb",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/068_沙发左米色条纹卷毯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/068_沙发左米色条纹卷毯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "3449c297-1bf2-5f62-bf6b-e107b25baa06@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-f92efa14-978",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/079_工具后米色卷布",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/079_工具后米色卷布.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "6c62820e-b4c0-5641-9dc3-e5e4d7c17ee8@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-28d45e57-612",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/080_工具下灰色布料",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/080_工具下灰色布料.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "eb944ca7-2699-556e-946c-f60528b400ff@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-52a9851f-a79",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/086_米色条纹长袜一双",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/086_米色条纹长袜一双.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "1d556e67-2cbd-5c9c-9ed4-9f23a05aefb3@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-d3138c60-a92",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/087_前景灰蓝瑜伽卷垫",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/087_前景灰蓝瑜伽卷垫.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "beb3fa84-285c-5798-ab90-b50ddbb14d55@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-945649d6-c29",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/089_前景米色手套一双",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/089_前景米色手套一双.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "cc836fee-fad9-5a1f-94f1-ab380bd48fd6@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-8b753654-4dc",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/092_前景红线轴",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/092_前景红线轴.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "da01c945-8710-50a7-a60e-daa945a78297@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-89fa01ba-3da",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/101_右前米红格纹卷被",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/101_右前米红格纹卷被.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "a8b54a61-90e5-52c7-913e-3bbe3c391be5@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-d9056277-4e4",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/102_红格拖鞋一双",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/102_红格拖鞋一双.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "8a52ce32-54f5-550b-a2f4-7eb2b85bbd04@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-84d95783-605",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/103_蓝灰格拖鞋一双",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/103_蓝灰格拖鞋一双.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "18a43ef0-aa51-5ca8-99f0-692a1d0cf334@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-7de611b2-0bf",
+      "kind": "livestream-texture",
+      "name": "props/textile/complete-v3/104_右前条纹棉袜一双",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/104_右前条纹棉袜一双.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "ef0225d8-5bbf-5e75-9e57-61370243503e@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-51ffb311-224",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/021_左侧下层饭盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/021_左侧下层饭盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "61b206e7-c05d-5627-952e-90097930e62a@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-f5c9bda2-e1e",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/022_左侧绿色盖饭盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/022_左侧绿色盖饭盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "ec02845e-2bf1-53e8-a949-6d81049685a0@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-1ff649b4-d33",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/027_左侧蓝花提梁水壶",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/027_左侧蓝花提梁水壶.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "a54cd875-5867-53bd-8789-cff972388867@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-c9f59fc1-592",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/028_透明刻度量杯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/028_透明刻度量杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d503417e-a10c-50eb-a45d-530343f2ef47@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-3152762d-278",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/029_左地面嵌套彩碗",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/029_左地面嵌套彩碗.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "28bb006f-72dc-5ba7-a890-e5d93d683c07@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-ab65b75a-a03",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/030_左地面斜放漏盆",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/030_左地面斜放漏盆.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "a4299677-d7a5-5a30-95a1-5aa086fdabbd@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a748cabe-39d",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/032_左地面米色带盖锅",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/032_左地面米色带盖锅.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "0448a70a-5441-5d0e-9708-d547373a5f31@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a3471d74-769",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/036_后排花纹带盖保温罐",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/036_后排花纹带盖保温罐.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "4514e79b-fd65-5038-aab1-69813105bcc4@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-f84f8854-866",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/049_右侧青花盘叠",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/049_右侧青花盘叠.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "115e5bc0-0017-50f6-9cf3-bd7db581f4d2@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a8f945f6-4e1",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/057_圆木托盘含咖啡杯碟",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/057_圆木托盘含咖啡杯碟.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "6696d9ef-d4c0-5801-b574-1bb3568e56a5@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-580e5a86-2e5",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/058_茶几小号花纹盖杯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/058_茶几小号花纹盖杯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d7f9f0f7-f500-515b-aaac-bdf54b0021cb@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-f74232ce-fb2",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/073_左下小圆托盘",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/073_左下小圆托盘.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "a9bf8262-6465-58d9-8746-a2da070034be@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-20708432-d61",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/108_右前彩色嵌套碗",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/108_右前彩色嵌套碗.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e5a6c8a8-34b3-5557-a9e4-a8a2b139b7fc@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-4827d743-293",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/109_右前绿色茶叶罐",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/109_右前绿色茶叶罐.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "5cd50d62-9cf1-53ab-ac76-b36deb74c349@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-8b405e1a-11c",
+      "kind": "livestream-texture",
+      "name": "props/kitchen/complete-v3/110_右前米色花纹盖锅",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/110_右前米色花纹盖锅.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "b8038d2e-2ed0-5029-a77d-70664c142b3d@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-eb6758db-d00",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/026_左侧头戴耳机",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/026_左侧头戴耳机.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "1cfcd115-56a5-56e9-b425-9712db7c4665@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-d44da87a-f8f",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/033_左侧插排含插头电线",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/033_左侧插排含插头电线.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "a62f99b2-1e67-5575-8a08-3313f92fc154@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-2a44cb0f-baa",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/045_右侧红色长柄雨伞",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/045_右侧红色长柄雨伞.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e4149267-811b-5811-9f6f-89ddbd1c6ac3@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-841e8104-498",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/052_茶几左黑色夹扣",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/052_茶几左黑色夹扣.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "9d3ee6f3-930a-5240-9175-1047f88096f8@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-562ae923-10b",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/053_相机含毛绒麦克风",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/053_相机含毛绒麦克风.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "4a432351-8861-575d-aab3-0d80a555902e@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-d6432f2b-533",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/055_相机旁棕色环带",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/055_相机旁棕色环带.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "ea792d70-cc14-5131-b547-519caa695b2e@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-91ace015-64e",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/056_茶几黑色小遥控器",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/056_茶几黑色小遥控器.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "123fe308-aa1e-5a3c-b381-83c80def960f@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-b885e2d3-483",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/060_茶几钥匙圈含红挂件",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/060_茶几钥匙圈含红挂件.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "d69c6bb5-df92-50db-8c76-77b896e25727@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-4a710557-1a8",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/061_茶几黑框眼镜",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/061_茶几黑框眼镜.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "5abe368a-ff33-5384-812c-56e95de06fe6@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-f185ed72-91b",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/082_木柄小锤",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/082_木柄小锤.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "f41aa1cc-9ec8-5603-bb2a-7276ae26671c@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a15d83fe-ab2",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/083_银色开口扳手",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/083_银色开口扳手.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "9f202f46-203e-5bc3-bfe1-adfafb6ed8b2@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-cec077f9-0a3",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/096_右侧充电器及线缆",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/096_右侧充电器及线缆.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "14da8db8-fdd5-5e65-911c-6cbc6ff100e8@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-6713f7fe-701",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/097_落地灯旁黄色卷尺",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/097_落地灯旁黄色卷尺.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "f6031a4b-2f68-5f76-908f-1b9d21eb4135@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-6aca0854-31c",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/098_猫形暖光小夜灯",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/098_猫形暖光小夜灯.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "3ddc6bd1-40ff-57cc-86d1-90ebf4258d84@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-6059f8d1-724",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/113_前景红色硬壳眼镜盒",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/113_前景红色硬壳眼镜盒.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "844a70de-ee6f-5afb-818b-5786d951ca4a@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-bb42c835-77b",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/114_前景黑色长遥控器",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/114_前景黑色长遥控器.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "2138c455-398c-508e-8787-ea93e08e052d@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-bc0e9304-d5a",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/115_前景白色有线耳机",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/115_前景白色有线耳机.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "966927ea-276f-5d8c-9101-9b448ee986c0@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-26228a88-d72",
+      "kind": "livestream-texture",
+      "name": "props/tool/complete-v3/117_茶几金色吊牌含细绳",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/117_茶几金色吊牌含细绳.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "2d594472-edda-5f12-a066-b22ad10b580e@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-a538bedc-5b9",
+      "kind": "livestream-texture",
+      "name": "props/pet/complete-v3/093_右侧椭圆食盆垫",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/093_右侧椭圆食盆垫.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "376d6c4c-ace5-5ffe-9f45-c8594cbb8c14@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-be6d3223-1f2",
+      "kind": "livestream-texture",
+      "name": "props/pet/complete-v3/099_米色爪印食盆",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/099_米色爪印食盆.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "c972ecf9-0e1c-5729-b93f-9e1b4ddbb3ed@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-cde6a5a2-6ef",
+      "kind": "livestream-texture",
+      "name": "props/pet/complete-v3/100_绿色爪印食盆",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/100_绿色爪印食盆.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e135af1e-b016-50b4-a9a1-c60c865fbccb@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-3757255b-9fd",
+      "kind": "livestream-texture",
+      "name": "props/pet/complete-v3/105_橙色小鱼布玩具",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/105_橙色小鱼布玩具.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "a08586ec-1c8e-5adc-8751-f57d9d26c98c@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-b36dbd4c-c30",
+      "kind": "livestream-texture",
+      "name": "props/pet/complete-v3/106_蓝色小鱼布玩具",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/106_蓝色小鱼布玩具.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "c7466971-dd4b-591a-9e46-e94b0f3bd219@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-568f5384-be8",
+      "kind": "livestream-texture",
+      "name": "props/pet/complete-v3/111_绿色网球",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/111_绿色网球.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "e12ed087-dfb3-5e81-91b5-366e1ab4481a@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
+    },
+    {
+      "id": "livestream-38f98635-804",
+      "kind": "livestream-texture",
+      "name": "props/pet/complete-v3/112_编织绳结骨头玩具",
+      "path": "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/112_编织绳结骨头玩具.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "reviewStatus": "complete-redraw-reviewed",
+      "spriteFrame": "22cc680b-4836-55df-81ce-f188401820b3@f9941",
+      "sourcePsd": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd"
     }
   ]
 }

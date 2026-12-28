@@ -20,10 +20,10 @@
   },
   "orderQuantities": {
     "misc": [
-      5,
-      5,
-      6,
-      6
+      3,
+      3,
+      3,
+      4
     ],
     "condiment": [
       3,
@@ -35,12 +35,12 @@
     ],
     "dish": [
       5,
-      6,
+      5,
       6
     ],
     "cleaning": [
-      5,
-      5,
+      4,
+      4,
       5
     ],
     "cookware": [
@@ -76,7 +76,7 @@
   ],
   "aliases": {},
   "mergedInstances": {},
-  "sourcePSD": "outputs/Level002_新版餐厅_全道具重绘/Level002_1600_全道具完整重绘.psd",
+  "sourcePSD": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd",
   "layoutAuthority": "scene-prefab",
   "partialArtworkCount": 0,
   "orderPriority": [
@@ -86,5 +86,6 @@
     "dish",
     "cleaning",
     "cookware"
-  ]
+  ],
+  "assetAuthority": "scene-prefab"
 }
