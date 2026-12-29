@@ -2,6 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const crypto=require('node:crypto');
 const root=path.resolve(__dirname,'..'),bundle='assets/bundles/LevelPart/level-warehouse',base=path.join(root,bundle);
+if(require('../configs/levels/warehouse-collection.json').layoutRevision==='saved-prefab')throw Error('Current scene uses saved-prefab coordinates and JPEG. Use warehouse:sync; this historical PNG/1254x1254 cleanup cannot rewrite it.');
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const write=(p,data)=>fs.writeFileSync(path.join(root,p),JSON.stringify(data,null,2)+'\n');
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);}

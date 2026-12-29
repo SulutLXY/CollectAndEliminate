@@ -4,6 +4,9 @@ import json,sys,hashlib
 import numpy as np
 from PIL import Image
 R=Path(__file__).resolve().parents[1];sys.path.append(str(R/'.tmp/ui_psd_libs'))
+if json.loads((R/'docs/generated/restaurant-import.json').read_text(encoding='utf-8')).get('resourceAuthority')=='saved-prefab':
+ import runpy
+ runpy.run_path(str(R/'tools/check-restaurant-live-assets.py'),run_name='__main__');sys.exit(0)
 if json.loads((R/'docs/generated/restaurant-import.json').read_text(encoding='utf-8')).get('resourceAuthority')=='scene-prefab':
  import runpy
  runpy.run_path(str(R/'tools/check-restaurant-prefab-assets.py'),run_name='__main__');sys.exit(0)

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "sourceMode": "prefab-authority-kitchen-ortho30-v2",
+  "sourceSHA256": "f301fb3a36535001cbde164bc9eeab5e36b854d334a2f4edbb806f4bce6135b1",
+  "sceneScale": 0.7854285,
+  "scenePresentation": "cover-pan",
+  "sourceSize": [
+    2000,
+    2000
+  ],
+  "collectibleInstances": 179,
+  "pickups": 179,
+  "remaining": 0,
+  "peakTray": 0,
+  "smallPropZoom": 2,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "lastPlayableLevel": 4,
+  "errors": []
+}

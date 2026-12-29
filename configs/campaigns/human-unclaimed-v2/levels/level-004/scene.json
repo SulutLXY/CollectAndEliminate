@@ -5,12 +5,12 @@
   "brief": "凶宅公寓厨房（屋主反复报修的燃气隐患所在，也是其执念核心，橱柜、维修箱和报警设备可密集摆放）。",
   "singleInteractiveScene": true,
   "designSize": [
-    750,
-    1048
+    2000,
+    2000
   ],
-  "designSizeStatus": "provisional-ui-slot",
+  "designSizeStatus": "confirmed",
   "prefabAssetId": "level-004-scene-prefab",
-  "backgroundAssetId": "scene-62a1d900b0fa",
+  "backgroundAssetId": "kitchen-4cbc2beb-6e4",
   "variantAssetIds": [],
   "reuseCandidates": [],
   "requiredRoots": [
@@ -21,6 +21,6 @@
     "StoryAnchors",
     "Effects"
   ],
-  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-62a1d900b0fa/scene.psd",
+  "sourcePsd": "outputs/Level004_预设整理与30度正交修正/Level004_2000_当前预设与正交修正.psd",
   "layoutAuthority": "scene-prefab"
 }

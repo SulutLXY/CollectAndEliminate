@@ -1,0 +1,464 @@
+{
+  "authorityPrefab": "assets/bundles/LevelPart/level-kitchen/prefabs/chapters/Level004.prefab",
+  "authorityPrefabSHA256": "d0feb81837fca80b00412631800e4882dd5dc782626528f2f13a0fe2a5563a48",
+  "collectibles": 179,
+  "removedPNGs": 55,
+  "removedMetaFiles": 55,
+  "removedBytes": 1450431,
+  "retainedShared": [],
+  "removed": [
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/furniture/furniture/source-v1/001_窗边加长木置物架.png",
+      "assetKey": "furniture/furniture/source-v1/001_窗边加长木置物架",
+      "uuid": "a0887dc6-adce-52bc-bb12-caf798e82555",
+      "spriteFrame": "a0887dc6-adce-52bc-bb12-caf798e82555@f9941",
+      "bytes": 697883,
+      "sha256": "06b27176636354fb4495373139329bcc88798510caa5d4ae1ece3f997e6cc153"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/furniture/furniture/source-v1/015_窗边高置物柜.png",
+      "assetKey": "furniture/furniture/source-v1/015_窗边高置物柜",
+      "uuid": "b27c6200-c4da-5ffc-aa31-fddb35b76c2f",
+      "spriteFrame": "b27c6200-c4da-5ffc-aa31-fddb35b76c2f@f9941",
+      "bytes": 66686,
+      "sha256": "de5dc25ef76d412aa76493746c5d7b54c0bac37d5208738975889ccaf1a15fac"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/food/complete-v1/047_灶台右棕色调味罐.png",
+      "assetKey": "props/food/complete-v1/047_灶台右棕色调味罐",
+      "uuid": "c20d69e6-5d92-58dc-9a13-b24cff8edcf8",
+      "spriteFrame": "c20d69e6-5d92-58dc-9a13-b24cff8edcf8@f9941",
+      "bytes": 6537,
+      "sha256": "73d496cb8da0609324029f52829ca625f632b0b365674ec782295a004eee7a8c"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/food/complete-v1/048_灶台右小红方调料盒.png",
+      "assetKey": "props/food/complete-v1/048_灶台右小红方调料盒",
+      "uuid": "dc9eaed9-6931-5bdc-af1c-24d123f2115d",
+      "spriteFrame": "dc9eaed9-6931-5bdc-af1c-24d123f2115d@f9941",
+      "bytes": 7518,
+      "sha256": "3c7cf2ec063e95e28183189c09cb1bab4b05fe2a3a106fc5810ee133e3894572"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/food/complete-v1/096_岛台红色酱料小碟.png",
+      "assetKey": "props/food/complete-v1/096_岛台红色酱料小碟",
+      "uuid": "cf047073-cde7-588e-a469-139cca93d88c",
+      "spriteFrame": "cf047073-cde7-588e-a469-139cca93d88c@f9941",
+      "bytes": 2893,
+      "sha256": "9ad59a6ce59c5415c7a6ed1bdbfc6fb7ec41951838ac82269dfdccca0636627c"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/food/complete-v1/103_岛台蒜瓣组合.png",
+      "assetKey": "props/food/complete-v1/103_岛台蒜瓣组合",
+      "uuid": "e2044175-e020-5db5-8939-079a94f10aac",
+      "spriteFrame": "e2044175-e020-5db5-8939-079a94f10aac@f9941",
+      "bytes": 3188,
+      "sha256": "eae7ff2ecd1225b5872318a710a7e3c15b106fff3864adca138a765c4d90a3ac"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/food/complete-v1/106_岛台右前小面团.png",
+      "assetKey": "props/food/complete-v1/106_岛台右前小面团",
+      "uuid": "d4fd4bae-c96c-5eae-90ad-5399a3f3f3ca",
+      "spriteFrame": "d4fd4bae-c96c-5eae-90ad-5399a3f3f3ca@f9941",
+      "bytes": 3627,
+      "sha256": "18680f176d193ae6daf942fc079c145bf57f99b4b1f8f69a91585b8fd32d812d"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/food/complete-v1/190_前景红色调料小袋.png",
+      "assetKey": "props/food/complete-v1/190_前景红色调料小袋",
+      "uuid": "43c0e746-364b-5698-a8a9-8f02875e0de7",
+      "spriteFrame": "43c0e746-364b-5698-a8a9-8f02875e0de7@f9941",
+      "bytes": 6085,
+      "sha256": "858968dcd8220cf29ddc5467210c1c506d9218c3570504b301f5d7dd34f536a8"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/kitchen/complete-v1/039_水槽旁黄色海绵.png",
+      "assetKey": "props/kitchen/complete-v1/039_水槽旁黄色海绵",
+      "uuid": "def6d359-91b5-55c2-8998-156e94dd6a03",
+      "spriteFrame": "def6d359-91b5-55c2-8998-156e94dd6a03@f9941",
+      "bytes": 4103,
+      "sha256": "5959fbe5c5043f2f02c0a1e0f9c4a5eab1f8cff5c8ef5fc98c218a0b058757f2"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/kitchen/complete-v1/075_圆桌筷子二双.png",
+      "assetKey": "props/kitchen/complete-v1/075_圆桌筷子二双",
+      "uuid": "d20b1fd6-c26a-5c48-b81b-3288d7cedb03",
+      "spriteFrame": "d20b1fd6-c26a-5c48-b81b-3288d7cedb03@f9941",
+      "bytes": 7910,
+      "sha256": "d59304848452e930548138f847ab533445cdc8d3ad978ce0f46136b53b334eb5"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/kitchen/complete-v1/076_圆桌黄柄小餐刀.png",
+      "assetKey": "props/kitchen/complete-v1/076_圆桌黄柄小餐刀",
+      "uuid": "dd8ad242-55d5-5012-8f84-9ee0652c2809",
+      "spriteFrame": "dd8ad242-55d5-5012-8f84-9ee0652c2809@f9941",
+      "bytes": 2010,
+      "sha256": "5833148101daf04b01dfb5343e96936482aa9ce3b222ab42d7260b09509c2b39"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/kitchen/complete-v1/222_右前米色胶带卷.png",
+      "assetKey": "props/kitchen/complete-v1/222_右前米色胶带卷",
+      "uuid": "685570c2-70a5-5e26-9bed-4989b1006691",
+      "spriteFrame": "685570c2-70a5-5e26-9bed-4989b1006691@f9941",
+      "bytes": 16175,
+      "sha256": "a5f8c11378515fd15d214fae58537e0a2c80a7ff0084ce8157ea5dbafb4703c9"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/024_后排小封口方箱.png",
+      "assetKey": "props/package/complete-v1/024_后排小封口方箱",
+      "uuid": "74616e29-66aa-554d-b61e-085534bc8715",
+      "spriteFrame": "74616e29-66aa-554d-b61e-085534bc8715@f9941",
+      "bytes": 14648,
+      "sha256": "69487af4d2878ebb9e189624ac155b71e8d31027aefdb96deb1687970d2e48f2"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/062_圆桌脚旁牛皮纸袋.png",
+      "assetKey": "props/package/complete-v1/062_圆桌脚旁牛皮纸袋",
+      "uuid": "5bda069d-ccc6-54e5-b737-d502ce4c608d",
+      "spriteFrame": "5bda069d-ccc6-54e5-b737-d502ce4c608d@f9941",
+      "bytes": 12699,
+      "sha256": "6c2df4efd622cad97d0715e7c89fe587f44348856f55a392df2f66e6ce5ba1e5"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/112_左后牛皮敞口长袋.png",
+      "assetKey": "props/package/complete-v1/112_左后牛皮敞口长袋",
+      "uuid": "53a294c9-0827-5727-9268-e74eeb7ee5ca",
+      "spriteFrame": "53a294c9-0827-5727-9268-e74eeb7ee5ca@f9941",
+      "bytes": 19232,
+      "sha256": "703d4c80ab09db55ed74b6b1e632936db40a281d674c8a9e24e295f05ce447cb"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/117_左侧平底锅后大纸箱.png",
+      "assetKey": "props/package/complete-v1/117_左侧平底锅后大纸箱",
+      "uuid": "017c61dc-582c-5323-afd7-21af19d20905",
+      "spriteFrame": "017c61dc-582c-5323-afd7-21af19d20905@f9941",
+      "bytes": 36562,
+      "sha256": "3893d357f26ea15e2c3b0ca58174d76ae31fbc62db63ce49360d233d29d294f0"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/129_中后粉色敞口纸盒.png",
+      "assetKey": "props/package/complete-v1/129_中后粉色敞口纸盒",
+      "uuid": "a30dddbb-8823-56fc-bfec-40781c137151",
+      "spriteFrame": "a30dddbb-8823-56fc-bfec-40781c137151@f9941",
+      "bytes": 22044,
+      "sha256": "d81ad13ef928306c9fec913124bdd73eeb711f956358aa3961c69feb41c59d4d"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/160_右后大敞口牛皮箱.png",
+      "assetKey": "props/package/complete-v1/160_右后大敞口牛皮箱",
+      "uuid": "dd37a2b0-9c73-5661-8ed3-9e9e4eb28140",
+      "spriteFrame": "dd37a2b0-9c73-5661-8ed3-9e9e4eb28140@f9941",
+      "bytes": 56455,
+      "sha256": "d38c65776bdf95aa58df39af515e97f98a28dfb91f2a583f2ed9c857e4ab704f"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/165_右地白纸袋含纸巾.png",
+      "assetKey": "props/package/complete-v1/165_右地白纸袋含纸巾",
+      "uuid": "ef6179ed-c362-50d5-920c-9c9175cc2e6a",
+      "spriteFrame": "ef6179ed-c362-50d5-920c-9c9175cc2e6a@f9941",
+      "bytes": 21809,
+      "sha256": "6dea7cf3d10d7a198c3d1570055db82527a6c162cb847dd67299b83d8bd8f385"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/176_右地小封口牛皮纸箱.png",
+      "assetKey": "props/package/complete-v1/176_右地小封口牛皮纸箱",
+      "uuid": "4d0752ab-19fe-5b3b-800f-7657cd65d835",
+      "spriteFrame": "4d0752ab-19fe-5b3b-800f-7657cd65d835@f9941",
+      "bytes": 21472,
+      "sha256": "6c7aa552f0a1dde6e216bb914330480cc9f4e773efb288046e3197a5fc62b4ce"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/180_右前敞口茶叶纸箱组合.png",
+      "assetKey": "props/package/complete-v1/180_右前敞口茶叶纸箱组合",
+      "uuid": "bbd9981d-7b58-5bfe-b8bf-6663bbba14b3",
+      "spriteFrame": "bbd9981d-7b58-5bfe-b8bf-6663bbba14b3@f9941",
+      "bytes": 55078,
+      "sha256": "96a5bdfc40fa41d05d128e8022751e564cdc17a9bff925112d98f4ee2e89ade7"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/194_前景粉色文具小收纳盒.png",
+      "assetKey": "props/package/complete-v1/194_前景粉色文具小收纳盒",
+      "uuid": "89085d76-6659-5020-a796-e8900cc283a1",
+      "spriteFrame": "89085d76-6659-5020-a796-e8900cc283a1@f9941",
+      "bytes": 21964,
+      "sha256": "d2fbf3bc73c3d5f596a8d53d3c37439042f965d769d5cccfa1592a3616264cf1"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/197_前景米色长方食品盒.png",
+      "assetKey": "props/package/complete-v1/197_前景米色长方食品盒",
+      "uuid": "5510036f-ddf0-5159-a829-908ea0ce396c",
+      "spriteFrame": "5510036f-ddf0-5159-a829-908ea0ce396c@f9941",
+      "bytes": 16628,
+      "sha256": "1d32461857e7c020ab4fd735059dff6d05388909ce165cc34fe0a4376b693c18"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/198_前景粉色带盖方纸盒.png",
+      "assetKey": "props/package/complete-v1/198_前景粉色带盖方纸盒",
+      "uuid": "5a97e2f0-9236-56e5-a4bc-373008e6e71f",
+      "spriteFrame": "5a97e2f0-9236-56e5-a4bc-373008e6e71f@f9941",
+      "bytes": 17178,
+      "sha256": "fab51405245809ed8f150003018e4c8d4c46283faee234f365998741fccbb164"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/203_前景铁丝篮内牛皮盒.png",
+      "assetKey": "props/package/complete-v1/203_前景铁丝篮内牛皮盒",
+      "uuid": "1b1cee25-dbb3-577b-8abb-501343e28091",
+      "spriteFrame": "1b1cee25-dbb3-577b-8abb-501343e28091@f9941",
+      "bytes": 15324,
+      "sha256": "790817cb5ba113597577ae342d118abc8e368e211501af6503875e845904407b"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/package/complete-v1/228_岛台左上小米色提袋.png",
+      "assetKey": "props/package/complete-v1/228_岛台左上小米色提袋",
+      "uuid": "3fb3e2d2-d498-58ee-b431-84d85d8a0293",
+      "spriteFrame": "3fb3e2d2-d498-58ee-b431-84d85d8a0293@f9941",
+      "bytes": 11585,
+      "sha256": "8a2df92e5027a64689d641bc40928ed17f556e258a4643c1469f051f06604da7"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/002_窗台左端横叠书.png",
+      "assetKey": "props/paper/complete-v1/002_窗台左端横叠书",
+      "uuid": "e1512866-8d2c-5d7e-9ee6-ceb25930c266",
+      "spriteFrame": "e1512866-8d2c-5d7e-9ee6-ceb25930c266@f9941",
+      "bytes": 12377,
+      "sha256": "b2248d9197f48ca70caf88fcdf1bd91491f6a522d10ad941fbea5be8d08f451c"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/004_窗台竖放书册组.png",
+      "assetKey": "props/paper/complete-v1/004_窗台竖放书册组",
+      "uuid": "dcf1f837-4764-5bb9-a5e3-de313c61e35c",
+      "spriteFrame": "dcf1f837-4764-5bb9-a5e3-de313c61e35c@f9941",
+      "bytes": 20945,
+      "sha256": "32d6561a019b353379867e94451d856ea1a06d75c182bcc90d323870ee59d7f6"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/014_窗台便签小纸片.png",
+      "assetKey": "props/paper/complete-v1/014_窗台便签小纸片",
+      "uuid": "2fe090f9-0ead-586a-b299-803220715c75",
+      "spriteFrame": "2fe090f9-0ead-586a-b299-803220715c75@f9941",
+      "bytes": 3414,
+      "sha256": "bda47a386194c5c05c506a0e069f1b92191ecc8aea2b121a519855aed5f27072"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/057_沙发左座小纸页.png",
+      "assetKey": "props/paper/complete-v1/057_沙发左座小纸页",
+      "uuid": "cb67115f-549b-5987-9455-25925e13fe6a",
+      "spriteFrame": "cb67115f-549b-5987-9455-25925e13fe6a@f9941",
+      "bytes": 6491,
+      "sha256": "a4f9de2b0f20224793581fe112502f11d088c4c6f12913e9a7b31e644f0a5339"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/074_圆桌前便签纸.png",
+      "assetKey": "props/paper/complete-v1/074_圆桌前便签纸",
+      "uuid": "cc696ba3-4660-5327-a5a9-c0ea9ca58d3f",
+      "spriteFrame": "cc696ba3-4660-5327-a5a9-c0ea9ca58d3f@f9941",
+      "bytes": 8232,
+      "sha256": "d15edd587f8ecaacc680768353219cafefffa13998766321127d81dcde4a5bc4"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/079_打印机卷出长小票.png",
+      "assetKey": "props/paper/complete-v1/079_打印机卷出长小票",
+      "uuid": "f8653eec-44a5-5034-a121-de77265e90cc",
+      "spriteFrame": "f8653eec-44a5-5034-a121-de77265e90cc@f9941",
+      "bytes": 9222,
+      "sha256": "fb88149e340ec8130947e83ceb04bb4b35aacdb1dfe446cf4ff01e5f9eae57b4"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/080_打印机前卷曲小票.png",
+      "assetKey": "props/paper/complete-v1/080_打印机前卷曲小票",
+      "uuid": "78b6a7a7-fab3-5f97-ae24-ea89245603c4",
+      "spriteFrame": "78b6a7a7-fab3-5f97-ae24-ea89245603c4@f9941",
+      "bytes": 5869,
+      "sha256": "d871225f538941dbd50cda9bb2a656cc866628bf8557ce836c51b4a7e78bc89f"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/111_左后纸箱上薄册.png",
+      "assetKey": "props/paper/complete-v1/111_左后纸箱上薄册",
+      "uuid": "a2079042-fb5a-55f7-8270-b965a68781a0",
+      "spriteFrame": "a2079042-fb5a-55f7-8270-b965a68781a0@f9941",
+      "bytes": 7174,
+      "sha256": "5714f6087d0071cf5af268cf4a13e9a90a9b5cf8ecf1fc417b09831d84d7c1bb"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/116_左后红封面小册.png",
+      "assetKey": "props/paper/complete-v1/116_左后红封面小册",
+      "uuid": "aeec8919-1ae0-58b6-90a6-32a959db2a49",
+      "spriteFrame": "aeec8919-1ae0-58b6-90a6-32a959db2a49@f9941",
+      "bytes": 8739,
+      "sha256": "42549b9d89e101cd9b9b85a05c6a45dcb16f97820139ff8bb130418f49df4a98"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/149_围裙右上收据两组.png",
+      "assetKey": "props/paper/complete-v1/149_围裙右上收据两组",
+      "uuid": "3e430949-7f57-54dd-b5af-80741a2fa21c",
+      "spriteFrame": "3e430949-7f57-54dd-b5af-80741a2fa21c@f9941",
+      "bytes": 14366,
+      "sha256": "d0ac136e1fb6f2a3ed1e2accb6f7b9ee99fd3e6729d32d8af47c6b92907c71c3"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/150_围裙右侧单张收据.png",
+      "assetKey": "props/paper/complete-v1/150_围裙右侧单张收据",
+      "uuid": "79465129-f56d-5385-838c-722ba22029d8",
+      "spriteFrame": "79465129-f56d-5385-838c-722ba22029d8@f9941",
+      "bytes": 11600,
+      "sha256": "78e6ef71c5a94f29dc63f3c837b905960c04858809f398f39b693d24ab18b9c9"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/185_左后圆桌脚下纸团.png",
+      "assetKey": "props/paper/complete-v1/185_左后圆桌脚下纸团",
+      "uuid": "38e35c17-0529-5440-b54b-3018542f7d2c",
+      "spriteFrame": "38e35c17-0529-5440-b54b-3018542f7d2c@f9941",
+      "bytes": 5911,
+      "sha256": "386b526bace5937a11d4f5553a06ea24e9e310266fc8e080810d606346990e9a"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/186_左地纸箱旁卷曲小票.png",
+      "assetKey": "props/paper/complete-v1/186_左地纸箱旁卷曲小票",
+      "uuid": "c2bf65f9-e41b-539d-a8b1-42fc026b17cf",
+      "spriteFrame": "c2bf65f9-e41b-539d-a8b1-42fc026b17cf@f9941",
+      "bytes": 10292,
+      "sha256": "970e30f9b309b079f0993a3bdb010aa64cc13b049a43edb65412bef87bf04d76"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/187_前景盘中卷曲小票.png",
+      "assetKey": "props/paper/complete-v1/187_前景盘中卷曲小票",
+      "uuid": "f927adca-8e4a-5dbc-b571-2b4032e6a66e",
+      "spriteFrame": "f927adca-8e4a-5dbc-b571-2b4032e6a66e@f9941",
+      "bytes": 4686,
+      "sha256": "5fe490ffcb8b24ec9e9230d7823a47055eeaa17131ee27d3051d05fbff70f0b3"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/195_粉色收纳盒中小书组.png",
+      "assetKey": "props/paper/complete-v1/195_粉色收纳盒中小书组",
+      "uuid": "1916d4d9-c4de-54ba-9053-4f3fedc6366b",
+      "spriteFrame": "1916d4d9-c4de-54ba-9053-4f3fedc6366b@f9941",
+      "bytes": 13767,
+      "sha256": "46933a3bffdb3ff23f46d9123204413ed0bb40faa56b4b2dc4af85b3ad647d6c"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/206_前景罐旁小标签纸.png",
+      "assetKey": "props/paper/complete-v1/206_前景罐旁小标签纸",
+      "uuid": "de80c98c-aa58-5a43-8797-2a768827508c",
+      "spriteFrame": "de80c98c-aa58-5a43-8797-2a768827508c@f9941",
+      "bytes": 4055,
+      "sha256": "45ee2eca0075505a01ad944e8cf022da8888f10fff1b52b7615fb789e227dfd3"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/209_前景粉色信封两只.png",
+      "assetKey": "props/paper/complete-v1/209_前景粉色信封两只",
+      "uuid": "4930a748-7aa4-5453-a5d2-17095c0054c4",
+      "spriteFrame": "4930a748-7aa4-5453-a5d2-17095c0054c4@f9941",
+      "bytes": 12193,
+      "sha256": "47f6f1e5b5d121d1c007f92dede46e5bd7e20a8c0050f3b3b342b81bc454b756"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/212_前景竖长收据.png",
+      "assetKey": "props/paper/complete-v1/212_前景竖长收据",
+      "uuid": "64debe2a-0ada-5dfc-b5d1-5954125a5a96",
+      "spriteFrame": "64debe2a-0ada-5dfc-b5d1-5954125a5a96@f9941",
+      "bytes": 14548,
+      "sha256": "7ad45d26464e437a025f86062b48742455f68f89e0965e622fa65f92987c93ba"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/215_右前敞箱旁纸页.png",
+      "assetKey": "props/paper/complete-v1/215_右前敞箱旁纸页",
+      "uuid": "2a838a28-f64f-5b5c-a940-47d12386cb2f",
+      "spriteFrame": "2a838a28-f64f-5b5c-a940-47d12386cb2f@f9941",
+      "bytes": 21243,
+      "sha256": "ce01d9738d312d1852f8a0d500bc03da83c321043dd02934d4278c40458ac9bf"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/220_右前菜单小纸片组.png",
+      "assetKey": "props/paper/complete-v1/220_右前菜单小纸片组",
+      "uuid": "48955bfc-8a8c-5032-8a40-65f1aefa24a9",
+      "spriteFrame": "48955bfc-8a8c-5032-8a40-65f1aefa24a9@f9941",
+      "bytes": 5924,
+      "sha256": "4694f607506a1f193819b692cdcb8e022a1eede05459b8ad028c0cad03e38e63"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/221_右前手写小票组.png",
+      "assetKey": "props/paper/complete-v1/221_右前手写小票组",
+      "uuid": "0e46b5cc-3a74-5878-b6f1-cfcaa3ab93d9",
+      "spriteFrame": "0e46b5cc-3a74-5878-b6f1-cfcaa3ab93d9@f9941",
+      "bytes": 16362,
+      "sha256": "410e791a291c518d0cb2fbc53fd93e77d1b2375f3f20c715fa49604623a6bfdd"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/224_右地两团小纸巾.png",
+      "assetKey": "props/paper/complete-v1/224_右地两团小纸巾",
+      "uuid": "9d31fb07-9ae0-5c94-8d89-596c16a7ba99",
+      "spriteFrame": "9d31fb07-9ae0-5c94-8d89-596c16a7ba99@f9941",
+      "bytes": 8217,
+      "sha256": "7d257ab76f05c42026df24987a7b584e4ebe125a983364478f8b0ed1307ea5b0"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/paper/complete-v1/226_右地卷曲长小票.png",
+      "assetKey": "props/paper/complete-v1/226_右地卷曲长小票",
+      "uuid": "28a1f1db-083a-5d00-b227-f48f6c5d0f35",
+      "spriteFrame": "28a1f1db-083a-5d00-b227-f48f6c5d0f35@f9941",
+      "bytes": 24673,
+      "sha256": "d44d0636c063ad93a22f56f42f5df7d53cb93a1e223cb26b009cf2ea48cb96ad"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/textile/complete-v1/138_外卖纸盒旁卷曲纸巾.png",
+      "assetKey": "props/textile/complete-v1/138_外卖纸盒旁卷曲纸巾",
+      "uuid": "f412730b-19ef-54e2-8335-6db0aa1f7430",
+      "spriteFrame": "f412730b-19ef-54e2-8335-6db0aa1f7430@f9941",
+      "bytes": 8325,
+      "sha256": "cd989522dc5e86710953e7ec883f7835803ab00f3640a48a2cafb98272c75db1"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/textile/complete-v1/183_左前柜边卷曲小纸巾.png",
+      "assetKey": "props/textile/complete-v1/183_左前柜边卷曲小纸巾",
+      "uuid": "33d0d8cc-27df-57ac-ab1f-6fa1d4564417",
+      "spriteFrame": "33d0d8cc-27df-57ac-ab1f-6fa1d4564417@f9941",
+      "bytes": 7921,
+      "sha256": "053be462eaac3173da43dfc33a59148a81796ef55f00f4f6a9bc70d3c7de359b"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/tool/complete-v1/026_后排小钥匙串.png",
+      "assetKey": "props/tool/complete-v1/026_后排小钥匙串",
+      "uuid": "7ae3bbbb-4bca-5664-a5de-270aca24f889",
+      "spriteFrame": "7ae3bbbb-4bca-5664-a5de-270aca24f889@f9941",
+      "bytes": 4418,
+      "sha256": "e04c49a32efb4aa345b31373823ca26dda05023dea6a54ca9598b9ae880a81ad"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/tool/complete-v1/084_收银机旁黑色订书机.png",
+      "assetKey": "props/tool/complete-v1/084_收银机旁黑色订书机",
+      "uuid": "26d80dc4-02e6-55ac-a63e-7276058b58f9",
+      "spriteFrame": "26d80dc4-02e6-55ac-a63e-7276058b58f9@f9941",
+      "bytes": 2926,
+      "sha256": "d6df50d14efab9621ed0f5d8c099aacfa74b6446ddad4fd31b5a5f16441763d9"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/tool/complete-v1/102_岛台黑色长尾夹.png",
+      "assetKey": "props/tool/complete-v1/102_岛台黑色长尾夹",
+      "uuid": "2736c0f6-cbea-5cb0-aa60-536a5306397c",
+      "spriteFrame": "2736c0f6-cbea-5cb0-aa60-536a5306397c@f9941",
+      "bytes": 5865,
+      "sha256": "aaae2d93b75eb9865d600562a463dc68405c897fc1ddf0adcf00913b40240c0e"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-kitchen/textures/props/tool/complete-v1/182_前景柜上钥匙圈.png",
+      "assetKey": "props/tool/complete-v1/182_前景柜上钥匙圈",
+      "uuid": "8fffc9a8-a4d6-5a81-8be3-1877fd35ac98",
+      "spriteFrame": "8fffc9a8-a4d6-5a81-8be3-1877fd35ac98@f9941",
+      "bytes": 3383,
+      "sha256": "8a4603938be015c9f3046616d55c6fcd9ec01e906e3ebc694491e11b1bbaa6a4"
+    }
+  ],
+  "backup": "outputs/Level004_预设整理与30度正交修正/用户当前预设快照_d0feb81837fc",
+  "layoutPreserved": true,
+  "remainingPNGs": 180,
+  "orders": 28,
+  "stock": {
+    "paper": 25,
+    "decor": 14,
+    "kitchen": 45,
+    "tool": 8,
+    "food": 47,
+    "package": 28,
+    "textile": 12
+  }
+}

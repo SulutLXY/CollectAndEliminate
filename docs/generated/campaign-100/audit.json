@@ -4,15 +4,15 @@
   "scenePrefabs": 100,
   "resourceGroups": 10,
   "storyUnits": 50,
-  "assets": 1344,
-  "existingFiles": 337,
-  "missingFiles": 1007,
-  "uniqueExistingFiles": 330,
+  "assets": 1511,
+  "existingFiles": 503,
+  "missingFiles": 1008,
+  "uniqueExistingFiles": 496,
   "dialogueSequences": 500,
   "dialogueQuoteDrafts": 201,
   "videoSlots": 300,
-  "assetUsages": 4741,
-  "categoryAssignments": 988,
+  "assetUsages": 5009,
+  "categoryAssignments": 989,
   "uniqueCategoryMasters": 398,
   "assetKinds": {
     "existing-texture": 46,
@@ -25,11 +25,12 @@
     "cutscene-video": 300,
     "key-prop": 27,
     "warehouse-texture": 43,
-    "restaurant-texture": 73,
-    "livestream-texture": 118
+    "restaurant-texture": 79,
+    "livestream-texture": 99,
+    "kitchen-texture": 180
   },
-  "existingProjectAssets": 424,
-  "reuseCandidates": 231,
+  "existingProjectAssets": 591,
+  "reuseCandidates": 287,
   "errors": [
     "claimed imported asset missing: existing-character-8a8745996ce2",
     "claimed imported asset missing: existing-character-63fb59556c09",
@@ -68,7 +69,8 @@
     "claimed imported asset missing: warehouse-a99145a0-350",
     "claimed imported asset missing: warehouse-8f7fb372-1f3",
     "claimed imported asset missing: warehouse-c23205b6-3c0",
-    "claimed imported asset missing: warehouse-451ac671-429"
+    "claimed imported asset missing: warehouse-451ac671-429",
+    "claimed imported asset missing: restaurant-27a870ad-c34"
   ],
   "passed": false,
   "note": "missing planned assets are backlog, not completed resources"

@@ -5,6 +5,9 @@ from PIL import Image
 import numpy as np
 from psd_tools import PSDImage
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
+if read(ROOT/'configs/levels/warehouse-collection.json').get('layoutRevision')=='saved-prefab':
+ import runpy
+ runpy.run_path(str(ROOT/'tools/check-warehouse-live-assets.py'),run_name='__main__');sys.exit(0)
 r=read(ROOT/'docs/generated/warehouse-import.json');b=ROOT/'assets/bundles/LevelPart/level-warehouse'
 psd=PSDImage.open(ROOT/r['sourcePSD']);g=next(g for g in psd if g.name.startswith('90_'));g.visible=True
 layers={l.name:l for l in g.descendants() if not l.is_group()}

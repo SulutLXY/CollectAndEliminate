@@ -1,7 +1,115 @@
 {
-  "passed": false,
-  "collectibleInstances": 84,
-  "steps": 15,
-  "error": "{\"id\":\"restaurant-v2-002\",\"point\":{\"x\":828.5185522933932,\"y\":123.099174527006},\"ui\":{\"x\":376,\"y\":218},\"expected\":16,\"actual\":{\"steps\":15,\"busy\":false,\"dialogue\":null,\"viewport\":{\"position\":{\"x\":-26.999104687499994,\"y\":0},\"scale\":0.981785625,\"baseScale\":0.981785625,\"zoom\":1,\"maxZoom\":2,\"topInset\":397.41149999999993,\"viewportSize\":[750,1570.857]}}}",
+  "passed": true,
+  "pickMode": "hint",
+  "pickSeed": 1,
+  "renderSceneScale": 1.0939115598886247,
+  "sourceSize": [
+    1060,
+    1436
+  ],
+  "collectibleInstances": 63,
+  "pickups": 63,
+  "remaining": 0,
+  "peakTray": 0,
+  "stock": {
+    "condiment": 5,
+    "waste_paper": 10,
+    "bag": 4,
+    "carton": 5,
+    "cookware": 8,
+    "dish": 8,
+    "glove": 5,
+    "cleaning": 6,
+    "cloth": 5,
+    "meal_box": 5,
+    "electronics": 2
+  },
+  "orderDefinitions": [
+    {
+      "id": "restaurant-dish-1",
+      "kind": "dish",
+      "required": 5
+    },
+    {
+      "id": "restaurant-cleaning-1",
+      "kind": "cleaning",
+      "required": 3
+    },
+    {
+      "id": "restaurant-bag-1",
+      "kind": "bag",
+      "required": 4
+    },
+    {
+      "id": "restaurant-electronics-1",
+      "kind": "electronics",
+      "required": 2
+    },
+    {
+      "id": "restaurant-cloth-1",
+      "kind": "cloth",
+      "required": 5
+    },
+    {
+      "id": "restaurant-cookware-1",
+      "kind": "cookware",
+      "required": 4
+    },
+    {
+      "id": "restaurant-waste_paper-1",
+      "kind": "waste_paper",
+      "required": 4
+    },
+    {
+      "id": "restaurant-carton-1",
+      "kind": "carton",
+      "required": 5
+    },
+    {
+      "id": "restaurant-cleaning-2",
+      "kind": "cleaning",
+      "required": 3
+    },
+    {
+      "id": "restaurant-waste_paper-2",
+      "kind": "waste_paper",
+      "required": 3
+    },
+    {
+      "id": "restaurant-meal_box-1",
+      "kind": "meal_box",
+      "required": 5
+    },
+    {
+      "id": "restaurant-glove-1",
+      "kind": "glove",
+      "required": 5
+    },
+    {
+      "id": "restaurant-dish-2",
+      "kind": "dish",
+      "required": 3
+    },
+    {
+      "id": "restaurant-waste_paper-3",
+      "kind": "waste_paper",
+      "required": 3
+    },
+    {
+      "id": "restaurant-cookware-2",
+      "kind": "cookware",
+      "required": 4
+    },
+    {
+      "id": "restaurant-condiment-1",
+      "kind": "condiment",
+      "required": 5
+    }
+  ],
+  "authoredPositionsAndMirrorsMatch": true,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "firstClearUnlock": 3,
   "errors": []
 }

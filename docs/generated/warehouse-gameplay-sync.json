@@ -1,13 +1,17 @@
 {
-  "scene": "assets/bundles/level-warehouse/prefabs/chapters/Level001.prefab",
-  "collectibleInstances": 42,
+  "scene": "assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab",
+  "authorityPrefabSHA256": "02b54850f683fb794af5b46a1001135ee46a2e293814ace19ae7067fee31c2af",
+  "designSize": [
+    777,
+    1254
+  ],
+  "collectibleInstances": 35,
   "stock": {
     "glove": 9,
-    "carton": 11,
+    "carton": 9,
     "tape": 8,
     "key": 5,
-    "badge": 4,
-    "marker": 5
+    "badge": 4
   },
   "orders": [
     {
@@ -23,21 +27,11 @@
     {
       "id": "warehouse-carton-1",
       "kind": "carton",
-      "required": 4
-    },
-    {
-      "id": "warehouse-marker-1",
-      "kind": "marker",
-      "required": 5
+      "required": 3
     },
     {
       "id": "warehouse-tape-1",
       "kind": "tape",
-      "required": 4
-    },
-    {
-      "id": "warehouse-carton-2",
-      "kind": "carton",
       "required": 4
     },
     {
@@ -46,21 +40,159 @@
       "required": 5
     },
     {
+      "id": "warehouse-carton-2",
+      "kind": "carton",
+      "required": 3
+    },
+    {
       "id": "warehouse-glove-2",
       "kind": "glove",
+      "required": 4
+    },
+    {
+      "id": "warehouse-tape-2",
+      "kind": "tape",
       "required": 4
     },
     {
       "id": "warehouse-carton-3",
       "kind": "carton",
       "required": 3
-    },
-    {
-      "id": "warehouse-tape-2",
-      "kind": "tape",
-      "required": 4
     }
   ],
-  "removedFromGameplay": [],
-  "artworkChanged": false
+  "removedFromGameplay": [
+    {
+      "id": "new-warehouse-021",
+      "name": "桌面右后纸箱",
+      "kind": "carton"
+    },
+    {
+      "id": "new-warehouse-028",
+      "name": "左地面开口纸箱",
+      "kind": "carton"
+    },
+    {
+      "id": "new-warehouse-033",
+      "name": "左架顶层白色笔",
+      "kind": "marker"
+    },
+    {
+      "id": "new-warehouse-042",
+      "name": "桌面后箱红帽笔",
+      "kind": "marker"
+    },
+    {
+      "id": "new-warehouse-043",
+      "name": "桌面右箱粉红帽笔",
+      "kind": "marker"
+    },
+    {
+      "id": "new-warehouse-045",
+      "name": "桌面前黄色笔",
+      "kind": "marker"
+    },
+    {
+      "id": "new-warehouse-046",
+      "name": "桌面右前黑帽白笔",
+      "kind": "marker"
+    }
+  ],
+  "bindingChanges": [
+    {
+      "id": "new-warehouse-024",
+      "old": "props/认可_封口纸箱",
+      "assetKey": "props/认可_黄色封口箱"
+    }
+  ],
+  "artworkChanged": false,
+  "layoutPreserved": true,
+  "solution": {
+    "orders": [
+      {
+        "id": "warehouse-badge-1",
+        "kind": "badge",
+        "required": 4
+      },
+      {
+        "id": "warehouse-glove-1",
+        "kind": "glove",
+        "required": 5
+      },
+      {
+        "id": "warehouse-carton-1",
+        "kind": "carton",
+        "required": 3
+      },
+      {
+        "id": "warehouse-tape-1",
+        "kind": "tape",
+        "required": 4
+      },
+      {
+        "id": "warehouse-key-1",
+        "kind": "key",
+        "required": 5
+      },
+      {
+        "id": "warehouse-carton-2",
+        "kind": "carton",
+        "required": 3
+      },
+      {
+        "id": "warehouse-glove-2",
+        "kind": "glove",
+        "required": 4
+      },
+      {
+        "id": "warehouse-tape-2",
+        "kind": "tape",
+        "required": 4
+      },
+      {
+        "id": "warehouse-carton-3",
+        "kind": "carton",
+        "required": 3
+      }
+    ],
+    "status": "won",
+    "remaining": 0,
+    "steps": [
+      "new-warehouse-052",
+      "new-warehouse-058",
+      "new-warehouse-060",
+      "new-warehouse-049",
+      "new-warehouse-057",
+      "new-warehouse-051",
+      "new-warehouse-024",
+      "new-warehouse-017",
+      "new-warehouse-016",
+      "new-warehouse-074",
+      "new-warehouse-080",
+      "new-warehouse-081",
+      "new-warehouse-083",
+      "new-warehouse-070",
+      "new-warehouse-071",
+      "new-warehouse-069",
+      "new-warehouse-062",
+      "new-warehouse-065",
+      "new-warehouse-072",
+      "new-warehouse-073",
+      "new-warehouse-022",
+      "new-warehouse-025",
+      "new-warehouse-013",
+      "new-warehouse-054",
+      "new-warehouse-055",
+      "new-warehouse-056",
+      "new-warehouse-059",
+      "new-warehouse-084",
+      "new-warehouse-085",
+      "new-warehouse-078",
+      "new-warehouse-066",
+      "new-warehouse-019",
+      "new-warehouse-030",
+      "new-warehouse-004",
+      "new-warehouse-079"
+    ],
+    "peakTray": 0
+  }
 }

@@ -4346,7 +4346,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-016",
         "level-021",
         "level-022",
@@ -4477,9 +4476,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-004"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-62a1d900b0fa/scene.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4495,9 +4492,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-004"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-643418e93680/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4514,7 +4509,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-062",
         "level-094"
       ],
@@ -4534,7 +4528,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-007",
         "level-050",
         "level-076",
@@ -4556,7 +4549,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-034",
         "level-081"
       ],
@@ -4576,7 +4568,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-021",
         "level-022",
         "level-023",
@@ -4609,7 +4600,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-036"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-d607ebe2d62d/props.psd",
@@ -4627,9 +4617,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-004"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-dc065b07e27d/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4646,7 +4634,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-035"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-0e300a108584/props.psd",
@@ -4665,7 +4652,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-004",
         "level-012"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-0a6a3f78b5d1/props.psd",
@@ -21167,9 +21153,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-001"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/新仓库_四类整套重绘_20261218/Level001_四类整套重绘.psd",
       "reviewStatus": "needs-art-review"
     },
@@ -21204,6 +21188,22 @@
       "usedBy": [],
       "sourcePsd": "outputs/新仓库_四类整套重绘_20261218/Level001_四类整套重绘.psd",
       "reviewStatus": "needs-art-review"
+    },
+    {
+      "id": "restaurant-27a870ad-c34",
+      "kind": "restaurant-texture",
+      "name": "props/cookware/complete-v2/076",
+      "path": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/076.png",
+      "status": "imported",
+      "required": true,
+      "reuseOf": null,
+      "exists": false,
+      "bytes": 0,
+      "sha256": null,
+      "cocosUuid": null,
+      "usedBy": [],
+      "sourcePsd": "outputs/Level002_预设资源清理/Level002_当前预设实际资源.psd",
+      "reviewStatus": "complete-redraw-PSD-size-matched"
     }
   ]
 }

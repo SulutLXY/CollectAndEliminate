@@ -12,8 +12,8 @@
       4
     ],
     "carton": [
-      4,
-      4,
+      3,
+      3,
       3
     ],
     "tape": [
@@ -25,9 +25,6 @@
     ],
     "badge": [
       4
-    ],
-    "marker": [
-      5
     ]
   },
   "orderPriority": [
@@ -72,9 +69,7 @@
       "styles": [
         "认可_封口纸箱",
         "认可_黄色封口箱",
-        "认可_扁长包裹",
         "认可_邮政花箱",
-        "认可_空开口纸箱",
         "认可_灰色包装盒"
       ]
     },
@@ -94,13 +89,7 @@
     {
       "kind": "marker",
       "name": "记号笔",
-      "styles": [
-        "原图_033_左架顶层白色笔",
-        "原图_042_桌面后箱红帽笔",
-        "原图_043_桌面右箱粉红帽笔",
-        "原图_045_桌面前黄色笔",
-        "原图_046_桌面右前黑帽白笔"
-      ]
+      "styles": []
     },
     {
       "kind": "key",
@@ -123,13 +112,12 @@
     "badge",
     "glove",
     "carton",
-    "marker",
     "tape",
-    "carton",
     "key",
-    "glove",
     "carton",
-    "tape"
+    "glove",
+    "tape",
+    "carton"
   ],
   "outputFolder": "outputs/新仓库_四类整套重绘_20261218",
   "baselinePrefab": "outputs/新仓库_四类整套重绘_20261218/Level001_整套重绘布局基准.json",
@@ -141,5 +129,11 @@
     "认可_胶带.png"
   ],
   "artWorkflow": "full-redraw-atlas",
-  "classificationAuthority": "texture-folder"
+  "classificationAuthority": "texture-folder",
+  "sceneSize": [
+    777,
+    1254
+  ],
+  "layoutRevision": "saved-prefab",
+  "sourcePSDIsHistorical": true
 }

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "sourcePSD": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd",
-  "sourceSHA256": "c901bb56bee5b7883fd634230740f49f5314e821420615ac970616d2fe93fc53",
+  "sourcePSD": "outputs/Level003_当前素材紧边裁切/Level003_2000_紧边裁切与当前场景.psd",
+  "sourceSHA256": "626bb9337985e5232cca63d3f1df6d85c70dff8c051a562c60b24297ccff72ad",
   "sceneSize": [
     2000,
     2000
@@ -17,22 +17,20 @@
   },
   "orderQuantities": {
     "package": [
-      6,
-      6,
-      7,
-      7
-    ],
-    "paper": [
-      7,
-      7,
-      7,
-      7
-    ],
-    "textile": [
+      5,
       5,
       6,
+      6
+    ],
+    "paper": [
+      5,
       6,
       6
+    ],
+    "textile": [
+      7,
+      7,
+      7
     ],
     "kitchen": [
       5,
@@ -40,8 +38,8 @@
       5
     ],
     "tool": [
-      6,
-      6,
+      5,
+      5,
       6
     ],
     "pet": [
@@ -56,9 +54,11 @@
     "tool",
     "pet"
   ],
-  "layoutAuthority": "scene-prefab",
+  "layoutAuthority": "user-edited-prefab",
   "partialArtworkMarked": false,
-  "artWorkflow": "complete-livingroom-atlases-v3",
+  "artWorkflow": "prefab-authority-livingroom-clothes-v4",
   "originalUserPSD": "outputs/Level003_新版客厅_双图切图/Level003_新版客厅_原尺寸分层.psd",
-  "originalUserSHA256": "542f1aeff8a13ce2f068bca9a10b7b2f76d977b4b65b2402acdeb0dcbbde41b0"
+  "originalUserSHA256": "542f1aeff8a13ce2f068bca9a10b7b2f76d977b4b65b2402acdeb0dcbbde41b0",
+  "authorityPrefab": "assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab",
+  "authorityPrefabSHA256": "2fd5de97806c948a0594d057f95386b9a2c5c7a07f4e8eb278be183942211f68"
 }

@@ -42,7 +42,7 @@
         {
           "id": "warehouse-badge-1",
           "kind": "badge",
-          "required": 3
+          "required": 4
         },
         {
           "id": "warehouse-glove-1",
@@ -55,19 +55,9 @@
           "required": 3
         },
         {
-          "id": "warehouse-marker-1",
-          "kind": "marker",
-          "required": 5
-        },
-        {
           "id": "warehouse-tape-1",
           "kind": "tape",
           "required": 4
-        },
-        {
-          "id": "warehouse-carton-2",
-          "kind": "carton",
-          "required": 3
         },
         {
           "id": "warehouse-key-1",
@@ -75,12 +65,7 @@
           "required": 5
         },
         {
-          "id": "warehouse-badge-2",
-          "kind": "badge",
-          "required": 3
-        },
-        {
-          "id": "warehouse-carton-3",
+          "id": "warehouse-carton-2",
           "kind": "carton",
           "required": 3
         },
@@ -95,7 +80,7 @@
           "required": 4
         },
         {
-          "id": "warehouse-carton-4",
+          "id": "warehouse-carton-3",
           "kind": "carton",
           "required": 3
         }
@@ -110,13 +95,12 @@
       "category-d3db5e560619",
       "category-bb247e684919",
       "category-2d225ee85022",
-      "category-53737b7a7fb2",
       "category-6f72c17228e3"
     ],
     "keyPropAssetIds": [
       "story-carton"
     ],
-    "collectibleCount": 45
+    "collectibleCount": 35
   },
   "production": {
     "scene": "assembled",

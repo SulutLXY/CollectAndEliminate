@@ -1,20 +1,21 @@
 {
   "passed": true,
+  "sourceMode": "prefab-authority-livingroom-clothes-v4",
+  "sourceSHA256": "3092f7046cb26c410fa1384396a4f19bfdf89cf83e6b0e38c59acd213dd6c3dd",
   "sceneScale": 0.7854285,
   "scenePresentation": "cover-pan",
   "sourceSize": [
     2000,
     2000
   ],
-  "collectibleInstances": 117,
-  "pickups": 117,
+  "collectibleInstances": 98,
+  "pickups": 98,
   "remaining": 0,
-  "peakTray": 0,
+  "peakTray": 2,
   "miscCollectibles": 0,
   "dragSuppressesPick": true,
   "hintRevealsOffscreenTarget": true,
   "undo": true,
-  "lastPlayableLevel": 3,
-  "errors": [],
-  "artRevision": "complete-livingroom-atlases-v3"
+  "lastPlayableLevel": 4,
+  "errors": []
 }

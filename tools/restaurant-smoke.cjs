@@ -1,10 +1,13 @@
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
 const {chromium}=require(process.env.UI_PLAYWRIGHT_PATH||'playwright');
-const root=path.resolve(__dirname,'..'),build=path.join(root,'build/web-mobile'),out=path.join(root,'docs/generated/restaurant-browser');fs.mkdirSync(out,{recursive:true});
+const pickMode=process.env.RESTAURANT_PICK_MODE||'hint',pickSeed=Number(process.env.RESTAURANT_PICK_SEED||1);assert(['hint','random','left','right','top'].includes(pickMode));
+const root=path.resolve(__dirname,'..'),build=path.join(root,'build/web-mobile'),out=path.join(root,'docs/generated',pickMode==='hint'?'restaurant-browser':'restaurant-browser-'+pickMode);fs.mkdirSync(out,{recursive:true});
 const ts=require(process.env.TYPESCRIPT_PATH||'D:/CocosCreator/v3.8.8/resources/app.asar.unpacked/node_modules/typescript');
 require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2018,module:ts.ModuleKind.CommonJS}}).outputText,f);
 const {CollectionModel}=require('../assets/scripts/core/CollectionModel.ts');
 const expectedItems=require('../configs/levels/chapters/chapter-02.json').items.length;
+const sourceSize=require('../configs/levels/registry.json').levels.find(l=>l.id==='chapter-02').designSize;
+const expectedBoard=require('./lib/collection-prefab-layout.cjs').definitions(JSON.parse(fs.readFileSync(path.join(root,'assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab'),'utf8')),require('../configs/levels/chapters/chapter-02.json').items);
 const {initialSave}=require('../assets/scripts/domain/GameStore.ts');
 const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writeHead(204);return res.end();}const p=path.resolve(build,'.'+(req.url==='/'?'/index.html':decodeURIComponent(req.url.split('?')[0])));if(!p.startsWith(build+path.sep)){res.writeHead(403);return res.end();}fs.readFile(p,(e,d)=>{if(e){res.writeHead(404);return res.end();}res.setHeader('Content-Type',({'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.css':'text/css'})[path.extname(p)]||'application/octet-stream');res.end(d);});});
 (async()=>{
@@ -23,11 +26,15 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   await page.goto(`http://127.0.0.1:${server.address().port}/`,{waitUntil:'networkidle'});await ready('home');await click(375,1375);await ready('gameplay');
   assert.equal((await state()).assembly.scenePrefab,'prefabs/chapters/Level002');await shot('01-intro');await drain();
   let game=(await state()).gameplay;const sceneScale=game.boardToUi.scaleX;assert(sceneScale>0);assert(Math.abs(sceneScale-game.boardToUi.scaleY)<1e-5);assert.equal(game.board.length,expectedItems);await shot('02-native-center');
-  const priorPan=game.viewport.position.x;await drag(375,700,220,50);game=(await state()).gameplay;assert(game.viewport.position.x>priorPan+10,'scene viewport pans');assert.equal(game.steps,0,'drag never picks an item');await shot('03-native-pan');
+  for(const actual of game.board){const expected=expectedBoard.find(i=>i.id===actual.id);assert(expected);assert.equal(actual.kind,expected.kind);assert.equal(actual.order,expected.order);assert(Math.abs(actual.x-expected.x)<.01&&Math.abs(actual.y-expected.y)<.01,'authored position '+actual.id);assert.equal(actual.hitPolygons.length,expected.hitPolygons.length);actual.hitPolygons.forEach((poly,i)=>poly.forEach((p,j)=>assert(Math.abs(p.x-expected.hitPolygons[i][j].x)<.01&&Math.abs(p.y-expected.hitPolygons[i][j].y)<.01,'authored mirror/contour '+actual.id)));}
+  const priorPan=game.viewport.position.x;await drag(375,700,220,50);game=(await state()).gameplay;assert(game.viewport.position.x>priorPan+10,'scene viewport pans');assert.equal(game.steps,0,'drag never picks an item');assert(Math.abs(game.viewport.position.y)<.01,'fitted vertical axis locks');await shot('03-native-pan');
   game=(await state()).gameplay;
   const model=new CollectionModel(game.board,game.orderDefinitions);let undone=false,peakTray=0,miscScreenshot=false;
+  const planned=pickMode==='hint'?null:require('./lib/collection-order-difficulty.cjs').evaluator(game.board).run(game.orderDefinitions,pickMode,pickSeed,true).steps;
   while(model.status==='playing'){
-   const target=model.hint();assert(target);await menuAction('hint');await page.waitForTimeout(60);game=(await state()).gameplay;
+   const target=planned?model.get(planned[model.steps].id):model.hint();assert(target);
+   if(pickMode==='hint')await menuAction('hint');else await page.evaluate(async id=>{const cc=await globalThis.System.import('cc'),session=cc.director.getScene().getComponentInChildren(cc.js.getClassByName('GameplaySession'));session.sceneView.showHint(id);},target.id);
+   await page.waitForTimeout(60);game=(await state()).gameplay;
    if(target.kind==='misc'&&!miscScreenshot){miscScreenshot=true;await shot('06-misc-collection');}
    const map=game.boardToUi;const pixel=p=>({x:(Math.round((map.offsetX+p.x*map.scaleX)/2)*2-map.offsetX)/map.scaleX,y:(Math.round((map.offsetY+p.y*map.scaleY)/2)*2-map.offsetY)/map.scaleY});
    const safe=p=>[[0,0],[.4,0],[-.4,0],[0,.4],[0,-.4]].every(([dx,dy])=>model.pick({x:p.x+dx,y:p.y+dy})?.id===target.id);
@@ -39,6 +46,6 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    if((await state()).gameplay.dialogue)await drain();
   }
   assert.equal(model.status,'won');assert.equal(model.remaining,0);assert.equal(model.steps,expectedItems);await ready('gameplay','success');await shot('05-cleared');assert.equal((await state()).save.unlockedLevel,3);assert.equal(errors.length,0,errors.join('\n'));
-  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,renderSceneScale:sceneScale,sourceSize:[1600,1600],collectibleInstances:expectedItems,pickups:model.steps,remaining:model.remaining,peakTray,miscCollectibles:model.items.filter(i=>i.kind==='misc').length,dragSuppressesPick:true,hintRevealsOffscreenTarget:true,undo:true,firstClearUnlock:3,errors},null,2));console.log('PASS restaurant: '+model.steps+' items fully cleared, pan, undo and unlock; peak tray '+peakTray+'/7.');
+  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,pickMode,pickSeed,renderSceneScale:sceneScale,sourceSize,collectibleInstances:expectedItems,pickups:model.steps,remaining:model.remaining,peakTray,stock:Object.fromEntries([...new Set(model.items.map(i=>i.kind))].map(kind=>[kind,model.items.filter(i=>i.kind===kind).length])),orderDefinitions:game.orderDefinitions,authoredPositionsAndMirrorsMatch:true,dragSuppressesPick:true,hintRevealsOffscreenTarget:true,undo:true,firstClearUnlock:3,errors},null,2));console.log('PASS restaurant ('+pickMode+'): '+model.steps+' items fully cleared, pan, undo and unlock; peak tray '+peakTray+'/7.');
  }catch(e){await shot('FAILED');fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:false,collectibleInstances:expectedItems,steps:(await state())?.gameplay?.steps,error:e.message,errors},null,2));throw e;}finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

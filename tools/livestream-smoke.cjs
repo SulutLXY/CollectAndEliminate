@@ -6,7 +6,9 @@ require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f
 const {CollectionModel}=require('../assets/scripts/core/CollectionModel.ts');
 const expectedItems=require('../configs/levels/chapters/chapter-03.json').items.length;
 const sourceSize=require('../docs/generated/livestream-import.json').designSize;
+const artSource=require('../docs/generated/livestream-import.json');
 const presentation=require('../configs/levels/registry.json').levels.find(l=>l.id==='chapter-03').scenePresentation;
+const lastPlayableLevel=Math.max(...require('../configs/levels/registry.json').levels.filter(l=>l.mode==='collection').map(l=>l.progressId));
 const {initialSave}=require('../assets/scripts/domain/GameStore.ts');
 const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writeHead(204);return res.end();}const p=path.resolve(build,'.'+(req.url==='/'?'/index.html':decodeURIComponent(req.url.split('?')[0])));if(!p.startsWith(build+path.sep)){res.writeHead(403);return res.end();}fs.readFile(p,(e,d)=>{if(e){res.writeHead(404);return res.end();}res.setHeader('Content-Type',({'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.css':'text/css'})[path.extname(p)]||'application/octet-stream');res.end(d);});});
 (async()=>{
@@ -40,7 +42,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    if(!undone){undone=true;await menuAction('undo');assert(model.undo());await page.waitForFunction(()=>globalThis.__RELIC_DEBUG__.state().gameplay.steps===0);await shot('04-undo');}
    if((await state()).gameplay.dialogue)await drain();
   }
-  assert.equal(model.status,'won');assert.equal(model.remaining,0);assert.equal(model.steps,expectedItems);await ready('gameplay','success');await shot('05-cleared');assert.equal((await state()).save.unlockedLevel,3);assert.equal(errors.length,0,errors.join('\n'));
-  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,sceneScale:initialScale,scenePresentation:presentation,sourceSize,collectibleInstances:expectedItems,pickups:model.steps,remaining:model.remaining,peakTray,miscCollectibles:model.items.filter(i=>i.kind==='misc').length,dragSuppressesPick:true,hintRevealsOffscreenTarget:true,undo:true,lastPlayableLevel:3,errors},null,2));console.log('PASS livestream: '+model.steps+' items fully cleared, pan and undo; final active level remains 3; peak tray '+peakTray+'/7.');
+  assert.equal(model.status,'won');assert.equal(model.remaining,0);assert.equal(model.steps,expectedItems);await ready('gameplay','success');await shot('05-cleared');assert.equal((await state()).save.unlockedLevel,Math.min(4,lastPlayableLevel));assert.equal(errors.length,0,errors.join('\n'));
+  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,sourceMode:artSource.sourceMode,sourceSHA256:artSource.sourceSHA256,sceneScale:initialScale,scenePresentation:presentation,sourceSize,collectibleInstances:expectedItems,pickups:model.steps,remaining:model.remaining,peakTray,miscCollectibles:model.items.filter(i=>i.kind==='misc').length,dragSuppressesPick:true,hintRevealsOffscreenTarget:true,undo:true,lastPlayableLevel,errors},null,2));console.log('PASS livestream: '+model.steps+' items fully cleared, pan and undo; active levels through '+lastPlayableLevel+'; peak tray '+peakTray+'/7.');
  }catch(e){await shot('FAILED');throw e;}finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

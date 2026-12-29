@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "6f02baed-2fdb-5dbb-ab2a-a1f6ac697d26",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "level-kitchen",
+    "priority": 5,
+    "bundleConfigID": "local-subpackage"
+  }
+}

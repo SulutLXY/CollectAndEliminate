@@ -1,0 +1,231 @@
+{
+  "authorityPrefab": "assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab",
+  "authorityPrefabBefore": "a105f98109597dcdcd7a1ee3a8701d105faf124d5808df5f73e960d8967fdb60",
+  "backup": "outputs/Level003_预设清理与衣物拆分/用户当前预设快照_a105f9810959",
+  "removedUnusedPNGs": 20,
+  "removedSupersededPNGs": 1,
+  "removedMetaFiles": 21,
+  "removedBytes": 669084,
+  "removed": [
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/018_茶几后小封口纸箱.png",
+      "assetKey": "props/package/complete-v3/018_茶几后小封口纸箱",
+      "uuid": "4b504958-f60f-56c3-a92e-47a5fd2b0ce6",
+      "spriteFrame": "4b504958-f60f-56c3-a92e-47a5fd2b0ce6@f9941",
+      "sha256": "5a14e5e7bae88fb4e6efe19f15d87ee702645facd4ef391cce7f4e25e03855d7",
+      "bytes": 19719,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/035_保温罐后小纸箱.png",
+      "assetKey": "props/package/complete-v3/035_保温罐后小纸箱",
+      "uuid": "c6b19d88-c1ef-5ab8-83c5-c03d6ec9ecf9",
+      "spriteFrame": "c6b19d88-c1ef-5ab8-83c5-c03d6ec9ecf9@f9941",
+      "sha256": "e04a3168ef59ab92e0427f7d5f5cb346cb41a737d71af38c1714a806d11d9731",
+      "bytes": 15868,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/037_右后大封口纸箱.png",
+      "assetKey": "props/package/complete-v3/037_右后大封口纸箱",
+      "uuid": "d974add7-8bc7-5627-91c5-7f4db36a2567",
+      "spriteFrame": "d974add7-8bc7-5627-91c5-7f4db36a2567@f9941",
+      "sha256": "4936a130513cb59405022c8e937e936b09c6b95790cf0b5dba09cb2c0deea554",
+      "bytes": 34602,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/041_落地灯后封口纸箱.png",
+      "assetKey": "props/package/complete-v3/041_落地灯后封口纸箱",
+      "uuid": "086c0e7e-256a-58d5-9442-b4920ecb4e14",
+      "spriteFrame": "086c0e7e-256a-58d5-9442-b4920ecb4e14@f9941",
+      "sha256": "21bc9832ec2f1128cd6e0192cbc8a9fa04401fa5ad0c53ac9d57d11674130d73",
+      "bytes": 51833,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/003_毛毯后竖放书册.png",
+      "assetKey": "props/paper/complete-v3/003_毛毯后竖放书册",
+      "uuid": "5bb21191-5f18-5fcb-ac52-8564c4b167b8",
+      "spriteFrame": "5bb21191-5f18-5fcb-ac52-8564c4b167b8@f9941",
+      "sha256": "305480388c9c84c5f6f0064a13c0b97fe94c8e8e3847a0088ad75ad8d2848833",
+      "bytes": 28458,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/011_左后横叠书本组.png",
+      "assetKey": "props/paper/complete-v3/011_左后横叠书本组",
+      "uuid": "cc5cd0d8-2135-5e21-8d9f-0a1730db859b",
+      "spriteFrame": "cc5cd0d8-2135-5e21-8d9f-0a1730db859b@f9941",
+      "sha256": "6fd72094aaff2aa53fc9457384ef5ca306c5a2b4d88f5651ff3d7a088b4d72f6",
+      "bytes": 34615,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/019_茶几后横叠书本.png",
+      "assetKey": "props/paper/complete-v3/019_茶几后横叠书本",
+      "uuid": "6dec4294-befe-56f5-8f37-222b6ea508c8",
+      "spriteFrame": "6dec4294-befe-56f5-8f37-222b6ea508c8@f9941",
+      "sha256": "2548d96ee00d1dc525a373bae21addfb3c4f10d63bb46ec6206b08adfe379656",
+      "bytes": 27718,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/034_保温罐后竖放书册.png",
+      "assetKey": "props/paper/complete-v3/034_保温罐后竖放书册",
+      "uuid": "d40fbcb2-723b-59c9-9ed0-845824129b98",
+      "spriteFrame": "d40fbcb2-723b-59c9-9ed0-845824129b98@f9941",
+      "sha256": "34e6bf2f413b2f2863720495904a78e7a66583a07bc10a6e52f63d6ba7247da7",
+      "bytes": 21248,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/039_右后横叠书本组.png",
+      "assetKey": "props/paper/complete-v3/039_右后横叠书本组",
+      "uuid": "17836abf-2df8-5c49-8da0-1bfc181e1e5c",
+      "spriteFrame": "17836abf-2df8-5c49-8da0-1bfc181e1e5c@f9941",
+      "sha256": "40314feecc160e79803dd36a06ef96a49f0fc42a77753a24766043cee6d5d9c6",
+      "bytes": 39699,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/051_茶几左角叠书组.png",
+      "assetKey": "props/paper/complete-v3/051_茶几左角叠书组",
+      "uuid": "9b1322e6-b0f4-56fc-8e55-eac76ebc8b53",
+      "spriteFrame": "9b1322e6-b0f4-56fc-8e55-eac76ebc8b53@f9941",
+      "sha256": "81fc61eeb23ad68e39cf5a0cc02439f162a92f9a9829ade3857dfa7465d560c6",
+      "bytes": 23170,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/069_沙发侧后灰色叠书.png",
+      "assetKey": "props/paper/complete-v3/069_沙发侧后灰色叠书",
+      "uuid": "79e7ceaa-860f-5c33-a04f-5e4257354548",
+      "spriteFrame": "79e7ceaa-860f-5c33-a04f-5e4257354548@f9941",
+      "sha256": "0f888a57782d2e50da1aeaec7e5e8f1d60fc041f030621e7b1728238d0f61496",
+      "bytes": 26361,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/071_左地面被绿植遮挡纸页.png",
+      "assetKey": "props/paper/complete-v3/071_左地面被绿植遮挡纸页",
+      "uuid": "873ff190-6bf3-568f-bdcd-451891512ed9",
+      "spriteFrame": "873ff190-6bf3-568f-bdcd-451891512ed9@f9941",
+      "sha256": "d2e42893ecdb2da1cf7c32790377fabc2af36f5d687ce131b50a8a0fdb2bb07c",
+      "bytes": 15085,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/072_左下被绿植遮挡叠书.png",
+      "assetKey": "props/paper/complete-v3/072_左下被绿植遮挡叠书",
+      "uuid": "338d49f0-0168-542a-806b-c8c607bee099",
+      "spriteFrame": "338d49f0-0168-542a-806b-c8c607bee099@f9941",
+      "sha256": "a298bee0c4f4a20d7906b2e0e8241ae8d909be30e5f895bf5bb6bd6462ab446d",
+      "bytes": 75464,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/076_椅下灰色书本组.png",
+      "assetKey": "props/paper/complete-v3/076_椅下灰色书本组",
+      "uuid": "e99f4bab-bbaa-5324-9a4a-41cf6eba11f9",
+      "spriteFrame": "e99f4bab-bbaa-5324-9a4a-41cf6eba11f9@f9941",
+      "sha256": "fabd860ac326fc712c4d23fa2bf30b7173419c57ad5e086627e6d63bc1a0834f",
+      "bytes": 39726,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/077_左下横叠书本组.png",
+      "assetKey": "props/paper/complete-v3/077_左下横叠书本组",
+      "uuid": "5c52a581-766c-58d7-92fe-b6e372b4a715",
+      "spriteFrame": "5c52a581-766c-58d7-92fe-b6e372b4a715@f9941",
+      "sha256": "03c8c7ce6b2c5dbbd50e2c98a1ff35b6a2fc67ec6f744fe2e390a54a5cc06beb",
+      "bytes": 46690,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/012_书堆旁灰色手套一双.png",
+      "assetKey": "props/textile/complete-v3/012_书堆旁灰色手套一双",
+      "uuid": "ba53d714-8294-50a0-933f-75147ca9c2d4",
+      "spriteFrame": "ba53d714-8294-50a0-933f-75147ca9c2d4@f9941",
+      "sha256": "05c52e105b2d8e50110b9f115c4758a6f57eeb4a8c21bac1ef0e190957a9adf9",
+      "bytes": 6843,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/020_左后小卷红布.png",
+      "assetKey": "props/textile/complete-v3/020_左后小卷红布",
+      "uuid": "eae67dbc-072b-5fcd-99fc-db3b759590b1",
+      "spriteFrame": "eae67dbc-072b-5fcd-99fc-db3b759590b1@f9941",
+      "sha256": "c62eacf911fef7f6276bb3545baac812619edd6bc79a8853ea76d25024ef4e77",
+      "bytes": 5931,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/023_左侧叠放衣物组.png",
+      "assetKey": "props/textile/complete-v3/023_左侧叠放衣物组",
+      "uuid": "bc2b49b4-22ee-59c2-8b38-d0425e088004",
+      "spriteFrame": "bc2b49b4-22ee-59c2-8b38-d0425e088004@f9941",
+      "sha256": "bfc38ea1e64da8354ca11b259826391e5a669f72891046ffbad0d87e8e699363",
+      "bytes": 119348,
+      "reason": "superseded-clothes-stack"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/067_沙发左蓝色卷毯.png",
+      "assetKey": "props/textile/complete-v3/067_沙发左蓝色卷毯",
+      "uuid": "f9367214-1eed-5243-aa69-a3b82c159329",
+      "spriteFrame": "f9367214-1eed-5243-aa69-a3b82c159329@f9941",
+      "sha256": "219c6e7677bcd6a884a9a135735cee0f2cb2420b1a4ea8dccefaa7fe060316a5",
+      "bytes": 24512,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/055_相机旁棕色环带.png",
+      "assetKey": "props/tool/complete-v3/055_相机旁棕色环带",
+      "uuid": "ea792d70-cc14-5131-b547-519caa695b2e",
+      "spriteFrame": "ea792d70-cc14-5131-b547-519caa695b2e@f9941",
+      "sha256": "fc99312374170f495891cc95a422cd15c22909432f551a992127bbdc37163fed",
+      "bytes": 9709,
+      "reason": "not-in-current-prefab"
+    },
+    {
+      "file": "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/117_茶几金色吊牌含细绳.png",
+      "assetKey": "props/tool/complete-v3/117_茶几金色吊牌含细绳",
+      "uuid": "2d594472-edda-5f12-a066-b22ad10b580e",
+      "spriteFrame": "2d594472-edda-5f12-a066-b22ad10b580e@f9941",
+      "sha256": "ac2c5888a15d322e482e231aca9515ab73ce90fb6b7fbda4336e204ad09080c8",
+      "bytes": 2485,
+      "reason": "not-in-current-prefab"
+    }
+  ],
+  "retainedShared": [],
+  "oldCollectibles": 97,
+  "newCollectibles": 98,
+  "newGarments": 2,
+  "authorityPrefabAfter": "e99d61333a8144bf8f7cfc08c4696b7a6b915c237c4635072c9638cd08de1f6c",
+  "remainingPNGs": 99,
+  "stock": {
+    "package": 22,
+    "paper": 17,
+    "textile": 21,
+    "kitchen": 15,
+    "tool": 16,
+    "pet": 7
+  },
+  "orders": 17,
+  "backgroundSHA256": "36df185c3535c3e88f3f88318b24bb4527adcd93493eea01e0da576f5f9a2efe",
+  "appendedPrefabMapping": {
+    "371": 813,
+    "372": 814,
+    "373": 815,
+    "374": 816,
+    "375": 817,
+    "376": 818,
+    "377": 819,
+    "378": 820
+  },
+  "oldClothingNode": 371,
+  "newClothingNode": 813,
+  "parentNode": 18,
+  "sourcePSD": "outputs/Level003_预设清理与衣物拆分/Level003_2000_当前预设与独立衣物.psd",
+  "sourceSHA256": "3092f7046cb26c410fa1384396a4f19bfdf89cf83e6b0e38c59acd213dd6c3dd"
+}

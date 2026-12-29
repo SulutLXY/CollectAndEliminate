@@ -7,7 +7,7 @@
   "chapterId": "chapter-01",
   "type": "常规单元下篇。",
   "battle": false,
-  "status": "planned",
+  "status": "scene-assembled",
   "runtimeEnabled": false,
   "previousLevelId": "level-003",
   "nextLevelId": "level-005",
@@ -31,34 +31,182 @@
     "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
     "heading": "第 4 关｜凶宅直播间：别拿报警器当节目效果"
   },
-  "runtimeBinding": null,
-  "orderWaves": [],
-  "trayCapacity": null,
+  "runtimeBinding": {
+    "registryId": "chapter-04",
+    "bundle": "level-kitchen",
+    "scene": "prefabs/chapters/Level004",
+    "scenePresentation": "cover-pan"
+  },
+  "orderWaves": [
+    {
+      "id": "staggered-schedule",
+      "orders": [
+        {
+          "id": "kitchen-kitchen-1",
+          "kind": "kitchen",
+          "required": 6
+        },
+        {
+          "id": "kitchen-food-1",
+          "kind": "food",
+          "required": 6
+        },
+        {
+          "id": "kitchen-paper-1",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "kitchen-kitchen-2",
+          "kind": "kitchen",
+          "required": 6
+        },
+        {
+          "id": "kitchen-food-2",
+          "kind": "food",
+          "required": 6
+        },
+        {
+          "id": "kitchen-package-1",
+          "kind": "package",
+          "required": 7
+        },
+        {
+          "id": "kitchen-kitchen-3",
+          "kind": "kitchen",
+          "required": 6
+        },
+        {
+          "id": "kitchen-food-3",
+          "kind": "food",
+          "required": 7
+        },
+        {
+          "id": "kitchen-paper-2",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "kitchen-kitchen-4",
+          "kind": "kitchen",
+          "required": 6
+        },
+        {
+          "id": "kitchen-food-4",
+          "kind": "food",
+          "required": 7
+        },
+        {
+          "id": "kitchen-package-2",
+          "kind": "package",
+          "required": 7
+        },
+        {
+          "id": "kitchen-kitchen-5",
+          "kind": "kitchen",
+          "required": 7
+        },
+        {
+          "id": "kitchen-food-5",
+          "kind": "food",
+          "required": 7
+        },
+        {
+          "id": "kitchen-paper-3",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "kitchen-decor-1",
+          "kind": "decor",
+          "required": 7
+        },
+        {
+          "id": "kitchen-kitchen-6",
+          "kind": "kitchen",
+          "required": 7
+        },
+        {
+          "id": "kitchen-tool-1",
+          "kind": "tool",
+          "required": 4
+        },
+        {
+          "id": "kitchen-food-6",
+          "kind": "food",
+          "required": 7
+        },
+        {
+          "id": "kitchen-package-3",
+          "kind": "package",
+          "required": 7
+        },
+        {
+          "id": "kitchen-textile-1",
+          "kind": "textile",
+          "required": 6
+        },
+        {
+          "id": "kitchen-paper-4",
+          "kind": "paper",
+          "required": 7
+        },
+        {
+          "id": "kitchen-decor-2",
+          "kind": "decor",
+          "required": 7
+        },
+        {
+          "id": "kitchen-kitchen-7",
+          "kind": "kitchen",
+          "required": 7
+        },
+        {
+          "id": "kitchen-tool-2",
+          "kind": "tool",
+          "required": 4
+        },
+        {
+          "id": "kitchen-food-7",
+          "kind": "food",
+          "required": 7
+        },
+        {
+          "id": "kitchen-package-4",
+          "kind": "package",
+          "required": 7
+        },
+        {
+          "id": "kitchen-textile-2",
+          "kind": "textile",
+          "required": 6
+        }
+      ]
+    }
+  ],
+  "trayCapacity": 7,
   "completion": {
-    "type": "pending-review",
+    "type": "all-orders",
     "requiredCategories": [
-      "category-643418e93680",
-      "category-e485e0081e76",
-      "category-8a2fd55b0118",
-      "category-135217b8dc3a",
-      "category-e1b2a4d4e13e",
-      "category-e8a2a76a52ff",
-      "category-d607ebe2d62d",
-      "category-dc065b07e27d",
-      "category-0e300a108584",
-      "category-0a6a3f78b5d1"
+      "kitchen-category-paper",
+      "kitchen-category-decor",
+      "kitchen-category-kitchen",
+      "kitchen-category-tool",
+      "kitchen-category-food",
+      "kitchen-category-package",
+      "kitchen-category-textile"
     ],
-    "keyPropAssetIds": [
-      "level-004-key-prop-01"
-    ]
+    "keyPropAssetIds": [],
+    "collectibleCount": 179
   },
   "production": {
-    "scene": "scaffold",
-    "props": "planned",
+    "scene": "assembled",
+    "props": "configured",
     "dialogue": "outline",
     "video": "planning"
   },
   "unitId": "unit-003-004",
   "unitStage": 2,
-  "unitStages": 2
+  "unitStages": 2,
+  "runtimePreviewEnabled": true
 }

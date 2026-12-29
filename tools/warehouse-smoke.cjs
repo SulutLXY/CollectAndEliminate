@@ -1,4 +1,5 @@
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
+if(require('../configs/levels/warehouse-collection.json').layoutRevision==='saved-prefab'){require('./warehouse-current-smoke.cjs');return;}
 const {chromium}=require(process.env.UI_PLAYWRIGHT_PATH||'playwright');
 const root=path.resolve(__dirname,'..'),build=path.join(root,'build/web-mobile'),out=path.join(root,'docs/generated/warehouse-browser');fs.mkdirSync(out,{recursive:true});
 const ts=require(process.env.TYPESCRIPT_PATH||'D:/CocosCreator/v3.8.8/resources/app.asar.unpacked/node_modules/typescript');

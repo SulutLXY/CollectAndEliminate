@@ -42,99 +42,89 @@
       "id": "staggered-schedule",
       "orders": [
         {
-          "id": "livestream-package-1",
+          "id": "livingroom-package-1",
           "kind": "package",
-          "required": 6
-        },
-        {
-          "id": "livestream-paper-1",
-          "kind": "paper",
-          "required": 7
-        },
-        {
-          "id": "livestream-textile-1",
-          "kind": "textile",
           "required": 5
         },
         {
-          "id": "livestream-kitchen-1",
+          "id": "livingroom-paper-1",
+          "kind": "paper",
+          "required": 5
+        },
+        {
+          "id": "livingroom-textile-1",
+          "kind": "textile",
+          "required": 7
+        },
+        {
+          "id": "livingroom-package-2",
+          "kind": "package",
+          "required": 5
+        },
+        {
+          "id": "livingroom-kitchen-1",
           "kind": "kitchen",
           "required": 5
         },
         {
-          "id": "livestream-tool-1",
+          "id": "livingroom-tool-1",
+          "kind": "tool",
+          "required": 5
+        },
+        {
+          "id": "livingroom-package-3",
+          "kind": "package",
+          "required": 6
+        },
+        {
+          "id": "livingroom-paper-2",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "livingroom-textile-2",
+          "kind": "textile",
+          "required": 7
+        },
+        {
+          "id": "livingroom-kitchen-2",
+          "kind": "kitchen",
+          "required": 5
+        },
+        {
+          "id": "livingroom-tool-2",
+          "kind": "tool",
+          "required": 5
+        },
+        {
+          "id": "livingroom-package-4",
+          "kind": "package",
+          "required": 6
+        },
+        {
+          "id": "livingroom-paper-3",
+          "kind": "paper",
+          "required": 6
+        },
+        {
+          "id": "livingroom-textile-3",
+          "kind": "textile",
+          "required": 7
+        },
+        {
+          "id": "livingroom-kitchen-3",
+          "kind": "kitchen",
+          "required": 5
+        },
+        {
+          "id": "livingroom-tool-3",
           "kind": "tool",
           "required": 6
         },
         {
-          "id": "livestream-pet-1",
+          "id": "livingroom-pet-1",
           "kind": "pet",
           "required": 7
-        },
-        {
-          "id": "livestream-package-2",
-          "kind": "package",
-          "required": 6
-        },
-        {
-          "id": "livestream-paper-2",
-          "kind": "paper",
-          "required": 7
-        },
-        {
-          "id": "livestream-textile-2",
-          "kind": "textile",
-          "required": 6
-        },
-        {
-          "id": "livestream-kitchen-2",
-          "kind": "kitchen",
-          "required": 5
-        },
-        {
-          "id": "livestream-tool-2",
-          "kind": "tool",
-          "required": 6
-        },
-        {
-          "id": "livestream-package-3",
-          "kind": "package",
-          "required": 7
-        },
-        {
-          "id": "livestream-paper-3",
-          "kind": "paper",
-          "required": 7
-        },
-        {
-          "id": "livestream-textile-3",
-          "kind": "textile",
-          "required": 6
-        },
-        {
-          "id": "livestream-kitchen-3",
-          "kind": "kitchen",
-          "required": 5
-        },
-        {
-          "id": "livestream-tool-3",
-          "kind": "tool",
-          "required": 6
-        },
-        {
-          "id": "livestream-package-4",
-          "kind": "package",
-          "required": 7
-        },
-        {
-          "id": "livestream-paper-4",
-          "kind": "paper",
-          "required": 7
-        },
-        {
-          "id": "livestream-textile-4",
-          "kind": "textile",
-          "required": 6
         }
       ]
     }
@@ -151,7 +141,7 @@
       "livestream-category-pet"
     ],
     "keyPropAssetIds": [],
-    "collectibleCount": 117
+    "collectibleCount": 98
   },
   "production": {
     "scene": "assembled",

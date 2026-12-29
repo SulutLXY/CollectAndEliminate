@@ -1,8 +1,8 @@
 {
   "version": 2,
   "sceneSize": [
-    1600,
-    1600
+    1060,
+    1436
   ],
   "sourceSize": [
     1600,
@@ -19,59 +19,89 @@
     "max": 7
   },
   "orderQuantities": {
-    "misc": [
-      3,
-      3,
-      3,
-      4
-    ],
     "condiment": [
+      5
+    ],
+    "waste_paper": [
+      4,
       3,
       3
     ],
-    "package": [
-      6,
-      6
+    "bag": [
+      4
     ],
-    "dish": [
-      5,
-      5,
-      6
-    ],
-    "cleaning": [
-      4,
-      4,
+    "carton": [
       5
     ],
     "cookware": [
-      6,
-      6
+      4,
+      4
+    ],
+    "dish": [
+      5,
+      3
+    ],
+    "glove": [
+      5
+    ],
+    "cleaning": [
+      3,
+      3
+    ],
+    "cloth": [
+      5
+    ],
+    "meal_box": [
+      5
+    ],
+    "electronics": [
+      2
     ]
   },
   "categories": [
     {
-      "kind": "misc",
-      "name": "杂物"
+      "kind": "glove",
+      "name": "手套"
     },
     {
-      "kind": "condiment",
-      "name": "调味用品"
+      "kind": "carton",
+      "name": "纸箱"
     },
     {
-      "kind": "package",
-      "name": "外卖包装"
+      "kind": "bag",
+      "name": "包装袋"
     },
     {
-      "kind": "dish",
-      "name": "餐具"
-    },
-    {
-      "kind": "cleaning",
-      "name": "清洁用品"
+      "kind": "meal_box",
+      "name": "打包餐盒"
     },
     {
       "kind": "cookware",
       "name": "厨具"
+    },
+    {
+      "kind": "dish",
+      "name": "碗筷"
+    },
+    {
+      "kind": "waste_paper",
+      "name": "废纸团"
+    },
+    {
+      "kind": "cleaning",
+      "name": "清洁用具"
+    },
+    {
+      "kind": "condiment",
+      "name": "调味料"
+    },
+    {
+      "kind": "cloth",
+      "name": "抹布"
+    },
+    {
+      "kind": "electronics",
+      "name": "电子产品"
     }
   ],
   "aliases": {},
@@ -80,12 +110,51 @@
   "layoutAuthority": "scene-prefab",
   "partialArtworkCount": 0,
   "orderPriority": [
-    "misc",
+    "waste_paper",
+    "dish",
+    "cookware",
+    "cloth",
+    "glove",
+    "carton",
+    "meal_box",
+    "cleaning",
+    "bag",
     "condiment",
-    "package",
+    "electronics"
+  ],
+  "assetAuthority": "scene-prefab",
+  "authorityPrefab": "assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab",
+  "orderSequence": [
     "dish",
     "cleaning",
-    "cookware"
+    "bag",
+    "electronics",
+    "cloth",
+    "cookware",
+    "waste_paper",
+    "carton",
+    "cleaning",
+    "waste_paper",
+    "meal_box",
+    "glove",
+    "dish",
+    "waste_paper",
+    "cookware",
+    "condiment"
   ],
-  "assetAuthority": "scene-prefab"
+  "classificationAuthority": "texture-folder",
+  "orderBatchSizeOverrides": {
+    "electronics": {
+      "min": 2,
+      "max": 2
+    }
+  },
+  "classificationManifest": "configs/levels/restaurant-classification.json",
+  "orderDesign": {
+    "mode": "easy",
+    "maxPeakTray": 4,
+    "validationSeeds": 2048,
+    "validationSeedStart": 9401001,
+    "openingMinimumExposed": 3
+  }
 }

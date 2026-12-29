@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "sourcePSD": "outputs/Level004_预设整理与30度正交修正/Level004_2000_当前预设与正交修正.psd",
+  "sourceSHA256": "f301fb3a36535001cbde164bc9eeab5e36b854d334a2f4edbb806f4bce6135b1",
+  "sceneSize": [
+    2000,
+    2000
+  ],
+  "rootScale": [
+    1,
+    1,
+    1
+  ],
+  "orderBatchSize": {
+    "min": 3,
+    "max": 7
+  },
+  "orderQuantities": {
+    "paper": [
+      6,
+      6,
+      6,
+      7
+    ],
+    "decor": [
+      7,
+      7
+    ],
+    "kitchen": [
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    "tool": [
+      4,
+      4
+    ],
+    "food": [
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "package": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "textile": [
+      6,
+      6
+    ]
+  },
+  "layoutAuthority": "scene-prefab",
+  "partialArtworkMarked": false,
+  "artWorkflow": "kitchen-ortho30-v2",
+  "originalUserPSD": "outputs/Level004_雨夜厨房_原图分层PSD/Level004_雨夜厨房_2000原尺寸分层.psd",
+  "originalUserSHA256": "e4a5ed86687972c9064defe095d637de255dbf1e65ffd736eb2382a277d77f96",
+  "orderPriority": [
+    "paper",
+    "decor",
+    "kitchen",
+    "tool",
+    "food",
+    "package",
+    "textile"
+  ],
+  "authorityPrefab": "assets/bundles/LevelPart/level-kitchen/prefabs/chapters/Level004.prefab",
+  "authorityPrefabSHA256": "14043f199694601040c80ad3b745c9223cc009760d97a314939db2f795a4137e"
+}

@@ -41,11 +41,6 @@
       "id": "staggered-schedule",
       "orders": [
         {
-          "id": "restaurant-misc-1",
-          "kind": "misc",
-          "required": 3
-        },
-        {
           "id": "restaurant-dish-1",
           "kind": "dish",
           "required": 5
@@ -53,72 +48,77 @@
         {
           "id": "restaurant-cleaning-1",
           "kind": "cleaning",
+          "required": 3
+        },
+        {
+          "id": "restaurant-bag-1",
+          "kind": "bag",
           "required": 4
         },
         {
-          "id": "restaurant-misc-2",
-          "kind": "misc",
-          "required": 3
+          "id": "restaurant-electronics-1",
+          "kind": "electronics",
+          "required": 2
         },
         {
-          "id": "restaurant-condiment-1",
-          "kind": "condiment",
-          "required": 3
+          "id": "restaurant-cloth-1",
+          "kind": "cloth",
+          "required": 5
         },
         {
-          "id": "restaurant-package-1",
-          "kind": "package",
-          "required": 6
+          "id": "restaurant-cookware-1",
+          "kind": "cookware",
+          "required": 4
         },
         {
-          "id": "restaurant-misc-3",
-          "kind": "misc",
-          "required": 3
+          "id": "restaurant-waste_paper-1",
+          "kind": "waste_paper",
+          "required": 4
         },
         {
-          "id": "restaurant-dish-2",
-          "kind": "dish",
+          "id": "restaurant-carton-1",
+          "kind": "carton",
           "required": 5
         },
         {
           "id": "restaurant-cleaning-2",
           "kind": "cleaning",
-          "required": 4
-        },
-        {
-          "id": "restaurant-cookware-1",
-          "kind": "cookware",
-          "required": 6
-        },
-        {
-          "id": "restaurant-misc-4",
-          "kind": "misc",
-          "required": 4
-        },
-        {
-          "id": "restaurant-condiment-2",
-          "kind": "condiment",
           "required": 3
         },
         {
-          "id": "restaurant-package-2",
-          "kind": "package",
-          "required": 6
+          "id": "restaurant-waste_paper-2",
+          "kind": "waste_paper",
+          "required": 3
         },
         {
-          "id": "restaurant-dish-3",
-          "kind": "dish",
-          "required": 6
-        },
-        {
-          "id": "restaurant-cleaning-3",
-          "kind": "cleaning",
+          "id": "restaurant-meal_box-1",
+          "kind": "meal_box",
           "required": 5
+        },
+        {
+          "id": "restaurant-glove-1",
+          "kind": "glove",
+          "required": 5
+        },
+        {
+          "id": "restaurant-dish-2",
+          "kind": "dish",
+          "required": 3
+        },
+        {
+          "id": "restaurant-waste_paper-3",
+          "kind": "waste_paper",
+          "required": 3
         },
         {
           "id": "restaurant-cookware-2",
           "kind": "cookware",
-          "required": 6
+          "required": 4
+        },
+        {
+          "id": "restaurant-condiment-1",
+          "kind": "condiment",
+          "required": 5
         }
       ]
     }
@@ -127,17 +127,22 @@
   "completion": {
     "type": "all-orders",
     "requiredCategories": [
-      "restaurant-category-misc",
-      "restaurant-category-condiment",
-      "restaurant-category-package",
+      "restaurant-category-glove",
+      "restaurant-category-carton",
+      "restaurant-category-bag",
+      "restaurant-category-meal_box",
+      "restaurant-category-cookware",
       "restaurant-category-dish",
+      "restaurant-category-waste_paper",
       "restaurant-category-cleaning",
-      "restaurant-category-cookware"
+      "restaurant-category-condiment",
+      "restaurant-category-cloth",
+      "restaurant-category-electronics"
     ],
     "keyPropAssetIds": [
       "level-002-key-prop-01"
     ],
-    "collectibleCount": 84
+    "collectibleCount": 63
   },
   "production": {
     "scene": "assembled",

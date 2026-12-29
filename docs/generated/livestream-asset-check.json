@@ -1,20 +1,19 @@
 {
   "passed": true,
-  "sourceMode": "complete-livingroom-atlases-v3",
   "sceneSize": [
     2000,
     2000
   ],
-  "redrawnActiveReferences": 117,
-  "PNGPixelParity": 118,
-  "atlasCount": 15,
-  "highResolutionMasters": 117,
-  "originalPixelsPasted": 0,
-  "partialLayersRemaining": 0,
-  "sceneCentersPreserved": 117,
-  "siblingOrderPreserved": true,
+  "sprites": 98,
+  "runtimePNGs": 99,
+  "croppedSprites": 93,
+  "maximumBlankBorderPixels": 2,
+  "losslessPixelsVerified": 98,
+  "PSDPNGParity": 99,
+  "pixelToSceneMaxError": 1.4210854715202004e-14,
   "backgroundByteParity": true,
-  "originalUserPSDUnmodified": true,
-  "runtimePNGAndNodeSizesMatch": 117,
-  "visualReview": "15 generated atlases and comparison boards inspected for complete bodies, coherent sets and missing occlusion-shaped sections"
+  "UUIDsPreserved": true,
+  "nodeRotationScaleHierarchyPreserved": true,
+  "ordersUnmodified": true,
+  "pixelAreaSaved": 184518
 }

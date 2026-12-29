@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "sourceMode": "prefab-authority-kitchen-ortho30-v2",
+  "designSize": [
+    2000,
+    2000
+  ],
+  "collectibles": 179,
+  "deletedUnusedPNGs": 55,
+  "redrawnActiveReferences": 29,
+  "unchangedSpriteByteParity": 150,
+  "PNGPixelParity": 180,
+  "reachableNodesPreserved": 187,
+  "entirePrefabPreservedExceptSpriteBindings": true,
+  "nodeSizeScalePositionRotationAndHierarchyPreserved": true,
+  "backgroundByteParity": true,
+  "originalPSDsUnmodified": true,
+  "activeMaterialAtlases": 18,
+  "correctionAtlases": 5,
+  "orders": 28,
+  "stock": {
+    "paper": 25,
+    "decor": 14,
+    "kitchen": 45,
+    "tool": 8,
+    "food": 47,
+    "package": 28,
+    "textile": 12
+  },
+  "visualReview": "All active prop sheets and corrected atlases reviewed; obvious camera mismatches selectively repainted. Organic deformation, yaw, raised lids and vertical rims excluded."
+}

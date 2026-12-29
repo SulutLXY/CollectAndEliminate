@@ -1,0 +1,17 @@
+﻿sequence,category,required,kind,orderId
+1,碗筷,5,dish,restaurant-dish-1
+2,清洁用具,3,cleaning,restaurant-cleaning-1
+3,包装袋,4,bag,restaurant-bag-1
+4,电子产品,2,electronics,restaurant-electronics-1
+5,抹布,5,cloth,restaurant-cloth-1
+6,厨具,4,cookware,restaurant-cookware-1
+7,废纸团,4,waste_paper,restaurant-waste_paper-1
+8,纸箱,5,carton,restaurant-carton-1
+9,清洁用具,3,cleaning,restaurant-cleaning-2
+10,废纸团,3,waste_paper,restaurant-waste_paper-2
+11,打包餐盒,5,meal_box,restaurant-meal_box-1
+12,手套,5,glove,restaurant-glove-1
+13,碗筷,3,dish,restaurant-dish-2
+14,废纸团,3,waste_paper,restaurant-waste_paper-3
+15,厨具,4,cookware,restaurant-cookware-2
+16,调味料,5,condiment,restaurant-condiment-1

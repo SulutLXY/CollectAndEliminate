@@ -14,125 +14,97 @@
   ],
   "textureResizeApplied": false,
   "scenePrefab": "assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab",
-  "sharedStyles": 39,
-  "instances": 46,
-  "collectibleInstances": 45,
+  "sharedStyles": 30,
+  "instances": 36,
+  "collectibleInstances": 35,
   "stock": {
-    "badge": 6,
     "glove": 9,
-    "carton": 12,
+    "carton": 9,
     "tape": 8,
-    "marker": 5,
-    "key": 5
+    "key": 5,
+    "badge": 4
   },
   "textureBytes": 7186676,
   "assets": [
     {
       "assetKey": "backgrounds/空房背景",
       "path": "textures/shared/backgrounds/空房背景",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/backgrounds/空房背景.jpg",
       "spriteFrame": "663c5de9-d2b3-5ccc-9a9a-0b2d95905079@f9941",
       "textureSize": [
-        1254,
+        777,
         1254
       ],
-      "nativePsdLayer": "母版::backgrounds/空房背景",
       "instances": [
         "new-warehouse-background"
       ]
     },
     {
-      "assetKey": "props/认可_封口纸箱",
-      "path": "textures/shared/props/carton/认可_封口纸箱",
-      "spriteFrame": "9b630ed9-6953-59d9-b37a-bbfc1b521b39@f9941",
-      "textureSize": [
-        356,
-        364
-      ],
-      "nativePsdLayer": "母版::props/认可_封口纸箱",
-      "instances": [
-        "new-warehouse-002",
-        "new-warehouse-013",
-        "new-warehouse-016",
-        "new-warehouse-019",
-        "new-warehouse-025",
-        "new-warehouse-024",
-        "new-warehouse-030"
-      ]
-    },
-    {
       "assetKey": "props/原图_054_桌面防割手套",
       "path": "textures/shared/props/glove/原图_054_桌面防割手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_054_桌面防割手套.png",
       "spriteFrame": "315fcaca-64ed-5aff-b955-81c8003a2f25@f9941",
       "textureSize": [
         327,
         240
       ],
-      "nativePsdLayer": "母版::props/原图_054_桌面防割手套",
       "instances": [
         "new-warehouse-054"
       ]
     },
     {
+      "assetKey": "props/认可_封口纸箱",
+      "path": "textures/shared/props/carton/认可_封口纸箱",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/carton/认可_封口纸箱.png",
+      "spriteFrame": "9b630ed9-6953-59d9-b37a-bbfc1b521b39@f9941",
+      "textureSize": [
+        356,
+        364
+      ],
+      "instances": [
+        "new-warehouse-013",
+        "new-warehouse-016",
+        "new-warehouse-019",
+        "new-warehouse-025",
+        "new-warehouse-030"
+      ]
+    },
+    {
       "assetKey": "props/认可_黄色封口箱",
       "path": "textures/shared/props/carton/认可_黄色封口箱",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/carton/认可_黄色封口箱.png",
       "spriteFrame": "a0b4dbce-6668-59ee-b57b-4ff7cff097c8@f9941",
       "textureSize": [
         303,
         338
       ],
-      "nativePsdLayer": "母版::props/认可_黄色封口箱",
       "instances": [
-        "new-warehouse-017"
-      ]
-    },
-    {
-      "assetKey": "props/认可_扁长包裹",
-      "path": "textures/shared/props/carton/认可_扁长包裹",
-      "spriteFrame": "3301d670-2da2-50f0-8463-cd63154821f0@f9941",
-      "textureSize": [
-        432,
-        317
-      ],
-      "nativePsdLayer": "母版::props/认可_扁长包裹",
-      "instances": [
-        "new-warehouse-021"
+        "new-warehouse-017",
+        "new-warehouse-024"
       ]
     },
     {
       "assetKey": "props/认可_邮政花箱",
       "path": "textures/shared/props/carton/认可_邮政花箱",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/carton/认可_邮政花箱.png",
       "spriteFrame": "98041462-6b62-54c2-9992-93fa4f3f2c05@f9941",
       "textureSize": [
         402,
         344
       ],
-      "nativePsdLayer": "母版::props/认可_邮政花箱",
       "instances": [
         "new-warehouse-022"
       ]
     },
     {
-      "assetKey": "props/认可_空开口纸箱",
-      "path": "textures/shared/props/carton/认可_空开口纸箱",
-      "spriteFrame": "486ee3e2-92ed-5487-80c9-fdde08af72e2@f9941",
-      "textureSize": [
-        438,
-        426
-      ],
-      "nativePsdLayer": "母版::props/认可_空开口纸箱",
-      "instances": [
-        "new-warehouse-028"
-      ]
-    },
-    {
       "assetKey": "props/认可_灰色包装盒",
       "path": "textures/shared/props/carton/认可_灰色包装盒",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/carton/认可_灰色包装盒.png",
       "spriteFrame": "ceb6b1c4-844b-5f11-a66e-0d53482ede10@f9941",
       "textureSize": [
         359,
         342
       ],
-      "nativePsdLayer": "母版::props/认可_灰色包装盒",
       "instances": [
         "new-warehouse-004"
       ]
@@ -140,12 +112,12 @@
     {
       "assetKey": "props/认可_气泡膜卷",
       "path": "textures/shared/props/tape/认可_气泡膜卷",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/tape/认可_气泡膜卷.png",
       "spriteFrame": "c363ee5d-33a2-55ad-9620-42cd81db56a0@f9941",
       "textureSize": [
         247,
         364
       ],
-      "nativePsdLayer": "母版::props/认可_气泡膜卷",
       "instances": [
         "new-warehouse-081"
       ]
@@ -153,12 +125,12 @@
     {
       "assetKey": "props/认可_蓝色胶带切割器",
       "path": "textures/shared/props/tape/认可_蓝色胶带切割器",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/tape/认可_蓝色胶带切割器.png",
       "spriteFrame": "d854f6ea-f65c-5d0c-9b14-fc896e7eb025@f9941",
       "textureSize": [
         348,
         336
       ],
-      "nativePsdLayer": "母版::props/认可_蓝色胶带切割器",
       "instances": [
         "new-warehouse-083"
       ]
@@ -166,12 +138,12 @@
     {
       "assetKey": "props/认可_红色胶带切割器",
       "path": "textures/shared/props/tape/认可_红色胶带切割器",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/tape/认可_红色胶带切割器.png",
       "spriteFrame": "fb589a00-2c59-5602-af51-8ca1eae7e2d5@f9941",
       "textureSize": [
         360,
         350
       ],
-      "nativePsdLayer": "母版::props/认可_红色胶带切割器",
       "instances": [
         "new-warehouse-084"
       ]
@@ -179,38 +151,25 @@
     {
       "assetKey": "props/认可_绿色胶带切割器",
       "path": "textures/shared/props/tape/认可_绿色胶带切割器",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/tape/认可_绿色胶带切割器.png",
       "spriteFrame": "78678f0a-8daa-5c17-96e9-063aaa524e00@f9941",
       "textureSize": [
         332,
         312
       ],
-      "nativePsdLayer": "母版::props/认可_绿色胶带切割器",
       "instances": [
         "new-warehouse-085"
       ]
     },
     {
-      "assetKey": "props/认可_笔筒含笔",
-      "path": "textures/shared/props/badge/认可_笔筒含笔",
-      "spriteFrame": "00db16b4-da8a-5ba0-b4be-0e0ad9bf766a@f9941",
-      "textureSize": [
-        236,
-        388
-      ],
-      "nativePsdLayer": "母版::props/认可_笔筒含笔",
-      "instances": [
-        "new-warehouse-086"
-      ]
-    },
-    {
       "assetKey": "props/原图_049_左架蓝色手套",
       "path": "textures/shared/props/glove/原图_049_左架蓝色手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_049_左架蓝色手套.png",
       "spriteFrame": "2169f404-9d2b-5f8f-ac0e-90749042db2a@f9941",
       "textureSize": [
         294,
         270
       ],
-      "nativePsdLayer": "母版::props/原图_049_左架蓝色手套",
       "instances": [
         "new-warehouse-049"
       ]
@@ -218,12 +177,12 @@
     {
       "assetKey": "props/原图_069_后架灰色钥匙串",
       "path": "textures/shared/props/key/原图_069_后架灰色钥匙串",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/key/原图_069_后架灰色钥匙串.png",
       "spriteFrame": "799cd840-16de-5afb-bd4b-05eb0f83ed16@f9941",
       "textureSize": [
         179,
         273
       ],
-      "nativePsdLayer": "母版::props/原图_069_后架灰色钥匙串",
       "instances": [
         "new-warehouse-069"
       ]
@@ -231,12 +190,12 @@
     {
       "assetKey": "props/原图_051_后架中下灰色手套",
       "path": "textures/shared/props/glove/原图_051_后架中下灰色手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_051_后架中下灰色手套.png",
       "spriteFrame": "e5f00775-9134-5bc0-885f-937b87ef1dd2@f9941",
       "textureSize": [
         241,
         203
       ],
-      "nativePsdLayer": "母版::props/原图_051_后架中下灰色手套",
       "instances": [
         "new-warehouse-051"
       ]
@@ -244,12 +203,12 @@
     {
       "assetKey": "props/原图_052_左架底层浅蓝手套",
       "path": "textures/shared/props/glove/原图_052_左架底层浅蓝手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_052_左架底层浅蓝手套.png",
       "spriteFrame": "a02b868a-025a-5f64-ad28-5ab2dd0b1cc8@f9941",
       "textureSize": [
         294,
         261
       ],
-      "nativePsdLayer": "母版::props/原图_052_左架底层浅蓝手套",
       "instances": [
         "new-warehouse-052"
       ]
@@ -257,12 +216,12 @@
     {
       "assetKey": "props/原图_055_桌面黑红手套",
       "path": "textures/shared/props/glove/原图_055_桌面黑红手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_055_桌面黑红手套.png",
       "spriteFrame": "12bc531b-5f76-5fa4-bdbb-d24e89858678@f9941",
       "textureSize": [
         323,
         239
       ],
-      "nativePsdLayer": "母版::props/原图_055_桌面黑红手套",
       "instances": [
         "new-warehouse-055"
       ]
@@ -270,12 +229,12 @@
     {
       "assetKey": "props/原图_056_桌面黄色手套",
       "path": "textures/shared/props/glove/原图_056_桌面黄色手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_056_桌面黄色手套.png",
       "spriteFrame": "6b970cc0-2743-54d7-81c8-40a0b950a2cd@f9941",
       "textureSize": [
         322,
         245
       ],
-      "nativePsdLayer": "母版::props/原图_056_桌面黄色手套",
       "instances": [
         "new-warehouse-056"
       ]
@@ -283,12 +242,12 @@
     {
       "assetKey": "props/原图_057_桌面蓝色手套",
       "path": "textures/shared/props/glove/原图_057_桌面蓝色手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_057_桌面蓝色手套.png",
       "spriteFrame": "bb6a4ed5-0ce4-5caa-9b0c-b23f7d63054a@f9941",
       "textureSize": [
         323,
         262
       ],
-      "nativePsdLayer": "母版::props/原图_057_桌面蓝色手套",
       "instances": [
         "new-warehouse-057"
       ]
@@ -296,12 +255,12 @@
     {
       "assetKey": "props/原图_058_右地面荧光工装手套",
       "path": "textures/shared/props/glove/原图_058_右地面荧光工装手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_058_右地面荧光工装手套.png",
       "spriteFrame": "5949758f-fca7-51a5-85c9-f82235499473@f9941",
       "textureSize": [
         331,
         218
       ],
-      "nativePsdLayer": "母版::props/原图_058_右地面荧光工装手套",
       "instances": [
         "new-warehouse-058"
       ]
@@ -309,12 +268,12 @@
     {
       "assetKey": "props/认可_警示胶带",
       "path": "textures/shared/props/tape/认可_警示胶带",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/tape/认可_警示胶带.png",
       "spriteFrame": "d9b97be0-2c10-58da-b50f-e679a2028cb3@f9941",
       "textureSize": [
         590,
         534
       ],
-      "nativePsdLayer": "母版::props/认可_警示胶带",
       "instances": [
         "new-warehouse-078"
       ]
@@ -322,12 +281,12 @@
     {
       "assetKey": "props/原图_059_桌下黄色工作手套",
       "path": "textures/shared/props/glove/原图_059_桌下黄色工作手套",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/glove/原图_059_桌下黄色工作手套.png",
       "spriteFrame": "642f4473-39b9-56a0-a898-cb87d1b8b136@f9941",
       "textureSize": [
         319,
         338
       ],
-      "nativePsdLayer": "母版::props/原图_059_桌下黄色工作手套",
       "instances": [
         "new-warehouse-059"
       ]
@@ -335,38 +294,25 @@
     {
       "assetKey": "props/修复_后架绿色绳工牌",
       "path": "textures/shared/props/badge/修复_后架绿色绳工牌",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/badge/修复_后架绿色绳工牌.png",
       "spriteFrame": "78c7e8e7-8a2d-5dfd-a38b-d2f2dfe4aa5f@f9941",
       "textureSize": [
         215,
         390
       ],
-      "nativePsdLayer": "母版::props/修复_后架绿色绳工牌",
       "instances": [
         "new-warehouse-060"
       ]
     },
     {
-      "assetKey": "props/修复_左架蓝绳灰工牌",
-      "path": "textures/shared/props/badge/修复_左架蓝绳灰工牌",
-      "spriteFrame": "e1cad89c-1588-5d05-a030-6e870c890b6b@f9941",
-      "textureSize": [
-        232,
-        394
-      ],
-      "nativePsdLayer": "母版::props/修复_左架蓝绳灰工牌",
-      "instances": [
-        "new-warehouse-061"
-      ]
-    },
-    {
       "assetKey": "props/修复_左架橙色工牌",
       "path": "textures/shared/props/badge/修复_左架橙色工牌",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/badge/修复_左架橙色工牌.png",
       "spriteFrame": "4164be77-94ce-5c70-bfbb-1b77495d0562@f9941",
       "textureSize": [
         179,
         331
       ],
-      "nativePsdLayer": "母版::props/修复_左架橙色工牌",
       "instances": [
         "new-warehouse-062"
       ]
@@ -374,12 +320,12 @@
     {
       "assetKey": "props/修复_桌面蓝绳工牌",
       "path": "textures/shared/props/badge/修复_桌面蓝绳工牌",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/badge/修复_桌面蓝绳工牌.png",
       "spriteFrame": "428e7630-1b86-5a79-b915-30e99b5489bb@f9941",
       "textureSize": [
         376,
         381
       ],
-      "nativePsdLayer": "母版::props/修复_桌面蓝绳工牌",
       "instances": [
         "new-warehouse-065"
       ]
@@ -387,12 +333,12 @@
     {
       "assetKey": "props/原图_070_桌面纸箱棕套钥匙",
       "path": "textures/shared/props/key/原图_070_桌面纸箱棕套钥匙",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/key/原图_070_桌面纸箱棕套钥匙.png",
       "spriteFrame": "0aecb38a-eaee-5718-ad9d-a7e2d9a0090c@f9941",
       "textureSize": [
         286,
         281
       ],
-      "nativePsdLayer": "母版::props/原图_070_桌面纸箱棕套钥匙",
       "instances": [
         "new-warehouse-070"
       ]
@@ -400,12 +346,12 @@
     {
       "assetKey": "props/原图_071_桌面邮政箱钥匙",
       "path": "textures/shared/props/key/原图_071_桌面邮政箱钥匙",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/key/原图_071_桌面邮政箱钥匙.png",
       "spriteFrame": "15c30e7a-bce5-516d-8e54-bda67ddc8fd1@f9941",
       "textureSize": [
         250,
         192
       ],
-      "nativePsdLayer": "母版::props/原图_071_桌面邮政箱钥匙",
       "instances": [
         "new-warehouse-071"
       ]
@@ -413,12 +359,12 @@
     {
       "assetKey": "props/原图_072_桌面前橙带钥匙",
       "path": "textures/shared/props/key/原图_072_桌面前橙带钥匙",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/key/原图_072_桌面前橙带钥匙.png",
       "spriteFrame": "66db82ef-810c-5c6e-a98e-7f965dc8f2c8@f9941",
       "textureSize": [
         384,
         271
       ],
-      "nativePsdLayer": "母版::props/原图_072_桌面前橙带钥匙",
       "instances": [
         "new-warehouse-072"
       ]
@@ -426,12 +372,12 @@
     {
       "assetKey": "props/原图_073_左地面绿绳钥匙",
       "path": "textures/shared/props/key/原图_073_左地面绿绳钥匙",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/key/原图_073_左地面绿绳钥匙.png",
       "spriteFrame": "c6476fa2-d5fc-510b-8bdf-71ec7cf1575e@f9941",
       "textureSize": [
         406,
         269
       ],
-      "nativePsdLayer": "母版::props/原图_073_左地面绿绳钥匙",
       "instances": [
         "new-warehouse-073"
       ]
@@ -439,12 +385,12 @@
     {
       "assetKey": "props/认可_米色胶带",
       "path": "textures/shared/props/tape/认可_米色胶带",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/tape/认可_米色胶带.png",
       "spriteFrame": "8a04d973-4680-5996-ad93-513eed7baf24@f9941",
       "textureSize": [
         589,
         532
       ],
-      "nativePsdLayer": "母版::props/认可_米色胶带",
       "instances": [
         "new-warehouse-074",
         "new-warehouse-080"
@@ -453,12 +399,12 @@
     {
       "assetKey": "props/修复_桌面伸缩灰工牌",
       "path": "textures/shared/props/badge/修复_桌面伸缩灰工牌",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/badge/修复_桌面伸缩灰工牌.png",
       "spriteFrame": "686e9ddb-e594-53b7-a564-9ee84c0488ad@f9941",
       "textureSize": [
         328,
         394
       ],
-      "nativePsdLayer": "母版::props/修复_桌面伸缩灰工牌",
       "instances": [
         "new-warehouse-066"
       ]
@@ -466,79 +412,14 @@
     {
       "assetKey": "props/认可_银色胶带",
       "path": "textures/shared/props/tape/认可_银色胶带",
+      "file": "assets/bundles/LevelPart/level-warehouse/textures/shared/props/tape/认可_银色胶带.png",
       "spriteFrame": "e00b7581-6ca0-5132-959e-f7bd7a61c74c@f9941",
       "textureSize": [
         593,
         532
       ],
-      "nativePsdLayer": "母版::props/认可_银色胶带",
       "instances": [
         "new-warehouse-079"
-      ]
-    },
-    {
-      "assetKey": "props/原图_033_左架顶层白色笔",
-      "path": "textures/shared/props/marker/原图_033_左架顶层白色笔",
-      "spriteFrame": "bb1b77a8-d7ca-5088-b249-ab5e8f87963f@f9941",
-      "textureSize": [
-        188,
-        102
-      ],
-      "nativePsdLayer": "母版::props/原图_033_左架顶层白色笔",
-      "instances": [
-        "new-warehouse-033"
-      ]
-    },
-    {
-      "assetKey": "props/原图_042_桌面后箱红帽笔",
-      "path": "textures/shared/props/marker/原图_042_桌面后箱红帽笔",
-      "spriteFrame": "b4e30de9-68bf-5fea-9827-ad4a61bf645c@f9941",
-      "textureSize": [
-        210,
-        90
-      ],
-      "nativePsdLayer": "母版::props/原图_042_桌面后箱红帽笔",
-      "instances": [
-        "new-warehouse-042"
-      ]
-    },
-    {
-      "assetKey": "props/原图_043_桌面右箱粉红帽笔",
-      "path": "textures/shared/props/marker/原图_043_桌面右箱粉红帽笔",
-      "spriteFrame": "6b74c45b-b0f2-5f9d-a793-116f93ae5ce0@f9941",
-      "textureSize": [
-        195,
-        88
-      ],
-      "nativePsdLayer": "母版::props/原图_043_桌面右箱粉红帽笔",
-      "instances": [
-        "new-warehouse-043"
-      ]
-    },
-    {
-      "assetKey": "props/原图_045_桌面前黄色笔",
-      "path": "textures/shared/props/marker/原图_045_桌面前黄色笔",
-      "spriteFrame": "a3d7c2d6-6367-5f07-ba64-aada8b1d8fd3@f9941",
-      "textureSize": [
-        206,
-        108
-      ],
-      "nativePsdLayer": "母版::props/原图_045_桌面前黄色笔",
-      "instances": [
-        "new-warehouse-045"
-      ]
-    },
-    {
-      "assetKey": "props/原图_046_桌面右前黑帽白笔",
-      "path": "textures/shared/props/marker/原图_046_桌面右前黑帽白笔",
-      "spriteFrame": "68568883-adbb-5254-9ece-c71ef78d2a7e@f9941",
-      "textureSize": [
-        198,
-        122
-      ],
-      "nativePsdLayer": "母版::props/原图_046_桌面右前黑帽白笔",
-      "instances": [
-        "new-warehouse-046"
       ]
     }
   ],
@@ -549,125 +430,34 @@
       "assetKey": "backgrounds/空房背景",
       "role": "background",
       "kind": null,
-      "box": [
-        0,
-        0,
-        1254,
-        1254
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0,
-          0,
-          0,
-          0.999203,
-          0.999203,
-          0.999203,
-          0.999203,
-          0
-        ]
-      ]
-    },
-    {
-      "id": "new-warehouse-002",
-      "name": "后架顶层大纸箱",
-      "assetKey": "props/认可_封口纸箱",
-      "role": "item",
-      "kind": "carton",
-      "box": [
-        780.5097252747253,
-        1060.786,
-        113.45054945054945,
-        115.99999999999999
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.603933,
-          0,
-          0.575843,
-          0.008242,
-          0.224719,
-          0.181319,
-          0.219101,
-          0.186813,
-          0.148876,
-          0.21978,
-          0.123596,
-          0.236264,
-          0.011236,
-          0.291209,
-          0,
-          0.304945,
-          0,
-          0.766484,
-          0.011236,
-          0.78022,
-          0.067416,
-          0.813187,
-          0.092697,
-          0.824176,
-          0.146067,
-          0.857143,
-          0.171348,
-          0.868132,
-          0.230337,
-          0.903846,
-          0.401685,
-          0.997253,
-          0.426966,
-          0.991758,
-          0.466292,
-          0.967033,
-          0.525281,
-          0.93956,
-          0.539326,
-          0.928571,
-          0.713483,
-          0.837912,
-          0.733146,
-          0.824176,
-          0.775281,
-          0.804945,
-          0.800562,
-          0.788462,
-          0.929775,
-          0.722527,
-          0.991573,
-          0.686813,
-          0.997191,
-          0.673077,
-          0.997191,
-          0.21978,
-          0.994382,
-          0.211538,
-          0.974719,
-          0.195055,
-          0.898876,
-          0.156593,
-          0.884831,
-          0.145604,
-          0.817416,
-          0.112637,
-          0.797753,
-          0.098901,
-          0.724719,
-          0.063187,
-          0.646067,
-          0.019231
-        ]
-      ]
+      "nodeIndex": 3,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 777,
+        "height": 1254
+      },
+      "parent": {
+        "__id__": 2
+      }
     },
     {
       "id": "new-warehouse-054",
@@ -675,18 +465,34 @@
       "assetKey": "props/原图_054_桌面防割手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        498.3974358974359,
-        715.025641025641,
-        106.2051282051282,
-        77.94871794871796
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 15,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -59.771000000000015,
+        "y": -130.75199999999995,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 106.2051282051282,
+        "height": 77.94871794871796
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.981651,
@@ -868,18 +674,34 @@
       "assetKey": "props/认可_封口纸箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        294.4558736263736,
-        1038.1902078651685,
-        78.82425274725274,
-        80.59558426966292
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 23,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -293.132,
+        "y": -451.488,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 78.82425274725274,
+        "height": 80.59558426966292
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.603933,
@@ -963,18 +785,34 @@
       "assetKey": "props/认可_封口纸箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        594.6042912087912,
-        437.1571966292135,
-        128.79141758241758,
-        131.68560674157303
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 31,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 32,
+        "y": 124,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 128.79141758241758,
+        "height": 131.68560674157303
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.603933,
@@ -1058,18 +896,34 @@
       "assetKey": "props/认可_黄色封口箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        620.3313609467456,
-        423.75699999999995,
-        66.33727810650888,
-        74
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 39,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 26.5,
+        "y": 166.24300000000005,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 66.33727810650888,
+        "height": 74
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.518152,
@@ -1165,18 +1019,34 @@
       "assetKey": "props/认可_封口纸箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        556.2197802197802,
-        607.66,
-        108.56043956043958,
-        111.00000000000001
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 47,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -16.5,
+        "y": -36.15999999999997,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 108.56043956043958,
+        "height": 111.00000000000001
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.603933,
@@ -1255,106 +1125,39 @@
       ]
     },
     {
-      "id": "new-warehouse-021",
-      "name": "桌面右后纸箱",
-      "assetKey": "props/认可_扁长包裹",
-      "role": "item",
-      "kind": "carton",
-      "box": [
-        926.1699148264984,
-        711,
-        126.73817034700316,
-        93
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.997685,
-          0.214511,
-          0.988426,
-          0.198738,
-          0.972222,
-          0.189274,
-          0.960648,
-          0.176656,
-          0.939815,
-          0.164038,
-          0.900463,
-          0.129338,
-          0.87963,
-          0.116719,
-          0.733796,
-          0.003155,
-          0.717593,
-          0.003155,
-          0.009259,
-          0.498423,
-          0.00463,
-          0.504732,
-          0,
-          0.523659,
-          0,
-          0.760252,
-          0.002315,
-          0.772871,
-          0.009259,
-          0.782334,
-          0.039352,
-          0.804416,
-          0.050926,
-          0.817035,
-          0.076389,
-          0.832808,
-          0.104167,
-          0.858044,
-          0.206019,
-          0.933754,
-          0.280093,
-          0.993691,
-          0.296296,
-          0.993691,
-          0.377315,
-          0.936909,
-          0.381944,
-          0.930599,
-          0.423611,
-          0.905363,
-          0.453704,
-          0.880126,
-          0.520833,
-          0.835962,
-          0.525463,
-          0.829653,
-          0.988426,
-          0.511041,
-          0.997685,
-          0.495268
-        ]
-      ]
-    },
-    {
       "id": "new-warehouse-022",
       "name": "桌面邮政花箱",
       "assetKey": "props/认可_邮政花箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        579.4680232558139,
-        705,
-        139.0639534883721,
-        119
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 55,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 22,
+        "y": -137.5,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 139.0639534883721,
+        "height": 119
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.58209,
@@ -1476,18 +1279,34 @@
       "assetKey": "props/认可_封口纸箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        333.9362802197802,
-        1015.9407471910112,
-        131.23343956043956,
-        134.1825056179775
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 63,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -227.447,
+        "y": -456.032,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 131.23343956043956,
+        "height": 134.1825056179775
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.603933,
@@ -1568,250 +1387,123 @@
     {
       "id": "new-warehouse-024",
       "name": "桌下左纸箱",
-      "assetKey": "props/认可_封口纸箱",
+      "assetKey": "props/认可_黄色封口箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        354.756,
-        972.704404494382,
-        100,
-        102.24719101123597
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 71,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -222.244,
+        "y": -396.828,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 100,
+        "height": 102.24719101123597
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
-          0.603933,
+          0.518152,
+          0.002959,
+          0.485149,
+          0.005917,
+          0.432343,
+          0.035503,
+          0.343234,
+          0.076923,
+          0.326733,
+          0.088757,
+          0.293729,
+          0.100592,
+          0.231023,
+          0.136095,
+          0.194719,
+          0.150888,
+          0.125413,
+          0.189349,
+          0.026403,
+          0.236686,
+          0.0033,
+          0.254438,
           0,
-          0.575843,
-          0.008242,
-          0.224719,
-          0.181319,
-          0.219101,
-          0.186813,
-          0.148876,
-          0.21978,
-          0.123596,
-          0.236264,
-          0.011236,
-          0.291209,
+          0.263314,
           0,
-          0.304945,
-          0,
-          0.766484,
-          0.011236,
-          0.78022,
-          0.067416,
-          0.813187,
-          0.092697,
-          0.824176,
-          0.146067,
-          0.857143,
-          0.171348,
-          0.868132,
-          0.230337,
-          0.903846,
-          0.401685,
-          0.997253,
-          0.426966,
-          0.991758,
-          0.466292,
-          0.967033,
-          0.525281,
-          0.93956,
-          0.539326,
-          0.928571,
-          0.713483,
-          0.837912,
-          0.733146,
-          0.824176,
-          0.775281,
-          0.804945,
-          0.800562,
-          0.788462,
-          0.929775,
-          0.722527,
-          0.991573,
-          0.686813,
-          0.997191,
-          0.673077,
-          0.997191,
-          0.21978,
-          0.994382,
-          0.211538,
-          0.974719,
-          0.195055,
-          0.898876,
-          0.156593,
-          0.884831,
-          0.145604,
-          0.817416,
-          0.112637,
-          0.797753,
-          0.098901,
-          0.724719,
-          0.063187,
-          0.646067,
-          0.019231
-        ]
-      ]
-    },
-    {
-      "id": "new-warehouse-028",
-      "name": "左地面开口纸箱",
-      "assetKey": "props/认可_空开口纸箱",
-      "role": "item",
-      "kind": "carton",
-      "box": [
-        55,
-        868.1056301369862,
-        197,
-        191.6027397260274
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.63242,
-          0,
-          0.621005,
-          0.002347,
-          0.60274,
-          0.039906,
-          0.586758,
-          0.065728,
-          0.584475,
-          0.075117,
-          0.541096,
-          0.15493,
-          0.479452,
-          0.061033,
-          0.461187,
-          0.028169,
-          0.454338,
-          0.021127,
-          0.442922,
-          0.021127,
-          0.303653,
-          0.089202,
-          0.299087,
-          0.089202,
-          0.16895,
-          0.15493,
-          0.164384,
-          0.15493,
-          0.121005,
-          0.178404,
-          0.116438,
-          0.178404,
-          0.111872,
-          0.183099,
-          0.093607,
-          0.190141,
-          0.052511,
-          0.213615,
-          0.052511,
-          0.225352,
-          0.107306,
-          0.305164,
-          0.139269,
-          0.359155,
-          0.13242,
-          0.361502,
-          0.002283,
-          0.488263,
-          0.002283,
-          0.502347,
-          0.009132,
-          0.50939,
-          0.073059,
-          0.546948,
-          0.086758,
-          0.558685,
-          0.107306,
-          0.568075,
-          0.114155,
-          0.575117,
-          0.114155,
-          0.793427,
-          0.116438,
-          0.802817,
-          0.123288,
-          0.809859,
-          0.166667,
-          0.833333,
-          0.189498,
-          0.849765,
-          0.221461,
-          0.866197,
-          0.276256,
-          0.901408,
-          0.292237,
-          0.908451,
-          0.440639,
-          0.997653,
-          0.456621,
-          0.997653,
-          0.47032,
-          0.99061,
-          0.481735,
-          0.981221,
-          0.502283,
-          0.971831,
-          0.609589,
-          0.906103,
-          0.641553,
-          0.889671,
-          0.673516,
-          0.868545,
-          0.689498,
-          0.861502,
-          0.883562,
-          0.746479,
-          0.892694,
-          0.734742,
-          0.892694,
-          0.511737,
-          0.986301,
-          0.460094,
-          0.997717,
-          0.448357,
-          0.997717,
-          0.438967,
-          0.979452,
-          0.420188,
-          0.961187,
-          0.408451,
-          0.942922,
-          0.389671,
-          0.874429,
-          0.333333,
-          0.881279,
-          0.319249,
-          0.97032,
-          0.185446,
-          0.97032,
-          0.173709,
-          0.956621,
-          0.164319,
-          0.924658,
-          0.150235,
-          0.915525,
-          0.143192,
-          0.783105,
-          0.075117,
-          0.778539,
-          0.075117,
-          0.646119,
-          0.004695
+          0.736686,
+          0.006601,
+          0.751479,
+          0.089109,
+          0.795858,
+          0.125413,
+          0.810651,
+          0.188119,
+          0.846154,
+          0.231023,
+          0.863905,
+          0.247525,
+          0.87574,
+          0.448845,
+          0.973373,
+          0.471947,
+          0.988166,
+          0.49835,
+          0.997041,
+          0.521452,
+          0.991124,
+          0.745875,
+          0.863905,
+          0.805281,
+          0.83432,
+          0.841584,
+          0.810651,
+          0.90099,
+          0.781065,
+          0.937294,
+          0.757396,
+          0.983498,
+          0.733728,
+          0.993399,
+          0.718935,
+          0.993399,
+          0.242604,
+          0.990099,
+          0.236686,
+          0.970297,
+          0.221893,
+          0.933993,
+          0.207101,
+          0.910891,
+          0.192308,
+          0.884488,
+          0.183432,
+          0.861386,
+          0.168639,
+          0.782178,
+          0.133136,
+          0.729373,
+          0.10355,
+          0.673267,
+          0.079882,
+          0.643564,
+          0.06213,
+          0.587459,
+          0.038462
         ]
       ]
     },
@@ -1821,18 +1513,34 @@
       "assetKey": "props/认可_封口纸箱",
       "role": "item",
       "kind": "carton",
-      "box": [
-        976.9010989010989,
-        983,
-        169.1978021978022,
-        173
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 79,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 267.672,
+        "y": -415.358,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 169.1978021978022,
+        "height": 173
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.603933,
@@ -1916,18 +1624,34 @@
       "assetKey": "props/认可_灰色包装盒",
       "role": "item",
       "kind": "carton",
-      "box": [
-        343.525,
-        591.5005181058496,
-        122.46199999999999,
-        116.6629637883008
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 87,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -222.244,
+        "y": -22.831999999999994,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 122.46199999999999,
+        "height": 116.6629637883008
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.610028,
@@ -2033,18 +1757,34 @@
       "assetKey": "props/认可_气泡膜卷",
       "role": "item",
       "kind": "tape",
-      "box": [
-        422.55357142857144,
-        1074.3029999999999,
-        50.89285714285714,
-        75
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 95,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -179,
+        "y": -484.803,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 50.89285714285714,
+        "height": 75
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.287449,
@@ -2238,18 +1978,34 @@
       "assetKey": "props/认可_蓝色胶带切割器",
       "role": "item",
       "kind": "tape",
-      "box": [
-        314.64842857142855,
-        764.5,
-        90.10714285714286,
-        87.00000000000001
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 103,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -143.468,
+        "y": -92.92499999999995,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 90.10714285714286,
+        "height": 87.00000000000001
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.686782,
@@ -2367,18 +2123,34 @@
       "assetKey": "props/认可_红色胶带切割器",
       "role": "item",
       "kind": "tape",
-      "box": [
-        712.114285714286,
-        721,
-        99.77142857142857,
-        97
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 111,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 157.76300000000003,
+        "y": -129.76999999999998,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 99.77142857142857,
+        "height": 97
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.605556,
@@ -2534,18 +2306,34 @@
       "assetKey": "props/认可_绿色胶带切割器",
       "role": "item",
       "kind": "tape",
-      "box": [
-        973.3226153846153,
-        488.168,
-        70.23076923076923,
-        66
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 119,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -239.562,
+        "y": -146.50900000000001,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 70.23076923076923,
+        "height": 66
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.861446,
@@ -2688,218 +2476,39 @@
       ]
     },
     {
-      "id": "new-warehouse-086",
-      "name": "右柜笔筒含笔",
-      "assetKey": "props/认可_笔筒含笔",
-      "role": "item",
-      "kind": "badge",
-      "box": [
-        817.9611134020619,
-        702.917,
-        53.52577319587629,
-        88
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.495763,
-          0,
-          0.491525,
-          0.002577,
-          0.466102,
-          0.002577,
-          0.432203,
-          0.010309,
-          0.398305,
-          0.030928,
-          0.389831,
-          0.041237,
-          0.381356,
-          0.149485,
-          0.377119,
-          0.152062,
-          0.377119,
-          0.175258,
-          0.372881,
-          0.177835,
-          0.377119,
-          0.180412,
-          0.364407,
-          0.185567,
-          0.330508,
-          0.188144,
-          0.322034,
-          0.18299,
-          0.309322,
-          0.14433,
-          0.292373,
-          0.115979,
-          0.271186,
-          0.061856,
-          0.237288,
-          0.041237,
-          0.186441,
-          0.03866,
-          0.127119,
-          0.046392,
-          0.080508,
-          0.059278,
-          0.067797,
-          0.06701,
-          0.025424,
-          0.07732,
-          0.004237,
-          0.090206,
-          0.004237,
-          0.110825,
-          0.033898,
-          0.164948,
-          0.072034,
-          0.260309,
-          0.021186,
-          0.293814,
-          0,
-          0.32732,
-          0,
-          0.363402,
-          0.008475,
-          0.381443,
-          0.025424,
-          0.399485,
-          0.025424,
-          0.819588,
-          0.008475,
-          0.842784,
-          0.008475,
-          0.873711,
-          0.021186,
-          0.896907,
-          0.067797,
-          0.930412,
-          0.105932,
-          0.945876,
-          0.177966,
-          0.966495,
-          0.258475,
-          0.981959,
-          0.347458,
-          0.989691,
-          0.351695,
-          0.992268,
-          0.529661,
-          0.997423,
-          0.533898,
-          0.994845,
-          0.597458,
-          0.994845,
-          0.601695,
-          0.992268,
-          0.631356,
-          0.992268,
-          0.635593,
-          0.989691,
-          0.711864,
-          0.984536,
-          0.762712,
-          0.976804,
-          0.84322,
-          0.958763,
-          0.919492,
-          0.93299,
-          0.961864,
-          0.907216,
-          0.983051,
-          0.881443,
-          0.987288,
-          0.842784,
-          0.983051,
-          0.832474,
-          0.970339,
-          0.822165,
-          0.970339,
-          0.399485,
-          0.987288,
-          0.381443,
-          0.995763,
-          0.363402,
-          0.995763,
-          0.329897,
-          0.987288,
-          0.309278,
-          0.974576,
-          0.293814,
-          0.915254,
-          0.257732,
-          0.995763,
-          0.110825,
-          0.983051,
-          0.090206,
-          0.957627,
-          0.074742,
-          0.919492,
-          0.061856,
-          0.868644,
-          0.051546,
-          0.800847,
-          0.051546,
-          0.788136,
-          0.054124,
-          0.766949,
-          0.064433,
-          0.758475,
-          0.074742,
-          0.70339,
-          0.188144,
-          0.682203,
-          0.190722,
-          0.639831,
-          0.185567,
-          0.631356,
-          0.180412,
-          0.635593,
-          0.177835,
-          0.635593,
-          0.149485,
-          0.639831,
-          0.146907,
-          0.648305,
-          0.059278,
-          0.652542,
-          0.056701,
-          0.648305,
-          0.033505,
-          0.627119,
-          0.018041,
-          0.605932,
-          0.010309,
-          0.563559,
-          0.002577
-        ]
-      ]
-    },
-    {
       "id": "new-warehouse-049",
       "name": "左架蓝色手套",
       "assetKey": "props/原图_049_左架蓝色手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        1033.9744545454546,
-        982.8660909090908,
-        94.6590909090909,
-        86.93181818181817
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 127,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 279.13300000000004,
+        "y": -385.019,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 94.6590909090909,
+        "height": 86.93181818181817
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.568027,
@@ -3101,18 +2710,34 @@
       "assetKey": "props/原图_069_后架灰色钥匙串",
       "role": "item",
       "kind": "key",
-      "box": [
-        853.1779942196532,
-        776.9862369942197,
-        45.52601156069364,
-        69.43352601156069
-      ],
-      "rotationDegrees": -62.667,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 135,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 248.94100000000003,
+        "y": -184.70299999999997,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": -0.5200186125673875,
+        "w": 0.8541549289113125
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 45.52601156069364,
+        "height": 69.43352601156069
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.73743,
@@ -3358,18 +2983,34 @@
       "assetKey": "props/原图_051_后架中下灰色手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        565.0338172588832,
-        956.3398554690027,
-        97.0883654822335,
-        89.56228906199443
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 143,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 13.826000000000022,
+        "y": -340.238,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 97.0883654822335,
+        "height": 89.56228906199443
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.033195,
@@ -3525,18 +3166,34 @@
       "assetKey": "props/原图_052_左架底层浅蓝手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        376.0897647058824,
-        976.8131176470589,
-        88.77647058823528,
-        78.81176470588235
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 151,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -206.522,
+        "y": -389.219,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 88.77647058823528,
+        "height": 78.81176470588235
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.027211,
@@ -3722,18 +3379,34 @@
       "assetKey": "props/原图_055_桌面黑红手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        345.87588841201716,
-        837.3184592274679,
-        105.35622317596567,
-        77.95708154506437
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 159,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -214.812,
+        "y": -235.97900000000004,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 105.35622317596567,
+        "height": 77.95708154506437
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.981424,
@@ -3917,18 +3590,34 @@
       "assetKey": "props/原图_056_桌面黄色手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        510.2763849372385,
-        791.3702928870293,
-        121.25523012552301,
-        92.25941422594141
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 167,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -47.53199999999998,
+        "y": -215.97400000000005,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 121.25523012552301,
+        "height": 92.25941422594141
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.018634,
@@ -4112,18 +3801,34 @@
       "assetKey": "props/原图_057_桌面蓝色手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        807.189453125,
-        777.62890625,
-        147.62109375,
-        119.7421875
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 175,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 254,
+        "y": -210.5,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 147.62109375,
+        "height": 119.7421875
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.095975,
@@ -4323,18 +4028,34 @@
       "assetKey": "props/原图_058_右地面荧光工装手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        1016.5091886792454,
-        984.9474716981133,
-        129.58962264150944,
-        85.34905660377359
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 183,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 271.418,
+        "y": -371.533,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 129.58962264150944,
+        "height": 85.34905660377359
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.009063,
@@ -4508,18 +4229,34 @@
       "assetKey": "props/认可_警示胶带",
       "role": "item",
       "kind": "tape",
-      "box": [
-        884.463,
-        683.8005762711864,
-        69,
-        62.45084745762712
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 191,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 291.96299999999997,
+        "y": -88.02599999999995,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 69,
+        "height": 62.45084745762712
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.057627,
@@ -4677,18 +4414,34 @@
       "assetKey": "props/原图_059_桌下黄色工作手套",
       "role": "item",
       "kind": "glove",
-      "box": [
-        668.7499277108434,
-        986.5878795180722,
-        109.53614457831326,
-        116.06024096385542
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 199,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 81.09300000000002,
+        "y": -411.19,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 109.53614457831326,
+        "height": 116.06024096385542
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.755486,
@@ -4928,18 +4681,34 @@
       "assetKey": "props/修复_后架绿色绳工牌",
       "role": "item",
       "kind": "badge",
-      "box": [
-        670.2081722488037,
-        442.0021961722488,
-        57.60765550239235,
-        104.49760765550239
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 209,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 72.012,
+        "y": 124,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 57.60765550239235,
+        "height": 104.49760765550239
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.2,
@@ -5118,200 +4887,39 @@
       ]
     },
     {
-      "id": "new-warehouse-061",
-      "name": "左架蓝绳灰工牌",
-      "assetKey": "props/修复_左架蓝绳灰工牌",
-      "role": "item",
-      "kind": "badge",
-      "box": [
-        768.693424778761,
-        1058.1438938053097,
-        76.99115044247787,
-        130.75221238938053
-      ],
-      "rotationDegrees": -16.804,
-      "nodeScale": [
-        -1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.172414,
-          0.010152,
-          0.099138,
-          0.030457,
-          0.068966,
-          0.048223,
-          0.038793,
-          0.073604,
-          0.012931,
-          0.106599,
-          0.017241,
-          0.154822,
-          0.047414,
-          0.190355,
-          0.086207,
-          0.220812,
-          0.172414,
-          0.263959,
-          0.219828,
-          0.281726,
-          0.353448,
-          0.319797,
-          0.37069,
-          0.327411,
-          0.405172,
-          0.335025,
-          0.443966,
-          0.352792,
-          0.469828,
-          0.380711,
-          0.469828,
-          0.398477,
-          0.482759,
-          0.418782,
-          0.482759,
-          0.426396,
-          0.474138,
-          0.431472,
-          0.413793,
-          0.449239,
-          0.362069,
-          0.456853,
-          0.297414,
-          0.472081,
-          0.275862,
-          0.48731,
-          0.267241,
-          0.510152,
-          0.362069,
-          0.959391,
-          0.387931,
-          0.977157,
-          0.409483,
-          0.984772,
-          0.465517,
-          0.98731,
-          0.599138,
-          0.961929,
-          0.612069,
-          0.956853,
-          0.663793,
-          0.949239,
-          0.689655,
-          0.941624,
-          0.702586,
-          0.941624,
-          0.784483,
-          0.923858,
-          0.797414,
-          0.923858,
-          0.810345,
-          0.918782,
-          0.952586,
-          0.890863,
-          0.974138,
-          0.875635,
-          0.982759,
-          0.862944,
-          0.982759,
-          0.824873,
-          0.978448,
-          0.822335,
-          0.978448,
-          0.791878,
-          0.974138,
-          0.78934,
-          0.969828,
-          0.733503,
-          0.965517,
-          0.730964,
-          0.965517,
-          0.708122,
-          0.961207,
-          0.705584,
-          0.961207,
-          0.682741,
-          0.956897,
-          0.680203,
-          0.956897,
-          0.654822,
-          0.948276,
-          0.629442,
-          0.931034,
-          0.482234,
-          0.926724,
-          0.479695,
-          0.922414,
-          0.446701,
-          0.909483,
-          0.428934,
-          0.892241,
-          0.418782,
-          0.857759,
-          0.411168,
-          0.724138,
-          0.411168,
-          0.706897,
-          0.408629,
-          0.689655,
-          0.401015,
-          0.685345,
-          0.383249,
-          0.676724,
-          0.373096,
-          0.689655,
-          0.360406,
-          0.689655,
-          0.34264,
-          0.668103,
-          0.309645,
-          0.642241,
-          0.294416,
-          0.642241,
-          0.286802,
-          0.633621,
-          0.279188,
-          0.625,
-          0.220812,
-          0.603448,
-          0.182741,
-          0.551724,
-          0.129442,
-          0.487069,
-          0.081218,
-          0.439655,
-          0.053299,
-          0.396552,
-          0.035533,
-          0.306034,
-          0.01269,
-          0.262931,
-          0.010152,
-          0.258621,
-          0.007614
-        ]
-      ]
-    },
-    {
       "id": "new-warehouse-062",
       "name": "左架橙色工牌",
       "assetKey": "props/修复_左架橙色工牌",
       "role": "item",
       "kind": "badge",
-      "box": [
-        812.5589479768787,
-        554.1676300578034,
-        51.73410404624278,
-        95.66473988439307
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        -1,
-        1,
-        1
-      ],
+      "nodeIndex": 217,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 210.20600000000002,
+        "y": 10.325000000000045,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 51.73410404624278,
+        "height": 95.66473988439307
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.430168,
@@ -5467,18 +5075,34 @@
       "assetKey": "props/修复_桌面蓝绳工牌",
       "role": "item",
       "kind": "badge",
-      "box": [
-        412.2312432432432,
-        775.2049459459458,
-        119.91351351351352,
-        121.50810810810812
-      ],
-      "rotationDegrees": -3,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 225,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -143.468,
+        "y": -210.31799999999998,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": -0.026176948307873153,
+        "w": 0.9996573249755573
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 119.91351351351352,
+        "height": 121.50810810810812
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.058511,
@@ -5660,18 +5284,34 @@
       "assetKey": "props/原图_070_桌面纸箱棕套钥匙",
       "role": "item",
       "kind": "key",
-      "box": [
-        359.513,
-        587.66,
-        80.08000000000001,
-        78.68
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 233,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -227.447,
+        "y": 0,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 80.08000000000001,
+        "height": 78.68
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.825175,
@@ -5877,18 +5517,34 @@
       "assetKey": "props/原图_071_桌面邮政箱钥匙",
       "role": "item",
       "kind": "key",
-      "box": [
-        623.5860215053764,
-        717.258064516129,
-        61.82795698924731,
-        47.483870967741936
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 241,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 27.5,
+        "y": -114,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 61.82795698924731,
+        "height": 47.483870967741936
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.032,
@@ -6130,18 +5786,34 @@
       "assetKey": "props/原图_072_桌面前橙带钥匙",
       "role": "item",
       "kind": "key",
-      "box": [
-        699.012075471698,
-        882.7301886792453,
-        98.53584905660378,
-        69.53962264150944
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 249,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 121.27999999999997,
+        "y": -278.294,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 98.53584905660378,
+        "height": 69.53962264150944
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.033854,
@@ -6335,18 +6007,34 @@
       "assetKey": "props/原图_073_左地面绿绳钥匙",
       "role": "item",
       "kind": "key",
-      "box": [
-        206.6975,
-        1075.82425,
-        108.605,
-        71.95750000000001
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 257,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 91.53199999999998,
+        "y": -505.199,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 108.605,
+        "height": 71.95750000000001
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.007389,
@@ -6628,18 +6316,34 @@
       "assetKey": "props/认可_米色胶带",
       "role": "item",
       "kind": "tape",
-      "box": [
-        893.4205,
-        673.0003548387097,
-        51.08500000000001,
-        46.14129032258065
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 265,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 291.96299999999997,
+        "y": -69.07100000000003,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 51.08500000000001,
+        "height": 46.14129032258065
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.056027,
@@ -6821,18 +6525,34 @@
       "assetKey": "props/修复_桌面伸缩灰工牌",
       "role": "item",
       "kind": "badge",
-      "box": [
-        621.3172680412372,
-        835.9587731958762,
-        106.51546391752578,
-        127.94845360824743
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 273,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 47.55799999999999,
+        "y": -229.94899999999996,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 106.51546391752578,
+        "height": 127.94845360824743
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.929878,
@@ -7020,18 +6740,34 @@
       "assetKey": "props/认可_银色胶带",
       "role": "item",
       "kind": "tape",
-      "box": [
-        735.189,
-        811.7032040472176,
-        72,
-        64.59359190556492
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 281,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": 135.861,
+        "y": -210.5,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 72,
+        "height": 64.59359190556492
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.05059,
@@ -7203,18 +6939,34 @@
       "assetKey": "props/认可_米色胶带",
       "role": "item",
       "kind": "tape",
-      "box": [
-        467.427,
-        1116.5905161290323,
-        53,
-        47.87096774193549
-      ],
-      "rotationDegrees": 0,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
+      "nodeIndex": 289,
+      "position": {
+        "__type__": "cc.Vec3",
+        "x": -145.744,
+        "y": -520.7819999999999,
+        "z": 0
+      },
+      "nodeScale": {
+        "__type__": "cc.Vec3",
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "__type__": "cc.Quat",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "size": {
+        "__type__": "cc.Size",
+        "width": 53,
+        "height": 47.87096774193549
+      },
+      "parent": {
+        "__id__": 14
+      },
       "shape": [
         [
           0.056027,
@@ -7389,451 +7141,6 @@
           0.135338
         ]
       ]
-    },
-    {
-      "id": "new-warehouse-033",
-      "name": "左架顶层白色笔",
-      "assetKey": "props/原图_033_左架顶层白色笔",
-      "role": "item",
-      "kind": "marker",
-      "box": [
-        423.6586318003158,
-        740.8800236363415,
-        62.19473639936836,
-        33.743952727316874
-      ],
-      "rotationDegrees": -2.1543969213637126,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.973404,
-          0.137255,
-          0.962766,
-          0.098039,
-          0.925532,
-          0.039216,
-          0.909574,
-          0.029412,
-          0.845745,
-          0.039216,
-          0.664894,
-          0.176471,
-          0.537234,
-          0.254902,
-          0.526596,
-          0.27451,
-          0.5,
-          0.284314,
-          0.452128,
-          0.333333,
-          0.420213,
-          0.343137,
-          0.138298,
-          0.568627,
-          0.085106,
-          0.598039,
-          0.042553,
-          0.666667,
-          0.021277,
-          0.735294,
-          0.015957,
-          0.784314,
-          0.026596,
-          0.872549,
-          0.047872,
-          0.921569,
-          0.074468,
-          0.95098,
-          0.132979,
-          0.960784,
-          0.271277,
-          0.862745,
-          0.361702,
-          0.784314,
-          0.388298,
-          0.77451,
-          0.425532,
-          0.735294,
-          0.478723,
-          0.705882,
-          0.515957,
-          0.666667,
-          0.606383,
-          0.607843,
-          0.617021,
-          0.588235,
-          0.643617,
-          0.578431,
-          0.691489,
-          0.529412,
-          0.81383,
-          0.441176,
-          0.851064,
-          0.401961,
-          0.87766,
-          0.392157,
-          0.952128,
-          0.323529,
-          0.978723,
-          0.245098
-        ]
-      ]
-    },
-    {
-      "id": "new-warehouse-042",
-      "name": "桌面后箱红帽笔",
-      "assetKey": "props/原图_042_桌面后箱红帽笔",
-      "role": "item",
-      "kind": "marker",
-      "box": [
-        924.9072913964308,
-        977.7069820270418,
-        83.15541720713856,
-        35.63803594591652
-      ],
-      "rotationDegrees": -1.238225666701652,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.97619,
-          0.166667,
-          0.957143,
-          0.1,
-          0.919048,
-          0.044444,
-          0.890476,
-          0.044444,
-          0.885714,
-          0.033333,
-          0.880952,
-          0.044444,
-          0.847619,
-          0.044444,
-          0.785714,
-          0.088889,
-          0.695238,
-          0.122222,
-          0.490476,
-          0.244444,
-          0.471429,
-          0.244444,
-          0.452381,
-          0.266667,
-          0.319048,
-          0.333333,
-          0.304762,
-          0.355556,
-          0.285714,
-          0.355556,
-          0.228571,
-          0.4,
-          0.17619,
-          0.422222,
-          0.142857,
-          0.455556,
-          0.085714,
-          0.477778,
-          0.042857,
-          0.522222,
-          0.02381,
-          0.588889,
-          0.019048,
-          0.622222,
-          0.02381,
-          0.8,
-          0.052381,
-          0.922222,
-          0.07619,
-          0.955556,
-          0.12381,
-          0.955556,
-          0.128571,
-          0.944444,
-          0.190476,
-          0.933333,
-          0.238095,
-          0.888889,
-          0.338095,
-          0.833333,
-          0.347619,
-          0.811111,
-          0.385714,
-          0.8,
-          0.466667,
-          0.733333,
-          0.514286,
-          0.711111,
-          0.614286,
-          0.633333,
-          0.666667,
-          0.611111,
-          0.77619,
-          0.522222,
-          0.933333,
-          0.422222,
-          0.961905,
-          0.355556,
-          0.97619,
-          0.3,
-          0.980952,
-          0.255556
-        ]
-      ]
-    },
-    {
-      "id": "new-warehouse-043",
-      "name": "桌面右箱粉红帽笔",
-      "assetKey": "props/原图_043_桌面右箱粉红帽笔",
-      "role": "item",
-      "kind": "marker",
-      "box": [
-        966.4970709766262,
-        721.6182063894519,
-        77.8838580467476,
-        35.14758722109635
-      ],
-      "rotationDegrees": 0.18900723590419943,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.025641,
-          0.102273,
-          0.015385,
-          0.181818,
-          0.035897,
-          0.284091,
-          0.14359,
-          0.420455,
-          0.2,
-          0.454545,
-          0.297436,
-          0.545455,
-          0.34359,
-          0.568182,
-          0.369231,
-          0.602273,
-          0.446154,
-          0.659091,
-          0.461538,
-          0.659091,
-          0.476923,
-          0.681818,
-          0.569231,
-          0.75,
-          0.584615,
-          0.75,
-          0.6,
-          0.772727,
-          0.8,
-          0.920455,
-          0.861538,
-          0.954545,
-          0.933333,
-          0.954545,
-          0.958974,
-          0.931818,
-          0.974359,
-          0.886364,
-          0.979487,
-          0.852273,
-          0.974359,
-          0.75,
-          0.917949,
-          0.636364,
-          0.871795,
-          0.602273,
-          0.825641,
-          0.545455,
-          0.338462,
-          0.193182,
-          0.323077,
-          0.193182,
-          0.246154,
-          0.125,
-          0.220513,
-          0.125,
-          0.184615,
-          0.090909,
-          0.164103,
-          0.090909,
-          0.102564,
-          0.045455,
-          0.051282,
-          0.045455
-        ]
-      ]
-    },
-    {
-      "id": "new-warehouse-045",
-      "name": "桌面前黄色笔",
-      "assetKey": "props/原图_045_桌面前黄色笔",
-      "role": "item",
-      "kind": "marker",
-      "box": [
-        519.948693246558,
-        922.7158197603314,
-        83.10261350688396,
-        43.568360479337215
-      ],
-      "rotationDegrees": -1.3231659720424318,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.970874,
-          0.111111,
-          0.917476,
-          0.046296,
-          0.849515,
-          0.027778,
-          0.747573,
-          0.092593,
-          0.728155,
-          0.092593,
-          0.699029,
-          0.12037,
-          0.320388,
-          0.361111,
-          0.296117,
-          0.388889,
-          0.247573,
-          0.416667,
-          0.223301,
-          0.444444,
-          0.048544,
-          0.574074,
-          0.029126,
-          0.62037,
-          0.019417,
-          0.666667,
-          0.019417,
-          0.787037,
-          0.043689,
-          0.888889,
-          0.063107,
-          0.925926,
-          0.097087,
-          0.962963,
-          0.140777,
-          0.962963,
-          0.213592,
-          0.916667,
-          0.31068,
-          0.833333,
-          0.456311,
-          0.731481,
-          0.490291,
-          0.694444,
-          0.529126,
-          0.675926,
-          0.563107,
-          0.638889,
-          0.61165,
-          0.611111,
-          0.684466,
-          0.546296,
-          0.912621,
-          0.37963,
-          0.941748,
-          0.324074,
-          0.956311,
-          0.314815,
-          0.975728,
-          0.25,
-          0.980583,
-          0.166667
-        ]
-      ]
-    },
-    {
-      "id": "new-warehouse-046",
-      "name": "桌面右前黑帽白笔",
-      "assetKey": "props/原图_046_桌面右前黑帽白笔",
-      "role": "item",
-      "kind": "marker",
-      "box": [
-        775.7925064620188,
-        854.0575746887187,
-        72.18698707596238,
-        44.478850622562675
-      ],
-      "rotationDegrees": -2.244186615259082,
-      "nodeScale": [
-        1,
-        1,
-        1
-      ],
-      "shape": [
-        [
-          0.969697,
-          0.131148,
-          0.914141,
-          0.040984,
-          0.883838,
-          0.02459,
-          0.823232,
-          0.02459,
-          0.681818,
-          0.131148,
-          0.646465,
-          0.147541,
-          0.590909,
-          0.196721,
-          0.545455,
-          0.221311,
-          0.328283,
-          0.393443,
-          0.318182,
-          0.393443,
-          0.19697,
-          0.508197,
-          0.050505,
-          0.622951,
-          0.035354,
-          0.647541,
-          0.015152,
-          0.713115,
-          0.015152,
-          0.803279,
-          0.030303,
-          0.877049,
-          0.055556,
-          0.92623,
-          0.10101,
-          0.967213,
-          0.131313,
-          0.967213,
-          0.237374,
-          0.901639,
-          0.368687,
-          0.795082,
-          0.378788,
-          0.778689,
-          0.39899,
-          0.770492,
-          0.949495,
-          0.319672,
-          0.979798,
-          0.245902,
-          0.979798,
-          0.172131
-        ]
-      ]
     }
   ],
   "bindingChanges": [],
@@ -7843,7 +7150,7 @@
     {
       "id": "warehouse-badge-1",
       "kind": "badge",
-      "required": 3
+      "required": 4
     },
     {
       "id": "warehouse-glove-1",
@@ -7856,19 +7163,9 @@
       "required": 3
     },
     {
-      "id": "warehouse-marker-1",
-      "kind": "marker",
-      "required": 5
-    },
-    {
       "id": "warehouse-tape-1",
       "kind": "tape",
       "required": 4
-    },
-    {
-      "id": "warehouse-carton-2",
-      "kind": "carton",
-      "required": 3
     },
     {
       "id": "warehouse-key-1",
@@ -7876,12 +7173,7 @@
       "required": 5
     },
     {
-      "id": "warehouse-badge-2",
-      "kind": "badge",
-      "required": 3
-    },
-    {
-      "id": "warehouse-carton-3",
+      "id": "warehouse-carton-2",
       "kind": "carton",
       "required": 3
     },
@@ -7896,7 +7188,7 @@
       "required": 4
     },
     {
-      "id": "warehouse-carton-4",
+      "id": "warehouse-carton-3",
       "kind": "carton",
       "required": 3
     }
@@ -7969,5 +7261,12 @@
     }
   ],
   "completion": "collect-all",
-  "classificationAuthority": "texture-folder"
+  "classificationAuthority": "texture-folder",
+  "resourceAuthority": "saved-prefab",
+  "sourcePSDIsHistorical": true,
+  "designSize": [
+    777,
+    1254
+  ],
+  "authorityPrefabSHA256": "02b54850f683fb794af5b46a1001135ee46a2e293814ace19ae7067fee31c2af"
 }

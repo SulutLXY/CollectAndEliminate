@@ -1,24 +1,25 @@
 {
   "passed": true,
-  "nativeSceneScale": 1,
-  "sourceSize": [
-    1254,
+  "designSize": [
+    777,
     1254
   ],
-  "collectibleInstances": 42,
-  "markerPickAndUndoChecks": [
-    "new-warehouse-033",
-    "new-warehouse-042",
-    "new-warehouse-043",
-    "new-warehouse-045",
-    "new-warehouse-046"
-  ],
-  "pickups": 42,
-  "remaining": 0,
+  "collectibles": 35,
+  "orders": 9,
+  "stock": {
+    "glove": 9,
+    "carton": 9,
+    "tape": 8,
+    "key": 5,
+    "badge": 4
+  },
+  "scale": 1.25267703349283,
   "peakTray": 0,
-  "miscCollectibles": 0,
-  "dragSuppressesPick": true,
-  "hintRevealsOffscreenTarget": true,
+  "positionsAndContoursMatchPrefab": true,
+  "zoom2": true,
+  "panAxisLocks": true,
+  "dragDoesNotCollect": true,
+  "settingsPause": true,
   "undo": true,
   "firstClearUnlock": 2,
   "errors": []

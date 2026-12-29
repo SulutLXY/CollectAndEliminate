@@ -1,0 +1,284 @@
+{
+  "categories": [
+    {
+      "kind": "glove",
+      "name": "手套"
+    },
+    {
+      "kind": "carton",
+      "name": "纸箱"
+    },
+    {
+      "kind": "bag",
+      "name": "包装袋"
+    },
+    {
+      "kind": "meal_box",
+      "name": "打包餐盒"
+    },
+    {
+      "kind": "cookware",
+      "name": "厨具"
+    },
+    {
+      "kind": "dish",
+      "name": "碗筷"
+    },
+    {
+      "kind": "waste_paper",
+      "name": "废纸团"
+    },
+    {
+      "kind": "cleaning",
+      "name": "清洁用具"
+    },
+    {
+      "kind": "condiment",
+      "name": "调味料"
+    },
+    {
+      "kind": "cloth",
+      "name": "抹布"
+    },
+    {
+      "kind": "electronics",
+      "name": "电子产品"
+    }
+  ],
+  "collectibles": 67,
+  "furniture": [
+    {
+      "id": "restaurant-v2-027",
+      "name": "收银点单夹板",
+      "assetKey": "furniture/order_clipboard",
+      "reason": "用户要求另行处理，暂作为场景摆件保留，不计入收集和工单"
+    }
+  ],
+  "moved": [
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/063.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/063.png",
+      "sha256": "e360a71f3a33c1b04f6976a64595e77f34abc8e2717b0a48e1241f03a8682e92",
+      "uuid": "cc82e328-068f-5ed9-a51e-7967d9d40950"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/034.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/034.png",
+      "sha256": "95dd76157bc7b4df178cd2621b75b4839f624571dfc50eb7c0a3697f527a2384",
+      "uuid": "ba58b1fd-4bc3-5d59-91f5-40397026d433"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/035.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/complete-v2/035.png",
+      "sha256": "0332782a92298ef6b3f6de686a7942d2ba62ee6005dc7b35229b7b5cfc050e3e",
+      "uuid": "fda9fb36-1309-5e7e-86cd-f60d3b65a3dc"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/036.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/036.png",
+      "sha256": "b254ce4a015c6806e22ab8a7b475b0ce78ade8f2f8e2053d0c17e3d8b0645617",
+      "uuid": "e275a419-7c3f-542e-bd92-a72268fde987"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/050.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/050.png",
+      "sha256": "03e2fcf4915e3aa00ab13d5d800d50c918be64ef39812927c86d939a4dac4f5d",
+      "uuid": "c0317886-6690-5fed-a43f-baf52852caad"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/053.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/053.png",
+      "sha256": "2d7ee7b05fc089f605b2dcbef2a88131e110c2c865881334c6f202711615490f",
+      "uuid": "4bc1d9e0-3a1a-525f-aa5c-c897b07f7ef5"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/005.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/005.png",
+      "sha256": "565684c1e1a77910942961d92bfc28d206333b2a48288c0f043f697953a93dcf",
+      "uuid": "5faf2d0a-486b-532b-9660-3677b3d1f5bc"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/046.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/046.png",
+      "sha256": "ff6ef8b458ff22140dac3da39c2f3899c5c1cc74ed11becafcfcc877c75e4959",
+      "uuid": "fae60a28-873e-544b-b938-7385f2bf3e1c"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/056.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/056.png",
+      "sha256": "96e5a8bdbb90355e788966bd57e5820e57dc8b0dc9ad2b8b834fcc41235cd770",
+      "uuid": "3a3d7d1d-7280-5d73-869e-d332ed6dea06"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/016.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/016.png",
+      "sha256": "83b3d963e070200bdcbee3264e41520d73aee6a14aee979e95daee849533b1a2",
+      "uuid": "c5845d47-24b8-5456-9e4d-954bb5477fe9"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/017.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/017.png",
+      "sha256": "79f7790d976cf61100d5ca9faab9ca8f7cd4b24a7fb3ab17fb42719b258da8ef",
+      "uuid": "207ef323-18eb-589f-8906-b23a44189c1b"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/060.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/060.png",
+      "sha256": "3c5858da40215e0c7ef6aa1097b70f09125e7dbd040074cee75fb6c524ae3ae2",
+      "uuid": "140f2441-7a90-56df-b75f-3e3b3cc4f7e4"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/062.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/062.png",
+      "sha256": "8ebbd155f5a819b50caa9b5d65150044cbc0bf64770bdcf7aa44c9975f01147b",
+      "uuid": "5e69ea19-d3ab-5a5d-860d-a42b5fefdbc1"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/078.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/078.png",
+      "sha256": "33e0f2b25a2cd1585665542d569ec320e95602d474abd3764297d918607c27f3",
+      "uuid": "db9dec2d-0497-58ef-99fc-2ff7bf77a5ef"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/048.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/048.png",
+      "sha256": "b9be3b213144ebf1752e610850765de8b006e0f43388c31669e8dad94163871c",
+      "uuid": "b9b1c52a-a23c-5b6b-906e-8860e772fa45"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/049.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/049.png",
+      "sha256": "903317d5dc4d0019e4c6d138c72e47a703e2c5e89cefcb41cb72f72e57dce243",
+      "uuid": "eaea2bed-2f13-5daa-81fd-b0198358c39c"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/047.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/047.png",
+      "sha256": "ef157f656efec4a21066770bdbd48776e1919d92e0f2e6c29bbf6007884289ab",
+      "uuid": "48dece3c-ced4-509e-9dab-648a23fe3801"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/069.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/069.png",
+      "sha256": "347bdadaebd61509080ddde6b9d6dda1324838c8696b40e7b6f9b44540bba316",
+      "uuid": "1a105a8a-2fb5-5010-a34a-420a173dd48d"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/023.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/electronics/complete-v2/023.png",
+      "sha256": "578f108f9d60acaac5c125391bcfd839cca35f8b464a9ae35bb0718b4c9feed4",
+      "uuid": "c3eefe82-f538-51b4-b7f5-a7ea314947a4"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/025.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/electronics/complete-v2/025.png",
+      "sha256": "d05736ad3f5958fad7be8001b0c35c8766d37b028e92b6b46ff282797caa31d0",
+      "uuid": "982ee6b8-62c3-5ef6-b5f6-565f14b41160"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/027.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/furniture/order_clipboard.png",
+      "sha256": "dc8f012e25132338c0733ed8e8a6e780b3a5dec6159fdfb66d2ccebb6c100711",
+      "uuid": "479483b9-1745-5d00-8222-86a3bfe5801a"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/030.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/030.png",
+      "sha256": "49695551c83f04369049c0b9541c902dc77bac25b1753829df303c1bb0b21aea",
+      "uuid": "7d085aed-959e-5295-9755-e0804126aa78"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/033.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/033.png",
+      "sha256": "ecfebb9c2fab4e316fc696754dadf68ab52f0294394353bc9a84ebe553f19cd3",
+      "uuid": "1680d4b4-2c24-5513-a8a4-e3987fe3077f"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/064.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/064.png",
+      "sha256": "99054c2cdb24179d455989c75d5fa85c2a62f81ac28191495251c9195d430a98",
+      "uuid": "d39a7a0c-d0c6-59f4-97a0-b47d00612090"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/040.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/complete-v2/040.png",
+      "sha256": "d45297433738a958d5ad663e71eba156e94cd6e2d200e0b4c4b5036391dad340",
+      "uuid": "2bf1f7dc-be43-5dbb-adc7-0b3c34ca4a68"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/067.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/067.png",
+      "sha256": "3ed13274e8c75bbe8141b2fe7eee5f0e777b8748f66df951d315a0732c8b6312",
+      "uuid": "633b90b6-6690-5015-98b0-682d20293b27"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/045.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/045.png",
+      "sha256": "51471f356e7d330d77003743271e76fa11faf4914017825161008ad930d9940b",
+      "uuid": "b507728c-0b88-58ff-8614-f8f5ec9947f8"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/complete-v2/039.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/complete-v2/039.png",
+      "sha256": "2b1cdb6dc286f0a4b4b18b7a0946bcf53b22aed0ab767ceb941e72c57963dfbd",
+      "uuid": "ae7cee1f-1914-5100-93ab-2191a2359604"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/061.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/061.png",
+      "sha256": "d3455dfe62fab36401775968abb0c45fb5105997d72c91b5cef9f0dded139501",
+      "uuid": "80c475a3-1d07-56fe-b2f5-31132361f8db"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/083.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/083.png",
+      "sha256": "fcc5ed1a49c49b180d2150aacbda38259d32fe687e135c89cc19aa4e85ab23a6",
+      "uuid": "5190a929-b91f-5485-bfcd-ed85f27f775a"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/084.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/084.png",
+      "sha256": "94383bd962f4ec59cce862c38f0833af25fe79dedfc0a1d91c0b54e5bc6e18dd",
+      "uuid": "5d82e10f-9250-5dbd-a7fc-b9efebf0f0b8"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/shared/glove_light_blue.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_light_blue.png",
+      "sha256": "d99b3a963c477e98cf0905279f53bffcb17e7b5a896bb453f7717be39334a3dc",
+      "uuid": "3407c81f-1a23-5eb0-86de-cab68d469feb"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/shared/glove_fluorescent.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_fluorescent.png",
+      "sha256": "c660270fa230e9400ed1f9f1ccad4ed521da7014c0517e89e6ba2c980bffd15e",
+      "uuid": "e1751699-fcc0-5704-8746-14e76a65e6fa"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/shared/glove_gray.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_gray.png",
+      "sha256": "9bc23c895264ccf6b2e7f3e21715042a7f7584e482633193b8d83892d42b3887",
+      "uuid": "da94c2b6-2ec4-55b0-8471-f261963b914b"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/shared/carton_sealed.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/shared/carton_sealed.png",
+      "sha256": "43021b010321d80d5133382cb17befe5beb743fa9e881dc9539560c4e76f8e41",
+      "uuid": "82d22022-bf4e-5642-b06f-ff07feffcaf6"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/shared/glove_yellow.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_yellow.png",
+      "sha256": "dccefdde808fc79da392ec8cd075d24725181a30654b1e2e890a0d4b0b2989a2",
+      "uuid": "77cca714-b845-5342-a439-8feefef3116b"
+    },
+    {
+      "old": "assets/bundles/LevelPart/level-restaurant/textures/props/package/shared/package_gray.png",
+      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/shared/package_gray.png",
+      "sha256": "63db0c719ed33a6f6a51350d758e85fc73739efd048a12985a8b2588fce0bddd",
+      "uuid": "6987ed99-bd5e-586e-893f-d6f5ca2b3405"
+    }
+  ],
+  "imageUUIDsPreserved": true,
+  "layoutPreserved": true,
+  "peakTray": 6
+}

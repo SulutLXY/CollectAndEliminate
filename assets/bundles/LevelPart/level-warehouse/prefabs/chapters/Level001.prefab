@@ -27,23 +27,23 @@
         "__id__": 14
       },
       {
-        "__id__": 356
+        "__id__": 300
       },
       {
-        "__id__": 360
+        "__id__": 304
       },
       {
-        "__id__": 364
+        "__id__": 308
       }
     ],
     "_active": true,
     "_components": [
       {
-        "__id__": 368
+        "__id__": 312
       }
     ],
     "_prefab": {
-      "__id__": 370
+      "__id__": 314
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -192,7 +192,7 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1254,
+      "width": 777,
       "height": 1254
     },
     "_anchorPoint": {
@@ -234,7 +234,7 @@
     },
     "_type": 0,
     "_fillType": 0,
-    "_sizeMode": 0,
+    "_sizeMode": 1,
     "_fillCenter": {
       "__type__": "cc.Vec2",
       "x": 0,
@@ -299,7 +299,7 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1254,
+      "width": 777,
       "height": 1254
     },
     "_anchorPoint": {
@@ -408,10 +408,10 @@
         "__id__": 199
       },
       {
-        "__id__": 207
+        "__id__": 209
       },
       {
-        "__id__": 215
+        "__id__": 217
       },
       {
         "__id__": 225
@@ -439,37 +439,16 @@
       },
       {
         "__id__": 289
-      },
-      {
-        "__id__": 297
-      },
-      {
-        "__id__": 305
-      },
-      {
-        "__id__": 313
-      },
-      {
-        "__id__": 321
-      },
-      {
-        "__id__": 329
-      },
-      {
-        "__id__": 337
-      },
-      {
-        "__id__": 345
       }
     ],
     "_active": true,
     "_components": [
       {
-        "__id__": 353
+        "__id__": 297
       }
     ],
     "_prefab": {
-      "__id__": 355
+      "__id__": 299
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -1302,7 +1281,7 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "桌面右后纸箱",
+    "_name": "桌面邮政花箱",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -1326,8 +1305,8 @@
     },
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": 362.539,
-      "y": -130.5,
+      "x": 22,
+      "y": -137.5,
       "z": 0
     },
     "_lrot": {
@@ -1367,166 +1346,6 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 126.73817034700316,
-      "height": 93
-    },
-    "_anchorPoint": {
-      "__type__": "cc.Vec2",
-      "x": 0.5,
-      "y": 0.5
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "9dvhrr9ilD8KkJXjYO4LLO"
-  },
-  {
-    "__type__": "cc.Sprite",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 55
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 59
-    },
-    "_customMaterial": null,
-    "_srcBlendFactor": 2,
-    "_dstBlendFactor": 4,
-    "_color": {
-      "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
-      "a": 255
-    },
-    "_spriteFrame": {
-      "__uuid__": "3301d670-2da2-50f0-8463-cd63154821f0@f9941",
-      "__expectedType__": "cc.SpriteFrame"
-    },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 0,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": false,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "92S4ydP/RKSIPkcG4jVJqu"
-  },
-  {
-    "__type__": "d6a1aBOzs9a+72ag1mMel7+",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 55
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 61
-    },
-    "id": "new-warehouse-021",
-    "assetKey": "props/认可_扁长包裹",
-    "role": "item",
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "48Pn6veZVHL5utaS18vkKW"
-  },
-  {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "df0b3e723c2d5e86ae4c4a",
-    "instance": null,
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": null
-  },
-  {
-    "__type__": "cc.Node",
-    "_name": "桌面邮政花箱",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "_parent": {
-      "__id__": 14
-    },
-    "_children": [],
-    "_active": true,
-    "_components": [
-      {
-        "__id__": 64
-      },
-      {
-        "__id__": 66
-      },
-      {
-        "__id__": 68
-      }
-    ],
-    "_prefab": {
-      "__id__": 70
-    },
-    "_lpos": {
-      "__type__": "cc.Vec3",
-      "x": 22,
-      "y": -137.5,
-      "z": 0
-    },
-    "_lrot": {
-      "__type__": "cc.Quat",
-      "x": 0,
-      "y": 0,
-      "z": 0,
-      "w": 1
-    },
-    "_lscale": {
-      "__type__": "cc.Vec3",
-      "x": 1,
-      "y": 1,
-      "z": 1
-    },
-    "_mobility": 0,
-    "_layer": 33554432,
-    "_euler": {
-      "__type__": "cc.Vec3",
-      "x": 0,
-      "y": 0,
-      "z": 0
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.UITransform",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 63
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 65
-    },
-    "_contentSize": {
-      "__type__": "cc.Size",
       "width": 139.0639534883721,
       "height": 119
     },
@@ -1547,11 +1366,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 63
+      "__id__": 55
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 67
+      "__id__": 59
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -1592,11 +1411,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 63
+      "__id__": 55
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 69
+      "__id__": 61
     },
     "id": "new-warehouse-022",
     "assetKey": "props/认可_邮政花箱",
@@ -1632,17 +1451,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 72
+        "__id__": 64
       },
       {
-        "__id__": 74
+        "__id__": 66
       },
       {
-        "__id__": 76
+        "__id__": 68
       }
     ],
     "_prefab": {
-      "__id__": 78
+      "__id__": 70
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -1679,11 +1498,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 71
+      "__id__": 63
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 73
+      "__id__": 65
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -1707,11 +1526,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 71
+      "__id__": 63
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 75
+      "__id__": 67
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -1752,11 +1571,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 71
+      "__id__": 63
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 77
+      "__id__": 69
     },
     "id": "new-warehouse-025",
     "assetKey": "props/认可_封口纸箱",
@@ -1792,17 +1611,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 80
+        "__id__": 72
       },
       {
-        "__id__": 82
+        "__id__": 74
       },
       {
-        "__id__": 84
+        "__id__": 76
       }
     ],
     "_prefab": {
-      "__id__": 86
+      "__id__": 78
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -1839,11 +1658,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 79
+      "__id__": 71
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 81
+      "__id__": 73
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -1867,11 +1686,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 79
+      "__id__": 71
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 83
+      "__id__": 75
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -1912,14 +1731,14 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 79
+      "__id__": 71
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 85
+      "__id__": 77
     },
     "id": "new-warehouse-024",
-    "assetKey": "props/认可_封口纸箱",
+    "assetKey": "props/认可_黄色封口箱",
     "role": "item",
     "_id": ""
   },
@@ -1942,166 +1761,6 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "左地面开口纸箱",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "_parent": {
-      "__id__": 14
-    },
-    "_children": [],
-    "_active": true,
-    "_components": [
-      {
-        "__id__": 88
-      },
-      {
-        "__id__": 90
-      },
-      {
-        "__id__": 92
-      }
-    ],
-    "_prefab": {
-      "__id__": 94
-    },
-    "_lpos": {
-      "__type__": "cc.Vec3",
-      "x": -473.5,
-      "y": -336.907,
-      "z": 0
-    },
-    "_lrot": {
-      "__type__": "cc.Quat",
-      "x": 0,
-      "y": 0,
-      "z": 0,
-      "w": 1
-    },
-    "_lscale": {
-      "__type__": "cc.Vec3",
-      "x": 1,
-      "y": 1,
-      "z": 1
-    },
-    "_mobility": 0,
-    "_layer": 33554432,
-    "_euler": {
-      "__type__": "cc.Vec3",
-      "x": 0,
-      "y": 0,
-      "z": 0
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.UITransform",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 87
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 89
-    },
-    "_contentSize": {
-      "__type__": "cc.Size",
-      "width": 197,
-      "height": 191.6027397260274
-    },
-    "_anchorPoint": {
-      "__type__": "cc.Vec2",
-      "x": 0.5,
-      "y": 0.5
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "d9k40cht9Gw5ZNy3/B64Ko"
-  },
-  {
-    "__type__": "cc.Sprite",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 87
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 91
-    },
-    "_customMaterial": null,
-    "_srcBlendFactor": 2,
-    "_dstBlendFactor": 4,
-    "_color": {
-      "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
-      "a": 255
-    },
-    "_spriteFrame": {
-      "__uuid__": "486ee3e2-92ed-5487-80c9-fdde08af72e2@f9941",
-      "__expectedType__": "cc.SpriteFrame"
-    },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 0,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": false,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "62gBXoCTVOw5sQQl6mJW8/"
-  },
-  {
-    "__type__": "d6a1aBOzs9a+72ag1mMel7+",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 87
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 93
-    },
-    "id": "new-warehouse-028",
-    "assetKey": "props/认可_空开口纸箱",
-    "role": "item",
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "37ttArDg9IwJMQ7Dhzjq1M"
-  },
-  {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "5cbfba5e61485d91a41b81",
-    "instance": null,
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": null
-  },
-  {
-    "__type__": "cc.Node",
     "_name": "右地面前方大纸箱",
     "_objFlags": 0,
     "__editorExtras__": {},
@@ -2112,22 +1771,22 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 96
+        "__id__": 80
       },
       {
-        "__id__": 98
+        "__id__": 82
       },
       {
-        "__id__": 100
+        "__id__": 84
       }
     ],
     "_prefab": {
-      "__id__": 102
+      "__id__": 86
     },
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": 434.5000000000001,
-      "y": -442.5,
+      "x": 267.672,
+      "y": -415.358,
       "z": 0
     },
     "_lrot": {
@@ -2159,11 +1818,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 95
+      "__id__": 79
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 97
+      "__id__": 81
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -2187,11 +1846,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 95
+      "__id__": 79
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 99
+      "__id__": 83
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -2232,11 +1891,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 95
+      "__id__": 79
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 101
+      "__id__": 85
     },
     "id": "new-warehouse-030",
     "assetKey": "props/认可_封口纸箱",
@@ -2272,17 +1931,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 104
+        "__id__": 88
       },
       {
-        "__id__": 106
+        "__id__": 90
       },
       {
-        "__id__": 108
+        "__id__": 92
       }
     ],
     "_prefab": {
-      "__id__": 110
+      "__id__": 94
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -2319,11 +1978,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 103
+      "__id__": 87
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 105
+      "__id__": 89
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -2347,11 +2006,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 103
+      "__id__": 87
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 107
+      "__id__": 91
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -2392,11 +2051,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 103
+      "__id__": 87
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 109
+      "__id__": 93
     },
     "id": "new-warehouse-004",
     "assetKey": "props/认可_灰色包装盒",
@@ -2432,17 +2091,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 112
+        "__id__": 96
       },
       {
-        "__id__": 114
+        "__id__": 98
       },
       {
-        "__id__": 116
+        "__id__": 100
       }
     ],
     "_prefab": {
-      "__id__": 118
+      "__id__": 102
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -2479,11 +2138,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 111
+      "__id__": 95
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 113
+      "__id__": 97
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -2507,11 +2166,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 111
+      "__id__": 95
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 115
+      "__id__": 99
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -2552,11 +2211,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 111
+      "__id__": 95
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 117
+      "__id__": 101
     },
     "id": "new-warehouse-081",
     "assetKey": "props/认可_气泡膜卷",
@@ -2592,22 +2251,22 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 120
+        "__id__": 104
       },
       {
-        "__id__": 122
+        "__id__": 106
       },
       {
-        "__id__": 124
+        "__id__": 108
       }
     ],
     "_prefab": {
-      "__id__": 126
+      "__id__": 110
     },
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": -267.48699999999997,
-      "y": -162.75099999999998,
+      "x": -143.468,
+      "y": -92.92499999999995,
       "z": 0
     },
     "_lrot": {
@@ -2639,11 +2298,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 119
+      "__id__": 103
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 121
+      "__id__": 105
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -2667,11 +2326,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 119
+      "__id__": 103
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 123
+      "__id__": 107
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -2712,11 +2371,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 119
+      "__id__": 103
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 125
+      "__id__": 109
     },
     "id": "new-warehouse-083",
     "assetKey": "props/认可_蓝色胶带切割器",
@@ -2752,17 +2411,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 128
+        "__id__": 112
       },
       {
-        "__id__": 130
+        "__id__": 114
       },
       {
-        "__id__": 132
+        "__id__": 116
       }
     ],
     "_prefab": {
-      "__id__": 134
+      "__id__": 118
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -2799,11 +2458,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 127
+      "__id__": 111
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 129
+      "__id__": 113
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -2827,11 +2486,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 127
+      "__id__": 111
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 131
+      "__id__": 115
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -2872,11 +2531,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 127
+      "__id__": 111
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 133
+      "__id__": 117
     },
     "id": "new-warehouse-084",
     "assetKey": "props/认可_红色胶带切割器",
@@ -2912,22 +2571,22 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 136
+        "__id__": 120
       },
       {
-        "__id__": 138
+        "__id__": 122
       },
       {
-        "__id__": 140
+        "__id__": 124
       }
     ],
     "_prefab": {
-      "__id__": 142
+      "__id__": 126
     },
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": 501.634,
-      "y": 72.832,
+      "x": -239.562,
+      "y": -146.50900000000001,
       "z": 0
     },
     "_lrot": {
@@ -2959,11 +2618,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 135
+      "__id__": 119
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 137
+      "__id__": 121
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -2987,11 +2646,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 135
+      "__id__": 119
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 139
+      "__id__": 123
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -3032,11 +2691,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 135
+      "__id__": 119
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 141
+      "__id__": 125
     },
     "id": "new-warehouse-085",
     "assetKey": "props/认可_绿色胶带切割器",
@@ -3072,22 +2731,22 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 144
+        "__id__": 128
       },
       {
-        "__id__": 146
+        "__id__": 130
       },
       {
-        "__id__": 148
+        "__id__": 132
       }
     ],
     "_prefab": {
-      "__id__": 150
+      "__id__": 134
     },
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": 454.304,
-      "y": -399.332,
+      "x": 279.13300000000004,
+      "y": -385.019,
       "z": 0
     },
     "_lrot": {
@@ -3119,11 +2778,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 143
+      "__id__": 127
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 145
+      "__id__": 129
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -3147,11 +2806,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 143
+      "__id__": 127
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 147
+      "__id__": 131
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -3192,11 +2851,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 143
+      "__id__": 127
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 149
+      "__id__": 133
     },
     "id": "new-warehouse-049",
     "assetKey": "props/原图_049_左架蓝色手套",
@@ -3232,17 +2891,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 152
+        "__id__": 136
       },
       {
-        "__id__": 154
+        "__id__": 138
       },
       {
-        "__id__": 156
+        "__id__": 140
       }
     ],
     "_prefab": {
-      "__id__": 158
+      "__id__": 142
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -3279,11 +2938,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 151
+      "__id__": 135
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 153
+      "__id__": 137
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -3307,11 +2966,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 151
+      "__id__": 135
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 155
+      "__id__": 139
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -3352,11 +3011,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 151
+      "__id__": 135
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 157
+      "__id__": 141
     },
     "id": "new-warehouse-069",
     "assetKey": "props/原图_069_后架灰色钥匙串",
@@ -3392,17 +3051,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 160
+        "__id__": 144
       },
       {
-        "__id__": 162
+        "__id__": 146
       },
       {
-        "__id__": 164
+        "__id__": 148
       }
     ],
     "_prefab": {
-      "__id__": 166
+      "__id__": 150
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -3439,11 +3098,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 159
+      "__id__": 143
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 161
+      "__id__": 145
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -3467,11 +3126,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 159
+      "__id__": 143
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 163
+      "__id__": 147
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -3512,11 +3171,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 159
+      "__id__": 143
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 165
+      "__id__": 149
     },
     "id": "new-warehouse-051",
     "assetKey": "props/原图_051_后架中下灰色手套",
@@ -3552,17 +3211,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 168
+        "__id__": 152
       },
       {
-        "__id__": 170
+        "__id__": 154
       },
       {
-        "__id__": 172
+        "__id__": 156
       }
     ],
     "_prefab": {
-      "__id__": 174
+      "__id__": 158
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -3599,11 +3258,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 167
+      "__id__": 151
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 169
+      "__id__": 153
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -3627,11 +3286,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 167
+      "__id__": 151
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 171
+      "__id__": 155
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -3672,11 +3331,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 167
+      "__id__": 151
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 173
+      "__id__": 157
     },
     "id": "new-warehouse-052",
     "assetKey": "props/原图_052_左架底层浅蓝手套",
@@ -3712,17 +3371,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 176
+        "__id__": 160
       },
       {
-        "__id__": 178
+        "__id__": 162
       },
       {
-        "__id__": 180
+        "__id__": 164
       }
     ],
     "_prefab": {
-      "__id__": 182
+      "__id__": 166
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -3759,11 +3418,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 175
+      "__id__": 159
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 177
+      "__id__": 161
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -3787,11 +3446,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 175
+      "__id__": 159
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 179
+      "__id__": 163
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -3832,11 +3491,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 175
+      "__id__": 159
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 181
+      "__id__": 165
     },
     "id": "new-warehouse-055",
     "assetKey": "props/原图_055_桌面黑红手套",
@@ -3872,17 +3531,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 184
+        "__id__": 168
       },
       {
-        "__id__": 186
+        "__id__": 170
       },
       {
-        "__id__": 188
+        "__id__": 172
       }
     ],
     "_prefab": {
-      "__id__": 190
+      "__id__": 174
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -3919,11 +3578,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 183
+      "__id__": 167
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 185
+      "__id__": 169
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -3947,11 +3606,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 183
+      "__id__": 167
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 187
+      "__id__": 171
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -3992,11 +3651,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 183
+      "__id__": 167
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 189
+      "__id__": 173
     },
     "id": "new-warehouse-056",
     "assetKey": "props/原图_056_桌面黄色手套",
@@ -4032,17 +3691,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 192
+        "__id__": 176
       },
       {
-        "__id__": 194
+        "__id__": 178
       },
       {
-        "__id__": 196
+        "__id__": 180
       }
     ],
     "_prefab": {
-      "__id__": 198
+      "__id__": 182
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -4079,11 +3738,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 191
+      "__id__": 175
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 193
+      "__id__": 177
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -4107,11 +3766,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 191
+      "__id__": 175
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 195
+      "__id__": 179
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -4152,11 +3811,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 191
+      "__id__": 175
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 197
+      "__id__": 181
     },
     "id": "new-warehouse-057",
     "assetKey": "props/原图_057_桌面蓝色手套",
@@ -4192,22 +3851,22 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 200
+        "__id__": 184
       },
       {
-        "__id__": 202
+        "__id__": 186
       },
       {
-        "__id__": 204
+        "__id__": 188
       }
     ],
     "_prefab": {
-      "__id__": 206
+      "__id__": 190
     },
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": 454.304,
-      "y": -400.622,
+      "x": 271.418,
+      "y": -371.533,
       "z": 0
     },
     "_lrot": {
@@ -4239,11 +3898,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 199
+      "__id__": 183
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 201
+      "__id__": 185
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -4267,11 +3926,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 199
+      "__id__": 183
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 203
+      "__id__": 187
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -4312,11 +3971,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 199
+      "__id__": 183
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 205
+      "__id__": 189
     },
     "id": "new-warehouse-058",
     "assetKey": "props/原图_058_右地面荧光工装手套",
@@ -4352,17 +4011,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 208
+        "__id__": 192
       },
       {
-        "__id__": 210
+        "__id__": 194
       },
       {
-        "__id__": 212
+        "__id__": 196
       }
     ],
     "_prefab": {
-      "__id__": 214
+      "__id__": 198
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -4399,11 +4058,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 207
+      "__id__": 191
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 209
+      "__id__": 193
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -4427,11 +4086,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 207
+      "__id__": 191
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 211
+      "__id__": 195
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -4472,11 +4131,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 207
+      "__id__": 191
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 213
+      "__id__": 197
     },
     "id": "new-warehouse-078",
     "assetKey": "props/认可_警示胶带",
@@ -4512,20 +4171,20 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 216
+        "__id__": 200
       },
       {
-        "__id__": 218
+        "__id__": 202
       },
       {
-        "__id__": 220
+        "__id__": 204
       },
       {
-        "__id__": 222
+        "__id__": 206
       }
     ],
     "_prefab": {
-      "__id__": 224
+      "__id__": 208
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -4562,11 +4221,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 215
+      "__id__": 199
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 217
+      "__id__": 201
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -4590,11 +4249,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 215
+      "__id__": 199
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 219
+      "__id__": 203
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -4635,11 +4294,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 215
+      "__id__": 199
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 221
+      "__id__": 205
     },
     "id": "new-warehouse-059",
     "assetKey": "props/原图_059_桌下黄色工作手套",
@@ -4656,11 +4315,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 215
+      "__id__": 199
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 223
+      "__id__": 207
     },
     "playOnLoad": false,
     "_clips": [
@@ -4704,17 +4363,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 226
+        "__id__": 210
       },
       {
-        "__id__": 228
+        "__id__": 212
       },
       {
-        "__id__": 230
+        "__id__": 214
       }
     ],
     "_prefab": {
-      "__id__": 232
+      "__id__": 216
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -4751,11 +4410,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 225
+      "__id__": 209
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 227
+      "__id__": 211
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -4779,11 +4438,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 225
+      "__id__": 209
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 229
+      "__id__": 213
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -4824,11 +4483,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 225
+      "__id__": 209
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 231
+      "__id__": 215
     },
     "id": "new-warehouse-060",
     "assetKey": "props/修复_后架绿色绳工牌",
@@ -4864,17 +4523,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 234
+        "__id__": 218
       },
       {
-        "__id__": 236
+        "__id__": 220
       },
       {
-        "__id__": 238
+        "__id__": 222
       }
     ],
     "_prefab": {
-      "__id__": 240
+      "__id__": 224
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -4911,11 +4570,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 233
+      "__id__": 217
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 235
+      "__id__": 219
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -4939,11 +4598,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 233
+      "__id__": 217
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 237
+      "__id__": 221
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -4984,11 +4643,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 233
+      "__id__": 217
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 239
+      "__id__": 223
     },
     "id": "new-warehouse-062",
     "assetKey": "props/修复_左架橙色工牌",
@@ -5024,17 +4683,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 242
+        "__id__": 226
       },
       {
-        "__id__": 244
+        "__id__": 228
       },
       {
-        "__id__": 246
+        "__id__": 230
       }
     ],
     "_prefab": {
-      "__id__": 248
+      "__id__": 232
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -5071,11 +4730,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 241
+      "__id__": 225
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 243
+      "__id__": 227
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -5099,11 +4758,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 241
+      "__id__": 225
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 245
+      "__id__": 229
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -5144,11 +4803,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 241
+      "__id__": 225
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 247
+      "__id__": 231
     },
     "id": "new-warehouse-065",
     "assetKey": "props/修复_桌面蓝绳工牌",
@@ -5184,17 +4843,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 250
+        "__id__": 234
       },
       {
-        "__id__": 252
+        "__id__": 236
       },
       {
-        "__id__": 254
+        "__id__": 238
       }
     ],
     "_prefab": {
-      "__id__": 256
+      "__id__": 240
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -5231,11 +4890,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 249
+      "__id__": 233
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 251
+      "__id__": 235
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -5259,11 +4918,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 249
+      "__id__": 233
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 253
+      "__id__": 237
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -5304,11 +4963,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 249
+      "__id__": 233
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 255
+      "__id__": 239
     },
     "id": "new-warehouse-070",
     "assetKey": "props/原图_070_桌面纸箱棕套钥匙",
@@ -5344,17 +5003,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 258
+        "__id__": 242
       },
       {
-        "__id__": 260
+        "__id__": 244
       },
       {
-        "__id__": 262
+        "__id__": 246
       }
     ],
     "_prefab": {
-      "__id__": 264
+      "__id__": 248
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -5391,11 +5050,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 257
+      "__id__": 241
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 259
+      "__id__": 243
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -5419,11 +5078,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 257
+      "__id__": 241
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 261
+      "__id__": 245
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -5464,11 +5123,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 257
+      "__id__": 241
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 263
+      "__id__": 247
     },
     "id": "new-warehouse-071",
     "assetKey": "props/原图_071_桌面邮政箱钥匙",
@@ -5504,17 +5163,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 266
+        "__id__": 250
       },
       {
-        "__id__": 268
+        "__id__": 252
       },
       {
-        "__id__": 270
+        "__id__": 254
       }
     ],
     "_prefab": {
-      "__id__": 272
+      "__id__": 256
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -5551,11 +5210,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 265
+      "__id__": 249
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 267
+      "__id__": 251
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -5579,11 +5238,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 265
+      "__id__": 249
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 269
+      "__id__": 253
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -5624,11 +5283,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 265
+      "__id__": 249
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 271
+      "__id__": 255
     },
     "id": "new-warehouse-072",
     "assetKey": "props/原图_072_桌面前橙带钥匙",
@@ -5664,22 +5323,22 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 274
+        "__id__": 258
       },
       {
-        "__id__": 276
+        "__id__": 260
       },
       {
-        "__id__": 278
+        "__id__": 262
       }
     ],
     "_prefab": {
-      "__id__": 280
+      "__id__": 264
     },
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": -366,
-      "y": -484.803,
+      "x": 91.53199999999998,
+      "y": -505.199,
       "z": 0
     },
     "_lrot": {
@@ -5711,11 +5370,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 273
+      "__id__": 257
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 275
+      "__id__": 259
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -5739,11 +5398,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 273
+      "__id__": 257
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 277
+      "__id__": 261
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -5784,11 +5443,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 273
+      "__id__": 257
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 279
+      "__id__": 263
     },
     "id": "new-warehouse-073",
     "assetKey": "props/原图_073_左地面绿绳钥匙",
@@ -5824,17 +5483,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 282
+        "__id__": 266
       },
       {
-        "__id__": 284
+        "__id__": 268
       },
       {
-        "__id__": 286
+        "__id__": 270
       }
     ],
     "_prefab": {
-      "__id__": 288
+      "__id__": 272
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -5871,11 +5530,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 281
+      "__id__": 265
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 283
+      "__id__": 267
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -5899,11 +5558,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 281
+      "__id__": 265
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 285
+      "__id__": 269
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -5944,11 +5603,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 281
+      "__id__": 265
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 287
+      "__id__": 271
     },
     "id": "new-warehouse-074",
     "assetKey": "props/认可_米色胶带",
@@ -5984,17 +5643,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 290
+        "__id__": 274
       },
       {
-        "__id__": 292
+        "__id__": 276
       },
       {
-        "__id__": 294
+        "__id__": 278
       }
     ],
     "_prefab": {
-      "__id__": 296
+      "__id__": 280
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -6031,11 +5690,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 289
+      "__id__": 273
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 291
+      "__id__": 275
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -6059,11 +5718,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 289
+      "__id__": 273
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 293
+      "__id__": 277
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -6104,11 +5763,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 289
+      "__id__": 273
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 295
+      "__id__": 279
     },
     "id": "new-warehouse-066",
     "assetKey": "props/修复_桌面伸缩灰工牌",
@@ -6144,17 +5803,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 298
+        "__id__": 282
       },
       {
-        "__id__": 300
+        "__id__": 284
       },
       {
-        "__id__": 302
+        "__id__": 286
       }
     ],
     "_prefab": {
-      "__id__": 304
+      "__id__": 288
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -6191,11 +5850,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 297
+      "__id__": 281
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 299
+      "__id__": 283
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -6219,11 +5878,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 297
+      "__id__": 281
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 301
+      "__id__": 285
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -6264,11 +5923,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 297
+      "__id__": 281
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 303
+      "__id__": 287
     },
     "id": "new-warehouse-079",
     "assetKey": "props/认可_银色胶带",
@@ -6304,17 +5963,17 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 306
+        "__id__": 290
       },
       {
-        "__id__": 308
+        "__id__": 292
       },
       {
-        "__id__": 310
+        "__id__": 294
       }
     ],
     "_prefab": {
-      "__id__": 312
+      "__id__": 296
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -6351,11 +6010,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 305
+      "__id__": 289
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 307
+      "__id__": 291
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -6379,11 +6038,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 305
+      "__id__": 289
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 309
+      "__id__": 293
     },
     "_customMaterial": null,
     "_srcBlendFactor": 2,
@@ -6424,11 +6083,11 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 305
+      "__id__": 289
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 311
+      "__id__": 295
     },
     "id": "new-warehouse-080",
     "assetKey": "props/认可_米色胶带",
@@ -6453,806 +6112,6 @@
     "nestedPrefabInstanceRoots": null
   },
   {
-    "__type__": "cc.Node",
-    "_name": "左架顶层白色笔",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "_parent": {
-      "__id__": 14
-    },
-    "_children": [],
-    "_active": true,
-    "_components": [
-      {
-        "__id__": 314
-      },
-      {
-        "__id__": 316
-      },
-      {
-        "__id__": 318
-      }
-    ],
-    "_prefab": {
-      "__id__": 320
-    },
-    "_lpos": {
-      "__type__": "cc.Vec3",
-      "x": -167.653,
-      "y": -130.5,
-      "z": 0
-    },
-    "_lrot": {
-      "__type__": "cc.Quat",
-      "x": 0,
-      "y": 0,
-      "z": -0.14487429568084306,
-      "w": 0.9894500687002754
-    },
-    "_lscale": {
-      "__type__": "cc.Vec3",
-      "x": 1,
-      "y": 1,
-      "z": 1
-    },
-    "_mobility": 0,
-    "_layer": 33554432,
-    "_euler": {
-      "__type__": "cc.Vec3",
-      "x": 0,
-      "y": 0,
-      "z": -16.66
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.UITransform",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 313
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 315
-    },
-    "_contentSize": {
-      "__type__": "cc.Size",
-      "width": 62.19473639936836,
-      "height": 33.743952727316874
-    },
-    "_anchorPoint": {
-      "__type__": "cc.Vec2",
-      "x": 0.5,
-      "y": 0.5
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "3bW5t0zstFM5ILgqNbNVUi"
-  },
-  {
-    "__type__": "cc.Sprite",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 313
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 317
-    },
-    "_customMaterial": null,
-    "_srcBlendFactor": 2,
-    "_dstBlendFactor": 4,
-    "_color": {
-      "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
-      "a": 255
-    },
-    "_spriteFrame": {
-      "__uuid__": "bb1b77a8-d7ca-5088-b249-ab5e8f87963f@f9941",
-      "__expectedType__": "cc.SpriteFrame"
-    },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 0,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": false,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "b46CUuqGlEip0Bc7d03p98"
-  },
-  {
-    "__type__": "d6a1aBOzs9a+72ag1mMel7+",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 313
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 319
-    },
-    "id": "new-warehouse-033",
-    "assetKey": "props/原图_033_左架顶层白色笔",
-    "role": "item",
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "04CFLnt+9BTYQEpioYs0ta"
-  },
-  {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "2f38ba9317295d46892b9a",
-    "instance": null,
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": null
-  },
-  {
-    "__type__": "cc.Node",
-    "_name": "桌面后箱红帽笔",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "_parent": {
-      "__id__": 14
-    },
-    "_children": [],
-    "_active": true,
-    "_components": [
-      {
-        "__id__": 322
-      },
-      {
-        "__id__": 324
-      },
-      {
-        "__id__": 326
-      }
-    ],
-    "_prefab": {
-      "__id__": 328
-    },
-    "_lpos": {
-      "__type__": "cc.Vec3",
-      "x": 339.485,
-      "y": -368.526,
-      "z": 0
-    },
-    "_lrot": {
-      "__type__": "cc.Quat",
-      "x": 0,
-      "y": 0,
-      "z": -0.010805347108277063,
-      "w": 0.9999416205328537
-    },
-    "_lscale": {
-      "__type__": "cc.Vec3",
-      "x": 1,
-      "y": 1,
-      "z": 1
-    },
-    "_mobility": 0,
-    "_layer": 33554432,
-    "_euler": {
-      "__type__": "cc.Vec3",
-      "x": 0,
-      "y": 0,
-      "z": -1.238225666701652
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.UITransform",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 321
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 323
-    },
-    "_contentSize": {
-      "__type__": "cc.Size",
-      "width": 83.15541720713856,
-      "height": 35.63803594591652
-    },
-    "_anchorPoint": {
-      "__type__": "cc.Vec2",
-      "x": 0.5,
-      "y": 0.5
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "4ewrdPIWFBtbg4jZOtz5p0"
-  },
-  {
-    "__type__": "cc.Sprite",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 321
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 325
-    },
-    "_customMaterial": null,
-    "_srcBlendFactor": 2,
-    "_dstBlendFactor": 4,
-    "_color": {
-      "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
-      "a": 255
-    },
-    "_spriteFrame": {
-      "__uuid__": "b4e30de9-68bf-5fea-9827-ad4a61bf645c@f9941",
-      "__expectedType__": "cc.SpriteFrame"
-    },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 0,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": false,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "89o65AmFtKdZCM4FtBohkP"
-  },
-  {
-    "__type__": "d6a1aBOzs9a+72ag1mMel7+",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 321
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 327
-    },
-    "id": "new-warehouse-042",
-    "assetKey": "props/原图_042_桌面后箱红帽笔",
-    "role": "item",
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "68pE1MW/BB8rbke/p2jmHk"
-  },
-  {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "2f58f5eb11505160acd389",
-    "instance": null,
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": null
-  },
-  {
-    "__type__": "cc.Node",
-    "_name": "桌面右箱粉红帽笔",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "_parent": {
-      "__id__": 14
-    },
-    "_children": [],
-    "_active": true,
-    "_components": [
-      {
-        "__id__": 330
-      },
-      {
-        "__id__": 332
-      },
-      {
-        "__id__": 334
-      }
-    ],
-    "_prefab": {
-      "__id__": 336
-    },
-    "_lpos": {
-      "__type__": "cc.Vec3",
-      "x": 378.439,
-      "y": -112.192,
-      "z": 0
-    },
-    "_lrot": {
-      "__type__": "cc.Quat",
-      "x": 0,
-      "y": 0,
-      "z": 0.001649398540440984,
-      "w": 0.9999986397413022
-    },
-    "_lscale": {
-      "__type__": "cc.Vec3",
-      "x": 1,
-      "y": 1,
-      "z": 1
-    },
-    "_mobility": 0,
-    "_layer": 33554432,
-    "_euler": {
-      "__type__": "cc.Vec3",
-      "x": 0,
-      "y": 0,
-      "z": 0.18900723590419943
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.UITransform",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 329
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 331
-    },
-    "_contentSize": {
-      "__type__": "cc.Size",
-      "width": 77.8838580467476,
-      "height": 35.14758722109635
-    },
-    "_anchorPoint": {
-      "__type__": "cc.Vec2",
-      "x": 0.5,
-      "y": 0.5
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "16b3Voq1pBFp3KvTM6pG+l"
-  },
-  {
-    "__type__": "cc.Sprite",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 329
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 333
-    },
-    "_customMaterial": null,
-    "_srcBlendFactor": 2,
-    "_dstBlendFactor": 4,
-    "_color": {
-      "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
-      "a": 255
-    },
-    "_spriteFrame": {
-      "__uuid__": "6b74c45b-b0f2-5f9d-a793-116f93ae5ce0@f9941",
-      "__expectedType__": "cc.SpriteFrame"
-    },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 0,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": false,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "c0Bj8ywHtK36tCZ6hpzrRp"
-  },
-  {
-    "__type__": "d6a1aBOzs9a+72ag1mMel7+",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 329
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 335
-    },
-    "id": "new-warehouse-043",
-    "assetKey": "props/原图_043_桌面右箱粉红帽笔",
-    "role": "item",
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "5cNviUomNJx6faiQcpJDIF"
-  },
-  {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "c15993cd83f356ef969e75",
-    "instance": null,
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": null
-  },
-  {
-    "__type__": "cc.Node",
-    "_name": "桌面前黄色笔",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "_parent": {
-      "__id__": 14
-    },
-    "_children": [],
-    "_active": true,
-    "_components": [
-      {
-        "__id__": 338
-      },
-      {
-        "__id__": 340
-      },
-      {
-        "__id__": 342
-      }
-    ],
-    "_prefab": {
-      "__id__": 344
-    },
-    "_lpos": {
-      "__type__": "cc.Vec3",
-      "x": -55.115999999999985,
-      "y": -293.923,
-      "z": 0
-    },
-    "_lrot": {
-      "__type__": "cc.Quat",
-      "x": 0,
-      "y": 0,
-      "z": -0.011546544796436638,
-      "w": 0.9999333364296161
-    },
-    "_lscale": {
-      "__type__": "cc.Vec3",
-      "x": 1,
-      "y": 1,
-      "z": 1
-    },
-    "_mobility": 0,
-    "_layer": 33554432,
-    "_euler": {
-      "__type__": "cc.Vec3",
-      "x": 0,
-      "y": 0,
-      "z": -1.3231659720424318
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.UITransform",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 337
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 339
-    },
-    "_contentSize": {
-      "__type__": "cc.Size",
-      "width": 83.10261350688396,
-      "height": 43.568360479337215
-    },
-    "_anchorPoint": {
-      "__type__": "cc.Vec2",
-      "x": 0.5,
-      "y": 0.5
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "34unW+wxhJW5VCHg7yxhkE"
-  },
-  {
-    "__type__": "cc.Sprite",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 337
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 341
-    },
-    "_customMaterial": null,
-    "_srcBlendFactor": 2,
-    "_dstBlendFactor": 4,
-    "_color": {
-      "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
-      "a": 255
-    },
-    "_spriteFrame": {
-      "__uuid__": "a3d7c2d6-6367-5f07-ba64-aada8b1d8fd3@f9941",
-      "__expectedType__": "cc.SpriteFrame"
-    },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 0,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": false,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "3fNMJPqRNMoIy3P2yQ7nKq"
-  },
-  {
-    "__type__": "d6a1aBOzs9a+72ag1mMel7+",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 337
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 343
-    },
-    "id": "new-warehouse-045",
-    "assetKey": "props/原图_045_桌面前黄色笔",
-    "role": "item",
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "34DRJ0vJZDc5RoLYV101Y6"
-  },
-  {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "1450cbec46f350f696f76e",
-    "instance": null,
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": null
-  },
-  {
-    "__type__": "cc.Node",
-    "_name": "桌面右前黑帽白笔",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "_parent": {
-      "__id__": 14
-    },
-    "_children": [],
-    "_active": true,
-    "_components": [
-      {
-        "__id__": 346
-      },
-      {
-        "__id__": 348
-      },
-      {
-        "__id__": 350
-      }
-    ],
-    "_prefab": {
-      "__id__": 352
-    },
-    "_lpos": {
-      "__type__": "cc.Vec3",
-      "x": 179.95100000000002,
-      "y": -337.427,
-      "z": 0
-    },
-    "_lrot": {
-      "__type__": "cc.Quat",
-      "x": 0,
-      "y": 0,
-      "z": -0.01958297086212862,
-      "w": 0.9998082352392448
-    },
-    "_lscale": {
-      "__type__": "cc.Vec3",
-      "x": 1,
-      "y": 1,
-      "z": 1
-    },
-    "_mobility": 0,
-    "_layer": 33554432,
-    "_euler": {
-      "__type__": "cc.Vec3",
-      "x": 0,
-      "y": 0,
-      "z": -2.244186615259082
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.UITransform",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 345
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 347
-    },
-    "_contentSize": {
-      "__type__": "cc.Size",
-      "width": 72.18698707596238,
-      "height": 44.478850622562675
-    },
-    "_anchorPoint": {
-      "__type__": "cc.Vec2",
-      "x": 0.5,
-      "y": 0.5
-    },
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "29PDIo9g5FCpKOz5Y7Kwlm"
-  },
-  {
-    "__type__": "cc.Sprite",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 345
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 349
-    },
-    "_customMaterial": null,
-    "_srcBlendFactor": 2,
-    "_dstBlendFactor": 4,
-    "_color": {
-      "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
-      "a": 255
-    },
-    "_spriteFrame": {
-      "__uuid__": "68568883-adbb-5254-9ece-c71ef78d2a7e@f9941",
-      "__expectedType__": "cc.SpriteFrame"
-    },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 0,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": false,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "80xgvp0I9E0Z05Hd0H1r2C"
-  },
-  {
-    "__type__": "d6a1aBOzs9a+72ag1mMel7+",
-    "_name": "",
-    "_objFlags": 0,
-    "__editorExtras__": {},
-    "node": {
-      "__id__": 345
-    },
-    "_enabled": true,
-    "__prefab": {
-      "__id__": 351
-    },
-    "id": "new-warehouse-046",
-    "assetKey": "props/原图_046_桌面右前黑帽白笔",
-    "role": "item",
-    "_id": ""
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "edrDrZqjJJiou1UM95ekjs"
-  },
-  {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "b9773834e76e575e8d45df",
-    "instance": null,
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": null
-  },
-  {
     "__type__": "cc.UITransform",
     "_name": "",
     "_objFlags": 0,
@@ -7262,11 +6121,11 @@
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 354
+      "__id__": 298
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1254,
+      "width": 777,
       "height": 1254
     },
     "_anchorPoint": {
@@ -7302,14 +6161,14 @@
       "__id__": 1
     },
     "_children": [],
-    "_active": false,
+    "_active": true,
     "_components": [
       {
-        "__id__": 357
+        "__id__": 301
       }
     ],
     "_prefab": {
-      "__id__": 359
+      "__id__": 303
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -7346,15 +6205,15 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 356
+      "__id__": 300
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 358
+      "__id__": 302
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1254,
+      "width": 777,
       "height": 1254
     },
     "_anchorPoint": {
@@ -7390,14 +6249,14 @@
       "__id__": 1
     },
     "_children": [],
-    "_active": false,
+    "_active": true,
     "_components": [
       {
-        "__id__": 361
+        "__id__": 305
       }
     ],
     "_prefab": {
-      "__id__": 363
+      "__id__": 307
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -7434,15 +6293,15 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 360
+      "__id__": 304
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 362
+      "__id__": 306
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1254,
+      "width": 777,
       "height": 1254
     },
     "_anchorPoint": {
@@ -7478,14 +6337,14 @@
       "__id__": 1
     },
     "_children": [],
-    "_active": false,
+    "_active": true,
     "_components": [
       {
-        "__id__": 365
+        "__id__": 309
       }
     ],
     "_prefab": {
-      "__id__": 367
+      "__id__": 311
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -7522,15 +6381,15 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 364
+      "__id__": 308
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 366
+      "__id__": 310
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1254,
+      "width": 777,
       "height": 1254
     },
     "_anchorPoint": {
@@ -7567,11 +6426,11 @@
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 369
+      "__id__": 313
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1254,
+      "width": 777,
       "height": 1254
     },
     "_anchorPoint": {

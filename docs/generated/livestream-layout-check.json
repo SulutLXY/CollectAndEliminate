@@ -1,34 +1,29 @@
 {
   "passed": true,
   "stock": {
-    "package": 26,
-    "paper": 28,
-    "textile": 23,
+    "package": 22,
+    "paper": 17,
+    "textile": 21,
     "kitchen": 15,
-    "tool": 18,
+    "tool": 16,
     "pet": 7
   },
   "demand": {
-    "package": 26,
-    "paper": 28,
-    "textile": 23,
+    "package": 22,
+    "paper": 17,
+    "textile": 21,
     "kitchen": 15,
-    "tool": 18,
+    "tool": 16,
     "pet": 7
   },
-  "collectibles": 117,
+  "collectibles": 98,
   "status": "won",
-  "collected": 117,
+  "collected": 98,
   "remaining": 0,
-  "peakTray": 0,
+  "peakTray": 1,
   "steps": [
     {
-      "id": "level003-010",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-039",
+      "id": "level003-002",
       "kind": "paper",
       "destination": "order"
     },
@@ -38,52 +33,17 @@
       "destination": "order"
     },
     {
-      "id": "level003-003",
+      "id": "level003-010",
       "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-011",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-002",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-015",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-019",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-043",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-068",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-087",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-086",
-      "kind": "textile",
       "destination": "order"
     },
     {
       "id": "level003-009",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-015",
       "kind": "package",
       "destination": "order"
     },
@@ -93,23 +53,48 @@
       "destination": "order"
     },
     {
+      "id": "level003-044",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-046",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-023",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
       "id": "level003-008",
       "kind": "textile",
       "destination": "order"
     },
     {
-      "id": "level003-036",
-      "kind": "kitchen",
+      "id": "level003-007",
+      "kind": "textile",
       "destination": "order"
     },
     {
-      "id": "level003-049",
-      "kind": "kitchen",
+      "id": "level003-006",
+      "kind": "textile",
       "destination": "order"
     },
     {
-      "id": "level003-073",
-      "kind": "kitchen",
+      "id": "level003-118",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-043",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-087",
+      "kind": "textile",
       "destination": "order"
     },
     {
@@ -119,6 +104,26 @@
     },
     {
       "id": "level003-030",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-073",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-075",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-022",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-032",
       "kind": "kitchen",
       "destination": "order"
     },
@@ -133,58 +138,23 @@
       "destination": "order"
     },
     {
-      "id": "level003-055",
-      "kind": "tool",
-      "destination": "order"
-    },
-    {
       "id": "level003-082",
       "kind": "tool",
       "destination": "order"
     },
     {
-      "id": "level003-048",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-047",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-053",
+      "id": "level003-096",
       "kind": "tool",
       "destination": "order"
     },
     {
-      "id": "level003-083",
+      "id": "level003-097",
       "kind": "tool",
       "destination": "order"
     },
     {
-      "id": "level003-106",
-      "kind": "pet",
-      "destination": "order"
-    },
-    {
-      "id": "level003-099",
-      "kind": "pet",
-      "destination": "order"
-    },
-    {
-      "id": "level003-100",
-      "kind": "pet",
-      "destination": "order"
-    },
-    {
-      "id": "level003-093",
-      "kind": "pet",
-      "destination": "order"
-    },
-    {
-      "id": "level003-111",
-      "kind": "pet",
+      "id": "level003-091",
+      "kind": "paper",
       "destination": "order"
     },
     {
@@ -203,157 +173,7 @@
       "destination": "order"
     },
     {
-      "id": "level003-078",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-116",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-105",
-      "kind": "pet",
-      "destination": "order"
-    },
-    {
-      "id": "level003-112",
-      "kind": "pet",
-      "destination": "order"
-    },
-    {
-      "id": "level003-038",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-046",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-037",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-044",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-069",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-077",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-072",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-075",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-007",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-091",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-032",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-058",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-006",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-013",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-023",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-067",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-066",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-022",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-028",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-029",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-005",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-097",
-      "kind": "tool",
-      "destination": "order"
-    },
-    {
-      "id": "level003-096",
-      "kind": "tool",
-      "destination": "order"
-    },
-    {
-      "id": "level003-113",
-      "kind": "tool",
-      "destination": "order"
-    },
-    {
-      "id": "level003-004",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
       "id": "level003-024",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-035",
       "kind": "package",
       "destination": "order"
     },
@@ -363,112 +183,7 @@
       "destination": "order"
     },
     {
-      "id": "level003-041",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
       "id": "level003-042",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-064",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-063",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-034",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-050",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-051",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-054",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-059",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-025",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-080",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-089",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-102",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-103",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-104",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-057",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-108",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-021",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-109",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-110",
-      "kind": "kitchen",
-      "destination": "order"
-    },
-    {
-      "id": "level003-088",
-      "kind": "package",
-      "destination": "order"
-    },
-    {
-      "id": "level003-018",
       "kind": "package",
       "destination": "order"
     },
@@ -498,22 +213,147 @@
       "destination": "order"
     },
     {
+      "id": "level003-116",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-025",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-086",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-089",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-102",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-103",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
       "id": "level003-031",
       "kind": "paper",
       "destination": "order"
     },
     {
+      "id": "level003-050",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-054",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-059",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-063",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-036",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-049",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-058",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-108",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-013",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-014",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-113",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-114",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-021",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-048",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-047",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-005",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-004",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-078",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-088",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level003-038",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level003-064",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
       "id": "level003-065",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-071",
-      "kind": "paper",
-      "destination": "order"
-    },
-    {
-      "id": "level003-076",
       "kind": "paper",
       "destination": "order"
     },
@@ -533,22 +373,22 @@
       "destination": "order"
     },
     {
-      "id": "level003-012",
+      "id": "level003-066",
       "kind": "textile",
       "destination": "order"
     },
     {
-      "id": "level003-014",
-      "kind": "textile",
-      "destination": "order"
-    },
-    {
-      "id": "level003-020",
+      "id": "level003-068",
       "kind": "textile",
       "destination": "order"
     },
     {
       "id": "level003-079",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level003-080",
       "kind": "textile",
       "destination": "order"
     },
@@ -573,6 +413,41 @@
       "destination": "order"
     },
     {
+      "id": "level003-053",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level003-028",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-029",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-057",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-109",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-106",
+      "kind": "pet",
+      "destination": "tray"
+    },
+    {
+      "id": "level003-104",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
       "id": "level003-056",
       "kind": "tool",
       "destination": "order"
@@ -588,12 +463,12 @@
       "destination": "order"
     },
     {
-      "id": "level003-098",
+      "id": "level003-083",
       "kind": "tool",
       "destination": "order"
     },
     {
-      "id": "level003-114",
+      "id": "level003-098",
       "kind": "tool",
       "destination": "order"
     },
@@ -603,8 +478,38 @@
       "destination": "order"
     },
     {
-      "id": "level003-117",
-      "kind": "tool",
+      "id": "level003-112",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-110",
+      "kind": "kitchen",
+      "destination": "order"
+    },
+    {
+      "id": "level003-093",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-099",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-100",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-105",
+      "kind": "pet",
+      "destination": "order"
+    },
+    {
+      "id": "level003-111",
+      "kind": "pet",
       "destination": "order"
     }
   ],

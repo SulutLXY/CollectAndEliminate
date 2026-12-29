@@ -5,10 +5,10 @@
   "brief": "拾遗司旧仓库（入职测试与打包教学地，仓库堆满历代外勤留下的工具；出租屋和被裁员过程仅用开场 CG 交代）。",
   "singleInteractiveScene": true,
   "designSize": [
-    1254,
+    777,
     1254
   ],
-  "designSizeStatus": "native-psd",
+  "designSizeStatus": "saved-prefab",
   "prefabAssetId": "level-001-scene-prefab",
   "backgroundAssetId": "warehouse-de67139a-570",
   "variantAssetIds": [],
@@ -21,6 +21,6 @@
     "Effects"
   ],
   "sourcePsd": "outputs/旧仓库_道具修订_20261217/旧仓库_记号笔及道具比例修正版.psd",
-  "layoutAuthority": "scene-prefab",
+  "layoutAuthority": "assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab",
   "scenePresentation": "cover-pan"
 }

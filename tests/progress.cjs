@@ -1,5 +1,8 @@
 const assert = require('node:assert/strict');
 const { GameStore, shanghaiDate, initialSave } = require('../assets/scripts/domain/GameStore.ts');
+const { LEVELS } = require('../assets/scripts/config/GameConfig.ts');
+const activeLevels=LEVELS.filter(level=>level.playable).map(level=>level.id);
+const lastActive=activeLevels[activeLevels.length-1];
 function memory() { const values = new Map(); return { getItem: k => values.get(k) || null, setItem: (k,v) => values.set(k,v) }; }
 function test(name, run) { run(); console.log('PASS ' + name); }
 test('fresh save starts with real zero balances and only the authored first level playable', () => {
@@ -53,14 +56,14 @@ test('old tomb progress is archived while balances and collected relics survive 
  assert.equal(s.state.legacyProgress.records['1'].stars,3);assert.equal(s.state.records['1'],undefined);assert(!s.state.receipts.includes('level:1'));
  s.completeLevel(1,1000,6);assert.equal(s.state.coins,350);assert.equal(new GameStore(storage).currentLevel,2);
 });
-test('current three levels unlock in order and retired levels cannot be entered',()=>{
+test('registered levels unlock in order and unregistered levels cannot be entered',()=>{
  const s=new GameStore(memory());
- for(let id=1;id<=3;id++){assert(s.canEnter(id));if(id<3)assert(!s.canEnter(id+1));s.completeLevel(id,1000,12);}
- assert.equal(s.currentLevel,3);assert(!s.canEnter(4));assert(!s.canEnter(8));assert.deepEqual(s.state.relics,[]);assert.equal(s.state.coins,300);
- assert.equal(s.completeLevel(3,1000,12).coins,0);assert.equal(s.state.coins,300);
+ for(const id of activeLevels){assert(s.canEnter(id));if(id<lastActive)assert(!s.canEnter(id+1));s.completeLevel(id,1000,12);}
+ assert.equal(s.currentLevel,lastActive);assert(!s.canEnter(lastActive+1));assert(!s.canEnter(8));assert.deepEqual(s.state.relics,[]);assert.equal(s.state.coins,100*activeLevels.length);
+ assert.equal(s.completeLevel(lastActive,1000,12).coins,0);assert.equal(s.state.coins,100*activeLevels.length);
 });
 test('retired-level saves retain rewards and records while resuming at the last active level',()=>{
  const old=initialSave();old.unlockedLevel=7;old.coins=700;old.records={'7':{stars:3,bestTimeMs:1000}};old.relics=['temple-key'];
  const storage=memory();storage.setItem('relic-moving.save.v1',JSON.stringify(old));const s=new GameStore(storage);
- assert.equal(s.currentLevel,3);assert(s.canEnter(3));assert(!s.canEnter(4));assert(!s.canEnter(7));assert.equal(s.state.coins,700);assert.equal(s.state.records[7].stars,3);assert.deepEqual(s.state.relics,['temple-key']);
+ assert.equal(s.currentLevel,lastActive);assert(s.canEnter(lastActive));assert(!s.canEnter(lastActive+1));assert(!s.canEnter(7));assert.equal(s.state.coins,700);assert.equal(s.state.records[7].stars,3);assert.deepEqual(s.state.relics,['temple-key']);
 });

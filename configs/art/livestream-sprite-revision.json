@@ -1,13 +1,19 @@
 {
-  "version": "livingroom-complete-v3",
-  "sourcePSD": "outputs/Level003_新版客厅_完整道具重绘/Level003_2000_完整道具重绘.psd",
-  "sourceSHA256": "c901bb56bee5b7883fd634230740f49f5314e821420615ac970616d2fe93fc53",
-  "sourceMode": "complete-livingroom-atlases-v3",
-  "hiddenPartsRedrawn": true,
-  "redrawnMasters": 117,
-  "originalPixelsPasted": 0,
+  "version": "prefab-authority-tight-alpha-v5",
+  "sourceMode": "prefab-authority-tight-alpha-v5",
+  "sourcePSD": "outputs/Level003_当前素材紧边裁切/Level003_2000_紧边裁切与当前场景.psd",
+  "sourceSHA256": "626bb9337985e5232cca63d3f1df6d85c70dff8c051a562c60b24297ccff72ad",
   "designSize": [
     2000,
     2000
-  ]
+  ],
+  "activeProps": 98,
+  "independentGarments": [
+    "level003-023",
+    "level003-118"
+  ],
+  "unchangedSprites": 96,
+  "userLayoutPreserved": true,
+  "alphaPaddingCropped": true,
+  "visibleArtworkPlacementPreserved": true
 }

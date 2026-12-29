@@ -30,7 +30,7 @@
         "path": "configs/chapter-01"
       },
       "designSize": [
-        1254,
+        777,
         1254
       ],
       "scenePresentation": "cover-pan"
@@ -52,8 +52,8 @@
         "path": "configs/chapter-02"
       },
       "designSize": [
-        1600,
-        1600
+        1060,
+        1436
       ],
       "scenePresentation": "cover-pan"
     },
@@ -72,6 +72,28 @@
       "config": {
         "bundle": "level-livestream",
         "path": "configs/chapter-03"
+      },
+      "designSize": [
+        2000,
+        2000
+      ],
+      "scenePresentation": "cover-pan"
+    },
+    {
+      "id": "chapter-04",
+      "slotId": 4,
+      "title": "凶宅直播间：别拿报警器当节目效果",
+      "relicId": null,
+      "progressId": 4,
+      "mode": "collection",
+      "uiProfile": "collection",
+      "scene": {
+        "bundle": "level-kitchen",
+        "path": "prefabs/chapters/Level004"
+      },
+      "config": {
+        "bundle": "level-kitchen",
+        "path": "configs/chapter-04"
       },
       "designSize": [
         2000,

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "levelId": "chapter-02",
+  "categories": [
+    {
+      "kind": "glove",
+      "name": "手套",
+      "items": [
+        "restaurant-glove-light-blue",
+        "restaurant-glove-fluorescent",
+        "restaurant-glove-gray",
+        "restaurant-glove-yellow",
+        "restaurant-glove-yellow-2"
+      ]
+    },
+    {
+      "kind": "carton",
+      "name": "纸箱",
+      "items": [
+        "restaurant-v2-035",
+        "restaurant-v2-039",
+        "restaurant-v2-040",
+        "restaurant-carton-sealed",
+        "restaurant-package-gray"
+      ]
+    },
+    {
+      "kind": "bag",
+      "name": "包装袋",
+      "items": [
+        "restaurant-v2-034",
+        "restaurant-v2-045",
+        "restaurant-v2-050",
+        "restaurant-v2-053"
+      ]
+    },
+    {
+      "kind": "meal_box",
+      "name": "打包餐盒",
+      "items": [
+        "restaurant-v2-047",
+        "restaurant-v2-048",
+        "restaurant-v2-049",
+        "restaurant-v2-069",
+        "restaurant-v2-069-2"
+      ]
+    },
+    {
+      "kind": "cookware",
+      "name": "厨具",
+      "items": [
+        "restaurant-v2-009",
+        "restaurant-v2-011",
+        "restaurant-v2-012",
+        "restaurant-v2-022",
+        "restaurant-v2-036",
+        "restaurant-v2-037",
+        "restaurant-v2-046",
+        "restaurant-v2-056"
+      ]
+    },
+    {
+      "kind": "dish",
+      "name": "碗筷",
+      "items": [
+        "restaurant-v2-006",
+        "restaurant-v2-013",
+        "restaurant-v2-042",
+        "restaurant-v2-043",
+        "restaurant-v2-071",
+        "restaurant-v2-072",
+        "restaurant-v2-073",
+        "restaurant-v2-074"
+      ]
+    },
+    {
+      "kind": "waste_paper",
+      "name": "废纸团",
+      "items": [
+        "restaurant-v2-016",
+        "restaurant-v2-030",
+        "restaurant-v2-033",
+        "restaurant-v2-063",
+        "restaurant-v2-064",
+        "restaurant-v2-067",
+        "restaurant-v2-078",
+        "restaurant-v2-078-2",
+        "restaurant-v2-083",
+        "restaurant-v2-084"
+      ]
+    },
+    {
+      "kind": "cleaning",
+      "name": "清洁用具",
+      "items": [
+        "restaurant-v2-014",
+        "restaurant-v2-015",
+        "restaurant-v2-054",
+        "restaurant-v2-055",
+        "restaurant-v2-057",
+        "restaurant-v2-058"
+      ]
+    },
+    {
+      "kind": "condiment",
+      "name": "调味料",
+      "items": [
+        "restaurant-v2-002",
+        "restaurant-v2-003",
+        "restaurant-v2-019",
+        "restaurant-v2-020",
+        "restaurant-v2-021"
+      ]
+    },
+    {
+      "kind": "cloth",
+      "name": "抹布",
+      "items": [
+        "restaurant-v2-017",
+        "restaurant-v2-017-2",
+        "restaurant-v2-060",
+        "restaurant-v2-061",
+        "restaurant-v2-062"
+      ]
+    },
+    {
+      "kind": "electronics",
+      "name": "电子产品",
+      "items": [
+        "restaurant-v2-023",
+        "restaurant-v2-025"
+      ]
+    }
+  ],
+  "furniture": [],
+  "orderBatchSizeOverrides": {
+    "electronics": {
+      "min": 2,
+      "max": 2
+    }
+  },
+  "notes": [
+    "小票、菜单、纸巾和揉纸团均归废纸团，点单夹板除外。",
+    "电饭煲归厨具，电子产品仅包含两个支付设备。",
+    "保鲜膜卷归厨房耗材，按厨具收集；纸杯按碗筷餐饮器具收集。",
+    "盛放食材的保鲜盒和打包盒统一归打包餐盒。"
+  ]
+}

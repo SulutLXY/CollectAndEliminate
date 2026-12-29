@@ -20,6 +20,10 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def relative(p):return p.relative_to(R).as_posix()
 
 source_hash=sha(SOURCE);psd=PSDImage.open(SOURCE);W,H=psd.size
+if args.apply and not args.force and REPORT.exists():
+    previous=read(REPORT)
+    if previous.get('sourceMode','').startswith('prefab-authority-livingroom-') and previous.get('originalUserSHA256')==source_hash:
+        print('Unchanged original PSD: preserved the user-edited prefab, asset cleanup and independent garments.');raise SystemExit(0)
 O=R/f'outputs/Level003_新版客厅_{W}x{H}入库';O.mkdir(parents=True,exist_ok=True)
 background=next(layer for layer in psd if layer.name.startswith('00_'))
 foreground=next(layer for layer in psd if layer.name.startswith('20_'))
@@ -101,7 +105,7 @@ partial=[row for row in rows if row['partial']]
 if not args.apply:
     print(json.dumps(dict(staged=True,canvas=[W,H],props=len(rows),PNGs=len(assets),partial=len(partial),output=relative(O)),ensure_ascii=False));raise SystemExit(0)
 previous=read(REPORT)
-if previous.get('sourceMode')=='complete-livingroom-atlases-v3' and previous.get('originalUserSHA256')==source_hash and not args.force:
+if (previous.get('sourceMode')=='complete-livingroom-atlases-v3' or previous.get('sourceMode','').startswith('prefab-authority-livingroom-')) and previous.get('originalUserSHA256')==source_hash and not args.force:
     print('The unchanged user PSD already has complete repainted assets; kept complete sprites and current scene edits.');raise SystemExit(0)
 if previous.get('sourceMode')==MODE and previous.get('sourceSHA256')==source_hash and not args.force:
     print('PSD already imported; kept current scene edits. Use --force to explicitly reapply.');raise SystemExit(0)

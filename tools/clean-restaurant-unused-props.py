@@ -56,6 +56,8 @@ def reference_graph():
 parser = argparse.ArgumentParser()
 parser.add_argument('--apply', action='store_true')
 args = parser.parse_args()
+if read(R / 'docs/generated/restaurant-import.json').get('resourceAuthority') == 'saved-prefab':
+    raise SystemExit('Current layout uses the saved prefab. Run npm run restaurant:sync; this historical 1600x1600 PSD cleanup tool cannot rewrite it.')
 prefab_hash = digest(PREFAB)
 prefab = read(PREFAB)
 bindings = {obj['id']: obj for obj in prefab if obj.get('role') == 'item'}

@@ -1,18 +1,12 @@
 {
   "passed": true,
+  "authority": "saved-prefab",
   "canvas": [
-    1254,
+    777,
     1254
   ],
-  "sceneScale": 1,
-  "pngCount": 59,
-  "sceneInstances": 87,
-  "pngPixelsMatchNativePsdLayers": true,
-  "alphaVerified": true,
-  "allNativeInstanceBoundsVerified": true,
-  "onePngPerStyle": true,
-  "authoredMirrorsPreserved": 0,
-  "authoredTransformsPreserved": true,
-  "markerRotationsVerified": 17,
-  "originalPsdSHA256": "4aeaea3037f923c5dfeb42088c79ed6e070ba2110571f8f962272a3d9912e52f"
+  "collectibles": 35,
+  "referencedTextures": 30,
+  "jpegBackgroundSupported": true,
+  "alphaVerified": true
 }

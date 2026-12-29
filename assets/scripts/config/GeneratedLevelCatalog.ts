@@ -23,8 +23,8 @@ export const LEVEL_CATALOG = [
   },
   {
     "id": 4,
-    "title": "后续委托",
-    "playable": false,
+    "title": "凶宅直播间：别拿报警器当节目效果",
+    "playable": true,
     "relicId": null,
     "previewId": null
   },
