@@ -4293,7 +4293,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-005",
         "level-009",
         "level-011",
         "level-013",
@@ -4327,9 +4326,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-005"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-83f55aeee44c/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4741,9 +4738,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-005"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-4c4ba2870b6e/scene.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4760,7 +4755,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-005",
         "level-061"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-e58196528dca/props.psd",
@@ -4779,7 +4773,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-005",
         "level-050",
         "level-054",
         "level-055",
@@ -4801,7 +4794,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-005",
         "level-012"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-b8ec7636c178/props.psd",
@@ -4819,10 +4811,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-005",
-        "level-006"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-60200a2b93ad/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4838,9 +4827,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-005"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-a348ca4bfa8c/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4856,9 +4843,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-005"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-f7f2b555881a/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4875,7 +4860,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-005",
         "level-014",
         "level-016",
         "level-040",
@@ -4950,9 +4934,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-006"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-c68d282feb40/scene.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4968,9 +4950,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-006"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-025cce38080e/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -4987,7 +4967,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-006",
         "level-009",
         "level-011",
         "level-033"
@@ -5007,9 +4986,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-006"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-403d2823f2f3/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -5025,9 +5002,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-006"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-59ec2f5152d8/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -5043,9 +5018,7 @@
       "bytes": 0,
       "sha256": null,
       "cocosUuid": null,
-      "usedBy": [
-        "level-006"
-      ],
+      "usedBy": [],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-115933ce31a1/props.psd",
       "reviewStatus": "unreviewed"
     },
@@ -5062,7 +5035,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-006",
         "level-019",
         "level-021",
         "level-041",
@@ -5088,7 +5060,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-006",
         "level-095"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-63dd6318714a/props.psd",
@@ -5107,7 +5078,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-006",
         "level-058"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-bd2214d95e80/props.psd",
@@ -5126,7 +5096,6 @@
       "sha256": null,
       "cocosUuid": null,
       "usedBy": [
-        "level-006",
         "level-007"
       ],
       "sourcePsd": "outputs/campaigns/human-unclaimed-v2/props/category-c33c397030d1/props.psd",

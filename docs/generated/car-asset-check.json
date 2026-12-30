@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "sourceSHA256": "68285bc71927d06f5c3970984b9f9bf52ce1281031dc92026bac504d2cd49b02",
+  "collectibles": 82,
+  "runtimePNGs": 83,
+  "orders": 16,
+  "stock": {
+    "package": 23,
+    "textile": 11,
+    "paper": 11,
+    "food": 9,
+    "toy": 11,
+    "care": 8,
+    "tool": 9
+  },
+  "hiddenPartsRedrawn": true,
+  "otherLevelFilesBytePreserved": 911,
+  "deletedPSDObjectsExcluded": 30,
+  "sourceMode": "complete-car-atlases-v2",
+  "sceneSize": [
+    2000,
+    2000
+  ],
+  "redrawnActiveReferences": 82,
+  "PNGPixelParity": 83,
+  "atlasCount": 12,
+  "highResolutionMasters": 82,
+  "originalPixelsPasted": 0,
+  "partialLayersRemaining": 0,
+  "sceneCentersPreserved": 82,
+  "siblingOrderPreserved": true,
+  "backgroundByteParity": true,
+  "originalUserPSDUnmodified": true,
+  "runtimePNGAndNodeSizesMatch": 82,
+  "visualReview": "12 generated atlases and comparison boards inspected for complete bodies, coherent sets and missing occlusion-shaped sections"
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "sourceMode": "complete-car-atlases-v2",
+  "sourceSHA256": "68285bc71927d06f5c3970984b9f9bf52ce1281031dc92026bac504d2cd49b02",
+  "sceneScale": 0.7854285,
+  "scenePresentation": "cover-pan",
+  "sourceSize": [
+    2000,
+    2000
+  ],
+  "collectibleInstances": 82,
+  "pickups": 82,
+  "remaining": 0,
+  "peakTray": 6,
+  "smallPropZoom": 2,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "lastPlayableLevel": 5,
+  "errors": []
+}

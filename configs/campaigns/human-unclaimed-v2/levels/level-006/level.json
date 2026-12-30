@@ -7,7 +7,7 @@
   "chapterId": "chapter-01",
   "type": "常规单元下篇。",
   "battle": false,
-  "status": "planned",
+  "status": "scene-assembled",
   "runtimeEnabled": false,
   "previousLevelId": "level-005",
   "nextLevelId": "level-007",
@@ -31,34 +31,209 @@
     "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
     "heading": "第 6 关｜午夜网约车：默认五星好评"
   },
-  "runtimeBinding": null,
-  "orderWaves": [],
-  "trayCapacity": null,
+  "runtimeBinding": {
+    "registryId": "chapter-06",
+    "bundle": "level-maternity",
+    "scene": "prefabs/chapters/Level006",
+    "scenePresentation": "native-pan"
+  },
+  "orderWaves": [
+    {
+      "id": "staggered-schedule",
+      "orders": [
+        {
+          "id": "maternity-package-1",
+          "kind": "package",
+          "required": 3
+        },
+        {
+          "id": "maternity-textile-1",
+          "kind": "textile",
+          "required": 3
+        },
+        {
+          "id": "maternity-bedding-1",
+          "kind": "bedding",
+          "required": 3
+        },
+        {
+          "id": "maternity-package-2",
+          "kind": "package",
+          "required": 3
+        },
+        {
+          "id": "maternity-textile-2",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-2",
+          "kind": "bedding",
+          "required": 3
+        },
+        {
+          "id": "maternity-package-3",
+          "kind": "package",
+          "required": 3
+        },
+        {
+          "id": "maternity-textile-3",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-3",
+          "kind": "bedding",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-4",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-4",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-4",
+          "kind": "bedding",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-5",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-5",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-toy-1",
+          "kind": "toy",
+          "required": 3
+        },
+        {
+          "id": "maternity-package-6",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-6",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-5",
+          "kind": "bedding",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-7",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-7",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-tool-1",
+          "kind": "tool",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-8",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-toy-2",
+          "kind": "toy",
+          "required": 4
+        },
+        {
+          "id": "maternity-food-1",
+          "kind": "food",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-8",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-6",
+          "kind": "bedding",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-9",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-tool-2",
+          "kind": "tool",
+          "required": 4
+        },
+        {
+          "id": "maternity-toy-3",
+          "kind": "toy",
+          "required": 4
+        },
+        {
+          "id": "maternity-food-2",
+          "kind": "food",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-9",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-care-1",
+          "kind": "care",
+          "required": 5
+        },
+        {
+          "id": "maternity-paper-1",
+          "kind": "paper",
+          "required": 4
+        }
+      ]
+    }
+  ],
+  "trayCapacity": 7,
   "completion": {
-    "type": "pending-review",
+    "type": "all-orders",
     "requiredCategories": [
-      "category-025cce38080e",
-      "category-86da9fdaa71d",
-      "category-403d2823f2f3",
-      "category-59ec2f5152d8",
-      "category-115933ce31a1",
-      "category-0d1018990c73",
-      "category-63dd6318714a",
-      "category-60200a2b93ad",
-      "category-bd2214d95e80",
-      "category-c33c397030d1"
+      "maternity-category-bedding",
+      "maternity-category-package",
+      "maternity-category-paper",
+      "maternity-category-tool",
+      "maternity-category-toy",
+      "maternity-category-food",
+      "maternity-category-textile",
+      "maternity-category-care"
     ],
-    "keyPropAssetIds": [
-      "level-006-key-prop-01"
-    ]
+    "keyPropAssetIds": [],
+    "collectibleCount": 126
   },
   "production": {
-    "scene": "scaffold",
-    "props": "planned",
+    "scene": "assembled",
+    "props": "configured",
     "dialogue": "outline",
     "video": "planning"
   },
   "unitId": "unit-005-006",
   "unitStage": 2,
-  "unitStages": 2
+  "unitStages": 2,
+  "runtimeTitle": "产科失物招领",
+  "runtimePreviewEnabled": true
 }

@@ -1,0 +1,14 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "5e02945a-e1a7-5f39-b0d0-57fabf466996",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "level-maternity",
+    "priority": 7,
+    "bundleConfigID": "local-subpackage"
+  }
+}

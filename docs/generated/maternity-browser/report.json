@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "sourceMode": "native-maternity-psd-v1",
+  "sourceSHA256": "c9bcd55b3243b66d6e40a989c734d4fc7c19ecab43ddf66df6d3b6750161ce04",
+  "sceneScale": 1,
+  "scenePresentation": "native-pan",
+  "sourceSize": [
+    2000,
+    2000
+  ],
+  "collectibleInstances": 186,
+  "pickups": 186,
+  "remaining": 0,
+  "peakTray": 6,
+  "smallPropZoom": 2,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "lastPlayableLevel": 6,
+  "errors": []
+}

@@ -5,12 +5,12 @@
   "brief": "雨夜网约车车厢（女子亡魂随儿童安全座椅滞留于此，车厢内堆有乘客失物、儿童用品和马面接单杂物）。",
   "singleInteractiveScene": true,
   "designSize": [
-    750,
-    1048
+    2000,
+    2000
   ],
-  "designSizeStatus": "provisional-ui-slot",
+  "designSizeStatus": "confirmed",
   "prefabAssetId": "level-005-scene-prefab",
-  "backgroundAssetId": "scene-4c4ba2870b6e",
+  "backgroundAssetId": "car-eec2d9a0-d6d",
   "variantAssetIds": [],
   "reuseCandidates": [],
   "requiredRoots": [
@@ -21,6 +21,6 @@
     "StoryAnchors",
     "Effects"
   ],
-  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-4c4ba2870b6e/scene.psd",
+  "sourcePsd": "outputs/Level005_雨夜车厢_完整道具重绘/Level005_2000_完整道具重绘.psd",
   "layoutAuthority": "scene-prefab"
 }

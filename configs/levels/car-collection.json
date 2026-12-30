@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "sourcePSD": "outputs/Level005_雨夜车厢_完整道具重绘/Level005_2000_完整道具重绘.psd",
+  "sourceSHA256": "68285bc71927d06f5c3970984b9f9bf52ce1281031dc92026bac504d2cd49b02",
+  "sceneSize": [
+    2000,
+    2000
+  ],
+  "rootScale": [
+    1,
+    1,
+    1
+  ],
+  "orderBatchSize": {
+    "min": 3,
+    "max": 7
+  },
+  "orderQuantities": {
+    "package": [
+      5,
+      6,
+      6,
+      6
+    ],
+    "textile": [
+      5,
+      6
+    ],
+    "paper": [
+      5,
+      6
+    ],
+    "food": [
+      4,
+      5
+    ],
+    "toy": [
+      5,
+      6
+    ],
+    "care": [
+      4,
+      4
+    ],
+    "tool": [
+      4,
+      5
+    ]
+  },
+  "layoutAuthority": "scene-prefab",
+  "partialArtworkMarked": false,
+  "artWorkflow": "complete-car-atlases-v2",
+  "originalUserPSD": "outputs/Level005_雨夜车厢_双图切图/Level005_雨夜车厢_2000分层切图.psd",
+  "originalUserSHA256": "d9a0f350b4b7676445f58c04b197208067096d7dd684babff4e38d9d89d86249",
+  "orderPriority": [
+    "package",
+    "textile",
+    "food",
+    "toy",
+    "care",
+    "tool",
+    "paper"
+  ]
+}

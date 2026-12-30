@@ -1,0 +1,13 @@
+{
+  "version": "native-maternity-psd-v1",
+  "sourcePSD": "outputs/Level006_产科失物招领_PSD导入/源PSD/c9bcd55b3243/拾遗司_产科失物招领_道具独立拆层01.psd",
+  "sourceSHA256": "c9bcd55b3243b66d6e40a989c734d4fc7c19ecab43ddf66df6d3b6750161ce04",
+  "designSize": [
+    2000,
+    2000
+  ],
+  "nativePixelScale": 1,
+  "hiddenPartsRedrawn": false,
+  "exportedSprites": 186,
+  "partialLayers": 8
+}

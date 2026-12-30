@@ -30,15 +30,15 @@ export const LEVEL_CATALOG = [
   },
   {
     "id": 5,
-    "title": "后续委托",
-    "playable": false,
+    "title": "午夜网约车：尾号 0413",
+    "playable": true,
     "relicId": null,
     "previewId": null
   },
   {
     "id": 6,
-    "title": "后续委托",
-    "playable": false,
+    "title": "产科失物招领",
+    "playable": true,
     "relicId": null,
     "previewId": null
   },

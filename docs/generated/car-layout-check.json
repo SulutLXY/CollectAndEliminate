@@ -1,0 +1,443 @@
+{
+  "passed": true,
+  "stock": {
+    "package": 23,
+    "textile": 11,
+    "paper": 11,
+    "food": 9,
+    "toy": 11,
+    "care": 8,
+    "tool": 9
+  },
+  "demand": {
+    "package": 23,
+    "textile": 11,
+    "paper": 11,
+    "food": 9,
+    "toy": 11,
+    "care": 8,
+    "tool": 9
+  },
+  "collectibles": 82,
+  "status": "won",
+  "collected": 82,
+  "remaining": 0,
+  "peakTray": 6,
+  "steps": [
+    {
+      "id": "level005-073",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-041",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-066",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-048",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-022",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-104",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-043",
+      "kind": "food",
+      "destination": "tray"
+    },
+    {
+      "id": "level005-063",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-009",
+      "kind": "food",
+      "destination": "order"
+    },
+    {
+      "id": "level005-045",
+      "kind": "food",
+      "destination": "order"
+    },
+    {
+      "id": "level005-059",
+      "kind": "food",
+      "destination": "order"
+    },
+    {
+      "id": "level005-083",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-082",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-079",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-080",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-078",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-089",
+      "kind": "care",
+      "destination": "order"
+    },
+    {
+      "id": "level005-016",
+      "kind": "care",
+      "destination": "order"
+    },
+    {
+      "id": "level005-084",
+      "kind": "care",
+      "destination": "order"
+    },
+    {
+      "id": "level005-101",
+      "kind": "care",
+      "destination": "order"
+    },
+    {
+      "id": "level005-087",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level005-088",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level005-052",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level005-051",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level005-034",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-094",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-057",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-093",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-072",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-091",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-062",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-069",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-049",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-065",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-085",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-081",
+      "kind": "toy",
+      "destination": "tray"
+    },
+    {
+      "id": "level005-090",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-060",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-068",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-061",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-075",
+      "kind": "food",
+      "destination": "tray"
+    },
+    {
+      "id": "level005-070",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-095",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-071",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-092",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-074",
+      "kind": "food",
+      "destination": "tray"
+    },
+    {
+      "id": "level005-040",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-032",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-035",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-039",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-038",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-037",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-031",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-033",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-036",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-042",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-058",
+      "kind": "tool",
+      "destination": "tray"
+    },
+    {
+      "id": "level005-056",
+      "kind": "paper",
+      "destination": "tray"
+    },
+    {
+      "id": "level005-103",
+      "kind": "care",
+      "destination": "tray"
+    },
+    {
+      "id": "level005-102",
+      "kind": "textile",
+      "destination": "order"
+    },
+    {
+      "id": "level005-015",
+      "kind": "food",
+      "destination": "order"
+    },
+    {
+      "id": "level005-044",
+      "kind": "food",
+      "destination": "order"
+    },
+    {
+      "id": "level005-105",
+      "kind": "food",
+      "destination": "order"
+    },
+    {
+      "id": "level005-010",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-030",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-076",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-077",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-086",
+      "kind": "toy",
+      "destination": "order"
+    },
+    {
+      "id": "level005-107",
+      "kind": "care",
+      "destination": "order"
+    },
+    {
+      "id": "level005-109",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-014",
+      "kind": "care",
+      "destination": "order"
+    },
+    {
+      "id": "level005-106",
+      "kind": "care",
+      "destination": "order"
+    },
+    {
+      "id": "level005-054",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level005-099",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level005-096",
+      "kind": "package",
+      "destination": "order"
+    },
+    {
+      "id": "level005-008",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-027",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-050",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-053",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-055",
+      "kind": "paper",
+      "destination": "order"
+    },
+    {
+      "id": "level005-029",
+      "kind": "tool",
+      "destination": "order"
+    },
+    {
+      "id": "level005-098",
+      "kind": "tool",
+      "destination": "order"
+    }
+  ],
+  "sceneSize": [
+    2000,
+    2000
+  ],
+  "nativeScale": 1
+}

@@ -1,6 +1,6 @@
 """Publish registered levels only; never recreate retired demo bundles."""
 from pathlib import Path
-import json, uuid
+import argparse, json, uuid
 from asset_locations import bundle_dir, bundles
 ROOT=Path(__file__).resolve().parents[1]
 BR=ROOT/'assets/bundles'
@@ -18,6 +18,10 @@ def dirs(p):
   meta(d,'directory','1.2.0')
 registry=read(ROOT/'configs/levels/registry.json')
 entries=registry['levels']
+parser=argparse.ArgumentParser()
+parser.add_argument('--level',help='Publish only this level config while refreshing the shared registry and bundle list.')
+args=parser.parse_args()
+if args.level:assert any(e['id']==args.level for e in entries),('Unknown registered level',args.level)
 for field in ['id','slotId']:
  values=[e[field] for e in entries];assert len(values)==len(set(values)),('duplicate registry field',field)
 refs=[registry['campaign']]
@@ -34,7 +38,8 @@ for entry in entries:
   author=ROOT/'configs/levels/chapters'/(entry['id']+'.json')
   cfg=read(author);assert cfg['id']==entry['id'] and cfg['story']['id']==entry['progressId']
   target=bundle_dir(entry['config']['bundle'])/(entry['config']['path']+'.json')
-  dirs(target.parent);write(target,cfg);meta(target,'json','1.0.0')
+  if not args.level or entry['id']==args.level:
+   dirs(target.parent);write(target,cfg);meta(target,'json','1.0.0')
 for ref in refs:
  assert ref['bundle'] not in RETIRED,('retired bundle referenced',ref)
  assert any((bundle_dir(ref['bundle'])/(ref['path']+extension)).is_file() for extension in ['.prefab','.json']),('missing registered asset',ref)

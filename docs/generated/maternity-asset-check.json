@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "sourceMode": "native-maternity-psd-v1",
+  "sourceSHA256": "c9bcd55b3243b66d6e40a989c734d4fc7c19ecab43ddf66df6d3b6750161ce04",
+  "scenePresentation": "native-pan",
+  "missingOriginalNumbers": [
+    70,
+    89
+  ],
+  "hiddenReferenceLayersExcluded": 1,
+  "sceneSize": [
+    2000,
+    2000
+  ],
+  "collectibles": 186,
+  "runtimePNGs": 187,
+  "PNGPixelParity": 187,
+  "authoredCoordinatesVerified": 186,
+  "deletedPSDObjectsExcluded": 0,
+  "scenePixelMeanError": 0.01700825,
+  "orders": 49,
+  "stock": {
+    "bedding": 24,
+    "package": 51,
+    "paper": 16,
+    "tool": 9,
+    "toy": 11,
+    "food": 14,
+    "textile": 54,
+    "care": 7
+  },
+  "nativeScale": 1,
+  "sourcePSDUnmodified": true,
+  "otherLevelFilesBytePreserved": 1103,
+  "partialLayers": 8,
+  "hiddenPartsRedrawn": false
+}

@@ -5,12 +5,12 @@
   "brief": "医院产科失物招领室（女子生前寄存安全座椅之处，也是特别遗物与妹妹签收执念的汇合点）。",
   "singleInteractiveScene": true,
   "designSize": [
-    750,
-    1048
+    2000,
+    2000
   ],
-  "designSizeStatus": "provisional-ui-slot",
+  "designSizeStatus": "confirmed",
   "prefabAssetId": "level-006-scene-prefab",
-  "backgroundAssetId": "scene-c68d282feb40",
+  "backgroundAssetId": "maternity-f2fbeaa5-d69",
   "variantAssetIds": [],
   "reuseCandidates": [],
   "requiredRoots": [
@@ -21,6 +21,6 @@
     "StoryAnchors",
     "Effects"
   ],
-  "sourcePsd": "outputs/campaigns/human-unclaimed-v2/scenes/scene-c68d282feb40/scene.psd",
+  "sourcePsd": "outputs/Level006_产科失物招领_PSD导入/源PSD/c9bcd55b3243/拾遗司_产科失物招领_道具独立拆层01.psd",
   "layoutAuthority": "scene-prefab"
 }

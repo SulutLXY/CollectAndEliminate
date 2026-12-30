@@ -1,0 +1,13 @@
+{
+  "version": "car-complete-v2",
+  "sourcePSD": "outputs/Level005_雨夜车厢_完整道具重绘/Level005_2000_完整道具重绘.psd",
+  "sourceSHA256": "68285bc71927d06f5c3970984b9f9bf52ce1281031dc92026bac504d2cd49b02",
+  "sourceMode": "complete-car-atlases-v2",
+  "hiddenPartsRedrawn": true,
+  "redrawnMasters": 82,
+  "originalPixelsPasted": 0,
+  "designSize": [
+    2000,
+    2000
+  ]
+}
