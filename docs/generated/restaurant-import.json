@@ -45,9 +45,9 @@
       "file": "assets/bundles/LevelPart/level-restaurant/textures/backgrounds/restaurant_v2_1600.png"
     },
     {
-      "assetKey": "props/condiment/complete-v2/021",
-      "path": "textures/props/condiment/complete-v2/021",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/021.png",
+      "assetKey": "props/condiment/condiment_e7f606867677",
+      "path": "../../../Props/condiment/condiment_e7f606867677",
+      "file": "assets/Props/condiment/condiment_e7f606867677.png",
       "spriteFrame": "e7f60686-7677-58f1-a37c-9c633ce85d2c@f9941",
       "textureSize": [
         36,
@@ -55,12 +55,13 @@
       ],
       "instances": [
         "restaurant-v2-021"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/063",
-      "path": "textures/props/waste_paper/complete-v2/063",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/063.png",
+      "assetKey": "props/waste_paper/waste_paper_cc82e328068f",
+      "path": "../../../Props/waste_paper/waste_paper_cc82e328068f",
+      "file": "assets/Props/waste_paper/waste_paper_cc82e328068f.png",
       "spriteFrame": "cc82e328-068f-5ed9-a51e-7967d9d40950@f9941",
       "textureSize": [
         177,
@@ -68,12 +69,13 @@
       ],
       "instances": [
         "restaurant-v2-063"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/condiment/complete-v2/003",
-      "path": "textures/props/condiment/complete-v2/003",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/003.png",
+      "assetKey": "props/condiment/condiment_a48f10e6ee3d",
+      "path": "../../../Props/condiment/condiment_a48f10e6ee3d",
+      "file": "assets/Props/condiment/condiment_a48f10e6ee3d.png",
       "spriteFrame": "a48f10e6-ee3d-5e5a-b8ea-3492602b3da8@f9941",
       "textureSize": [
         39,
@@ -81,12 +83,13 @@
       ],
       "instances": [
         "restaurant-v2-003"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/condiment/complete-v2/019",
-      "path": "textures/props/condiment/complete-v2/019",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/019.png",
+      "assetKey": "props/condiment/condiment_9f9d1753ed14",
+      "path": "../../../Props/condiment/condiment_9f9d1753ed14",
+      "file": "assets/Props/condiment/condiment_9f9d1753ed14.png",
       "spriteFrame": "9f9d1753-ed14-5acf-86a0-81943271358e@f9941",
       "textureSize": [
         44,
@@ -94,12 +97,13 @@
       ],
       "instances": [
         "restaurant-v2-019"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/condiment/complete-v2/020",
-      "path": "textures/props/condiment/complete-v2/020",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/020.png",
+      "assetKey": "props/condiment/condiment_361c8f6eaff8",
+      "path": "../../../Props/condiment/condiment_361c8f6eaff8",
+      "file": "assets/Props/condiment/condiment_361c8f6eaff8.png",
       "spriteFrame": "361c8f6e-aff8-5954-81e7-9057dd37b4ec@f9941",
       "textureSize": [
         41,
@@ -107,12 +111,13 @@
       ],
       "instances": [
         "restaurant-v2-020"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/bag/complete-v2/034",
-      "path": "textures/props/bag/complete-v2/034",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/034.png",
+      "assetKey": "props/paper_bag/paper_bag_ba58b1fd4bc3",
+      "path": "../../../Props/paper_bag/paper_bag_ba58b1fd4bc3",
+      "file": "assets/Props/paper_bag/paper_bag_ba58b1fd4bc3.png",
       "spriteFrame": "ba58b1fd-4bc3-5d59-91f5-40397026d433@f9941",
       "textureSize": [
         105,
@@ -120,12 +125,13 @@
       ],
       "instances": [
         "restaurant-v2-034"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/carton/complete-v2/035",
-      "path": "textures/props/carton/complete-v2/035",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/complete-v2/035.png",
+      "assetKey": "props/carton/carton_fda9fb361309",
+      "path": "../../../Props/carton/carton_fda9fb361309",
+      "file": "assets/Props/carton/carton_fda9fb361309.png",
       "spriteFrame": "fda9fb36-1309-5e7e-86cd-f60d3b65a3dc@f9941",
       "textureSize": [
         134,
@@ -133,12 +139,13 @@
       ],
       "instances": [
         "restaurant-v2-035"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/036",
-      "path": "textures/props/cookware/complete-v2/036",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/036.png",
+      "assetKey": "props/packaging_material/packaging_material_e275a4197c3f",
+      "path": "../../../Props/packaging_material/packaging_material_e275a4197c3f",
+      "file": "assets/Props/packaging_material/packaging_material_e275a4197c3f.png",
       "spriteFrame": "e275a419-7c3f-542e-bd92-a72268fde987@f9941",
       "textureSize": [
         91,
@@ -146,12 +153,13 @@
       ],
       "instances": [
         "restaurant-v2-036"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/bag/complete-v2/050",
-      "path": "textures/props/bag/complete-v2/050",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/050.png",
+      "assetKey": "props/paper_bag/paper_bag_c03178866690",
+      "path": "../../../Props/paper_bag/paper_bag_c03178866690",
+      "file": "assets/Props/paper_bag/paper_bag_c03178866690.png",
       "spriteFrame": "c0317886-6690-5fed-a43f-baf52852caad@f9941",
       "textureSize": [
         132,
@@ -159,12 +167,13 @@
       ],
       "instances": [
         "restaurant-v2-050"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/bag/complete-v2/053",
-      "path": "textures/props/bag/complete-v2/053",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/053.png",
+      "assetKey": "props/paper_bag/paper_bag_4bc1d9e03a1a",
+      "path": "../../../Props/paper_bag/paper_bag_4bc1d9e03a1a",
+      "file": "assets/Props/paper_bag/paper_bag_4bc1d9e03a1a.png",
       "spriteFrame": "4bc1d9e0-3a1a-525f-aa5c-c897b07f7ef5@f9941",
       "textureSize": [
         131,
@@ -172,12 +181,13 @@
       ],
       "instances": [
         "restaurant-v2-053"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/006",
-      "path": "textures/props/dish/complete-v2/006",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/006.png",
+      "assetKey": "props/tableware/tableware_da329cfe0426",
+      "path": "../../../Props/tableware/tableware_da329cfe0426",
+      "file": "assets/Props/tableware/tableware_da329cfe0426.png",
       "spriteFrame": "da329cfe-0426-51ea-a843-276f2235b6d9@f9941",
       "textureSize": [
         74,
@@ -185,12 +195,13 @@
       ],
       "instances": [
         "restaurant-v2-006"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/013",
-      "path": "textures/props/dish/complete-v2/013",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/013.png",
+      "assetKey": "props/tableware/tableware_e81645b376b4",
+      "path": "../../../Props/tableware/tableware_e81645b376b4",
+      "file": "assets/Props/tableware/tableware_e81645b376b4.png",
       "spriteFrame": "e81645b3-76b4-5c9f-a553-be575263a6ca@f9941",
       "textureSize": [
         73,
@@ -198,12 +209,13 @@
       ],
       "instances": [
         "restaurant-v2-013"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/042",
-      "path": "textures/props/dish/complete-v2/042",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/042.png",
+      "assetKey": "props/tableware/tableware_7d22e9ddf0be",
+      "path": "../../../Props/tableware/tableware_7d22e9ddf0be",
+      "file": "assets/Props/tableware/tableware_7d22e9ddf0be.png",
       "spriteFrame": "7d22e9dd-f0be-5c40-b306-407c814406be@f9941",
       "textureSize": [
         93,
@@ -211,12 +223,13 @@
       ],
       "instances": [
         "restaurant-v2-042"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/043",
-      "path": "textures/props/dish/complete-v2/043",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/043.png",
+      "assetKey": "props/tableware/tableware_651ed5c9c392",
+      "path": "../../../Props/tableware/tableware_651ed5c9c392",
+      "file": "assets/Props/tableware/tableware_651ed5c9c392.png",
       "spriteFrame": "651ed5c9-c392-5767-8e2b-f808f4100616@f9941",
       "textureSize": [
         86,
@@ -224,12 +237,13 @@
       ],
       "instances": [
         "restaurant-v2-043"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/046",
-      "path": "textures/props/cookware/complete-v2/046",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/046.png",
+      "assetKey": "props/cookware/cookware_fae60a28873e",
+      "path": "../../../Props/cookware/cookware_fae60a28873e",
+      "file": "assets/Props/cookware/cookware_fae60a28873e.png",
       "spriteFrame": "fae60a28-873e-544b-b938-7385f2bf3e1c@f9941",
       "textureSize": [
         138,
@@ -237,12 +251,13 @@
       ],
       "instances": [
         "restaurant-v2-046"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/056",
-      "path": "textures/props/cookware/complete-v2/056",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/056.png",
+      "assetKey": "props/cookware/cookware_3a3d7d1d7280",
+      "path": "../../../Props/cookware/cookware_3a3d7d1d7280",
+      "file": "assets/Props/cookware/cookware_3a3d7d1d7280.png",
       "spriteFrame": "3a3d7d1d-7280-5d73-869e-d332ed6dea06@f9941",
       "textureSize": [
         156,
@@ -250,12 +265,13 @@
       ],
       "instances": [
         "restaurant-v2-056"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/072",
-      "path": "textures/props/dish/complete-v2/072",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/072.png",
+      "assetKey": "props/tableware/tableware_13cec974cdce",
+      "path": "../../../Props/tableware/tableware_13cec974cdce",
+      "file": "assets/Props/tableware/tableware_13cec974cdce.png",
       "spriteFrame": "13cec974-cdce-503b-8d62-6220ca34d301@f9941",
       "textureSize": [
         82,
@@ -263,12 +279,13 @@
       ],
       "instances": [
         "restaurant-v2-072"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/glove/shared/glove_light_blue",
-      "path": "textures/props/glove/shared/glove_light_blue",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_light_blue.png",
+      "assetKey": "props/glove/glove_3407c81f1a23",
+      "path": "../../../Props/glove/glove_3407c81f1a23",
+      "file": "assets/Props/glove/glove_3407c81f1a23.png",
       "spriteFrame": "3407c81f-1a23-5eb0-86de-cab68d469feb@f9941",
       "textureSize": [
         294,
@@ -276,12 +293,13 @@
       ],
       "instances": [
         "restaurant-glove-light-blue"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/016",
-      "path": "textures/props/waste_paper/complete-v2/016",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/016.png",
+      "assetKey": "props/waste_paper/waste_paper_c5845d4724b8",
+      "path": "../../../Props/waste_paper/waste_paper_c5845d4724b8",
+      "file": "assets/Props/waste_paper/waste_paper_c5845d4724b8.png",
       "spriteFrame": "c5845d47-24b8-5456-9e4d-954bb5477fe9@f9941",
       "textureSize": [
         52,
@@ -289,12 +307,13 @@
       ],
       "instances": [
         "restaurant-v2-016"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cleaning/complete-v2/014",
-      "path": "textures/props/cleaning/complete-v2/014",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/014.png",
+      "assetKey": "props/cleaning/cleaning_cc2dfbb5ba3a",
+      "path": "../../../Props/cleaning/cleaning_cc2dfbb5ba3a",
+      "file": "assets/Props/cleaning/cleaning_cc2dfbb5ba3a.png",
       "spriteFrame": "cc2dfbb5-ba3a-5352-879b-b280945f8331@f9941",
       "textureSize": [
         60,
@@ -302,12 +321,13 @@
       ],
       "instances": [
         "restaurant-v2-014"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/glove/shared/glove_fluorescent",
-      "path": "textures/props/glove/shared/glove_fluorescent",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_fluorescent.png",
+      "assetKey": "props/glove/glove_e1751699fcc0",
+      "path": "../../../Props/glove/glove_e1751699fcc0",
+      "file": "assets/Props/glove/glove_e1751699fcc0.png",
       "spriteFrame": "e1751699-fcc0-5704-8746-14e76a65e6fa@f9941",
       "textureSize": [
         331,
@@ -315,12 +335,13 @@
       ],
       "instances": [
         "restaurant-glove-fluorescent"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cleaning/complete-v2/015",
-      "path": "textures/props/cleaning/complete-v2/015",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/015.png",
+      "assetKey": "props/cleaning/cleaning_b68bc013fc7c",
+      "path": "../../../Props/cleaning/cleaning_b68bc013fc7c",
+      "file": "assets/Props/cleaning/cleaning_b68bc013fc7c.png",
       "spriteFrame": "b68bc013-fc7c-54fd-a623-709a7cba00c2@f9941",
       "textureSize": [
         48,
@@ -328,12 +349,13 @@
       ],
       "instances": [
         "restaurant-v2-015"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cloth/complete-v2/017",
-      "path": "textures/props/cloth/complete-v2/017",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/017.png",
+      "assetKey": "props/towel/towel_207ef32318eb",
+      "path": "../../../Props/towel/towel_207ef32318eb",
+      "file": "assets/Props/towel/towel_207ef32318eb.png",
       "spriteFrame": "207ef323-18eb-589f-8906-b23a44189c1b@f9941",
       "textureSize": [
         89,
@@ -342,12 +364,13 @@
       "instances": [
         "restaurant-v2-017",
         "restaurant-v2-017-2"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cleaning/complete-v2/054",
-      "path": "textures/props/cleaning/complete-v2/054",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/054.png",
+      "assetKey": "props/cleaning/cleaning_53483ee3fc7d",
+      "path": "../../../Props/cleaning/cleaning_53483ee3fc7d",
+      "file": "assets/Props/cleaning/cleaning_53483ee3fc7d.png",
       "spriteFrame": "53483ee3-fc7d-5046-9e51-a67757048d10@f9941",
       "textureSize": [
         187,
@@ -355,12 +378,13 @@
       ],
       "instances": [
         "restaurant-v2-054"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cleaning/complete-v2/055",
-      "path": "textures/props/cleaning/complete-v2/055",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/055.png",
+      "assetKey": "props/cleaning/cleaning_5e0532538a34",
+      "path": "../../../Props/cleaning/cleaning_5e0532538a34",
+      "file": "assets/Props/cleaning/cleaning_5e0532538a34.png",
       "spriteFrame": "5e053253-8a34-5de1-8edb-5edda18566ea@f9941",
       "textureSize": [
         70,
@@ -368,12 +392,13 @@
       ],
       "instances": [
         "restaurant-v2-055"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cleaning/complete-v2/057",
-      "path": "textures/props/cleaning/complete-v2/057",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/057.png",
+      "assetKey": "props/cleaning/cleaning_c558e71e30a8",
+      "path": "../../../Props/cleaning/cleaning_c558e71e30a8",
+      "file": "assets/Props/cleaning/cleaning_c558e71e30a8.png",
       "spriteFrame": "c558e71e-30a8-5bb2-b2ed-eb1f1abdcafb@f9941",
       "textureSize": [
         75,
@@ -381,25 +406,27 @@
       ],
       "instances": [
         "restaurant-v2-057"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cloth/complete-v2/060",
-      "path": "textures/props/cloth/complete-v2/060",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/060.png",
+      "assetKey": "props/dishcloth/dishcloth_140f24417a90",
+      "path": "../../../Props/dishcloth/dishcloth_140f24417a90",
+      "file": "assets/Props/dishcloth/dishcloth_140f24417a90.png",
       "spriteFrame": "140f2441-7a90-56df-b75f-3e3b3cc4f7e4@f9941",
       "textureSize": [
-        233,
+        175,
         121
       ],
       "instances": [
         "restaurant-v2-060"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cloth/complete-v2/062",
-      "path": "textures/props/cloth/complete-v2/062",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/062.png",
+      "assetKey": "props/dishcloth/dishcloth_5e69ea19d3ab",
+      "path": "../../../Props/dishcloth/dishcloth_5e69ea19d3ab",
+      "file": "assets/Props/dishcloth/dishcloth_5e69ea19d3ab.png",
       "spriteFrame": "5e69ea19-d3ab-5a5d-860d-a42b5fefdbc1@f9941",
       "textureSize": [
         124,
@@ -407,12 +434,13 @@
       ],
       "instances": [
         "restaurant-v2-062"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/078",
-      "path": "textures/props/waste_paper/complete-v2/078",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/078.png",
+      "assetKey": "props/waste_paper/waste_paper_db9dec2d0497",
+      "path": "../../../Props/waste_paper/waste_paper_db9dec2d0497",
+      "file": "assets/Props/waste_paper/waste_paper_db9dec2d0497.png",
       "spriteFrame": "db9dec2d-0497-58ef-99fc-2ff7bf77a5ef@f9941",
       "textureSize": [
         60,
@@ -421,12 +449,13 @@
       "instances": [
         "restaurant-v2-078",
         "restaurant-v2-078-2"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/009",
-      "path": "textures/props/cookware/complete-v2/009",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/009.png",
+      "assetKey": "props/cookware/cookware_f9aad787b7a6",
+      "path": "../../../Props/cookware/cookware_f9aad787b7a6",
+      "file": "assets/Props/cookware/cookware_f9aad787b7a6.png",
       "spriteFrame": "f9aad787-b7a6-5f0a-b449-7c7a6ffff6d9@f9941",
       "textureSize": [
         217,
@@ -434,12 +463,13 @@
       ],
       "instances": [
         "restaurant-v2-009"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/glove/shared/glove_gray",
-      "path": "textures/props/glove/shared/glove_gray",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_gray.png",
+      "assetKey": "props/glove/glove_da94c2b62ec4",
+      "path": "../../../Props/glove/glove_da94c2b62ec4",
+      "file": "assets/Props/glove/glove_da94c2b62ec4.png",
       "spriteFrame": "da94c2b6-2ec4-55b0-8471-f261963b914b@f9941",
       "textureSize": [
         241,
@@ -447,12 +477,13 @@
       ],
       "instances": [
         "restaurant-glove-gray"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/011",
-      "path": "textures/props/cookware/complete-v2/011",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/011.png",
+      "assetKey": "props/cookware/cookware_d640b4f07616",
+      "path": "../../../Props/cookware/cookware_d640b4f07616",
+      "file": "assets/Props/cookware/cookware_d640b4f07616.png",
       "spriteFrame": "d640b4f0-7616-51a4-adb8-e8250f00f972@f9941",
       "textureSize": [
         122,
@@ -460,12 +491,13 @@
       ],
       "instances": [
         "restaurant-v2-011"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/022",
-      "path": "textures/props/cookware/complete-v2/022",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/022.png",
+      "assetKey": "props/cookware/cookware_d255825a0aab",
+      "path": "../../../Props/cookware/cookware_d255825a0aab",
+      "file": "assets/Props/cookware/cookware_d255825a0aab.png",
       "spriteFrame": "d255825a-0aab-53bd-bfad-786d3e9994b1@f9941",
       "textureSize": [
         143,
@@ -473,12 +505,13 @@
       ],
       "instances": [
         "restaurant-v2-022"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/037",
-      "path": "textures/props/cookware/complete-v2/037",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/037.png",
+      "assetKey": "props/cookware/cookware_0221db4e8743",
+      "path": "../../../Props/cookware/cookware_0221db4e8743",
+      "file": "assets/Props/cookware/cookware_0221db4e8743.png",
       "spriteFrame": "0221db4e-8743-513b-ba87-145bd59b3a77@f9941",
       "textureSize": [
         162,
@@ -486,12 +519,13 @@
       ],
       "instances": [
         "restaurant-v2-037"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/meal_box/complete-v2/048",
-      "path": "textures/props/meal_box/complete-v2/048",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/048.png",
+      "assetKey": "props/meal_box/meal_box_b9b1c52aa23c",
+      "path": "../../../Props/meal_box/meal_box_b9b1c52aa23c",
+      "file": "assets/Props/meal_box/meal_box_b9b1c52aa23c.png",
       "spriteFrame": "b9b1c52a-a23c-5b6b-906e-8860e772fa45@f9941",
       "textureSize": [
         94,
@@ -499,12 +533,13 @@
       ],
       "instances": [
         "restaurant-v2-048"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/meal_box/complete-v2/049",
-      "path": "textures/props/meal_box/complete-v2/049",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/049.png",
+      "assetKey": "props/meal_box/meal_box_eaea2bed2f13",
+      "path": "../../../Props/meal_box/meal_box_eaea2bed2f13",
+      "file": "assets/Props/meal_box/meal_box_eaea2bed2f13.png",
       "spriteFrame": "eaea2bed-2f13-5daa-81fd-b0198358c39c@f9941",
       "textureSize": [
         119,
@@ -512,12 +547,13 @@
       ],
       "instances": [
         "restaurant-v2-049"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/meal_box/complete-v2/047",
-      "path": "textures/props/meal_box/complete-v2/047",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/047.png",
+      "assetKey": "props/meal_box/meal_box_48dece3cced4",
+      "path": "../../../Props/meal_box/meal_box_48dece3cced4",
+      "file": "assets/Props/meal_box/meal_box_48dece3cced4.png",
       "spriteFrame": "48dece3c-ced4-509e-9dab-648a23fe3801@f9941",
       "textureSize": [
         121,
@@ -525,12 +561,13 @@
       ],
       "instances": [
         "restaurant-v2-047"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/meal_box/complete-v2/069",
-      "path": "textures/props/meal_box/complete-v2/069",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/meal_box/complete-v2/069.png",
+      "assetKey": "props/meal_box/meal_box_1a105a8a2fb5",
+      "path": "../../../Props/meal_box/meal_box_1a105a8a2fb5",
+      "file": "assets/Props/meal_box/meal_box_1a105a8a2fb5.png",
       "spriteFrame": "1a105a8a-2fb5-5010-a34a-420a173dd48d@f9941",
       "textureSize": [
         116,
@@ -539,12 +576,13 @@
       "instances": [
         "restaurant-v2-069",
         "restaurant-v2-069-2"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/electronics/complete-v2/023",
-      "path": "textures/props/electronics/complete-v2/023",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/electronics/complete-v2/023.png",
+      "assetKey": "props/electronics/electronics_c3eefe82f538",
+      "path": "../../../Props/electronics/electronics_c3eefe82f538",
+      "file": "assets/Props/electronics/electronics_c3eefe82f538.png",
       "spriteFrame": "c3eefe82-f538-51b4-b7f5-a7ea314947a4@f9941",
       "textureSize": [
         109,
@@ -552,12 +590,13 @@
       ],
       "instances": [
         "restaurant-v2-023"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/electronics/complete-v2/025",
-      "path": "textures/props/electronics/complete-v2/025",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/electronics/complete-v2/025.png",
+      "assetKey": "props/electronics/electronics_982ee6b862c3",
+      "path": "../../../Props/electronics/electronics_982ee6b862c3",
+      "file": "assets/Props/electronics/electronics_982ee6b862c3.png",
       "spriteFrame": "982ee6b8-62c3-5ef6-b5f6-565f14b41160@f9941",
       "textureSize": [
         84,
@@ -565,12 +604,13 @@
       ],
       "instances": [
         "restaurant-v2-025"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/030",
-      "path": "textures/props/waste_paper/complete-v2/030",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/030.png",
+      "assetKey": "props/waste_paper/waste_paper_7d085aed959e",
+      "path": "../../../Props/waste_paper/waste_paper_7d085aed959e",
+      "file": "assets/Props/waste_paper/waste_paper_7d085aed959e.png",
       "spriteFrame": "7d085aed-959e-5295-9755-e0804126aa78@f9941",
       "textureSize": [
         60,
@@ -578,12 +618,13 @@
       ],
       "instances": [
         "restaurant-v2-030"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/033",
-      "path": "textures/props/waste_paper/complete-v2/033",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/033.png",
+      "assetKey": "props/waste_paper/waste_paper_1680d4b42c24",
+      "path": "../../../Props/waste_paper/waste_paper_1680d4b42c24",
+      "file": "assets/Props/waste_paper/waste_paper_1680d4b42c24.png",
       "spriteFrame": "1680d4b4-2c24-5513-a8a4-e3987fe3077f@f9941",
       "textureSize": [
         104,
@@ -591,12 +632,13 @@
       ],
       "instances": [
         "restaurant-v2-033"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/condiment/complete-v2/002",
-      "path": "textures/props/condiment/complete-v2/002",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/002.png",
+      "assetKey": "props/condiment/condiment_33d295345511",
+      "path": "../../../Props/condiment/condiment_33d295345511",
+      "file": "assets/Props/condiment/condiment_33d295345511.png",
       "spriteFrame": "33d29534-5511-5d46-9c07-dd2615909b8a@f9941",
       "textureSize": [
         41,
@@ -604,12 +646,13 @@
       ],
       "instances": [
         "restaurant-v2-002"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/064",
-      "path": "textures/props/waste_paper/complete-v2/064",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/064.png",
+      "assetKey": "props/waste_paper/waste_paper_d39a7a0cd0c6",
+      "path": "../../../Props/waste_paper/waste_paper_d39a7a0cd0c6",
+      "file": "assets/Props/waste_paper/waste_paper_d39a7a0cd0c6.png",
       "spriteFrame": "d39a7a0c-d0c6-59f4-97a0-b47d00612090@f9941",
       "textureSize": [
         110,
@@ -617,12 +660,13 @@
       ],
       "instances": [
         "restaurant-v2-064"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/carton/complete-v2/040",
-      "path": "textures/props/carton/complete-v2/040",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/complete-v2/040.png",
+      "assetKey": "props/carton/carton_2bf1f7dcbe43",
+      "path": "../../../Props/carton/carton_2bf1f7dcbe43",
+      "file": "assets/Props/carton/carton_2bf1f7dcbe43.png",
       "spriteFrame": "2bf1f7dc-be43-5dbb-adc7-0b3c34ca4a68@f9941",
       "textureSize": [
         222,
@@ -630,12 +674,13 @@
       ],
       "instances": [
         "restaurant-v2-040"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/067",
-      "path": "textures/props/waste_paper/complete-v2/067",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/067.png",
+      "assetKey": "props/waste_paper/waste_paper_633b90b66690",
+      "path": "../../../Props/waste_paper/waste_paper_633b90b66690",
+      "file": "assets/Props/waste_paper/waste_paper_633b90b66690.png",
       "spriteFrame": "633b90b6-6690-5015-98b0-682d20293b27@f9941",
       "textureSize": [
         102,
@@ -643,12 +688,13 @@
       ],
       "instances": [
         "restaurant-v2-067"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/bag/complete-v2/045",
-      "path": "textures/props/bag/complete-v2/045",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/bag/complete-v2/045.png",
+      "assetKey": "props/paper_bag/paper_bag_b507728c0b88",
+      "path": "../../../Props/paper_bag/paper_bag_b507728c0b88",
+      "file": "assets/Props/paper_bag/paper_bag_b507728c0b88.png",
       "spriteFrame": "b507728c-0b88-58ff-8614-f8f5ec9947f8@f9941",
       "textureSize": [
         129,
@@ -656,12 +702,13 @@
       ],
       "instances": [
         "restaurant-v2-045"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/carton/complete-v2/039",
-      "path": "textures/props/carton/complete-v2/039",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/complete-v2/039.png",
+      "assetKey": "props/carton/carton_ae7cee1f1914",
+      "path": "../../../Props/carton/carton_ae7cee1f1914",
+      "file": "assets/Props/carton/carton_ae7cee1f1914.png",
       "spriteFrame": "ae7cee1f-1914-5100-93ab-2191a2359604@f9941",
       "textureSize": [
         209,
@@ -669,12 +716,13 @@
       ],
       "instances": [
         "restaurant-v2-039"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cloth/complete-v2/061",
-      "path": "textures/props/cloth/complete-v2/061",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cloth/complete-v2/061.png",
+      "assetKey": "props/dishcloth/dishcloth_80c475a31d07",
+      "path": "../../../Props/dishcloth/dishcloth_80c475a31d07",
+      "file": "assets/Props/dishcloth/dishcloth_80c475a31d07.png",
       "spriteFrame": "80c475a3-1d07-56fe-b2f5-31132361f8db@f9941",
       "textureSize": [
         120,
@@ -682,12 +730,13 @@
       ],
       "instances": [
         "restaurant-v2-061"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/083",
-      "path": "textures/props/waste_paper/complete-v2/083",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/083.png",
+      "assetKey": "props/waste_paper/waste_paper_5190a929b91f",
+      "path": "../../../Props/waste_paper/waste_paper_5190a929b91f",
+      "file": "assets/Props/waste_paper/waste_paper_5190a929b91f.png",
       "spriteFrame": "5190a929-b91f-5485-bfcd-ed85f27f775a@f9941",
       "textureSize": [
         66,
@@ -695,12 +744,13 @@
       ],
       "instances": [
         "restaurant-v2-083"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/073",
-      "path": "textures/props/dish/complete-v2/073",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/073.png",
+      "assetKey": "props/tableware/tableware_d1e274b46c62",
+      "path": "../../../Props/tableware/tableware_d1e274b46c62",
+      "file": "assets/Props/tableware/tableware_d1e274b46c62.png",
       "spriteFrame": "d1e274b4-6c62-5352-99ee-3fe1d9472e79@f9941",
       "textureSize": [
         111,
@@ -708,12 +758,13 @@
       ],
       "instances": [
         "restaurant-v2-073"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/waste_paper/complete-v2/084",
-      "path": "textures/props/waste_paper/complete-v2/084",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/waste_paper/complete-v2/084.png",
+      "assetKey": "props/waste_paper/waste_paper_5d82e10f9250",
+      "path": "../../../Props/waste_paper/waste_paper_5d82e10f9250",
+      "file": "assets/Props/waste_paper/waste_paper_5d82e10f9250.png",
       "spriteFrame": "5d82e10f-9250-5dbd-a7fc-b9efebf0f0b8@f9941",
       "textureSize": [
         80,
@@ -721,12 +772,13 @@
       ],
       "instances": [
         "restaurant-v2-084"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cookware/complete-v2/012",
-      "path": "textures/props/cookware/complete-v2/012",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/012.png",
+      "assetKey": "props/cookware/cookware_f30e5d8aa3f2",
+      "path": "../../../Props/cookware/cookware_f30e5d8aa3f2",
+      "file": "assets/Props/cookware/cookware_f30e5d8aa3f2.png",
       "spriteFrame": "f30e5d8a-a3f2-5c7c-a524-57bd6b140dcb@f9941",
       "textureSize": [
         98,
@@ -734,12 +786,13 @@
       ],
       "instances": [
         "restaurant-v2-012"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/carton/shared/carton_sealed",
-      "path": "textures/props/carton/shared/carton_sealed",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/shared/carton_sealed.png",
+      "assetKey": "props/carton/carton_82d22022bf4e",
+      "path": "../../../Props/carton/carton_82d22022bf4e",
+      "file": "assets/Props/carton/carton_82d22022bf4e.png",
       "spriteFrame": "82d22022-bf4e-5642-b06f-ff07feffcaf6@f9941",
       "textureSize": [
         356,
@@ -747,12 +800,13 @@
       ],
       "instances": [
         "restaurant-carton-sealed"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/074",
-      "path": "textures/props/dish/complete-v2/074",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/074.png",
+      "assetKey": "props/tableware/tableware_a7c6740d5a3f",
+      "path": "../../../Props/tableware/tableware_a7c6740d5a3f",
+      "file": "assets/Props/tableware/tableware_a7c6740d5a3f.png",
       "spriteFrame": "a7c6740d-5a3f-597d-b305-22d3f36dc255@f9941",
       "textureSize": [
         89,
@@ -760,12 +814,13 @@
       ],
       "instances": [
         "restaurant-v2-074"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/cleaning/complete-v2/058",
-      "path": "textures/props/cleaning/complete-v2/058",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/058.png",
+      "assetKey": "props/cleaning/cleaning_27a92750ff85",
+      "path": "../../../Props/cleaning/cleaning_27a92750ff85",
+      "file": "assets/Props/cleaning/cleaning_27a92750ff85.png",
       "spriteFrame": "27a92750-ff85-5fa5-a189-de7aba972a85@f9941",
       "textureSize": [
         73,
@@ -773,12 +828,13 @@
       ],
       "instances": [
         "restaurant-v2-058"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/glove/shared/glove_yellow",
-      "path": "textures/props/glove/shared/glove_yellow",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/glove/shared/glove_yellow.png",
+      "assetKey": "props/glove/glove_77cca714b845",
+      "path": "../../../Props/glove/glove_77cca714b845",
+      "file": "assets/Props/glove/glove_77cca714b845.png",
       "spriteFrame": "77cca714-b845-5342-a439-8feefef3116b@f9941",
       "textureSize": [
         322,
@@ -787,12 +843,13 @@
       "instances": [
         "restaurant-glove-yellow",
         "restaurant-glove-yellow-2"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/dish/complete-v2/071",
-      "path": "textures/props/dish/complete-v2/071",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/071.png",
+      "assetKey": "props/tableware/tableware_4043843d825e",
+      "path": "../../../Props/tableware/tableware_4043843d825e",
+      "file": "assets/Props/tableware/tableware_4043843d825e.png",
       "spriteFrame": "4043843d-825e-5869-9bba-d8ab0e6df812@f9941",
       "textureSize": [
         84,
@@ -800,12 +857,13 @@
       ],
       "instances": [
         "restaurant-v2-071"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/carton/shared/package_gray",
-      "path": "textures/props/carton/shared/package_gray",
-      "file": "assets/bundles/LevelPart/level-restaurant/textures/props/carton/shared/package_gray.png",
+      "assetKey": "props/storage/storage_6987ed99bd5e",
+      "path": "../../../Props/storage/storage_6987ed99bd5e",
+      "file": "assets/Props/storage/storage_6987ed99bd5e.png",
       "spriteFrame": "6987ed99-bd5e-586e-893f-d6f5ca2b3405@f9941",
       "textureSize": [
         359,
@@ -813,7 +871,8 @@
       ],
       "instances": [
         "restaurant-package-gray"
-      ]
+      ],
+      "resourceLocation": "shared-prop-library"
     }
   ],
   "layers": [
@@ -821,7 +880,7 @@
       "id": "restaurant-v2-021",
       "name": "黄色挤酱瓶",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/021",
+      "assetKey": "props/condiment/condiment_e7f606867677",
       "shape": [
         [
           0.4444444,
@@ -920,7 +979,7 @@
       "id": "restaurant-v2-063",
       "name": "左前地面叠放单据组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/063",
+      "assetKey": "props/waste_paper/waste_paper_cc82e328068f",
       "shape": [
         [
           0.9548023,
@@ -1191,7 +1250,7 @@
       "id": "restaurant-v2-003",
       "name": "货架顶部纸包调料罐",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/003",
+      "assetKey": "props/condiment/condiment_a48f10e6ee3d",
       "shape": [
         [
           0.6666667,
@@ -1292,7 +1351,7 @@
       "id": "restaurant-v2-019",
       "name": "前调味台酱油瓶",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/019",
+      "assetKey": "props/condiment/condiment_9f9d1753ed14",
       "shape": [
         [
           0.4545455,
@@ -1441,7 +1500,7 @@
       "id": "restaurant-v2-020",
       "name": "前调味台香料罐",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/020",
+      "assetKey": "props/condiment/condiment_361c8f6eaff8",
       "shape": [
         [
           0.1707317,
@@ -1540,7 +1599,7 @@
       "id": "restaurant-v2-034",
       "name": "左后立式外卖袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/034",
+      "assetKey": "props/paper_bag/paper_bag_ba58b1fd4bc3",
       "shape": [
         [
           0.6,
@@ -1713,7 +1772,7 @@
       "id": "restaurant-v2-035",
       "name": "左后纸箱",
       "kind": "carton",
-      "assetKey": "props/carton/complete-v2/035",
+      "assetKey": "props/carton/carton_fda9fb361309",
       "shape": [
         [
           0.9104478,
@@ -1852,7 +1911,7 @@
       "id": "restaurant-v2-036",
       "name": "左后保鲜膜卷",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/036",
+      "assetKey": "props/packaging_material/packaging_material_e275a4197c3f",
       "shape": [
         [
           0.9450549,
@@ -1973,7 +2032,7 @@
       "id": "restaurant-v2-050",
       "name": "右地面外卖纸袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/050",
+      "assetKey": "props/paper_bag/paper_bag_c03178866690",
       "shape": [
         [
           0.5151515,
@@ -2258,7 +2317,7 @@
       "id": "restaurant-v2-053",
       "name": "右绿色折叠外卖袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/053",
+      "assetKey": "props/paper_bag/paper_bag_4bc1d9e03a1a",
       "shape": [
         [
           0.1679389,
@@ -2573,7 +2632,7 @@
       "id": "restaurant-v2-006",
       "name": "料理台左小碟",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/006",
+      "assetKey": "props/tableware/tableware_da329cfe0426",
       "shape": [
         [
           0.0444444,
@@ -2666,7 +2725,7 @@
       "id": "restaurant-v2-013",
       "name": "水槽旁蓝纹碗叠",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/013",
+      "assetKey": "props/tableware/tableware_e81645b376b4",
       "shape": [
         [
           0.1232877,
@@ -2803,7 +2862,7 @@
       "id": "restaurant-v2-042",
       "name": "周转筐白碗堆",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/042",
+      "assetKey": "props/tableware/tableware_7d22e9ddf0be",
       "shape": [
         [
           0.1182796,
@@ -3000,7 +3059,7 @@
       "id": "restaurant-v2-043",
       "name": "周转筐青花碗堆",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/043",
+      "assetKey": "props/tableware/tableware_651ed5c9c392",
       "shape": [
         [
           0.0813953,
@@ -3173,7 +3232,7 @@
       "id": "restaurant-v2-046",
       "name": "左地面不锈钢漏盆",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/046",
+      "assetKey": "props/cookware/cookware_fae60a28873e",
       "shape": [
         [
           0.0652174,
@@ -3372,7 +3431,7 @@
       "id": "restaurant-v2-056",
       "name": "右地面叠放钢盆漏盆",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/056",
+      "assetKey": "props/cookware/cookware_3a3d7d1d7280",
       "shape": [
         [
           0.1410256,
@@ -3621,7 +3680,7 @@
       "id": "restaurant-v2-072",
       "name": "餐桌后小红碗",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/072",
+      "assetKey": "props/tableware/tableware_13cec974cdce",
       "shape": [
         [
           0.1,
@@ -3728,7 +3787,7 @@
       "id": "restaurant-glove-light-blue",
       "name": "左架底层浅蓝手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_light_blue",
+      "assetKey": "props/glove/glove_3407c81f1a23",
       "shape": [
         [
           0.0544218,
@@ -4227,7 +4286,7 @@
       "id": "restaurant-v2-016",
       "name": "水槽内白色小票组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/016",
+      "assetKey": "props/waste_paper/waste_paper_c5845d4724b8",
       "shape": [
         [
           0.2692308,
@@ -4334,7 +4393,7 @@
       "id": "restaurant-v2-014",
       "name": "水槽黄色海绵",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/014",
+      "assetKey": "props/cleaning/cleaning_cc2dfbb5ba3a",
       "shape": [
         [
           0.9666667,
@@ -4417,7 +4476,7 @@
       "id": "restaurant-glove-fluorescent",
       "name": "右地面荧光工装手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_fluorescent",
+      "assetKey": "props/glove/glove_e1751699fcc0",
       "shape": [
         [
           0.060423,
@@ -4830,7 +4889,7 @@
       "id": "restaurant-v2-015",
       "name": "水槽台面喷壶",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/015",
+      "assetKey": "props/cleaning/cleaning_b68bc013fc7c",
       "shape": [
         [
           0.0833333,
@@ -4999,7 +5058,7 @@
       "id": "restaurant-v2-017",
       "name": "水槽边条纹毛巾",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/017",
+      "assetKey": "props/towel/towel_207ef32318eb",
       "shape": [
         [
           0.4494382,
@@ -5188,7 +5247,7 @@
       "id": "restaurant-v2-054",
       "name": "右侧装满废纸垃圾桶",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/054",
+      "assetKey": "props/cleaning/cleaning_53483ee3fc7d",
       "shape": [
         [
           0.4545455,
@@ -5509,7 +5568,7 @@
       "id": "restaurant-v2-055",
       "name": "右侧短柄扫帚",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/055",
+      "assetKey": "props/cleaning/cleaning_5e0532538a34",
       "shape": [
         [
           0.3142857,
@@ -5724,7 +5783,7 @@
       "id": "restaurant-v2-057",
       "name": "前景喷雾清洁壶",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/057",
+      "assetKey": "props/cleaning/cleaning_c558e71e30a8",
       "shape": [
         [
           0.0533333,
@@ -5893,7 +5952,7 @@
       "id": "restaurant-v2-060",
       "name": "前景蓝格抹布与白布",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/060",
+      "assetKey": "props/dishcloth/dishcloth_140f24417a90",
       "shape": [
         [
           0.0944206,
@@ -6166,7 +6225,7 @@
       "id": "restaurant-v2-062",
       "name": "右凳条纹抹布",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/062",
+      "assetKey": "props/dishcloth/dishcloth_5e69ea19d3ab",
       "shape": [
         [
           0.1048387,
@@ -6349,7 +6408,7 @@
       "id": "restaurant-v2-078",
       "name": "餐桌杯旁揉纸团",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/078",
+      "assetKey": "props/waste_paper/waste_paper_db9dec2d0497",
       "shape": [
         [
           0.3255814,
@@ -6462,7 +6521,7 @@
       "id": "restaurant-v2-009",
       "name": "砧板含葱花卤肉鸡蛋",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/009",
+      "assetKey": "props/cookware/cookware_f9aad787b7a6",
       "shape": [
         [
           0.124424,
@@ -6621,7 +6680,7 @@
       "id": "restaurant-glove-gray",
       "name": "后架中下灰色手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_gray",
+      "assetKey": "props/glove/glove_da94c2b62ec4",
       "shape": [
         [
           0.0622407,
@@ -6990,7 +7049,7 @@
       "id": "restaurant-v2-011",
       "name": "白色闭盖电饭煲",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/011",
+      "assetKey": "props/cookware/cookware_d640b4f07616",
       "shape": [
         [
           0.0245902,
@@ -7157,7 +7216,7 @@
       "id": "restaurant-v2-022",
       "name": "收银台长柄漏勺",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/022",
+      "assetKey": "props/cookware/cookware_d255825a0aab",
       "shape": [
         [
           0.9370629,
@@ -7360,7 +7419,7 @@
       "id": "restaurant-v2-037",
       "name": "左侧大号带盖汤锅",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/037",
+      "assetKey": "props/cookware/cookware_0221db4e8743",
       "shape": [
         [
           0.2098765,
@@ -7587,7 +7646,7 @@
       "id": "restaurant-v2-048",
       "name": "左透明卤味保鲜盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/048",
+      "assetKey": "props/meal_box/meal_box_b9b1c52aa23c",
       "shape": [
         [
           0.9255319,
@@ -7742,7 +7801,7 @@
       "id": "restaurant-v2-049",
       "name": "左透明鸡蛋保鲜盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/049",
+      "assetKey": "props/meal_box/meal_box_eaea2bed2f13",
       "shape": [
         [
           0.512605,
@@ -7919,7 +7978,7 @@
       "id": "restaurant-v2-078-2",
       "name": "餐桌杯旁揉纸团",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/078",
+      "assetKey": "props/waste_paper/waste_paper_db9dec2d0497",
       "shape": [
         [
           0.3255814,
@@ -8032,7 +8091,7 @@
       "id": "restaurant-v2-047",
       "name": "左透明葱花保鲜盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/047",
+      "assetKey": "props/meal_box/meal_box_48dece3cced4",
       "shape": [
         [
           0.4876033,
@@ -8201,7 +8260,7 @@
       "id": "restaurant-v2-069",
       "name": "餐桌左打包盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/069",
+      "assetKey": "props/meal_box/meal_box_1a105a8a2fb5",
       "shape": [
         [
           0.4827586,
@@ -8370,7 +8429,7 @@
       "id": "restaurant-v2-069-2",
       "name": "餐桌左打包盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/069",
+      "assetKey": "props/meal_box/meal_box_1a105a8a2fb5",
       "shape": [
         [
           0.4827586,
@@ -8539,7 +8598,7 @@
       "id": "restaurant-v2-023",
       "name": "收银左支付键盘",
       "kind": "electronics",
-      "assetKey": "props/electronics/complete-v2/023",
+      "assetKey": "props/electronics/electronics_c3eefe82f538",
       "shape": [
         [
           0.0275229,
@@ -8680,7 +8739,7 @@
       "id": "restaurant-v2-025",
       "name": "收银右支付终端",
       "kind": "electronics",
-      "assetKey": "props/electronics/complete-v2/025",
+      "assetKey": "props/electronics/electronics_982ee6b862c3",
       "shape": [
         [
           0.8809524,
@@ -8819,7 +8878,7 @@
       "id": "restaurant-v2-030",
       "name": "收银格内上纸巾",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/030",
+      "assetKey": "props/waste_paper/waste_paper_7d085aed959e",
       "shape": [
         [
           0.4680851,
@@ -8940,7 +8999,7 @@
       "id": "restaurant-v2-033",
       "name": "收银格内下右纸巾叠",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/033",
+      "assetKey": "props/waste_paper/waste_paper_1680d4b42c24",
       "shape": [
         [
           0.3243243,
@@ -9039,7 +9098,7 @@
       "id": "restaurant-v2-002",
       "name": "货架顶部透明调味瓶",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/002",
+      "assetKey": "props/condiment/condiment_33d295345511",
       "shape": [
         [
           0.3658537,
@@ -9124,7 +9183,7 @@
       "id": "restaurant-v2-064",
       "name": "左下地面小票组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/064",
+      "assetKey": "props/waste_paper/waste_paper_d39a7a0cd0c6",
       "shape": [
         [
           0.0545455,
@@ -9267,7 +9326,7 @@
       "id": "restaurant-v2-040",
       "name": "左地面开口纸箱含废纸",
       "kind": "carton",
-      "assetKey": "props/carton/complete-v2/040",
+      "assetKey": "props/carton/carton_2bf1f7dcbe43",
       "shape": [
         [
           0.8018018,
@@ -9534,7 +9593,7 @@
       "id": "restaurant-v2-067",
       "name": "右前地面小票组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/067",
+      "assetKey": "props/waste_paper/waste_paper_633b90b66690",
       "shape": [
         [
           0.0392157,
@@ -9665,7 +9724,7 @@
       "id": "restaurant-v2-045",
       "name": "绿色外卖纸袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/045",
+      "assetKey": "props/paper_bag/paper_bag_b507728c0b88",
       "shape": [
         [
           0.5116279,
@@ -9918,7 +9977,7 @@
       "id": "restaurant-v2-039",
       "name": "左地面大外卖纸箱",
       "kind": "carton",
-      "assetKey": "props/carton/complete-v2/039",
+      "assetKey": "props/carton/carton_ae7cee1f1914",
       "shape": [
         [
           0.0861244,
@@ -10199,7 +10258,7 @@
       "id": "restaurant-v2-061",
       "name": "左凳粉色抹布",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/061",
+      "assetKey": "props/dishcloth/dishcloth_80c475a31d07",
       "shape": [
         [
           0.2,
@@ -10410,7 +10469,7 @@
       "id": "restaurant-v2-083",
       "name": "餐桌前白色小票",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/083",
+      "assetKey": "props/waste_paper/waste_paper_5190a929b91f",
       "shape": [
         [
           0.969697,
@@ -10489,7 +10548,7 @@
       "id": "restaurant-v2-073",
       "name": "餐桌大碗含筷子",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/073",
+      "assetKey": "props/tableware/tableware_d1e274b46c62",
       "shape": [
         [
           0.027027,
@@ -10692,7 +10751,7 @@
       "id": "restaurant-v2-084",
       "name": "餐桌粉色点菜单",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/084",
+      "assetKey": "props/waste_paper/waste_paper_5d82e10f9250",
       "shape": [
         [
           0.625,
@@ -10861,7 +10920,7 @@
       "id": "restaurant-v2-012",
       "name": "红色带盖电饭煲",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/012",
+      "assetKey": "props/cookware/cookware_f30e5d8aa3f2",
       "shape": [
         [
           0.4693878,
@@ -11030,7 +11089,7 @@
       "id": "restaurant-carton-sealed",
       "name": "封口纸箱",
       "kind": "carton",
-      "assetKey": "props/carton/shared/carton_sealed",
+      "assetKey": "props/carton/carton_82d22022bf4e",
       "shape": [
         [
           0.5814607,
@@ -11365,7 +11424,7 @@
       "id": "restaurant-v2-074",
       "name": "餐桌黑色小碗",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/074",
+      "assetKey": "props/tableware/tableware_a7c6740d5a3f",
       "shape": [
         [
           0.0786517,
@@ -11522,7 +11581,7 @@
       "id": "restaurant-v2-058",
       "name": "前景黄色清洁刷",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/058",
+      "assetKey": "props/cleaning/cleaning_27a92750ff85",
       "shape": [
         [
           0.0684932,
@@ -11653,7 +11712,7 @@
       "id": "restaurant-glove-yellow",
       "name": "桌面黄色手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_yellow",
+      "assetKey": "props/glove/glove_77cca714b845",
       "shape": [
         [
           0.0993789,
@@ -12060,7 +12119,7 @@
       "id": "restaurant-v2-071",
       "name": "餐桌后青花碗",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/071",
+      "assetKey": "props/tableware/tableware_4043843d825e",
       "shape": [
         [
           0.1190476,
@@ -12205,7 +12264,7 @@
       "id": "restaurant-glove-yellow-2",
       "name": "桌面黄色手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_yellow",
+      "assetKey": "props/glove/glove_77cca714b845",
       "shape": [
         [
           0.0993789,
@@ -12612,7 +12671,7 @@
       "id": "restaurant-v2-017-2",
       "name": "水槽边条纹毛巾",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/017",
+      "assetKey": "props/towel/towel_207ef32318eb",
       "shape": [
         [
           0.4494382,
@@ -12801,7 +12860,7 @@
       "id": "restaurant-package-gray",
       "name": "灰色包装盒",
       "kind": "carton",
-      "assetKey": "props/carton/shared/package_gray",
+      "assetKey": "props/storage/storage_6987ed99bd5e",
       "shape": [
         [
           0.6072423,
@@ -13251,7 +13310,7 @@
   ],
   "cleanupInventory": "configs/art/restaurant-prefab-inventory.json",
   "authorityPrefab": "assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab",
-  "authorityPrefabSHA256": "4d6894c0b5439b3160af1f3b1606ddca752eafe85fa470bae11d11fd1312201e",
+  "authorityPrefabSHA256": "3760b5540bea0e7488e8e9ebdeaa353ebfe887bae7d5be68d06f948ec7043cf3",
   "sourcePSDIsHistorical": true,
   "furniture": []
 }

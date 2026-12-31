@@ -1,9 +1,10 @@
 """Reconcile the saved restaurant prefab; never regenerate authored placements."""
 from pathlib import Path
-import collections, copy, csv, hashlib, json, math, shutil, subprocess, uuid
+import collections, copy, csv, hashlib, json, math, shutil, subprocess, uuid, os
 import cv2
 import numpy as np
 from PIL import Image
+from asset_locations import prop_catalog, resolve_prop_asset
 
 R=Path(__file__).resolve().parents[1]
 B=R/'assets/bundles/LevelPart/level-restaurant'
@@ -37,8 +38,9 @@ design=[size['width'],size['height']]
 cfg=read(R/'configs/levels/chapters/chapter-02.json');known={i['id']:i for i in cfg['items']}
 by_key={i['assetKey']:i for i in cfg['items']}
 policy=read(R/'configs/levels/restaurant-collection.json')
+physical_catalog=prop_catalog()
 frames={}
-for path in (R/'assets/bundles').rglob('*.png.meta'):
+for path in (R/'assets').rglob('*.png.meta'):
     meta=read(path)
     for sub in meta.get('subMetas',{}).values():
         if sub.get('importer')=='sprite-frame': frames[sub['uuid']]=(Path(str(path)[:-5]),meta)
@@ -60,9 +62,10 @@ def walk(index):
         furniture.append(dict(id=binding['id'],name=n['_name'],assetKey=key,role='furniture',nodeIndex=index))
     if sprite and (not binding or binding.get('role')=='item'):
         source,meta=frames[sprite['_spriteFrame']['__uuid__']]
-        if source.is_relative_to(B):
-            key=source.relative_to(B/'textures').with_suffix('').as_posix()
-            kind=key.split('/')[1];assert kind in {c['kind'] for c in policy['categories']}
+        physical=next((a for a in physical_catalog if a['spriteFrame']==sprite['_spriteFrame']['__uuid__'] and not a['retired']),None)
+        if source.is_relative_to(B) or physical:
+            key=physical['assetKey'] if physical else source.relative_to(B/'textures').with_suffix('').as_posix()
+            kind=physical['collectionKinds'][0] if physical and physical['collectionKinds'] else key.split('/')[1];assert kind in {c['kind'] for c in policy['categories']}
             old=known.get(binding and binding['id']) or by_key.get(key)
             assert old, 'Unknown local artwork needs a display name: '+key
             name=old['name'];ident=binding['id'] if binding else 'restaurant-'+source.stem
@@ -72,8 +75,8 @@ def walk(index):
             kind=names[category]
             style=styles.get(source.stem.split('_')[1]) if category=='glove' else ('carton_sealed' if '封口' in source.stem else 'package_gray')
             assert style, source
-            key=f'props/{kind}/shared/{style}';target=B/'textures'/f'{key}.png'
-            new_uuid=str(uuid.uuid5(NS,rel(target)))
+            key=f'props/{kind}/shared/{style}';target=resolve_prop_asset(B/'textures'/f'{key}.png');key=target.relative_to(B/'textures').with_suffix('').as_posix()
+            new_uuid=read(Path(str(target)+'.meta'))['uuid'] if target.exists() else str(uuid.uuid5(NS,rel(target)))
             if not any(c['file']==rel(target) for c in copies):
                 newmeta=copy.deepcopy(meta);old_uuid=meta['uuid']
                 newmeta=json.loads(json.dumps(newmeta,ensure_ascii=False).replace(old_uuid,new_uuid))
@@ -97,7 +100,7 @@ def walk(index):
         t=next(c for c in cs if c['__type__']=='cc.UITransform')
         rows.append(dict(**item,nodeIndex=index,nodeName=n['_name'],position=n['_lpos'],scale=n['_lscale'],rotation=n['_lrot'],size=t['_contentSize'],parent=n['_parent']))
         if key not in assets:
-            assets[key]=dict(assetKey=key,path='textures/'+key,file=rel(source),spriteFrame=sprite['_spriteFrame']['__uuid__'],textureSize=[meta['subMetas']['f9941']['userData'][k] for k in ('rawWidth','rawHeight')],instances=[])
+            assets[key]=dict(assetKey=key,path=os.path.relpath(source,B).replace('\\','/')[:-4],file=rel(source),spriteFrame=sprite['_spriteFrame']['__uuid__'],textureSize=[meta['subMetas']['f9941']['userData'][k] for k in ('rawWidth','rawHeight')],instances=[])
         assets[key]['instances'].append(ident)
     for child in n['_children']:walk(child['__id__'])
 walk(prefab[0]['data']['__id__'])
@@ -133,7 +136,7 @@ for c in copies:
         if not meta.exists():write(meta,dict(ver='1.2.0',importer='directory',imported=True,uuid=str(uuid.uuid5(NS,rel(directory))),files=[],subMetas={},userData={}))
 write(PF,prefab);write(R/'configs/levels/chapters/chapter-02.json',cfg);write(B/'configs/chapter-02.json',cfg)
 write(B/'configs/scene-items.json',dict(version=1,id='restaurant-level-002',items=items,stock=stock))
-policy.update(sceneSize=design,layoutAuthority='scene-prefab',authorityPrefab=rel(PF),assetAuthority='scene-prefab',orderQuantities=quantities,orderSequence=[o['kind'] for o in orders],classificationAuthority='texture-folder')
+policy.update(sceneSize=design,layoutAuthority='scene-prefab',authorityPrefab=rel(PF),assetAuthority='scene-prefab',orderQuantities=quantities,orderSequence=[o['kind'] for o in orders],classificationAuthority='prop-catalog' if physical_catalog else 'texture-folder')
 write(R/'configs/levels/restaurant-collection.json',policy)
 for file in (R/'configs/levels/registry.json',R/'assets/bundles/LevelPart/level-config/configs/levels.json'):
     registry=read(file);entry=next(e for e in registry['levels'] if e['id']=='chapter-02');entry['designSize']=design;write(file,registry)

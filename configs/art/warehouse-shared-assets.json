@@ -2,8 +2,8 @@
   "version": 1,
   "assets": [
     {
-      "assetKey": "props/认可_封口纸箱",
-      "path": "textures/shared/props/carton/认可_封口纸箱",
+      "assetKey": "props/carton/carton_9b630ed96953",
+      "path": "../../../Props/carton/carton_9b630ed96953",
       "spriteFrame": "9b630ed9-6953-59d9-b37a-bbfc1b521b39@f9941",
       "textureSize": [
         356,
@@ -27,11 +27,13 @@
         "new-warehouse-027",
         "new-warehouse-029",
         "new-warehouse-030"
-      ]
+      ],
+      "file": "assets/Props/carton/carton_9b630ed96953.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_扁长包裹",
-      "path": "textures/shared/props/carton/认可_扁长包裹",
+      "assetKey": "props/carton/carton_3301d6702da2",
+      "path": "../../../Props/carton/carton_3301d6702da2",
       "spriteFrame": "3301d670-2da2-50f0-8463-cd63154821f0@f9941",
       "textureSize": [
         432,
@@ -45,7 +47,9 @@
         "new-warehouse-020",
         "new-warehouse-021",
         "new-warehouse-023"
-      ]
+      ],
+      "file": "assets/Props/carton/carton_3301d6702da2.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/认可_竖纸箱",
@@ -61,8 +65,8 @@
       ]
     },
     {
-      "assetKey": "props/认可_空开口纸箱",
-      "path": "textures/shared/props/carton/认可_空开口纸箱",
+      "assetKey": "props/carton/carton_486ee3e292ed",
+      "path": "../../../Props/carton/carton_486ee3e292ed",
       "spriteFrame": "486ee3e2-92ed-5487-80c9-fdde08af72e2@f9941",
       "textureSize": [
         438,
@@ -72,11 +76,13 @@
       "instances": [
         "new-warehouse-012",
         "new-warehouse-028"
-      ]
+      ],
+      "file": "assets/Props/carton/carton_486ee3e292ed.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_邮政花箱",
-      "path": "textures/shared/props/carton/认可_邮政花箱",
+      "assetKey": "props/carton/carton_980414626b62",
+      "path": "../../../Props/carton/carton_980414626b62",
       "spriteFrame": "98041462-6b62-54c2-9992-93fa4f3f2c05@f9941",
       "textureSize": [
         402,
@@ -85,11 +91,13 @@
       "nativePsdLayer": "母版::props/认可_邮政花箱",
       "instances": [
         "new-warehouse-022"
-      ]
+      ],
+      "file": "assets/Props/carton/carton_980414626b62.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_黄色封口箱",
-      "path": "textures/shared/props/carton/认可_黄色封口箱",
+      "assetKey": "props/carton/carton_a0b4dbce6668",
+      "path": "../../../Props/carton/carton_a0b4dbce6668",
       "spriteFrame": "a0b4dbce-6668-59ee-b57b-4ff7cff097c8@f9941",
       "textureSize": [
         303,
@@ -100,11 +108,13 @@
         "new-warehouse-003",
         "new-warehouse-017",
         "new-warehouse-031"
-      ]
+      ],
+      "file": "assets/Props/carton/carton_a0b4dbce6668.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_灰色包装盒",
-      "path": "textures/shared/props/carton/认可_灰色包装盒",
+      "assetKey": "props/storage/storage_ceb6b1c4844b",
+      "path": "../../../Props/storage/storage_ceb6b1c4844b",
       "spriteFrame": "ceb6b1c4-844b-5f11-a66e-0d53482ede10@f9941",
       "textureSize": [
         359,
@@ -113,11 +123,13 @@
       "nativePsdLayer": "母版::props/认可_灰色包装盒",
       "instances": [
         "new-warehouse-004"
-      ]
+      ],
+      "file": "assets/Props/storage/storage_ceb6b1c4844b.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_气泡膜卷",
-      "path": "textures/shared/props/tape/认可_气泡膜卷",
+      "assetKey": "props/packaging_material/packaging_material_c363ee5d33a2",
+      "path": "../../../Props/packaging_material/packaging_material_c363ee5d33a2",
       "spriteFrame": "c363ee5d-33a2-55ad-9620-42cd81db56a0@f9941",
       "textureSize": [
         247,
@@ -126,7 +138,9 @@
       "nativePsdLayer": "母版::props/认可_气泡膜卷",
       "instances": [
         "new-warehouse-081"
-      ]
+      ],
+      "file": "assets/Props/packaging_material/packaging_material_c363ee5d33a2.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/认可_绿色绳圈",
@@ -142,8 +156,8 @@
       ]
     },
     {
-      "assetKey": "props/认可_蓝色胶带切割器",
-      "path": "textures/shared/props/tape/认可_蓝色胶带切割器",
+      "assetKey": "props/tape/tape_d854f6eaf65c",
+      "path": "../../../Props/tape/tape_d854f6eaf65c",
       "spriteFrame": "d854f6ea-f65c-5d0c-9b14-fc896e7eb025@f9941",
       "textureSize": [
         348,
@@ -152,11 +166,13 @@
       "nativePsdLayer": "母版::props/认可_蓝色胶带切割器",
       "instances": [
         "new-warehouse-083"
-      ]
+      ],
+      "file": "assets/Props/tape/tape_d854f6eaf65c.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_红色胶带切割器",
-      "path": "textures/shared/props/tape/认可_红色胶带切割器",
+      "assetKey": "props/tape/tape_fb589a002c59",
+      "path": "../../../Props/tape/tape_fb589a002c59",
       "spriteFrame": "fb589a00-2c59-5602-af51-8ca1eae7e2d5@f9941",
       "textureSize": [
         360,
@@ -165,11 +181,13 @@
       "nativePsdLayer": "母版::props/认可_红色胶带切割器",
       "instances": [
         "new-warehouse-084"
-      ]
+      ],
+      "file": "assets/Props/tape/tape_fb589a002c59.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_绿色胶带切割器",
-      "path": "textures/shared/props/tape/认可_绿色胶带切割器",
+      "assetKey": "props/tape/tape_78678f0a8daa",
+      "path": "../../../Props/tape/tape_78678f0a8daa",
       "spriteFrame": "78678f0a-8daa-5c17-96e9-063aaa524e00@f9941",
       "textureSize": [
         332,
@@ -178,7 +196,9 @@
       "nativePsdLayer": "母版::props/认可_绿色胶带切割器",
       "instances": [
         "new-warehouse-085"
-      ]
+      ],
+      "file": "assets/Props/tape/tape_78678f0a8daa.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/认可_笔筒含笔",
@@ -194,8 +214,8 @@
       ]
     },
     {
-      "assetKey": "props/认可_米色胶带",
-      "path": "textures/shared/props/tape/认可_米色胶带",
+      "assetKey": "props/tape/tape_8a04d9734680",
+      "path": "../../../Props/tape/tape_8a04d9734680",
       "spriteFrame": "8a04d973-4680-5996-ad93-513eed7baf24@f9941",
       "textureSize": [
         589,
@@ -209,11 +229,13 @@
         "new-warehouse-076",
         "new-warehouse-077",
         "new-warehouse-080"
-      ]
+      ],
+      "file": "assets/Props/tape/tape_8a04d9734680.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_警示胶带",
-      "path": "textures/shared/props/tape/认可_警示胶带",
+      "assetKey": "props/tape/tape_d9b97be02c10",
+      "path": "../../../Props/tape/tape_d9b97be02c10",
       "spriteFrame": "d9b97be0-2c10-58da-b50f-e679a2028cb3@f9941",
       "textureSize": [
         590,
@@ -222,11 +244,13 @@
       "nativePsdLayer": "母版::props/认可_警示胶带",
       "instances": [
         "new-warehouse-078"
-      ]
+      ],
+      "file": "assets/Props/tape/tape_d9b97be02c10.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/认可_银色胶带",
-      "path": "textures/shared/props/tape/认可_银色胶带",
+      "assetKey": "props/tape/tape_e00b75816ca0",
+      "path": "../../../Props/tape/tape_e00b75816ca0",
       "spriteFrame": "e00b7581-6ca0-5132-959e-f7bd7a61c74c@f9941",
       "textureSize": [
         593,
@@ -235,7 +259,9 @@
       "nativePsdLayer": "母版::props/认可_银色胶带",
       "instances": [
         "new-warehouse-079"
-      ]
+      ],
+      "file": "assets/Props/tape/tape_e00b75816ca0.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "backgrounds/空房背景",
@@ -251,8 +277,8 @@
       ]
     },
     {
-      "assetKey": "props/原图_049_左架蓝色手套",
-      "path": "textures/shared/props/glove/原图_049_左架蓝色手套",
+      "assetKey": "props/glove/glove_2169f4049d2b",
+      "path": "../../../Props/glove/glove_2169f4049d2b",
       "spriteFrame": "2169f404-9d2b-5f8f-ac0e-90749042db2a@f9941",
       "textureSize": [
         294,
@@ -261,7 +287,9 @@
       "nativePsdLayer": "母版::props/原图_049_左架蓝色手套",
       "instances": [
         "new-warehouse-049"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_2169f4049d2b.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/原图_050_后架上层防割手套",
@@ -277,8 +305,8 @@
       ]
     },
     {
-      "assetKey": "props/原图_051_后架中下灰色手套",
-      "path": "textures/shared/props/glove/原图_051_后架中下灰色手套",
+      "assetKey": "props/glove/glove_e5f007759134",
+      "path": "../../../Props/glove/glove_e5f007759134",
       "spriteFrame": "e5f00775-9134-5bc0-885f-937b87ef1dd2@f9941",
       "textureSize": [
         241,
@@ -287,11 +315,13 @@
       "nativePsdLayer": "母版::props/原图_051_后架中下灰色手套",
       "instances": [
         "new-warehouse-051"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_e5f007759134.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_052_左架底层浅蓝手套",
-      "path": "textures/shared/props/glove/原图_052_左架底层浅蓝手套",
+      "assetKey": "props/glove/glove_a02b868a025a",
+      "path": "../../../Props/glove/glove_a02b868a025a",
       "spriteFrame": "a02b868a-025a-5f64-ad28-5ab2dd0b1cc8@f9941",
       "textureSize": [
         294,
@@ -300,7 +330,9 @@
       "nativePsdLayer": "母版::props/原图_052_左架底层浅蓝手套",
       "instances": [
         "new-warehouse-052"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_a02b868a025a.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/原图_053_右柜白色手套",
@@ -316,8 +348,8 @@
       ]
     },
     {
-      "assetKey": "props/原图_054_桌面防割手套",
-      "path": "textures/shared/props/glove/原图_054_桌面防割手套",
+      "assetKey": "props/glove/glove_315fcaca64ed",
+      "path": "../../../Props/glove/glove_315fcaca64ed",
       "spriteFrame": "315fcaca-64ed-5aff-b955-81c8003a2f25@f9941",
       "textureSize": [
         327,
@@ -326,11 +358,13 @@
       "nativePsdLayer": "母版::props/原图_054_桌面防割手套",
       "instances": [
         "new-warehouse-054"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_315fcaca64ed.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_055_桌面黑红手套",
-      "path": "textures/shared/props/glove/原图_055_桌面黑红手套",
+      "assetKey": "props/glove/glove_12bc531b5f76",
+      "path": "../../../Props/glove/glove_12bc531b5f76",
       "spriteFrame": "12bc531b-5f76-5fa4-bdbb-d24e89858678@f9941",
       "textureSize": [
         323,
@@ -339,11 +373,13 @@
       "nativePsdLayer": "母版::props/原图_055_桌面黑红手套",
       "instances": [
         "new-warehouse-055"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_12bc531b5f76.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_056_桌面黄色手套",
-      "path": "textures/shared/props/glove/原图_056_桌面黄色手套",
+      "assetKey": "props/glove/glove_6b970cc02743",
+      "path": "../../../Props/glove/glove_6b970cc02743",
       "spriteFrame": "6b970cc0-2743-54d7-81c8-40a0b950a2cd@f9941",
       "textureSize": [
         322,
@@ -352,11 +388,13 @@
       "nativePsdLayer": "母版::props/原图_056_桌面黄色手套",
       "instances": [
         "new-warehouse-056"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_6b970cc02743.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_057_桌面蓝色手套",
-      "path": "textures/shared/props/glove/原图_057_桌面蓝色手套",
+      "assetKey": "props/glove/glove_bb6a4ed50ce4",
+      "path": "../../../Props/glove/glove_bb6a4ed50ce4",
       "spriteFrame": "bb6a4ed5-0ce4-5caa-9b0c-b23f7d63054a@f9941",
       "textureSize": [
         323,
@@ -365,11 +403,13 @@
       "nativePsdLayer": "母版::props/原图_057_桌面蓝色手套",
       "instances": [
         "new-warehouse-057"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_bb6a4ed50ce4.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_058_右地面荧光工装手套",
-      "path": "textures/shared/props/glove/原图_058_右地面荧光工装手套",
+      "assetKey": "props/glove/glove_5949758ffca7",
+      "path": "../../../Props/glove/glove_5949758ffca7",
       "spriteFrame": "5949758f-fca7-51a5-85c9-f82235499473@f9941",
       "textureSize": [
         331,
@@ -378,11 +418,13 @@
       "nativePsdLayer": "母版::props/原图_058_右地面荧光工装手套",
       "instances": [
         "new-warehouse-058"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_5949758ffca7.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_059_桌下黄色工作手套",
-      "path": "textures/shared/props/glove/原图_059_桌下黄色工作手套",
+      "assetKey": "props/glove/glove_642f447339b9",
+      "path": "../../../Props/glove/glove_642f447339b9",
       "spriteFrame": "642f4473-39b9-56a0-a898-cb87d1b8b136@f9941",
       "textureSize": [
         319,
@@ -391,11 +433,13 @@
       "nativePsdLayer": "母版::props/原图_059_桌下黄色工作手套",
       "instances": [
         "new-warehouse-059"
-      ]
+      ],
+      "file": "assets/Props/glove/glove_642f447339b9.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/修复_后架绿色绳工牌",
-      "path": "textures/shared/props/badge/修复_后架绿色绳工牌",
+      "assetKey": "props/badge/badge_78c7e8e78a2d",
+      "path": "../../../Props/badge/badge_78c7e8e78a2d",
       "spriteFrame": "78c7e8e7-8a2d-5dfd-a38b-d2f2dfe4aa5f@f9941",
       "textureSize": [
         215,
@@ -404,11 +448,13 @@
       "nativePsdLayer": "母版::props/修复_后架绿色绳工牌",
       "instances": [
         "new-warehouse-060"
-      ]
+      ],
+      "file": "assets/Props/badge/badge_78c7e8e78a2d.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/修复_左架蓝绳灰工牌",
-      "path": "textures/shared/props/badge/修复_左架蓝绳灰工牌",
+      "assetKey": "props/badge/badge_e1cad89c1588",
+      "path": "../../../Props/badge/badge_e1cad89c1588",
       "spriteFrame": "e1cad89c-1588-5d05-a030-6e870c890b6b@f9941",
       "textureSize": [
         232,
@@ -417,11 +463,13 @@
       "nativePsdLayer": "母版::props/修复_左架蓝绳灰工牌",
       "instances": [
         "new-warehouse-061"
-      ]
+      ],
+      "file": "assets/Props/badge/badge_e1cad89c1588.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/修复_左架橙色工牌",
-      "path": "textures/shared/props/badge/修复_左架橙色工牌",
+      "assetKey": "props/badge/badge_4164be7794ce",
+      "path": "../../../Props/badge/badge_4164be7794ce",
       "spriteFrame": "4164be77-94ce-5c70-bfbb-1b77495d0562@f9941",
       "textureSize": [
         179,
@@ -430,7 +478,9 @@
       "nativePsdLayer": "母版::props/修复_左架橙色工牌",
       "instances": [
         "new-warehouse-062"
-      ]
+      ],
+      "file": "assets/Props/badge/badge_4164be7794ce.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/修复_后架蓝色挂扣工牌",
@@ -459,8 +509,8 @@
       ]
     },
     {
-      "assetKey": "props/修复_桌面蓝绳工牌",
-      "path": "textures/shared/props/badge/修复_桌面蓝绳工牌",
+      "assetKey": "props/badge/badge_428e76301b86",
+      "path": "../../../Props/badge/badge_428e76301b86",
       "spriteFrame": "428e7630-1b86-5a79-b915-30e99b5489bb@f9941",
       "textureSize": [
         376,
@@ -469,11 +519,13 @@
       "nativePsdLayer": "母版::props/修复_桌面蓝绳工牌",
       "instances": [
         "new-warehouse-065"
-      ]
+      ],
+      "file": "assets/Props/badge/badge_428e76301b86.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/修复_桌面伸缩灰工牌",
-      "path": "textures/shared/props/badge/修复_桌面伸缩灰工牌",
+      "assetKey": "props/badge/badge_686e9ddbe594",
+      "path": "../../../Props/badge/badge_686e9ddbe594",
       "spriteFrame": "686e9ddb-e594-53b7-a564-9ee84c0488ad@f9941",
       "textureSize": [
         328,
@@ -482,11 +534,13 @@
       "nativePsdLayer": "母版::props/修复_桌面伸缩灰工牌",
       "instances": [
         "new-warehouse-066"
-      ]
+      ],
+      "file": "assets/Props/badge/badge_686e9ddbe594.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_067_左架棕色钥匙套",
-      "path": "textures/shared/props/key/原图_067_左架棕色钥匙套",
+      "assetKey": "props/key/key_ff0351d736ac",
+      "path": "../../../Props/key/key_ff0351d736ac",
       "spriteFrame": "ff0351d7-36ac-5ddc-a715-f9a718805de1@f9941",
       "textureSize": [
         221,
@@ -495,7 +549,9 @@
       "nativePsdLayer": "母版::props/原图_067_左架棕色钥匙套",
       "instances": [
         "new-warehouse-067"
-      ]
+      ],
+      "file": "assets/Props/key/key_ff0351d736ac.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/原图_068_左架下层挂扣钥匙",
@@ -511,8 +567,8 @@
       ]
     },
     {
-      "assetKey": "props/原图_069_后架灰色钥匙串",
-      "path": "textures/shared/props/key/原图_069_后架灰色钥匙串",
+      "assetKey": "props/key/key_799cd84016de",
+      "path": "../../../Props/key/key_799cd84016de",
       "spriteFrame": "799cd840-16de-5afb-bd4b-05eb0f83ed16@f9941",
       "textureSize": [
         179,
@@ -521,11 +577,13 @@
       "nativePsdLayer": "母版::props/原图_069_后架灰色钥匙串",
       "instances": [
         "new-warehouse-069"
-      ]
+      ],
+      "file": "assets/Props/key/key_799cd84016de.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_070_桌面纸箱棕套钥匙",
-      "path": "textures/shared/props/key/原图_070_桌面纸箱棕套钥匙",
+      "assetKey": "props/key/key_0aecb38aeaee",
+      "path": "../../../Props/key/key_0aecb38aeaee",
       "spriteFrame": "0aecb38a-eaee-5718-ad9d-a7e2d9a0090c@f9941",
       "textureSize": [
         286,
@@ -534,11 +592,13 @@
       "nativePsdLayer": "母版::props/原图_070_桌面纸箱棕套钥匙",
       "instances": [
         "new-warehouse-070"
-      ]
+      ],
+      "file": "assets/Props/key/key_0aecb38aeaee.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_071_桌面邮政箱钥匙",
-      "path": "textures/shared/props/key/原图_071_桌面邮政箱钥匙",
+      "assetKey": "props/key/key_15c30e7abce5",
+      "path": "../../../Props/key/key_15c30e7abce5",
       "spriteFrame": "15c30e7a-bce5-516d-8e54-bda67ddc8fd1@f9941",
       "textureSize": [
         250,
@@ -547,11 +607,13 @@
       "nativePsdLayer": "母版::props/原图_071_桌面邮政箱钥匙",
       "instances": [
         "new-warehouse-071"
-      ]
+      ],
+      "file": "assets/Props/key/key_15c30e7abce5.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_072_桌面前橙带钥匙",
-      "path": "textures/shared/props/key/原图_072_桌面前橙带钥匙",
+      "assetKey": "props/key/key_66db82ef810c",
+      "path": "../../../Props/key/key_66db82ef810c",
       "spriteFrame": "66db82ef-810c-5c6e-a98e-7f965dc8f2c8@f9941",
       "textureSize": [
         384,
@@ -560,11 +622,13 @@
       "nativePsdLayer": "母版::props/原图_072_桌面前橙带钥匙",
       "instances": [
         "new-warehouse-072"
-      ]
+      ],
+      "file": "assets/Props/key/key_66db82ef810c.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_073_左地面绿绳钥匙",
-      "path": "textures/shared/props/key/原图_073_左地面绿绳钥匙",
+      "assetKey": "props/key/key_c6476fa2d5fc",
+      "path": "../../../Props/key/key_c6476fa2d5fc",
       "spriteFrame": "c6476fa2-d5fc-510b-8bdf-71ec7cf1575e@f9941",
       "textureSize": [
         406,
@@ -573,7 +637,9 @@
       "nativePsdLayer": "母版::props/原图_073_左地面绿绳钥匙",
       "instances": [
         "new-warehouse-073"
-      ]
+      ],
+      "file": "assets/Props/key/key_c6476fa2d5fc.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/原图_032_左架顶层黄色笔",
@@ -589,8 +655,8 @@
       ]
     },
     {
-      "assetKey": "props/原图_033_左架顶层白色笔",
-      "path": "textures/shared/props/marker/原图_033_左架顶层白色笔",
+      "assetKey": "props/stationery/stationery_bb1b77a8d7ca",
+      "path": "../../../Props/stationery/stationery_bb1b77a8d7ca",
       "spriteFrame": "bb1b77a8-d7ca-5088-b249-ab5e8f87963f@f9941",
       "textureSize": [
         188,
@@ -599,7 +665,9 @@
       "nativePsdLayer": "母版::props/原图_033_左架顶层白色笔",
       "instances": [
         "new-warehouse-033"
-      ]
+      ],
+      "file": "assets/Props/stationery/stationery_bb1b77a8d7ca.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/原图_034_左架金属箱上粉色笔",
@@ -706,8 +774,8 @@
       ]
     },
     {
-      "assetKey": "props/原图_042_桌面后箱红帽笔",
-      "path": "textures/shared/props/marker/原图_042_桌面后箱红帽笔",
+      "assetKey": "props/stationery/stationery_b4e30de968bf",
+      "path": "../../../Props/stationery/stationery_b4e30de968bf",
       "spriteFrame": "b4e30de9-68bf-5fea-9827-ad4a61bf645c@f9941",
       "textureSize": [
         210,
@@ -716,11 +784,13 @@
       "nativePsdLayer": "母版::props/原图_042_桌面后箱红帽笔",
       "instances": [
         "new-warehouse-042"
-      ]
+      ],
+      "file": "assets/Props/stationery/stationery_b4e30de968bf.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_043_桌面右箱粉红帽笔",
-      "path": "textures/shared/props/marker/原图_043_桌面右箱粉红帽笔",
+      "assetKey": "props/stationery/stationery_6b74c45bb0f2",
+      "path": "../../../Props/stationery/stationery_6b74c45bb0f2",
       "spriteFrame": "6b74c45b-b0f2-5f9d-a793-116f93ae5ce0@f9941",
       "textureSize": [
         195,
@@ -729,7 +799,9 @@
       "nativePsdLayer": "母版::props/原图_043_桌面右箱粉红帽笔",
       "instances": [
         "new-warehouse-043"
-      ]
+      ],
+      "file": "assets/Props/stationery/stationery_6b74c45bb0f2.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/原图_044_桌面前左灰白笔",
@@ -745,8 +817,8 @@
       ]
     },
     {
-      "assetKey": "props/原图_045_桌面前黄色笔",
-      "path": "textures/shared/props/marker/原图_045_桌面前黄色笔",
+      "assetKey": "props/stationery/stationery_a3d7c2d66367",
+      "path": "../../../Props/stationery/stationery_a3d7c2d66367",
       "spriteFrame": "a3d7c2d6-6367-5f07-ba64-aada8b1d8fd3@f9941",
       "textureSize": [
         206,
@@ -755,11 +827,13 @@
       "nativePsdLayer": "母版::props/原图_045_桌面前黄色笔",
       "instances": [
         "new-warehouse-045"
-      ]
+      ],
+      "file": "assets/Props/stationery/stationery_a3d7c2d66367.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
-      "assetKey": "props/原图_046_桌面右前黑帽白笔",
-      "path": "textures/shared/props/marker/原图_046_桌面右前黑帽白笔",
+      "assetKey": "props/stationery/stationery_68568883adbb",
+      "path": "../../../Props/stationery/stationery_68568883adbb",
       "spriteFrame": "68568883-adbb-5254-9ece-c71ef78d2a7e@f9941",
       "textureSize": [
         198,
@@ -768,7 +842,9 @@
       "nativePsdLayer": "母版::props/原图_046_桌面右前黑帽白笔",
       "instances": [
         "new-warehouse-046"
-      ]
+      ],
+      "file": "assets/Props/stationery/stationery_68568883adbb.png",
+      "resourceLocation": "shared-prop-library"
     },
     {
       "assetKey": "props/原图_047_桌下蓝箱紫色笔",

@@ -12,6 +12,19 @@ def bundles():
             result[name]={'name':name,'path':Path(str(p)[:-5]),'settings':m['userData']}
     return result
 def bundle_dir(name): return bundles()[name]['path']
+def prop_catalog():
+    p=ROOT/'configs/assets/prop-catalog.json'
+    return json.loads(p.read_text(encoding='utf-8'))['assets'] if p.exists() else []
+def resolve_prop_asset(value):
+    p=Path(str(value).replace('\\','/'))
+    if not p.is_absolute():p=ROOT/p
+    suffix='.meta' if p.name.endswith('.meta') else ''
+    try:key=Path(str(p)[:-5] if suffix else str(p)).relative_to(ROOT).as_posix()
+    except ValueError:return p
+    row=next((a for a in prop_catalog() if key in [a['oldPath'],*a.get('aliases',[])]),None)
+    if not row:return p
+    if row['retired'] or not row.get('file'):raise ValueError('Retired level resource: '+key)
+    return Path(str(ROOT/row['file'])+suffix)
 def ui_texture_dir(page):return bundle_dir('MainUI')/'UI/textures'/page.removeprefix('ui-')
 def ui_catalog():
     p=ROOT/'configs/ui/asset-catalog.json'

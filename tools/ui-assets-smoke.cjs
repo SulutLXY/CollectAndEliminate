@@ -10,7 +10,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
  const ready=route=>page.waitForFunction(route=>{const s=globalThis.__RELIC_DEBUG__?.state();return s?.route===route&&!s.loading;},route,{timeout:30000});
  const state=()=>page.evaluate(()=>globalThis.__RELIC_DEBUG__.state());
  async function tap(p){const b=await page.locator('canvas').boundingBox();await page.mouse.click(b.x+p.x/750*b.width,b.y+p.y/1668*b.height);await page.waitForTimeout(180);}
- async function typography(name){await page.waitForTimeout(250);const labels=await page.evaluate(()=>globalThis.__RELIC_DEBUG__.text());assert(labels.length>0);assert(labels.every(l=>!!l.font&&!l.system&&l.size>0),JSON.stringify(labels));text.push({page:name,labels});await page.screenshot({path:path.join(out,name+'.png')});}
+ async function typography(name){await page.waitForTimeout(250);const labels=await page.evaluate(()=>globalThis.__RELIC_DEBUG__.text());assert(labels.length>0);assert(labels.every(l=>l.size>0&&(l.system&&!l.font||!l.system&&l.font==='noto-serif-sc')),JSON.stringify(labels));text.push({page:name,labels});await page.screenshot({path:path.join(out,name+'.png')});}
  try{
   await page.goto(`http://127.0.0.1:${server.address().port}/`);await ready('home');await typography('home');
   assert(text[0].labels.some(l=>l.text==='开始游戏'));const animations=await page.evaluate(()=>globalThis.__RELIC_DEBUG__.animations());const catalog=fs.readFileSync(path.resolve(__dirname,'../assets/scripts/config/UiAnimationCatalog.ts'),'utf8');const expected=[...catalog.matchAll(/:\s*'([^']+)'/g)].map(m=>m[1]);assert.deepEqual(animations.map(a=>a.name).sort(),expected.sort());assert(animations.every(a=>a.duration>0));
@@ -21,7 +21,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   for(const id of ['signin','subscribe','message']){
    await page.evaluate(id=>globalThis.__RELIC_DEBUG__.dialog(id),id);await page.waitForFunction(id=>globalThis.__RELIC_DEBUG__.state().dialog===id,id);await typography(id);
    if(id==='signin'){
-    assert(text.at(-1).labels.some(l=>l.name==='TodayCaption'&&l.text==='今日'&&l.font&&!l.system),'today tag uses a separate project-font Label');
+    assert(text.at(-1).labels.some(l=>l.name==='TodayCaption'&&l.text==='今日'&&l.font==='noto-serif-sc'&&!l.system&&l.bold),'today tag uses a separate bold Noto Label');
     let s=await state();assert(s.signin.todayVisible&&s.signin.canClaim);const before=s.save.coins;
     await tap(s.signin.days[0].point);s=await state();assert.equal(s.save.daily.claimed,1);assert.equal(s.save.coins,before+100);assert(!s.signin.todayVisible&&!s.signin.canClaim);
     await tap(s.signin.claim);assert.equal((await state()).save.coins,before+100,'daily reward cannot repeat');await typography('signin-claimed');
@@ -36,9 +36,9 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   const artwork=await page.evaluate(async()=>{const cc=await globalThis.System.import('cc'),v=cc.director.getScene().getComponentInChildren(cc.js.getClassByName('CollectionPageView'));return v.cards.map(c=>({id:c.snapshot().id,grayscale:c.icon.grayscale,masked:!!c.artworkClip.getComponent(cc.Mask)?.enabled}));});
   assert(artwork.every(c=>!c.grayscale));assert(!artwork.find(c=>c.id==='bell').masked,'repainted bell has no baked lock requiring a crop mask');await typography('collection-owned');
   const formats=JSON.parse(fs.readFileSync(path.join(root,'configs/assets/image-formats.json'),'utf8'));
-  const jpegTargets=Object.values(formats.backgrounds).map(asset=>{const meta=JSON.parse(fs.readFileSync(path.join(root,asset+'.meta'),'utf8'));return {uuid:meta.uuid,bundle:asset.includes('/Main_UI/')?'MainUI':asset.split('/')[3]};});
+  const jpegTargets=Object.values(formats.backgrounds).map(asset=>{const meta=JSON.parse(fs.readFileSync(path.join(root,asset+'.meta'),'utf8')),sf=Object.values(meta.subMetas).find(s=>s.importer==='sprite-frame');return {uuid:meta.uuid,bundle:asset.includes('/Main_UI/')?'MainUI':asset.split('/')[3],size:[sf.userData.rawWidth,sf.userData.rawHeight]};});
   const decoded=await page.evaluate(async targets=>{const cc=await globalThis.System.import('cc'),result=[];for(const t of targets){if(!cc.assetManager.getBundle(t.bundle))await new Promise((ok,bad)=>cc.assetManager.loadBundle(t.bundle,(e,a)=>e?bad(e):ok(a)));const frame=await new Promise((ok,bad)=>cc.assetManager.loadAny(t.uuid+'@f9941',(e,a)=>e?bad(e):ok(a)));result.push([frame.originalSize.width,frame.originalSize.height]);}return result;},jpegTargets);
-  assert.equal(decoded.length,6);assert(decoded.every(s=>s[0]>0&&s[1]>0),'six JPEG backgrounds decode through original SpriteFrame UUIDs');
+  assert(jpegTargets.length>0);assert.deepEqual(decoded,jpegTargets.map(t=>t.size),'configured JPEG backgrounds decode at their original dimensions');
   assert.equal(errors.length,0,errors.join('\n'));fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,embeddedFonts:true,checks:['six pages and dialogs','12 relic illustrations with independent ownership states','8 daily and 4 odd category filtering','editable today caption','sign-in claim once and marker hides','all owned relics show color and checks','bell has no embedded-lock mask'],text,animations,errors},null,2));console.log('PASS six UI pages, 12 relic icons and ownership states, native today caption, sign-in once, all CCON clips and no missing resources.');
  }catch(error){console.error(JSON.stringify({errors,state:await page.evaluate(()=>globalThis.__RELIC_DEBUG__?.state())},null,2));throw error;}finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;server.close();});

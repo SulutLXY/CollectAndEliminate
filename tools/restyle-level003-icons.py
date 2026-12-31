@@ -14,11 +14,11 @@ flow.OUT = ROOT / 'outputs/Level003_道具描边重绘'
 flow.MANIFEST = flow.OUT / 'manifest.json'
 
 
-def pack():
+def pack(chapter='chapter-03', level='Level003'):
     assert not flow.MANIFEST.exists(), 'Preserve existing backups'
-    config = flow.read(flow.BUNDLE / 'configs/chapter-03.json')
+    config = flow.read(flow.BUNDLE / f'configs/{chapter}.json')
     items = sorted({i['assetKey']: i for i in config['items']}.values(), key=lambda i: (i['kind'], i['assetKey']))
-    guarded = [flow.BUNDLE / 'prefabs/chapters/Level003.prefab', flow.BUNDLE / 'configs/chapter-03.json', flow.BUNDLE / 'configs/scene-items.json']
+    guarded = [flow.BUNDLE / f'prefabs/chapters/{level}.prefab', flow.BUNDLE / f'configs/{chapter}.json', flow.BUNDLE / 'configs/scene-items.json']
     manifest = {'mode': 'user-explicit-icon-reference-redraw', 'cellSize': 512, 'columns': 3, 'rows': 3,
                 'instances': len(config['items']), 'guarded': {}, 'items': [], 'sheets': {}}
     count = (len(items) + 8) // 9

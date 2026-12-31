@@ -1,15 +1,15 @@
 {
   "passed": true,
-  "sourceMode": "native-maternity-psd-v1",
-  "sourceSHA256": "c9bcd55b3243b66d6e40a989c734d4fc7c19ecab43ddf66df6d3b6750161ce04",
+  "sourceMode": "complete-maternity-atlases-v2",
+  "sourceSHA256": "07f9db97eb2ac59994366500830baf582c2be18816fb8c39b1901025a5d2995c",
   "sceneScale": 1,
   "scenePresentation": "native-pan",
   "sourceSize": [
     2000,
     2000
   ],
-  "collectibleInstances": 186,
-  "pickups": 186,
+  "collectibleInstances": 126,
+  "pickups": 126,
   "remaining": 0,
   "peakTray": 6,
   "smallPropZoom": 2,

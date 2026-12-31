@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "pickMode": "random",
+  "pickSeed": 9401001,
+  "sourceMode": "approved-prefab-gameplay-v6",
+  "sceneScale": 0.7854285,
+  "scenePresentation": "cover-pan",
+  "sourceSize": [
+    2000,
+    2000
+  ],
+  "collectibleInstances": 110,
+  "categories": 21,
+  "orders": 32,
+  "pickups": 110,
+  "remaining": 0,
+  "peakTray": 0,
+  "authoredPositionsAndContoursMatch": true,
+  "dragSuppressesPick": true,
+  "hintRevealsOffscreenTarget": true,
+  "undo": true,
+  "firstClearUnlock": 4,
+  "lastPlayableLevel": 6,
+  "errors": []
+}

@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse,collections,copy,csv,hashlib,json,math,re,shutil
 import cv2,numpy as np
 R=Path(__file__).resolve().parents[1]
+raise SystemExit('Level005 was retired. Its runtime assets must not be recreated by the historical car importer.')
 exec(compile((R/'tools/import-ui-psd.py').read_text(encoding='utf-8').split('\nPAGES=')[0],str(R/'tools/import-ui-psd.py'),'exec'))
 parser=argparse.ArgumentParser();parser.add_argument('--force',action='store_true');args=parser.parse_args()
 O=R/'outputs/Level005_雨夜车厢_双图切图';SOURCE=O/'Level005_雨夜车厢_2000分层切图.psd'

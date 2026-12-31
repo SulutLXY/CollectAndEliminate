@@ -39,92 +39,167 @@
   },
   "orderWaves": [
     {
-      "id": "staggered-schedule",
+      "id": "easy-schedule",
       "orders": [
         {
-          "id": "livingroom-package-1",
-          "kind": "package",
+          "id": "livestream-carton-1",
+          "kind": "carton",
+          "required": 3
+        },
+        {
+          "id": "livestream-book-1",
+          "kind": "book",
           "required": 5
         },
         {
-          "id": "livingroom-paper-1",
-          "kind": "paper",
+          "id": "livestream-electronics-1",
+          "kind": "electronics",
+          "required": 3
+        },
+        {
+          "id": "livestream-meal_box-1",
+          "kind": "meal_box",
+          "required": 4
+        },
+        {
+          "id": "livestream-sock-1",
+          "kind": "sock",
+          "required": 3
+        },
+        {
+          "id": "livestream-waste_paper-1",
+          "kind": "waste_paper",
+          "required": 4
+        },
+        {
+          "id": "livestream-tea-1",
+          "kind": "tea",
+          "required": 3
+        },
+        {
+          "id": "livestream-bag-1",
+          "kind": "bag",
+          "required": 3
+        },
+        {
+          "id": "livestream-key-1",
+          "kind": "key",
+          "required": 4
+        },
+        {
+          "id": "livestream-tableware-1",
+          "kind": "tableware",
           "required": 5
         },
         {
-          "id": "livingroom-textile-1",
-          "kind": "textile",
-          "required": 7
+          "id": "livestream-bedding-1",
+          "kind": "bedding",
+          "required": 4
         },
         {
-          "id": "livingroom-package-2",
-          "kind": "package",
-          "required": 5
-        },
-        {
-          "id": "livingroom-kitchen-1",
-          "kind": "kitchen",
-          "required": 5
-        },
-        {
-          "id": "livingroom-tool-1",
-          "kind": "tool",
-          "required": 5
-        },
-        {
-          "id": "livingroom-package-3",
-          "kind": "package",
+          "id": "livestream-cloth-1",
+          "kind": "cloth",
           "required": 6
         },
         {
-          "id": "livingroom-paper-2",
-          "kind": "paper",
-          "required": 6
+          "id": "livestream-photo_frame-1",
+          "kind": "photo_frame",
+          "required": 1
         },
         {
-          "id": "livingroom-textile-2",
-          "kind": "textile",
-          "required": 7
+          "id": "livestream-slipper-1",
+          "kind": "slipper",
+          "required": 2
         },
         {
-          "id": "livingroom-kitchen-2",
-          "kind": "kitchen",
-          "required": 5
+          "id": "livestream-storage-1",
+          "kind": "storage",
+          "required": 3
         },
         {
-          "id": "livingroom-tool-2",
-          "kind": "tool",
-          "required": 5
+          "id": "livestream-cookware-1",
+          "kind": "cookware",
+          "required": 3
         },
         {
-          "id": "livingroom-package-4",
-          "kind": "package",
-          "required": 6
-        },
-        {
-          "id": "livingroom-paper-3",
-          "kind": "paper",
-          "required": 6
-        },
-        {
-          "id": "livingroom-textile-3",
-          "kind": "textile",
-          "required": 7
-        },
-        {
-          "id": "livingroom-kitchen-3",
-          "kind": "kitchen",
-          "required": 5
-        },
-        {
-          "id": "livingroom-tool-3",
-          "kind": "tool",
-          "required": 6
-        },
-        {
-          "id": "livingroom-pet-1",
+          "id": "livestream-pet-1",
           "kind": "pet",
-          "required": 7
+          "required": 4
+        },
+        {
+          "id": "livestream-electronics-2",
+          "kind": "electronics",
+          "required": 3
+        },
+        {
+          "id": "livestream-clothes-1",
+          "kind": "clothes",
+          "required": 5
+        },
+        {
+          "id": "livestream-glove-1",
+          "kind": "glove",
+          "required": 4
+        },
+        {
+          "id": "livestream-tool-1",
+          "kind": "tool",
+          "required": 3
+        },
+        {
+          "id": "livestream-mat-1",
+          "kind": "mat",
+          "required": 2
+        },
+        {
+          "id": "livestream-carton-2",
+          "kind": "carton",
+          "required": 3
+        },
+        {
+          "id": "livestream-book-2",
+          "kind": "book",
+          "required": 3
+        },
+        {
+          "id": "livestream-bag-2",
+          "kind": "bag",
+          "required": 3
+        },
+        {
+          "id": "livestream-tableware-2",
+          "kind": "tableware",
+          "required": 3
+        },
+        {
+          "id": "livestream-book-3",
+          "kind": "book",
+          "required": 3
+        },
+        {
+          "id": "livestream-bedding-2",
+          "kind": "bedding",
+          "required": 4
+        },
+        {
+          "id": "livestream-waste_paper-2",
+          "kind": "waste_paper",
+          "required": 4
+        },
+        {
+          "id": "livestream-sock-2",
+          "kind": "sock",
+          "required": 3
+        },
+        {
+          "id": "livestream-storage-2",
+          "kind": "storage",
+          "required": 3
+        },
+        {
+          "id": "livestream-bag-3",
+          "kind": "bag",
+          "required": 4
         }
       ]
     }
@@ -133,15 +208,30 @@
   "completion": {
     "type": "all-orders",
     "requiredCategories": [
-      "livestream-category-package",
-      "livestream-category-paper",
-      "livestream-category-textile",
-      "livestream-category-kitchen",
+      "livestream-category-carton",
+      "livestream-category-storage",
+      "livestream-category-bag",
+      "livestream-category-book",
+      "livestream-category-waste_paper",
+      "livestream-category-photo_frame",
+      "livestream-category-bedding",
+      "livestream-category-clothes",
+      "livestream-category-glove",
+      "livestream-category-sock",
+      "livestream-category-cloth",
+      "livestream-category-mat",
+      "livestream-category-slipper",
+      "livestream-category-meal_box",
+      "livestream-category-tea",
+      "livestream-category-tableware",
+      "livestream-category-cookware",
+      "livestream-category-electronics",
+      "livestream-category-key",
       "livestream-category-tool",
       "livestream-category-pet"
     ],
     "keyPropAssetIds": [],
-    "collectibleCount": 98
+    "collectibleCount": 110
   },
   "production": {
     "scene": "assembled",

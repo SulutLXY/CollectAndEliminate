@@ -1,19 +1,9 @@
 {
   "passed": true,
-  "sceneSize": [
-    2000,
-    2000
-  ],
-  "sprites": 98,
-  "runtimePNGs": 99,
-  "croppedSprites": 93,
-  "maximumBlankBorderPixels": 2,
-  "losslessPixelsVerified": 98,
-  "PSDPNGParity": 99,
-  "pixelToSceneMaxError": 1.4210854715202004e-14,
-  "backgroundByteParity": true,
-  "UUIDsPreserved": true,
-  "nodeRotationScaleHierarchyPreserved": true,
-  "ordersUnmodified": true,
-  "pixelAreaSaved": 184518
+  "collectibles": 110,
+  "referencedTextures": 104,
+  "allSpriteBindingsValid": true,
+  "resourceDependenciesLocal": true,
+  "layoutPreserved": true,
+  "copiedImagesPixelIdentical": true
 }

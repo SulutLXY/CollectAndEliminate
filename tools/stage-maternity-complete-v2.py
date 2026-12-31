@@ -45,7 +45,7 @@ for key,kind,rr,cols,nrows in groups:
     (O/(key+'_prompt.txt')).write_text(prompt,encoding='utf-8');jobs[key]=dict(kind=kind,columns=cols,rows=nrows,count=len(slots),single=single,slots=slots,prompt=prompt)
 for job in jobs.values():
     for slot in job['slots']:
-        if slot['index']==41:slot['kind']='package';slot['kindOverrideReason']='Source shows a rigid plastic case despite the original cloth label.'
+        if slot['index'] in (41,66):slot['kind']='package';slot['kindOverrideReason']='Actual pictured object is a rigid case or carry bag.'
         if slot['index'] in (71,114):
             name='米色小熊围兜_床上' if slot['index']==71 else '粉色发圈_左下';job['prompt']=job['prompt'].replace('/ '+slot['name']+':','/ '+name+':');slot['name']=name
     (O/(next(k for k,v in jobs.items() if v is job)+'_prompt.txt')).write_text(job['prompt'],encoding='utf-8')

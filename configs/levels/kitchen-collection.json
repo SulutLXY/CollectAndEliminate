@@ -74,5 +74,7 @@
     "textile"
   ],
   "authorityPrefab": "assets/bundles/LevelPart/level-kitchen/prefabs/chapters/Level004.prefab",
-  "authorityPrefabSHA256": "14043f199694601040c80ad3b745c9223cc009760d97a314939db2f795a4137e"
+  "authorityPrefabSHA256": "fcf965347398b72c3fc0278fe076b45d9b4e0937b138465e725629851b3d7312",
+  "classificationAuthority": "prop-catalog",
+  "assetCatalog": "configs/assets/prop-catalog.json"
 }

@@ -1,7 +1,7 @@
 {
   "version": 2,
   "authorityPrefab": "assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab",
-  "authorityPrefabSHA256": "4d6894c0b5439b3160af1f3b1606ddca752eafe85fa470bae11d11fd1312201e",
+  "authorityPrefabSHA256": "3760b5540bea0e7488e8e9ebdeaa353ebfe887bae7d5be68d06f948ec7043cf3",
   "designSize": [
     1060,
     1436
@@ -110,7 +110,7 @@
       "id": "restaurant-v2-021",
       "name": "黄色挤酱瓶",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/021",
+      "assetKey": "props/condiment/condiment_e7f606867677",
       "shape": [
         [
           0.4444444,
@@ -209,7 +209,7 @@
       "id": "restaurant-v2-063",
       "name": "左前地面叠放单据组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/063",
+      "assetKey": "props/waste_paper/waste_paper_cc82e328068f",
       "shape": [
         [
           0.9548023,
@@ -480,7 +480,7 @@
       "id": "restaurant-v2-003",
       "name": "货架顶部纸包调料罐",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/003",
+      "assetKey": "props/condiment/condiment_a48f10e6ee3d",
       "shape": [
         [
           0.6666667,
@@ -581,7 +581,7 @@
       "id": "restaurant-v2-019",
       "name": "前调味台酱油瓶",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/019",
+      "assetKey": "props/condiment/condiment_9f9d1753ed14",
       "shape": [
         [
           0.4545455,
@@ -730,7 +730,7 @@
       "id": "restaurant-v2-020",
       "name": "前调味台香料罐",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/020",
+      "assetKey": "props/condiment/condiment_361c8f6eaff8",
       "shape": [
         [
           0.1707317,
@@ -829,7 +829,7 @@
       "id": "restaurant-v2-034",
       "name": "左后立式外卖袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/034",
+      "assetKey": "props/paper_bag/paper_bag_ba58b1fd4bc3",
       "shape": [
         [
           0.6,
@@ -1002,7 +1002,7 @@
       "id": "restaurant-v2-035",
       "name": "左后纸箱",
       "kind": "carton",
-      "assetKey": "props/carton/complete-v2/035",
+      "assetKey": "props/carton/carton_fda9fb361309",
       "shape": [
         [
           0.9104478,
@@ -1141,7 +1141,7 @@
       "id": "restaurant-v2-036",
       "name": "左后保鲜膜卷",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/036",
+      "assetKey": "props/packaging_material/packaging_material_e275a4197c3f",
       "shape": [
         [
           0.9450549,
@@ -1262,7 +1262,7 @@
       "id": "restaurant-v2-050",
       "name": "右地面外卖纸袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/050",
+      "assetKey": "props/paper_bag/paper_bag_c03178866690",
       "shape": [
         [
           0.5151515,
@@ -1547,7 +1547,7 @@
       "id": "restaurant-v2-053",
       "name": "右绿色折叠外卖袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/053",
+      "assetKey": "props/paper_bag/paper_bag_4bc1d9e03a1a",
       "shape": [
         [
           0.1679389,
@@ -1862,7 +1862,7 @@
       "id": "restaurant-v2-006",
       "name": "料理台左小碟",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/006",
+      "assetKey": "props/tableware/tableware_da329cfe0426",
       "shape": [
         [
           0.0444444,
@@ -1955,7 +1955,7 @@
       "id": "restaurant-v2-013",
       "name": "水槽旁蓝纹碗叠",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/013",
+      "assetKey": "props/tableware/tableware_e81645b376b4",
       "shape": [
         [
           0.1232877,
@@ -2092,7 +2092,7 @@
       "id": "restaurant-v2-042",
       "name": "周转筐白碗堆",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/042",
+      "assetKey": "props/tableware/tableware_7d22e9ddf0be",
       "shape": [
         [
           0.1182796,
@@ -2289,7 +2289,7 @@
       "id": "restaurant-v2-043",
       "name": "周转筐青花碗堆",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/043",
+      "assetKey": "props/tableware/tableware_651ed5c9c392",
       "shape": [
         [
           0.0813953,
@@ -2462,7 +2462,7 @@
       "id": "restaurant-v2-046",
       "name": "左地面不锈钢漏盆",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/046",
+      "assetKey": "props/cookware/cookware_fae60a28873e",
       "shape": [
         [
           0.0652174,
@@ -2661,7 +2661,7 @@
       "id": "restaurant-v2-056",
       "name": "右地面叠放钢盆漏盆",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/056",
+      "assetKey": "props/cookware/cookware_3a3d7d1d7280",
       "shape": [
         [
           0.1410256,
@@ -2910,7 +2910,7 @@
       "id": "restaurant-v2-072",
       "name": "餐桌后小红碗",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/072",
+      "assetKey": "props/tableware/tableware_13cec974cdce",
       "shape": [
         [
           0.1,
@@ -3017,7 +3017,7 @@
       "id": "restaurant-glove-light-blue",
       "name": "左架底层浅蓝手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_light_blue",
+      "assetKey": "props/glove/glove_3407c81f1a23",
       "shape": [
         [
           0.0544218,
@@ -3516,7 +3516,7 @@
       "id": "restaurant-v2-016",
       "name": "水槽内白色小票组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/016",
+      "assetKey": "props/waste_paper/waste_paper_c5845d4724b8",
       "shape": [
         [
           0.2692308,
@@ -3623,7 +3623,7 @@
       "id": "restaurant-v2-014",
       "name": "水槽黄色海绵",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/014",
+      "assetKey": "props/cleaning/cleaning_cc2dfbb5ba3a",
       "shape": [
         [
           0.9666667,
@@ -3706,7 +3706,7 @@
       "id": "restaurant-glove-fluorescent",
       "name": "右地面荧光工装手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_fluorescent",
+      "assetKey": "props/glove/glove_e1751699fcc0",
       "shape": [
         [
           0.060423,
@@ -4119,7 +4119,7 @@
       "id": "restaurant-v2-015",
       "name": "水槽台面喷壶",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/015",
+      "assetKey": "props/cleaning/cleaning_b68bc013fc7c",
       "shape": [
         [
           0.0833333,
@@ -4288,7 +4288,7 @@
       "id": "restaurant-v2-017",
       "name": "水槽边条纹毛巾",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/017",
+      "assetKey": "props/towel/towel_207ef32318eb",
       "shape": [
         [
           0.4494382,
@@ -4477,7 +4477,7 @@
       "id": "restaurant-v2-054",
       "name": "右侧装满废纸垃圾桶",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/054",
+      "assetKey": "props/cleaning/cleaning_53483ee3fc7d",
       "shape": [
         [
           0.4545455,
@@ -4798,7 +4798,7 @@
       "id": "restaurant-v2-055",
       "name": "右侧短柄扫帚",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/055",
+      "assetKey": "props/cleaning/cleaning_5e0532538a34",
       "shape": [
         [
           0.3142857,
@@ -5013,7 +5013,7 @@
       "id": "restaurant-v2-057",
       "name": "前景喷雾清洁壶",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/057",
+      "assetKey": "props/cleaning/cleaning_c558e71e30a8",
       "shape": [
         [
           0.0533333,
@@ -5182,7 +5182,7 @@
       "id": "restaurant-v2-060",
       "name": "前景蓝格抹布与白布",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/060",
+      "assetKey": "props/dishcloth/dishcloth_140f24417a90",
       "shape": [
         [
           0.0944206,
@@ -5455,7 +5455,7 @@
       "id": "restaurant-v2-062",
       "name": "右凳条纹抹布",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/062",
+      "assetKey": "props/dishcloth/dishcloth_5e69ea19d3ab",
       "shape": [
         [
           0.1048387,
@@ -5638,7 +5638,7 @@
       "id": "restaurant-v2-078",
       "name": "餐桌杯旁揉纸团",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/078",
+      "assetKey": "props/waste_paper/waste_paper_db9dec2d0497",
       "shape": [
         [
           0.3255814,
@@ -5751,7 +5751,7 @@
       "id": "restaurant-v2-009",
       "name": "砧板含葱花卤肉鸡蛋",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/009",
+      "assetKey": "props/cookware/cookware_f9aad787b7a6",
       "shape": [
         [
           0.124424,
@@ -5910,7 +5910,7 @@
       "id": "restaurant-glove-gray",
       "name": "后架中下灰色手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_gray",
+      "assetKey": "props/glove/glove_da94c2b62ec4",
       "shape": [
         [
           0.0622407,
@@ -6279,7 +6279,7 @@
       "id": "restaurant-v2-011",
       "name": "白色闭盖电饭煲",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/011",
+      "assetKey": "props/cookware/cookware_d640b4f07616",
       "shape": [
         [
           0.0245902,
@@ -6446,7 +6446,7 @@
       "id": "restaurant-v2-022",
       "name": "收银台长柄漏勺",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/022",
+      "assetKey": "props/cookware/cookware_d255825a0aab",
       "shape": [
         [
           0.9370629,
@@ -6649,7 +6649,7 @@
       "id": "restaurant-v2-037",
       "name": "左侧大号带盖汤锅",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/037",
+      "assetKey": "props/cookware/cookware_0221db4e8743",
       "shape": [
         [
           0.2098765,
@@ -6876,7 +6876,7 @@
       "id": "restaurant-v2-048",
       "name": "左透明卤味保鲜盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/048",
+      "assetKey": "props/meal_box/meal_box_b9b1c52aa23c",
       "shape": [
         [
           0.9255319,
@@ -7031,7 +7031,7 @@
       "id": "restaurant-v2-049",
       "name": "左透明鸡蛋保鲜盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/049",
+      "assetKey": "props/meal_box/meal_box_eaea2bed2f13",
       "shape": [
         [
           0.512605,
@@ -7208,7 +7208,7 @@
       "id": "restaurant-v2-078-2",
       "name": "餐桌杯旁揉纸团",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/078",
+      "assetKey": "props/waste_paper/waste_paper_db9dec2d0497",
       "shape": [
         [
           0.3255814,
@@ -7321,7 +7321,7 @@
       "id": "restaurant-v2-047",
       "name": "左透明葱花保鲜盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/047",
+      "assetKey": "props/meal_box/meal_box_48dece3cced4",
       "shape": [
         [
           0.4876033,
@@ -7490,7 +7490,7 @@
       "id": "restaurant-v2-069",
       "name": "餐桌左打包盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/069",
+      "assetKey": "props/meal_box/meal_box_1a105a8a2fb5",
       "shape": [
         [
           0.4827586,
@@ -7659,7 +7659,7 @@
       "id": "restaurant-v2-069-2",
       "name": "餐桌左打包盒",
       "kind": "meal_box",
-      "assetKey": "props/meal_box/complete-v2/069",
+      "assetKey": "props/meal_box/meal_box_1a105a8a2fb5",
       "shape": [
         [
           0.4827586,
@@ -7828,7 +7828,7 @@
       "id": "restaurant-v2-023",
       "name": "收银左支付键盘",
       "kind": "electronics",
-      "assetKey": "props/electronics/complete-v2/023",
+      "assetKey": "props/electronics/electronics_c3eefe82f538",
       "shape": [
         [
           0.0275229,
@@ -7969,7 +7969,7 @@
       "id": "restaurant-v2-025",
       "name": "收银右支付终端",
       "kind": "electronics",
-      "assetKey": "props/electronics/complete-v2/025",
+      "assetKey": "props/electronics/electronics_982ee6b862c3",
       "shape": [
         [
           0.8809524,
@@ -8108,7 +8108,7 @@
       "id": "restaurant-v2-030",
       "name": "收银格内上纸巾",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/030",
+      "assetKey": "props/waste_paper/waste_paper_7d085aed959e",
       "shape": [
         [
           0.4680851,
@@ -8229,7 +8229,7 @@
       "id": "restaurant-v2-033",
       "name": "收银格内下右纸巾叠",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/033",
+      "assetKey": "props/waste_paper/waste_paper_1680d4b42c24",
       "shape": [
         [
           0.3243243,
@@ -8328,7 +8328,7 @@
       "id": "restaurant-v2-002",
       "name": "货架顶部透明调味瓶",
       "kind": "condiment",
-      "assetKey": "props/condiment/complete-v2/002",
+      "assetKey": "props/condiment/condiment_33d295345511",
       "shape": [
         [
           0.3658537,
@@ -8413,7 +8413,7 @@
       "id": "restaurant-v2-064",
       "name": "左下地面小票组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/064",
+      "assetKey": "props/waste_paper/waste_paper_d39a7a0cd0c6",
       "shape": [
         [
           0.0545455,
@@ -8556,7 +8556,7 @@
       "id": "restaurant-v2-040",
       "name": "左地面开口纸箱含废纸",
       "kind": "carton",
-      "assetKey": "props/carton/complete-v2/040",
+      "assetKey": "props/carton/carton_2bf1f7dcbe43",
       "shape": [
         [
           0.8018018,
@@ -8823,7 +8823,7 @@
       "id": "restaurant-v2-067",
       "name": "右前地面小票组",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/067",
+      "assetKey": "props/waste_paper/waste_paper_633b90b66690",
       "shape": [
         [
           0.0392157,
@@ -8954,7 +8954,7 @@
       "id": "restaurant-v2-045",
       "name": "绿色外卖纸袋",
       "kind": "bag",
-      "assetKey": "props/bag/complete-v2/045",
+      "assetKey": "props/paper_bag/paper_bag_b507728c0b88",
       "shape": [
         [
           0.5116279,
@@ -9207,7 +9207,7 @@
       "id": "restaurant-v2-039",
       "name": "左地面大外卖纸箱",
       "kind": "carton",
-      "assetKey": "props/carton/complete-v2/039",
+      "assetKey": "props/carton/carton_ae7cee1f1914",
       "shape": [
         [
           0.0861244,
@@ -9488,7 +9488,7 @@
       "id": "restaurant-v2-061",
       "name": "左凳粉色抹布",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/061",
+      "assetKey": "props/dishcloth/dishcloth_80c475a31d07",
       "shape": [
         [
           0.2,
@@ -9699,7 +9699,7 @@
       "id": "restaurant-v2-083",
       "name": "餐桌前白色小票",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/083",
+      "assetKey": "props/waste_paper/waste_paper_5190a929b91f",
       "shape": [
         [
           0.969697,
@@ -9778,7 +9778,7 @@
       "id": "restaurant-v2-073",
       "name": "餐桌大碗含筷子",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/073",
+      "assetKey": "props/tableware/tableware_d1e274b46c62",
       "shape": [
         [
           0.027027,
@@ -9981,7 +9981,7 @@
       "id": "restaurant-v2-084",
       "name": "餐桌粉色点菜单",
       "kind": "waste_paper",
-      "assetKey": "props/waste_paper/complete-v2/084",
+      "assetKey": "props/waste_paper/waste_paper_5d82e10f9250",
       "shape": [
         [
           0.625,
@@ -10150,7 +10150,7 @@
       "id": "restaurant-v2-012",
       "name": "红色带盖电饭煲",
       "kind": "cookware",
-      "assetKey": "props/cookware/complete-v2/012",
+      "assetKey": "props/cookware/cookware_f30e5d8aa3f2",
       "shape": [
         [
           0.4693878,
@@ -10319,7 +10319,7 @@
       "id": "restaurant-carton-sealed",
       "name": "封口纸箱",
       "kind": "carton",
-      "assetKey": "props/carton/shared/carton_sealed",
+      "assetKey": "props/carton/carton_82d22022bf4e",
       "shape": [
         [
           0.5814607,
@@ -10654,7 +10654,7 @@
       "id": "restaurant-v2-074",
       "name": "餐桌黑色小碗",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/074",
+      "assetKey": "props/tableware/tableware_a7c6740d5a3f",
       "shape": [
         [
           0.0786517,
@@ -10811,7 +10811,7 @@
       "id": "restaurant-v2-058",
       "name": "前景黄色清洁刷",
       "kind": "cleaning",
-      "assetKey": "props/cleaning/complete-v2/058",
+      "assetKey": "props/cleaning/cleaning_27a92750ff85",
       "shape": [
         [
           0.0684932,
@@ -10942,7 +10942,7 @@
       "id": "restaurant-glove-yellow",
       "name": "桌面黄色手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_yellow",
+      "assetKey": "props/glove/glove_77cca714b845",
       "shape": [
         [
           0.0993789,
@@ -11349,7 +11349,7 @@
       "id": "restaurant-v2-071",
       "name": "餐桌后青花碗",
       "kind": "dish",
-      "assetKey": "props/dish/complete-v2/071",
+      "assetKey": "props/tableware/tableware_4043843d825e",
       "shape": [
         [
           0.1190476,
@@ -11494,7 +11494,7 @@
       "id": "restaurant-glove-yellow-2",
       "name": "桌面黄色手套",
       "kind": "glove",
-      "assetKey": "props/glove/shared/glove_yellow",
+      "assetKey": "props/glove/glove_77cca714b845",
       "shape": [
         [
           0.0993789,
@@ -11901,7 +11901,7 @@
       "id": "restaurant-v2-017-2",
       "name": "水槽边条纹毛巾",
       "kind": "cloth",
-      "assetKey": "props/cloth/complete-v2/017",
+      "assetKey": "props/towel/towel_207ef32318eb",
       "shape": [
         [
           0.4494382,
@@ -12090,7 +12090,7 @@
       "id": "restaurant-package-gray",
       "name": "灰色包装盒",
       "kind": "carton",
-      "assetKey": "props/carton/shared/package_gray",
+      "assetKey": "props/storage/storage_6987ed99bd5e",
       "shape": [
         [
           0.6072423,

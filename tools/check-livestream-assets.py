@@ -4,6 +4,9 @@ import json,sys,hashlib
 import numpy as np
 from PIL import Image
 R=Path(__file__).resolve().parents[1];sys.path.append(str(R/'.tmp/ui_psd_libs'))
+if json.loads((R/'docs/generated/livestream-import.json').read_text(encoding='utf-8')).get('sourceMode')=='approved-prefab-gameplay-v6':
+ import runpy
+ runpy.run_path(str(R/'tools/check-livestream-configured-assets.py'),run_name='__main__');sys.exit(0)
 if json.loads((R/'docs/generated/livestream-import.json').read_text(encoding='utf-8')).get('sourceMode')=='prefab-authority-tight-alpha-v5':
  import runpy
  runpy.run_path(str(R/'tools/check-level003-trim.py'),run_name='__main__');sys.exit(0)

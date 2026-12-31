@@ -618,7 +618,7 @@
       "__id__": 21
     },
     "id": "new-warehouse-054",
-    "assetKey": "props/原图_054_桌面防割手套",
+    "assetKey": "props/glove/glove_315fcaca64ed",
     "role": "item",
     "_id": ""
   },
@@ -778,7 +778,7 @@
       "__id__": 29
     },
     "id": "new-warehouse-013",
-    "assetKey": "props/认可_封口纸箱",
+    "assetKey": "props/carton/carton_9b630ed96953",
     "role": "item",
     "_id": ""
   },
@@ -938,7 +938,7 @@
       "__id__": 37
     },
     "id": "new-warehouse-016",
-    "assetKey": "props/认可_封口纸箱",
+    "assetKey": "props/carton/carton_9b630ed96953",
     "role": "item",
     "_id": ""
   },
@@ -1098,7 +1098,7 @@
       "__id__": 45
     },
     "id": "new-warehouse-017",
-    "assetKey": "props/认可_黄色封口箱",
+    "assetKey": "props/carton/carton_a0b4dbce6668",
     "role": "item",
     "_id": ""
   },
@@ -1258,7 +1258,7 @@
       "__id__": 53
     },
     "id": "new-warehouse-019",
-    "assetKey": "props/认可_封口纸箱",
+    "assetKey": "props/carton/carton_9b630ed96953",
     "role": "item",
     "_id": ""
   },
@@ -1418,7 +1418,7 @@
       "__id__": 61
     },
     "id": "new-warehouse-022",
-    "assetKey": "props/认可_邮政花箱",
+    "assetKey": "props/carton/carton_980414626b62",
     "role": "item",
     "_id": ""
   },
@@ -1578,7 +1578,7 @@
       "__id__": 69
     },
     "id": "new-warehouse-025",
-    "assetKey": "props/认可_封口纸箱",
+    "assetKey": "props/carton/carton_9b630ed96953",
     "role": "item",
     "_id": ""
   },
@@ -1738,7 +1738,7 @@
       "__id__": 77
     },
     "id": "new-warehouse-024",
-    "assetKey": "props/认可_黄色封口箱",
+    "assetKey": "props/carton/carton_a0b4dbce6668",
     "role": "item",
     "_id": ""
   },
@@ -1898,7 +1898,7 @@
       "__id__": 85
     },
     "id": "new-warehouse-030",
-    "assetKey": "props/认可_封口纸箱",
+    "assetKey": "props/carton/carton_9b630ed96953",
     "role": "item",
     "_id": ""
   },
@@ -2058,7 +2058,7 @@
       "__id__": 93
     },
     "id": "new-warehouse-004",
-    "assetKey": "props/认可_灰色包装盒",
+    "assetKey": "props/storage/storage_ceb6b1c4844b",
     "role": "item",
     "_id": ""
   },
@@ -2218,7 +2218,7 @@
       "__id__": 101
     },
     "id": "new-warehouse-081",
-    "assetKey": "props/认可_气泡膜卷",
+    "assetKey": "props/packaging_material/packaging_material_c363ee5d33a2",
     "role": "item",
     "_id": ""
   },
@@ -2378,7 +2378,7 @@
       "__id__": 109
     },
     "id": "new-warehouse-083",
-    "assetKey": "props/认可_蓝色胶带切割器",
+    "assetKey": "props/tape/tape_d854f6eaf65c",
     "role": "item",
     "_id": ""
   },
@@ -2538,7 +2538,7 @@
       "__id__": 117
     },
     "id": "new-warehouse-084",
-    "assetKey": "props/认可_红色胶带切割器",
+    "assetKey": "props/tape/tape_fb589a002c59",
     "role": "item",
     "_id": ""
   },
@@ -2698,7 +2698,7 @@
       "__id__": 125
     },
     "id": "new-warehouse-085",
-    "assetKey": "props/认可_绿色胶带切割器",
+    "assetKey": "props/tape/tape_78678f0a8daa",
     "role": "item",
     "_id": ""
   },
@@ -2858,7 +2858,7 @@
       "__id__": 133
     },
     "id": "new-warehouse-049",
-    "assetKey": "props/原图_049_左架蓝色手套",
+    "assetKey": "props/glove/glove_2169f4049d2b",
     "role": "item",
     "_id": ""
   },
@@ -3018,7 +3018,7 @@
       "__id__": 141
     },
     "id": "new-warehouse-069",
-    "assetKey": "props/原图_069_后架灰色钥匙串",
+    "assetKey": "props/key/key_799cd84016de",
     "role": "item",
     "_id": ""
   },
@@ -3178,7 +3178,7 @@
       "__id__": 149
     },
     "id": "new-warehouse-051",
-    "assetKey": "props/原图_051_后架中下灰色手套",
+    "assetKey": "props/glove/glove_e5f007759134",
     "role": "item",
     "_id": ""
   },
@@ -3338,7 +3338,7 @@
       "__id__": 157
     },
     "id": "new-warehouse-052",
-    "assetKey": "props/原图_052_左架底层浅蓝手套",
+    "assetKey": "props/glove/glove_a02b868a025a",
     "role": "item",
     "_id": ""
   },
@@ -3498,7 +3498,7 @@
       "__id__": 165
     },
     "id": "new-warehouse-055",
-    "assetKey": "props/原图_055_桌面黑红手套",
+    "assetKey": "props/glove/glove_12bc531b5f76",
     "role": "item",
     "_id": ""
   },
@@ -3658,7 +3658,7 @@
       "__id__": 173
     },
     "id": "new-warehouse-056",
-    "assetKey": "props/原图_056_桌面黄色手套",
+    "assetKey": "props/glove/glove_6b970cc02743",
     "role": "item",
     "_id": ""
   },
@@ -3818,7 +3818,7 @@
       "__id__": 181
     },
     "id": "new-warehouse-057",
-    "assetKey": "props/原图_057_桌面蓝色手套",
+    "assetKey": "props/glove/glove_bb6a4ed50ce4",
     "role": "item",
     "_id": ""
   },
@@ -3978,7 +3978,7 @@
       "__id__": 189
     },
     "id": "new-warehouse-058",
-    "assetKey": "props/原图_058_右地面荧光工装手套",
+    "assetKey": "props/glove/glove_5949758ffca7",
     "role": "item",
     "_id": ""
   },
@@ -4138,7 +4138,7 @@
       "__id__": 197
     },
     "id": "new-warehouse-078",
-    "assetKey": "props/认可_警示胶带",
+    "assetKey": "props/tape/tape_d9b97be02c10",
     "role": "item",
     "_id": ""
   },
@@ -4301,7 +4301,7 @@
       "__id__": 205
     },
     "id": "new-warehouse-059",
-    "assetKey": "props/原图_059_桌下黄色工作手套",
+    "assetKey": "props/glove/glove_642f447339b9",
     "role": "item",
     "_id": ""
   },
@@ -4490,7 +4490,7 @@
       "__id__": 215
     },
     "id": "new-warehouse-060",
-    "assetKey": "props/修复_后架绿色绳工牌",
+    "assetKey": "props/badge/badge_78c7e8e78a2d",
     "role": "item",
     "_id": ""
   },
@@ -4650,7 +4650,7 @@
       "__id__": 223
     },
     "id": "new-warehouse-062",
-    "assetKey": "props/修复_左架橙色工牌",
+    "assetKey": "props/badge/badge_4164be7794ce",
     "role": "item",
     "_id": ""
   },
@@ -4810,7 +4810,7 @@
       "__id__": 231
     },
     "id": "new-warehouse-065",
-    "assetKey": "props/修复_桌面蓝绳工牌",
+    "assetKey": "props/badge/badge_428e76301b86",
     "role": "item",
     "_id": ""
   },
@@ -4970,7 +4970,7 @@
       "__id__": 239
     },
     "id": "new-warehouse-070",
-    "assetKey": "props/原图_070_桌面纸箱棕套钥匙",
+    "assetKey": "props/key/key_0aecb38aeaee",
     "role": "item",
     "_id": ""
   },
@@ -5130,7 +5130,7 @@
       "__id__": 247
     },
     "id": "new-warehouse-071",
-    "assetKey": "props/原图_071_桌面邮政箱钥匙",
+    "assetKey": "props/key/key_15c30e7abce5",
     "role": "item",
     "_id": ""
   },
@@ -5290,7 +5290,7 @@
       "__id__": 255
     },
     "id": "new-warehouse-072",
-    "assetKey": "props/原图_072_桌面前橙带钥匙",
+    "assetKey": "props/key/key_66db82ef810c",
     "role": "item",
     "_id": ""
   },
@@ -5450,7 +5450,7 @@
       "__id__": 263
     },
     "id": "new-warehouse-073",
-    "assetKey": "props/原图_073_左地面绿绳钥匙",
+    "assetKey": "props/key/key_c6476fa2d5fc",
     "role": "item",
     "_id": ""
   },
@@ -5610,7 +5610,7 @@
       "__id__": 271
     },
     "id": "new-warehouse-074",
-    "assetKey": "props/认可_米色胶带",
+    "assetKey": "props/tape/tape_8a04d9734680",
     "role": "item",
     "_id": ""
   },
@@ -5770,7 +5770,7 @@
       "__id__": 279
     },
     "id": "new-warehouse-066",
-    "assetKey": "props/修复_桌面伸缩灰工牌",
+    "assetKey": "props/badge/badge_686e9ddbe594",
     "role": "item",
     "_id": ""
   },
@@ -5930,7 +5930,7 @@
       "__id__": 287
     },
     "id": "new-warehouse-079",
-    "assetKey": "props/认可_银色胶带",
+    "assetKey": "props/tape/tape_e00b75816ca0",
     "role": "item",
     "_id": ""
   },
@@ -6090,7 +6090,7 @@
       "__id__": 295
     },
     "id": "new-warehouse-080",
-    "assetKey": "props/认可_米色胶带",
+    "assetKey": "props/tape/tape_8a04d9734680",
     "role": "item",
     "_id": ""
   },

@@ -10,7 +10,7 @@
   "status": "scene-assembled",
   "runtimeEnabled": false,
   "previousLevelId": "level-003",
-  "nextLevelId": "level-005",
+  "nextLevelId": "level-006",
   "uiProfile": "collection",
   "actorIds": [
     "player",

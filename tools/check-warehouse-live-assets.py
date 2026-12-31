@@ -10,7 +10,7 @@ cfg=read(R/'configs/levels/chapters/chapter-01.json');assert cfg==read(B/'config
 assert len(cfg['items'])==len({i['id'] for i in cfg['items']})==len([b for b in prefab if b.get('role')=='item'])
 assets={a['assetKey']:a for a in report['assets']}
 for a in assets.values():
-    image=R/a['file'];assert image.is_relative_to(B);meta=read(Path(str(image)+'.meta'));frame=meta['subMetas']['f9941'];assert frame['uuid']==a['spriteFrame']
+    image=R/a['file'];assert image.is_relative_to(B) or image.is_relative_to(R/'assets/Props');meta=read(Path(str(image)+'.meta'));frame=meta['subMetas']['f9941'];assert frame['uuid']==a['spriteFrame']
     with Image.open(image) as im:
         assert list(im.size)==a['textureSize']==[frame['userData'][k] for k in ('rawWidth','rawHeight')]
         if a['assetKey'].startswith('props/'):

@@ -9,8 +9,8 @@
     2000
   ],
   "designSizeStatus": "confirmed",
-  "prefabAssetId": "level-005-scene-prefab",
-  "backgroundAssetId": "car-eec2d9a0-d6d",
+  "prefabAssetId": null,
+  "backgroundAssetId": null,
   "variantAssetIds": [],
   "reuseCandidates": [],
   "requiredRoots": [
@@ -21,6 +21,7 @@
     "StoryAnchors",
     "Effects"
   ],
-  "sourcePsd": "outputs/Level005_雨夜车厢_完整道具重绘/Level005_2000_完整道具重绘.psd",
-  "layoutAuthority": "scene-prefab"
+  "sourcePsd": null,
+  "layoutAuthority": "scene-prefab",
+  "status": "retired"
 }

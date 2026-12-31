@@ -5,7 +5,8 @@ from asset_locations import ROOT,bundle_dir, feature_dir
 BASE=bundle_dir('MainUI');BACK=ROOT/'.tmp/asset-reorganization-before-text'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def write(p,d):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-fonts={role:read(feature_dir('ui-fonts')/(name+'.ttf.meta'))['uuid'] for role,name in [('body','RelicUISans-Regular'),('title','RelicUISerif-ExtraBold')]}
+fonts={'title':read(feature_dir('ui-fonts')/'noto-serif-sc.ttf.meta')['uuid']}
+def font_fields(role):return {'_font':{'__uuid__':fonts['title'],'__expectedType__':'cc.Font'} if role=='title' else None,'_isSystemFontUsed':role!='title','_fontFamily':'' if role=='title' else 'sans-serif','_isBold':role=='title'}
 content={
 '称号_搬家新人':'搬家新人','等级徽章_Lv12':'Lv.12','金币数量_1280':'1280','关卡标题_第12关夜班搬迁':'第12关 · 夜班搬迁',
 '页面标题_收集道具':'收集道具','副标题_每一件旧物都有故事':'每一件旧物，都有一段未完的故事','收藏册_操作提示':'点击已收集道具，查看委托故事',
@@ -20,7 +21,7 @@ for title in ['分享游戏','收藏游戏','七日签到','订阅有礼','开�
     content[title+'_文字']=title
 for title in ['七日签到','订阅有礼','消息提示']:content[title+'_标题']=title
 conf=ROOT/'configs/ui/typography.json'
-settings=read(conf) if conf.exists() else {'version':1,'fonts':{'title':'Noto Serif SC 800','body':'Noto Sans SC 400'},'text':{}}
+settings=read(conf) if conf.exists() else {'version':2,'fonts':{'title':{'asset':'ui-fonts/noto-serif-sc','bold':True},'body':{'system':True,'family':'sans-serif'}},'text':{}}
 rows=[]
 for p in BASE.rglob('*-layout.json'):
     module=p.parent.parent.name
@@ -39,7 +40,7 @@ for p in [*BASE.rglob('*.prefab'),*(ROOT/'assets/bundles/ui-gameplay').rglob('*.
         if obj.get('__type__')=='cc.Label':
             n=a[obj['node']['__id__']];module=p.relative_to(BASE).parts[0] if p.is_relative_to(BASE) else 'ui-gameplay';key=module+'/'+n['_name'];style=settings['text'].get(key)
             if style:
-                color=style['color'].lstrip('#');obj.update({'_string':style['text'],'_fontSize':style.get('fontSize',obj['_fontSize']),'_font':{'__uuid__':fonts[style['role']],'__expectedType__':'cc.Font'},'_isSystemFontUsed':False,'_color':{'__type__':'cc.Color','r':int(color[:2],16),'g':int(color[2:4],16),'b':int(color[4:],16),'a':255}})
+                color=style['color'].lstrip('#');obj.update({'_string':style['text'],'_fontSize':style.get('fontSize',obj['_fontSize']),**font_fields(style['role']),'_color':{'__type__':'cc.Color','r':int(color[:2],16),'g':int(color[2:4],16),'b':int(color[4:],16),'a':255}})
         if obj.get('__type__')=='cc.Sprite' and obj.get('_spriteFrame',{}).get('__uuid__') in byFrame:
             module,row=byFrame[obj['_spriteFrame']['__uuid__']];style=settings['text'][module+'/'+row['name']];n=a[obj['node']['__id__']]
             t=next(a[r['__id__']] for r in n['_components'] if a[r['__id__']]['__type__']=='cc.UITransform');size=t['_contentSize']
@@ -48,12 +49,12 @@ for p in [*BASE.rglob('*.prefab'),*(ROOT/'assets/bundles/ui-gameplay').rglob('*.
             fontSize=style.get('fontSize',round(min(size['height']*.94,size['width']/max(1,count))))
             color=style['color'].lstrip('#');rgba={'__type__':'cc.Color',**dict(zip('rgb',[int(color[x:x+2],16) for x in [0,2,4]])),'a':255}
             a[i]={k:v for k,v in obj.items() if k in ['_name','_objFlags','__editorExtras__','node','_enabled','__prefab','_id']}
-            a[i].update({'__type__':'cc.Label','_string':style['text'],'_fontSize':fontSize,'_lineHeight':fontSize*1.15,'_fontFamily':'','_color':rgba,'_horizontalAlign':1,'_verticalAlign':1,'_overflow':2,'_enableWrapText':False,'_isSystemFontUsed':False,'_font':{'__uuid__':fonts[style['role']],'__expectedType__':'cc.Font'}})
+            a[i].update({'__type__':'cc.Label','_string':style['text'],'_fontSize':fontSize,'_lineHeight':fontSize*1.15,'_color':rgba,'_horizontalAlign':1,'_verticalAlign':1,'_overflow':2,'_enableWrapText':False,**font_fields(style['role'])})
             changes.append({'node':n['_name'],'text':style['text'],'role':style['role'],'oldTexture':row['path']+'.png'})
     for obj in a:
-        if obj.get('__type__')=='cc.Label' and not obj.get('_font'):
+        if obj.get('__type__')=='cc.Label' and not obj.get('_font') and not obj.get('_isSystemFontUsed'):
             role='title' if re.search('title|chapter|heading',a[obj['node']['__id__']]['_name'],re.I) or obj.get('_fontSize',0)>=40 else 'body'
-            obj['_font']={'__uuid__':fonts[role],'__expectedType__':'cc.Font'};obj['_isSystemFontUsed']=False;updated+=1
+            obj.update(font_fields(role));updated+=1
     if json.dumps(a,ensure_ascii=False)!=old:
         backup=BACK/p.relative_to(ROOT);backup.parent.mkdir(parents=True,exist_ok=True)
         if not backup.exists():shutil.copy2(p,backup)

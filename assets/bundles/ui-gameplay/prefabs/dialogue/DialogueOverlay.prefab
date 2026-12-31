@@ -901,7 +901,7 @@
     "_string": "",
     "_fontSize": 26,
     "_lineHeight": 35.1,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 255,
@@ -913,7 +913,7 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": true,
-    "_isSystemFontUsed": false,
+    "_isSystemFontUsed": true,
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -922,10 +922,7 @@
     "_enabled": true,
     "__prefab": null,
     "_id": "",
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -1016,7 +1013,7 @@
     "_string": "",
     "_fontSize": 28,
     "_lineHeight": 36,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 56,
@@ -1028,7 +1025,7 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
+    "_isSystemFontUsed": true,
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -1037,10 +1034,7 @@
     "_enabled": true,
     "__prefab": null,
     "_id": "",
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -1131,7 +1125,7 @@
     "_string": "",
     "_fontSize": 20,
     "_lineHeight": 27.0,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 255,
@@ -1143,7 +1137,7 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": true,
-    "_isSystemFontUsed": false,
+    "_isSystemFontUsed": true,
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -1152,10 +1146,7 @@
     "_enabled": true,
     "__prefab": null,
     "_id": "",
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -1246,7 +1237,7 @@
     "_string": "",
     "_fontSize": 18,
     "_lineHeight": 24.3,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 127,
@@ -1258,7 +1249,7 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": true,
-    "_isSystemFontUsed": false,
+    "_isSystemFontUsed": true,
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -1267,9 +1258,6 @@
     "_enabled": true,
     "__prefab": null,
     "_id": "",
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_font": null
   }
 ]

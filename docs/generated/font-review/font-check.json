@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "counts": {
+    "system": 67,
+    "serif": 53,
+    "boldSerif": 53
+  },
+  "glyphCharacters": 991,
+  "bytes": 348612,
+  "sourceOutsideAssets": true,
+  "originalUUIDPreserved": true,
+  "UIContentAndLayoutPreserved": true,
+  "coverageFresh": true
+}

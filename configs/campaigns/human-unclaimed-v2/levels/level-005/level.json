@@ -7,7 +7,7 @@
   "chapterId": "chapter-01",
   "type": "常规单元上篇。",
   "battle": false,
-  "status": "scene-assembled",
+  "status": "retired",
   "runtimeEnabled": false,
   "previousLevelId": "level-004",
   "nextLevelId": "level-006",
@@ -30,99 +30,8 @@
     "path": "docs/story/拾遗司_100关剧情大纲_V2.0.md",
     "heading": "第 5 关｜午夜网约车：尾号 0413"
   },
-  "runtimeBinding": {
-    "registryId": "chapter-05",
-    "bundle": "level-car",
-    "scene": "prefabs/chapters/Level005",
-    "scenePresentation": "cover-pan"
-  },
-  "orderWaves": [
-    {
-      "id": "staggered-schedule",
-      "orders": [
-        {
-          "id": "car-package-1",
-          "kind": "package",
-          "required": 5
-        },
-        {
-          "id": "car-textile-1",
-          "kind": "textile",
-          "required": 5
-        },
-        {
-          "id": "car-food-1",
-          "kind": "food",
-          "required": 4
-        },
-        {
-          "id": "car-package-2",
-          "kind": "package",
-          "required": 6
-        },
-        {
-          "id": "car-toy-1",
-          "kind": "toy",
-          "required": 5
-        },
-        {
-          "id": "car-care-1",
-          "kind": "care",
-          "required": 4
-        },
-        {
-          "id": "car-package-3",
-          "kind": "package",
-          "required": 6
-        },
-        {
-          "id": "car-tool-1",
-          "kind": "tool",
-          "required": 4
-        },
-        {
-          "id": "car-paper-1",
-          "kind": "paper",
-          "required": 5
-        },
-        {
-          "id": "car-package-4",
-          "kind": "package",
-          "required": 6
-        },
-        {
-          "id": "car-textile-2",
-          "kind": "textile",
-          "required": 6
-        },
-        {
-          "id": "car-food-2",
-          "kind": "food",
-          "required": 5
-        },
-        {
-          "id": "car-toy-2",
-          "kind": "toy",
-          "required": 6
-        },
-        {
-          "id": "car-care-2",
-          "kind": "care",
-          "required": 4
-        },
-        {
-          "id": "car-tool-2",
-          "kind": "tool",
-          "required": 5
-        },
-        {
-          "id": "car-paper-2",
-          "kind": "paper",
-          "required": 6
-        }
-      ]
-    }
-  ],
+  "runtimeBinding": null,
+  "orderWaves": [],
   "trayCapacity": 7,
   "completion": {
     "type": "all-orders",
@@ -139,10 +48,8 @@
     "collectibleCount": 82
   },
   "production": {
-    "scene": "assembled",
-    "props": "configured",
-    "dialogue": "outline",
-    "video": "planning"
+    "scene": "retired",
+    "props": "retired"
   },
   "unitId": "unit-005-006",
   "unitStage": 1,

@@ -1,0 +1,190 @@
+{
+  "passed": false,
+  "classificationIntegrityPassed": true,
+  "libraryRoot": "assets/Props",
+  "activeFiles": 530,
+  "activeInstances": 482,
+  "missingAssets": [
+    {
+      "id": "ff0351d7-36ac-5ddc-a715-f9a718805de1",
+      "name": "左架棕色钥匙套",
+      "file": "assets/Props/key/key_ff0351d736ac.png",
+      "placedCount": 0
+    },
+    {
+      "id": "da94c2b6-2ec4-55b0-8471-f261963b914b",
+      "name": "后架中下灰色手套",
+      "file": "assets/Props/glove/glove_da94c2b62ec4.png",
+      "placedCount": 1
+    },
+    {
+      "id": "02d11d64-4ca6-5665-97b3-36191b941350",
+      "name": "窗台小杯垫三件组",
+      "file": "assets/Props/mat/mat_02d11d644ca6.png",
+      "placedCount": 0
+    },
+    {
+      "id": "9ea68dbe-e08d-5cfd-8844-60854cd7a18e",
+      "name": "圆桌盘中小饼干",
+      "file": "assets/Props/food/food_9ea68dbee08d.png",
+      "placedCount": 0
+    },
+    {
+      "id": "e389c241-afc5-5425-87e6-3027933a4bd4",
+      "name": "蓝灰卷毯_推车",
+      "file": "assets/Props/blanket/blanket_e389c241afc5.png",
+      "placedCount": 0
+    },
+    {
+      "id": "a610759b-98a5-5a2f-9caf-b5b7a5759943",
+      "name": "深蓝肩带_前右",
+      "file": "assets/Props/bag_accessory/bag_accessory_a610759b98a5.png",
+      "placedCount": 0
+    }
+  ],
+  "prefabs": 5,
+  "perLevelPropPNGFiles": 0,
+  "unchangedPNGsAndUUIDs": true,
+  "layoutCompared": true,
+  "retiredLevel": 5,
+  "configurationGaps": [
+    {
+      "level": 4,
+      "sceneItems": 170,
+      "configItems": 179,
+      "missingItems": [
+        {
+          "id": "level004-012",
+          "name": "窗台小杯垫三件组"
+        },
+        {
+          "id": "level004-016",
+          "name": "窗台右侧垂吊绿植"
+        },
+        {
+          "id": "level004-065",
+          "name": "椅座粉格坐垫"
+        },
+        {
+          "id": "level004-072",
+          "name": "圆桌盘中小饼干"
+        },
+        {
+          "id": "level004-144",
+          "name": "地面纸筒包装卷"
+        },
+        {
+          "id": "level004-188",
+          "name": "前景小张白色收据"
+        },
+        {
+          "id": "level004-196",
+          "name": "前景小红酸奶杯"
+        },
+        {
+          "id": "level004-204",
+          "name": "前景奶油长条包装"
+        },
+        {
+          "id": "level004-225",
+          "name": "右地两块纸巾团"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "sceneItems": 104,
+      "configItems": 126,
+      "missingItems": [
+        {
+          "id": "level006-187",
+          "name": "深蓝肩带_前右"
+        },
+        {
+          "id": "level006-163",
+          "name": "粉色小盒_前左"
+        },
+        {
+          "id": "level006-162",
+          "name": "米色粗针织围脖_前左"
+        },
+        {
+          "id": "level006-147",
+          "name": "蓝色小奶嘴_右桌"
+        },
+        {
+          "id": "level006-146",
+          "name": "粉色奶嘴_右桌"
+        },
+        {
+          "id": "level006-145",
+          "name": "婴儿黄色毯_右桌"
+        },
+        {
+          "id": "level006-142",
+          "name": "粉色盒_右桌"
+        },
+        {
+          "id": "level006-137",
+          "name": "蓝色织物_中下"
+        },
+        {
+          "id": "level006-122",
+          "name": "米色小软布_中间"
+        },
+        {
+          "id": "level006-112",
+          "name": "粉色折叠布_推车"
+        },
+        {
+          "id": "level006-111",
+          "name": "米色针织巾_推车"
+        },
+        {
+          "id": "level006-105",
+          "name": "米色小卷布_推车右"
+        },
+        {
+          "id": "level006-101",
+          "name": "灰白盒_推车"
+        },
+        {
+          "id": "level006-098",
+          "name": "蓝灰卷毯_推车"
+        },
+        {
+          "id": "level006-097",
+          "name": "白色星星毯_推车"
+        },
+        {
+          "id": "level006-079",
+          "name": "黄色安抚奶嘴_床中"
+        },
+        {
+          "id": "level006-073",
+          "name": "米色折叠布_床左上"
+        },
+        {
+          "id": "level006-069",
+          "name": "儿童安全座椅"
+        },
+        {
+          "id": "level006-062",
+          "name": "粉色折布_中上"
+        },
+        {
+          "id": "level006-049",
+          "name": "粉色小折布_登记台"
+        },
+        {
+          "id": "level006-041",
+          "name": "白色叠布_中上"
+        },
+        {
+          "id": "level006-040",
+          "name": "灰色小盒_中上"
+        }
+      ]
+    }
+  ]
+}

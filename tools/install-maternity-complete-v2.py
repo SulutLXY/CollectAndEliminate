@@ -8,7 +8,7 @@ from psd_tools.api.layers import Group,PixelLayer
 O=R/'outputs/Level006_产科失物招领_完整道具重绘';B=R/'assets/bundles/LevelPart/level-maternity';PF=B/'prefabs/chapters/Level006.prefab'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-manifest=read(O/'完整重绘切图清单.json');assert len(manifest['items'])==186 and len(manifest['atlases'])==18 and not manifest['issues'],manifest['issues']
+manifest=read(O/'完整重绘切图清单.json');assert len(manifest['items'])==126 and len(manifest['atlases'])==18 and not manifest['issues'],manifest['issues']
 report=read(R/'docs/generated/maternity-import.json');assert report['sourceMode']=='prefab-authority-maternity-cleanup-v1','This migration requires the current native cutout version.'
 user_source=R/report['sourcePSD'];assert sha(user_source)==report['sourceSHA256']
 plan=read(O/'重绘分组与尺寸策略.json');assert sha(PF)==plan['prefabSHA256'],'Prefab changed after repaint inventory; preserve current edits before migration.'
@@ -99,7 +99,7 @@ for folderpath in sorted((B/'textures/props').rglob('*'),key=lambda p:len(p.part
         assert folderpath.resolve().is_relative_to((B/'textures/props').resolve());folderpath.rmdir()
         metadata=Path(str(folderpath)+'.meta')
         if metadata.exists():metadata.unlink()
-report.update(authorityPrefab=PF.relative_to(R).as_posix(),authorityPrefabSHA256=sha(PF),frameClippedLayersBeforeRedraw=report.get('partialLayers',0),occlusionReviewPending=0,excludedByPrefabIDs=plan['excludedByPrefabIDs'],hiddenPartsRedrawn=True,originalUserPSD=report['sourcePSD'],originalUserSHA256=report['sourceSHA256'],sourcePSD=psd_path.relative_to(R).as_posix(),
+report.update(originalSourcePreviewSHA256=report.get('sourcePreviewSHA256'),sourceBackgroundLayer='000_当前背景_保持原样',sourceForegroundGroup=scene.name,authorityPrefab=PF.relative_to(R).as_posix(),authorityPrefabSHA256=sha(PF),frameClippedLayersBeforeRedraw=report.get('partialLayers',0),occlusionReviewPending=0,excludedByPrefabIDs=plan['excludedByPrefabIDs'],hiddenPartsRedrawn=True,originalUserPSD=report['sourcePSD'],originalUserSHA256=report['sourceSHA256'],sourcePSD=psd_path.relative_to(R).as_posix(),
     sourceSHA256=sha(psd_path),sourceMode='complete-maternity-atlases-v2',assets=list(assets.values()),partialLayers=0,
     textureResizeApplied=True,redrawnInstances=126,originalPixelsPasted=0,sceneCentersPreserved=True,siblingOrderPreserved=True,
     removedOldTextureFiles=removed,retainedSharedTextureFiles=[],outputDirectory=O.relative_to(R).as_posix(),

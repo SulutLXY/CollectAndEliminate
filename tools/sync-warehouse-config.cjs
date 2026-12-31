@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
 const crypto=require('node:crypto');
-const {bundleDir}=require('./lib/asset-locations.cjs');
+const {bundleDir,propCatalog}=require('./lib/asset-locations.cjs');
 const {findOrders}=require('./lib/collection-prefab-layout.cjs');
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const write=(p,data)=>fs.writeFileSync(path.join(root,p),JSON.stringify(data,null,2)+'\n');
@@ -19,16 +19,20 @@ const textureByFrame=new Map(files(path.join(root,bundle,'textures')).filter(p=>
  return [meta.uuid+'@f9941',path.relative(path.join(root,bundle),p).split(path.sep).join('/')];
 }));
 const folderKinds=new Map(),actualKeys=new Map(),bindingChanges=[];
+const physicalAssets=propCatalog();
+for(const a of physicalAssets.filter(a=>!a.retired))textureByFrame.set(a.spriteFrame,path.relative(path.join(root,bundle),path.join(root,a.file)).split(path.sep).join('/'));
 for(const obj of prefab){if(!obj||obj.__type__!=='cc.Node')continue;
  const components=(obj._components||[]).map(c=>prefab[c.__id__]);
  const binding=components.find(c=>c.role==='item'),sprite=components.find(c=>c.__type__==='cc.Sprite');
  if(!binding)continue;
  const location=textureByFrame.get(sprite?._spriteFrame?.__uuid__);
  assert(location,'Missing PNG for scene item: '+binding.id);
- const match=location.match(/^textures\/shared\/props\/([^/]+)\/[^/]+\.png$/);
- assert(match&&policy.categories.some(c=>c.kind===match[1]),'Unknown prop folder: '+location);
- folderKinds.set(binding.id,match[1]);
- actualKeys.set(binding.id,'props/'+path.posix.basename(location,'.png'));
+ const catalog=physicalAssets.find(a=>a.spriteFrame===sprite._spriteFrame.__uuid__&&!a.retired);
+ const match=location.match(/^textures\/(?:shared\/)?props\/([^/]+)\/[^/]+\.png$/);
+ const kind=policy.classificationAuthority==='prop-catalog'?catalog?.collectionKinds[0]:match?.[1];
+ assert(kind&&policy.categories.some(c=>c.kind===kind),'Unknown gameplay classification: '+location);
+ folderKinds.set(binding.id,kind);
+ actualKeys.set(binding.id,catalog?.assetKey||location.replace(/^textures\//,'').replace(/\.png$/,''));
 }
 function visit(node,active=true){
  active=active&&node._active!==false;
@@ -84,7 +88,7 @@ const removed=config.items.filter(i=>!ids.has(i.id)).map(i=>({id:i.id,name:i.nam
 const priorReportPath=path.join(root,'docs/generated/warehouse-gameplay-sync.json');
 if(!removed.length&&fs.existsSync(priorReportPath)){const prior=JSON.parse(fs.readFileSync(priorReportPath,'utf8'));if(prior.authorityPrefabSHA256===sourceHash)removed.push(...prior.removedFromGameplay);}
 config.items=items;config.orders=orders;
-policy.classificationAuthority='texture-folder';
+policy.classificationAuthority=physicalAssets.length?'prop-catalog':'texture-folder';
 for(const category of policy.categories){
  category.styles=[...new Set(items.filter(i=>i.kind===category.kind).map(i=>i.assetKey.split('/').pop()))];
 }
@@ -110,7 +114,7 @@ for(const node of prefab.filter(o=>o.__type__==='cc.Node')){
  assert(b,'Visible sprite needs explicit classification: '+node._name);
  const location=textureByFrame.get(sprite._spriteFrame.__uuid__);assert(location,'Missing local scene texture: '+b.id);
  const meta=read(bundle+'/'+location+'.meta'),data=meta.subMetas.f9941.userData,t=cs.find(c=>c.__type__==='cc.UITransform');
- if(!assets.has(b.assetKey))assets.set(b.assetKey,{assetKey:b.assetKey,path:location.replace(/\.(png|jpe?g)$/,''),file:bundle+'/'+location,spriteFrame:sprite._spriteFrame.__uuid__,textureSize:[data.rawWidth,data.rawHeight],instances:[]});
+ if(!assets.has(b.assetKey))assets.set(b.assetKey,{assetKey:b.assetKey,path:location.replace(/\.(png|jpe?g)$/,''),file:path.relative(root,path.resolve(root,bundle,location)).split(path.sep).join('/'),spriteFrame:sprite._spriteFrame.__uuid__,textureSize:[data.rawWidth,data.rawHeight],instances:[]});
  assets.get(b.assetKey).instances.push(b.id);
  const item=items.find(i=>i.id===b.id);
  layers.push({id:b.id,name:node._name,assetKey:b.assetKey,role:b.role,kind:item?.kind||null,nodeIndex:prefab.indexOf(node),position:node._lpos,nodeScale:node._lscale,rotation:node._lrot,size:t._contentSize,parent:node._parent,shape:item?.shape});

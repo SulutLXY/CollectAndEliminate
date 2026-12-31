@@ -1,0 +1,663 @@
+{
+  "authorityPrefab": "assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab",
+  "authorityPrefabSHA256": "25a7eea16d2f62e746df0c6495241e6e08c68bede46d995d8ab923ef94be05ba",
+  "collectibles": 110,
+  "stock": {
+    "bedding": 8,
+    "carton": 6,
+    "clothes": 5,
+    "tableware": 8,
+    "storage": 6,
+    "sock": 6,
+    "mat": 2,
+    "bag": 10,
+    "book": 11,
+    "waste_paper": 8,
+    "photo_frame": 1,
+    "glove": 4,
+    "cloth": 6,
+    "slipper": 2,
+    "meal_box": 4,
+    "tea": 3,
+    "key": 4,
+    "cookware": 3,
+    "electronics": 6,
+    "tool": 3,
+    "pet": 4
+  },
+  "changes": [
+    {
+      "action": "add-binding",
+      "node": "118_米色折叠针织衫",
+      "id": "level003-clothes-5af28680"
+    },
+    {
+      "action": "add-binding",
+      "node": "042",
+      "id": "level003-tableware-83117d89"
+    },
+    {
+      "action": "deduplicate-id",
+      "node": "023_深灰折叠毛衣",
+      "old": "level003-023",
+      "id": "level003-023-2"
+    },
+    {
+      "action": "add-binding",
+      "node": "原图_070_桌面纸箱棕套钥匙",
+      "id": "level003-key-310ec4c3"
+    },
+    {
+      "action": "deduplicate-id",
+      "node": "015_后排绿色手提布袋-001",
+      "old": "level003-015",
+      "id": "level003-015-2"
+    },
+    {
+      "action": "add-binding",
+      "node": "062",
+      "id": "level003-cloth-e39299f3"
+    },
+    {
+      "action": "add-binding",
+      "node": "060",
+      "id": "level003-cloth-ce0bbbf6"
+    },
+    {
+      "action": "add-binding",
+      "node": "061",
+      "id": "level003-cloth-8dad70ad"
+    },
+    {
+      "action": "add-binding",
+      "node": "073",
+      "id": "level003-tableware-5f86a408"
+    },
+    {
+      "action": "add-binding",
+      "node": "073",
+      "id": "level003-tableware-ef8e227f"
+    },
+    {
+      "action": "add-binding",
+      "node": "048",
+      "id": "level003-meal_box-5ab37598"
+    },
+    {
+      "action": "add-binding",
+      "node": "047",
+      "id": "level003-meal_box-66daa0e9"
+    },
+    {
+      "action": "add-binding",
+      "node": "认可_封口纸箱",
+      "id": "level003-carton-51b78dbb"
+    },
+    {
+      "action": "add-binding",
+      "node": "认可_黄色封口箱",
+      "id": "level003-carton-78f4cae7"
+    },
+    {
+      "action": "add-binding",
+      "node": "认可_扁长包裹",
+      "id": "level003-carton-87c20fd1"
+    },
+    {
+      "action": "add-binding",
+      "node": "175_右地黄色橡胶手套一双",
+      "id": "level003-glove-c440bbb5"
+    },
+    {
+      "action": "add-binding",
+      "node": "064_椅背粉格毛巾",
+      "id": "level003-cloth-43299471"
+    },
+    {
+      "action": "add-binding",
+      "node": "108_岛台凳上书本组合",
+      "id": "level003-book-1b85e902"
+    },
+    {
+      "action": "add-binding",
+      "node": "078",
+      "id": "level003-waste_paper-f9e75ba4"
+    },
+    {
+      "action": "add-binding",
+      "node": "030",
+      "id": "level003-waste_paper-a0160733"
+    },
+    {
+      "action": "add-binding",
+      "node": "078",
+      "id": "level003-waste_paper-32120ca5"
+    },
+    {
+      "action": "add-binding",
+      "node": "083",
+      "id": "level003-waste_paper-44f6481b"
+    },
+    {
+      "action": "add-binding",
+      "node": "077_蓝白婴儿袜_床左",
+      "id": "level003-sock-42b98f7c"
+    },
+    {
+      "action": "add-binding",
+      "node": "109_灰白袜子_推车",
+      "id": "level003-sock-3fa12e3c"
+    },
+    {
+      "action": "add-binding",
+      "node": "109_灰白袜子_推车-001",
+      "id": "level003-sock-98421bd8"
+    },
+    {
+      "action": "add-binding",
+      "node": "165_金色钥匙串_前中",
+      "id": "level003-key-d8bea9bc"
+    },
+    {
+      "action": "add-binding",
+      "node": "075_粉色小袜_床左",
+      "id": "level003-sock-5b512b78"
+    },
+    {
+      "action": "add-binding",
+      "node": "原图_072_桌面前橙带钥匙",
+      "id": "level003-key-82edbea7"
+    },
+    {
+      "action": "add-binding",
+      "node": "023_深灰折叠毛衣",
+      "id": "level003-clothes-877ecd78"
+    }
+  ],
+  "moved": {
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/025_左地面花纹棉被.png": {
+      "file": "assets/Props/quilt/quilt_1f5e5e267534.png",
+      "sha256": "36f4bb32f11c293dbad8b2ba283bcb14475a4b3be33a61189d751f5f78237988",
+      "uuid": "1f5e5e26-7534-5875-90a7-ef05fdb08de0"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/001_后排左封口纸箱.png": {
+      "file": "assets/Props/carton/carton_763f3c0b1689.png",
+      "sha256": "afe72daa508b8449f696e6a592c9cab99972f47d88e173a432ec1b357c5dae89",
+      "uuid": "763f3c0b-1689-5b0e-a361-bc035d3dfcbc"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/split-v4/023_深灰折叠毛衣.png": {
+      "file": "assets/Props/clothes/clothes_261d53c757c2.png",
+      "sha256": "8b3883e0a89b90a47dd3085801ddb7f8ce645dd6bff9ac48c7ebe93b8b70f27b",
+      "uuid": "261d53c7-57c2-5e99-9a23-b17f0add0a33"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/split-v4/118_米色折叠针织衫.png": {
+      "file": "assets/Props/clothes/clothes_3c2be197190f.png",
+      "sha256": "03ad229530f23d41fa3d495951cd01710878179d3db93b04cfb80c9dfa472eeb",
+      "uuid": "3c2be197-190f-5f29-a57a-f66e5629e526"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/004_后排右侧纸箱.png": {
+      "file": "assets/Props/carton/carton_50a53d2886ae.png",
+      "sha256": "e2f46cc1f396ecf73a5121d5d03cf5808d2fba19284089d047f7c94a954ddf22",
+      "uuid": "50a53d28-86ae-5c7f-98b5-ef913a8df342"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/005_后排透明收纳箱.png": {
+      "file": "assets/Props/storage/storage_9a3cb1b61362.png",
+      "sha256": "c3e12cbe6f49966cb4db3cfb9242a2082c04146fbdb2f468ea538b69ed4eb60c",
+      "uuid": "9a3cb1b6-1362-5489-9aef-6da0bf2407cc"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/009_后排小花纹收纳盒.png": {
+      "file": "assets/Props/storage/storage_11940c1c266b.png",
+      "sha256": "401b21ad8b6c6abc4a01097a639c4d9ee9bd9a63ed031e62d003be4e823b18f7",
+      "uuid": "11940c1c-266b-54cf-8a1c-95e09d322719"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/073_左下小圆托盘.png": {
+      "file": "assets/Props/tableware/tableware_a9bf82626465.png",
+      "sha256": "254ae7b643110f4416e1a185e69d2152597fdfca9b8bf6cf937c6696a4663bea",
+      "uuid": "a9bf8262-6465-58d9-8746-a2da070034be"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/024_左侧木纹纸箱.png": {
+      "file": "assets/Props/carton/carton_9e93907a4e23.png",
+      "sha256": "0c6250321910c67e58ef37abd26dc4728119170c0739d23927e4ee8c8c621e12",
+      "uuid": "9e93907a-4e23-57be-8fe3-d5a4242a276c"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/086_米色条纹长袜一双.png": {
+      "file": "assets/Props/sock/sock_1d556e672cbd.png",
+      "sha256": "69d1dd111cb2add23c9a9676a4752fe2d788f12a0ae423558ebb484fb31100b6",
+      "uuid": "1d556e67-2cbd-5c9c-9ed4-9f23a05aefb3"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/040_右后格纹收纳盒.png": {
+      "file": "assets/Props/storage/storage_1fe65d53461f.png",
+      "sha256": "c54c5b73f850d84e90949a30a61609e9acc07a1b244a5a09b657710ff07d1c22",
+      "uuid": "1fe65d53-461f-5089-87b5-c3b1a0d38b6a"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/pet/complete-v3/093_右侧椭圆食盆垫.png": {
+      "file": "assets/Props/mat/mat_376d6c4cace5.png",
+      "sha256": "361e3243a899ea4b9998d6e10628af421920e21ee1cf8b0086444d384c73ac0a",
+      "uuid": "376d6c4c-ace5-5ffe-9f45-c8594cbb8c14"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/062_椅后透明收纳箱.png": {
+      "file": "assets/Props/storage/storage_5173fb3bfe1b.png",
+      "sha256": "ff361b2d1038358fa687f6c2c7e4b40e538bef5b354da82196b1beba572f0a93",
+      "uuid": "5173fb3b-fe1b-5226-9d82-7f9210ec9518"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/070_沙发侧深蓝花纹小包.png": {
+      "file": "assets/Props/wallet/wallet_74e1791312de.png",
+      "sha256": "396c1a138266182acf935e14a3dd2cddf2b2084279890eaef87c38aec388d62d",
+      "uuid": "74e17913-12de-5c74-a8ac-60916236d850"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/075_左下蓝花圆罐.png": {
+      "file": "assets/Props/storage/storage_859611125211.png",
+      "sha256": "b46384ab7643ac30ac4ae83ab77780b432c1a45e52fe1c14b23e8901b00c077e",
+      "uuid": "85961112-5211-502a-b462-36803904be21"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/078_地面红色束口袋.png": {
+      "file": "assets/Props/drawstring_bag/drawstring_bag_9d468cbf848a.png",
+      "sha256": "89d56e37c4e4e01306115d90db5fc913393ea18f6af011958d4970ff7bca95f6",
+      "uuid": "9d468cbf-848a-534c-8198-a3835ad2a859"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/081_地面灰色工具肩包.png": {
+      "file": "assets/Props/shoulder_bag/shoulder_bag_3caf5f515778.png",
+      "sha256": "20bd138a408c104f87021e72c081566f58184fe3938d09941448a4e5602c0598",
+      "uuid": "3caf5f51-5778-5ec3-b430-14c76dbf170e"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/088_前景米色花纹手提包.png": {
+      "file": "assets/Props/handbag/handbag_2b375319dc08.png",
+      "sha256": "03190d23dac97cb09b1520eaf93bbbfc17675ab71b58ddfc0aec578cad8ff98d",
+      "uuid": "2b375319-dc08-58cc-8aef-aace2980d9cf"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/090_前景深蓝花纹拉链包.png": {
+      "file": "assets/Props/wallet/wallet_e2e634263727.png",
+      "sha256": "ce9bc83784513fb91d63c2eb5bfb832470d58482b67cbf49a192cb5e391bf40b",
+      "uuid": "e2e63426-3727-5df6-8a32-e1185ba78326"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/116_左侧灰色圆形收纳盒.png": {
+      "file": "assets/Props/storage/storage_727b0439b747.png",
+      "sha256": "b274c0202c204d624e45569075bde18f0089e360d84b241801ef901a0d67aad9",
+      "uuid": "727b0439-b747-5582-9315-dce9e310d46e"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/002_后排竖放书册组.png": {
+      "file": "assets/Props/book/book_3d08ebfb2b85.png",
+      "sha256": "ecfe21cc456a3674e800277bb3bd6c060689e2e7e824c03b50d9a717ca85da19",
+      "uuid": "3d08ebfb-2b85-52e6-bcbf-aa527430cb29"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/010_透明箱顶棕红书本.png": {
+      "file": "assets/Props/book/book_46b1a0d95994.png",
+      "sha256": "6c8eceaedbf7ce01b3eb129a757e93f2df0b173c88fd4775619c8f273d78c3ae",
+      "uuid": "46b1a0d9-5994-57cd-b2c7-4c0e160ee41f"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/031_左地面锅下纸件组.png": {
+      "file": "assets/Props/waste_paper/waste_paper_9e60d2579584.png",
+      "sha256": "b560aca4dfeab4a24ce37939419b692b26fb8f4e12fdab72170f19223fc6ffa0",
+      "uuid": "9e60d257-9584-5407-b738-1e299779dd71"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/038_右后灰色竖放书册.png": {
+      "file": "assets/Props/book/book_994542707429.png",
+      "sha256": "85c69bcc05c3a650c1a8d231bca878720f5792912c2c146c10c2d96e49a2f784",
+      "uuid": "99454270-7429-55d9-b3d9-3943ffda8e79"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/044_右侧地面竖放书册组.png": {
+      "file": "assets/Props/book/book_d97e32bfd278.png",
+      "sha256": "8063e91b59059860077af6be6e65a8f03fec205cb62fc151b9df191299a5a521",
+      "uuid": "d97e32bf-d278-565b-b36c-76c1539610eb"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/046_后排合照相框.png": {
+      "file": "assets/Props/photo_frame/photo_frame_24e51f36e265.png",
+      "sha256": "c1b23521946300cf435f4fee8b9cb28f0170d2d714af715eecff4f74ba48b9dd",
+      "uuid": "24e51f36-e265-515a-87dc-e43f15f7f4b1"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/050_沙发后斜放厚书.png": {
+      "file": "assets/Props/book/book_d19759978060.png",
+      "sha256": "35ae40c1e87dc54d19f7f4022ffd4d0ea2b8dfedd93641e71cf0f01ceb5d0da3",
+      "uuid": "d1975997-8060-5a82-a2c6-77e4bce28263"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/054_相机后绿色封面书.png": {
+      "file": "assets/Props/book/book_d50f7d9284ff.png",
+      "sha256": "647b27468627db67d7e439220dc7e2396d0d6ad21f627b158fb5c7b40e1bd8be",
+      "uuid": "d50f7d92-84ff-5d62-98bb-05737de918e3"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/059_茶几前小卡片.png": {
+      "file": "assets/Props/waste_paper/waste_paper_f9d8e2a7fe52.png",
+      "sha256": "d9f29f00458a5b4395e858f2af45f8d7702fa2e53cce923923965ae766994908",
+      "uuid": "f9d8e2a7-fe52-5277-abd7-491427e4fac1"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/063_透明箱上红皮书.png": {
+      "file": "assets/Props/book/book_7ed03b67ecad.png",
+      "sha256": "63b569d0fdff79ac8a03851043d8ea4772461dc8c9aed1abb736e2a6f84d2dd1",
+      "uuid": "7ed03b67-ecad-57f5-b9b5-bfc37664de95"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/064_透明箱上蓝皮书.png": {
+      "file": "assets/Props/book/book_b58a7555459d.png",
+      "sha256": "655343ee24ed6e9e14dee15aed8305a7f572a794c34d03d34d26bf4cd0ae78dc",
+      "uuid": "b58a7555-459d-5c7e-a6ea-6823561f00c5"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/085_前景红封面小书.png": {
+      "file": "assets/Props/book/book_bef5c7e0b4c7.png",
+      "sha256": "735e3f78ed50f54d48ecc4538d349360835e343af54b204e4258fd34f617df9a",
+      "uuid": "bef5c7e0-b4c7-5964-a1fb-bb63853c2afb"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/091_前景植物封面笔记本.png": {
+      "file": "assets/Props/book/book_51a999a181d4.png",
+      "sha256": "76ca3be0ffa0c344396afb42f89407f97810518889771f932045862be98243c9",
+      "uuid": "51a999a1-81d4-572d-8f24-00bc9a65aca9"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/094_落地灯旁票据组.png": {
+      "file": "assets/Props/waste_paper/waste_paper_dbcfe5b8cbce.png",
+      "sha256": "343b1f8f2ec55f6df7a351f5f4884947019e63cc4bb532c91857aee6e1053ca4",
+      "uuid": "dbcfe5b8-cbce-5466-b204-03807bc9dc60"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/paper/complete-v3/095_右侧电线下纸片.png": {
+      "file": "assets/Props/waste_paper/waste_paper_dbf03f733e0d.png",
+      "sha256": "bbbfebd934269e29113ffa4ba0dc2c29be7640852c9c582134a4cddaf265cff8",
+      "uuid": "dbf03f73-3e0d-5f7d-aa15-444d7ad928ea"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/006_后排底层米色毛毯.png": {
+      "file": "assets/Props/blanket/blanket_1e7d67872adf.png",
+      "sha256": "63df4193e9607ffdfa8b0258ca7fa4b271fc164c64f02ab2d435e8d8e116c1f2",
+      "uuid": "1e7d6787-2adf-50e6-b378-4c0320fb7c9f"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/007_后排中层米色毛毯.png": {
+      "file": "assets/Props/blanket/blanket_f36e7b5ace6b.png",
+      "sha256": "6fd292a544a68f896b0076f6525d35c3d7d96ec9cacaf479640e8e1efae87404",
+      "uuid": "f36e7b5a-ce6b-535b-b013-3eb200a87fb6"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/008_后排红格毛毯.png": {
+      "file": "assets/Props/blanket/blanket_dc7a70cf92ca.png",
+      "sha256": "48c444a3dd6aeef570c74360c55c1b32f539dc0fcedd1c3967cb77ef1d640c50",
+      "uuid": "dc7a70cf-92ca-5a63-b2ba-d50be04e6cfe"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/013_红格隔热手套.png": {
+      "file": "assets/Props/glove/glove_e9781085f036.png",
+      "sha256": "aaeb95f3ae9546bfe04c524fc8e21b7c4acd2f52150580e3322c2ae56e5e4f8c",
+      "uuid": "e9781085-f036-5dad-a86d-05ab0cd71be5"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/014_灰色隔热手套.png": {
+      "file": "assets/Props/glove/glove_2c98c8831c21.png",
+      "sha256": "859e2685dbff786bb6d4f4ee0f69a595a3c4cda6c876e78a1faa230a5927b845",
+      "uuid": "2c98c883-1c21-5fd2-a07d-450994c215f0"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/043_右后箱上红色毯子.png": {
+      "file": "assets/Props/scarf/scarf_a531c2382372.png",
+      "sha256": "bbb02cb39344caa4747665f48f7b6a58bc849318ebb41c8e1a0a0acb219c788f",
+      "uuid": "a531c238-2372-5581-babc-17234652923f"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/066_沙发左底层米色卷毯.png": {
+      "file": "assets/Props/blanket/blanket_75ddfff0c6b2.png",
+      "sha256": "84706c262adf5992fbfe6cdf1d4ba5e06e0aa11991cd7620abaa4244779e1bc6",
+      "uuid": "75ddfff0-c6b2-5d8c-8297-0e37be710ac9"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/068_沙发左米色条纹卷毯.png": {
+      "file": "assets/Props/blanket/blanket_3449c2971bf2.png",
+      "sha256": "ed9b10187ef6fbdd2bc37473602061dd24fe5be9aa5e54a8c569de6615bf0fd2",
+      "uuid": "3449c297-1bf2-5f62-bf6b-e107b25baa06"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/079_工具后米色卷布.png": {
+      "file": "assets/Props/towel/towel_6c62820eb4c0.png",
+      "sha256": "ee14482618ebab49126918f1da50401683b17bc9bbe396dd3c8648b0018e281f",
+      "uuid": "6c62820e-b4c0-5641-9dc3-e5e4d7c17ee8"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/080_工具下灰色布料.png": {
+      "file": "assets/Props/cloth/cloth_eb944ca72699.png",
+      "sha256": "b8d39378899a90ddefdfb16ed4306fcb94ecd401244347024c52ea48ff168e60",
+      "uuid": "eb944ca7-2699-556e-946c-f60528b400ff"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/087_前景灰蓝瑜伽卷垫.png": {
+      "file": "assets/Props/mat/mat_beb3fa84285c.png",
+      "sha256": "807b71e6611d82849fa94c7c45321b7d494ff55832c67a50d46a6ce034058859",
+      "uuid": "beb3fa84-285c-5798-ab90-b50ddbb14d55"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/089_前景米色手套一双.png": {
+      "file": "assets/Props/glove/glove_cc836feefad9.png",
+      "sha256": "297d182db3d141506c56d258dcf8e07c079df1ef1fd6c41c0262334a77e97fd9",
+      "uuid": "cc836fee-fad9-5a1f-94f1-ab380bd48fd6"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/101_右前米红格纹卷被.png": {
+      "file": "assets/Props/quilt/quilt_a8b54a6190e5.png",
+      "sha256": "f48d6efa42fe8f7743c6a9f571b1b5c74f98a55a9813f4e127789b9c023621cc",
+      "uuid": "a8b54a61-90e5-52c7-913e-3bbe3c391be5"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/102_红格拖鞋一双.png": {
+      "file": "assets/Props/footwear/footwear_8a52ce3254f5.png",
+      "sha256": "c90fc664fa68ddcc252eb1a08328c77b5de43b986fe1311df00305bc80769f29",
+      "uuid": "8a52ce32-54f5-550b-a2f4-7eb2b85bbd04"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/103_蓝灰格拖鞋一双.png": {
+      "file": "assets/Props/footwear/footwear_18a43ef0aa51.png",
+      "sha256": "3f6d4ae421d6743dfbcddc7dff5926ae0f1fd8911094b9794c1839d65849708f",
+      "uuid": "18a43ef0-aa51-5ca8-99f0-692a1d0cf334"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/textile/complete-v3/104_右前条纹棉袜一双.png": {
+      "file": "assets/Props/sock/sock_ef0225d85bbf.png",
+      "sha256": "326b5ea381142bbd767a1a49e1a1d247643ebb9e323af3ba5c96068cbef2f4a2",
+      "uuid": "ef0225d8-5bbf-5e75-9e57-61370243503e"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/015_后排绿色手提布袋.png": {
+      "file": "assets/Props/cloth_bag/cloth_bag_4e089b673e8f.png",
+      "sha256": "8c902b5a814f6ab15879224dc9f35923a9b50a4de51ff470864fece6cd9d8743",
+      "uuid": "4e089b67-3e8f-5267-8cee-9090089d1638"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/021_左侧下层饭盒.png": {
+      "file": "assets/Props/meal_box/meal_box_61b206e7c05d.png",
+      "sha256": "435fd5d905ec530193f380fcc6de5c9e98652188f5e2c5076acef5db39e8d2a7",
+      "uuid": "61b206e7-c05d-5627-952e-90097930e62a"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/022_左侧绿色盖饭盒.png": {
+      "file": "assets/Props/meal_box/meal_box_ec02845e2bf1.png",
+      "sha256": "e33bf80d3fb355c747788e698b037f1cc3cf6ca4ee93e09cc38dfb9b852ae7a7",
+      "uuid": "ec02845e-2bf1-53e8-a949-6d81049685a0"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/027_左侧蓝花提梁水壶.png": {
+      "file": "assets/Props/tea/tea_a54cd8755867.png",
+      "sha256": "b0931271002d44536dae8ff5a0bae5ddd8fa55c2dcadf3cf443d873df6fa31c8",
+      "uuid": "a54cd875-5867-53bd-8789-cff972388867"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/047_后排蓝条纹手提袋.png": {
+      "file": "assets/Props/cloth_bag/cloth_bag_cf8c85745033.png",
+      "sha256": "b7dda29670f18f02fb0e2f0448faa16fea798d8439d9464f0d2ab7c8bdacca65",
+      "uuid": "cf8c8574-5033-5c14-87da-b9b87642dde2"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/016_后排花纹束口袋.png": {
+      "file": "assets/Props/drawstring_bag/drawstring_bag_4b8258317024.png",
+      "sha256": "8093af0099ae380681c3d4723f101bc7fb0923d6b0af7d63686068e9f42f8dcd",
+      "uuid": "4b825831-7024-5c32-9906-297bfc6b98f3"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/029_左地面嵌套彩碗.png": {
+      "file": "assets/Props/tableware/tableware_28bb006f72dc.png",
+      "sha256": "562d4c2aadbcbd479f24e192fc038ce0e7d65ef79fc488e7ef39dfcc1926c0bb",
+      "uuid": "28bb006f-72dc-5ba7-a890-e5d93d683c07"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/030_左地面斜放漏盆.png": {
+      "file": "assets/Props/cookware/cookware_a4299677d7a5.png",
+      "sha256": "9d0f050a71127e3b05efbd20919f6aa402e26b4f16162b1910126c9726f2c5fb",
+      "uuid": "a4299677-d7a5-5a30-95a1-5aa086fdabbd"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/032_左地面米色带盖锅.png": {
+      "file": "assets/Props/cookware/cookware_0448a70a5441.png",
+      "sha256": "89de3a1bac83d4d1dd155c5b14b467b94c863286ab69f90f56a0a3958a787598",
+      "uuid": "0448a70a-5441-5d0e-9708-d547373a5f31"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/036_后排花纹带盖保温罐.png": {
+      "file": "assets/Props/tea/tea_4514e79bfd65.png",
+      "sha256": "c75fa4a6b5ce7eba723c90ac2c4b2a8d9addd42f4f45e175fb07432693a1539f",
+      "uuid": "4514e79b-fd65-5038-aab1-69813105bcc4"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/049_右侧青花盘叠.png": {
+      "file": "assets/Props/tableware/tableware_115e5bc00017.png",
+      "sha256": "673a67768c58a766e03dfd8296048b1289b7dbf3321e168eefb8755ce65cb880",
+      "uuid": "115e5bc0-0017-50f6-9cf3-bd7db581f4d2"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/057_圆木托盘含咖啡杯碟.png": {
+      "file": "assets/Props/tableware/tableware_6696d9efd4c0.png",
+      "sha256": "eaac48c9521d889b1a947fa23125d9c5dbbee8f77fc3dddbb651e80d5640ad5a",
+      "uuid": "6696d9ef-d4c0-5801-b574-1bb3568e56a5"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/108_右前彩色嵌套碗.png": {
+      "file": "assets/Props/tableware/tableware_e5a6c8a834b3.png",
+      "sha256": "00825524a5b35198a46179a1884aa6ebc073487399447c2d8db2bfd8f0dbc258",
+      "uuid": "e5a6c8a8-34b3-5557-a9e4-a8a2b139b7fc"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/109_右前绿色茶叶罐.png": {
+      "file": "assets/Props/tea/tea_5cd50d629cf1.png",
+      "sha256": "74494485733e6e2a698347a4a0060b04189594df28bf131176c5f185a60bedff",
+      "uuid": "5cd50d62-9cf1-53ab-ac76-b36deb74c349"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/kitchen/complete-v3/110_右前米色花纹盖锅.png": {
+      "file": "assets/Props/cookware/cookware_b8038d2e2ed0.png",
+      "sha256": "c853dc21a2a84d0b9f230908c76bebe6ec8a3c63cbfde2f7f1b93c8aed868d0a",
+      "uuid": "b8038d2e-2ed0-5029-a77d-70664c142b3d"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/package/complete-v3/048_右侧米色餐具布袋.png": {
+      "file": "assets/Props/cloth_bag/cloth_bag_024fdba479f7.png",
+      "sha256": "5be83d3f341d6a65b753623e8f3665660d0a1849c576c46fd76c72cdc95f4875",
+      "uuid": "024fdba4-79f7-51a3-bd19-e7d470a42239"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/026_左侧头戴耳机.png": {
+      "file": "assets/Props/electronics/electronics_1cfcd11556a5.png",
+      "sha256": "af398b86217c245621b07a28b63798cd1f7e07193c917f6703d61df842f259b2",
+      "uuid": "1cfcd115-56a5-56e9-b425-9712db7c4665"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/033_左侧插排含插头电线.png": {
+      "file": "assets/Props/electronics/electronics_a62f99b21e67.png",
+      "sha256": "daf478423dde9837c52091e89c71b4d7892794e7e09c907bfcc60d6c4afa40ec",
+      "uuid": "a62f99b2-1e67-5575-8a08-3313f92fc154"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/053_相机含毛绒麦克风.png": {
+      "file": "assets/Props/electronics/electronics_4a4323518861.png",
+      "sha256": "7110bc28d335742fdf9ca1a6d8f97ff163b79d64ec82490b135228f2e0086018",
+      "uuid": "4a432351-8861-575d-aab3-0d80a555902e"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/060_茶几钥匙圈含红挂件.png": {
+      "file": "assets/Props/key/key_d69c6bb5df92.png",
+      "sha256": "83fc059c983260ff19c4a8c221e9fbcbcec0e676ffa55bf36d6dddc0f043d200",
+      "uuid": "d69c6bb5-df92-50db-8c76-77b896e25727"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/096_右侧充电器及线缆.png": {
+      "file": "assets/Props/electronics/electronics_14da8db8fdd5.png",
+      "sha256": "8b68cbf6407256d8875f5d14dc1b79d06718cf39f723baff5b433b0441c6b773",
+      "uuid": "14da8db8-fdd5-5e65-911c-6cbc6ff100e8"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/098_猫形暖光小夜灯.png": {
+      "file": "assets/Props/electronics/electronics_3ddc6bd140ff.png",
+      "sha256": "b9827535ad780828ce4089ef94db677435e34f2be72a0663beaf242a063bbfe3",
+      "uuid": "3ddc6bd1-40ff-57cc-86d1-90ebf4258d84"
+    },
+    "assets/bundles/LevelPart/level-livestream/textures/props/tool/complete-v3/114_前景黑色长遥控器.png": {
+      "file": "assets/Props/electronics/electronics_2138c455398c.png",
+      "sha256": "65c2d1b18c602d3bd9392c349d1bb316aa9bbcebe9bec67e7ed032c63acf45f3",
+      "uuid": "2138c455-398c-508e-8787-ea93e08e052d"
+    }
+  },
+  "copied": [
+    {
+      "file": "assets/Props/tableware/tableware_eff18ce62ba5.png",
+      "source": "assets/Props/tableware/tableware_7d22e9ddf0be.png",
+      "sha256": "23b59ac8b7f577144b5cdd6a1b7b8166b1a1f3dd381bb739ccd3601ee6b792b0"
+    },
+    {
+      "file": "assets/Props/key/key_e55865cca02e.png",
+      "source": "assets/Props/key/key_0aecb38aeaee.png",
+      "sha256": "29728bd3a31d2cac05c7c67123a71bd7a5fde82bf3e8568cf4a260e559e0173d"
+    },
+    {
+      "file": "assets/Props/dishcloth/dishcloth_645e83d4c91e.png",
+      "source": "assets/Props/dishcloth/dishcloth_5e69ea19d3ab.png",
+      "sha256": "8ebbd155f5a819b50caa9b5d65150044cbc0bf64770bdcf7aa44c9975f01147b"
+    },
+    {
+      "file": "assets/Props/dishcloth/dishcloth_6633f04ccd82.png",
+      "source": "assets/Props/dishcloth/dishcloth_140f24417a90.png",
+      "sha256": "53bced6040c184cee91ea4f2fe9eafafc208c25dd898472830c52b4a13d7dadf"
+    },
+    {
+      "file": "assets/Props/dishcloth/dishcloth_f0fb9f7ed83d.png",
+      "source": "assets/Props/dishcloth/dishcloth_80c475a31d07.png",
+      "sha256": "d3455dfe62fab36401775968abb0c45fb5105997d72c91b5cef9f0dded139501"
+    },
+    {
+      "file": "assets/Props/tableware/tableware_457f596a66b0.png",
+      "source": "assets/Props/tableware/tableware_d1e274b46c62.png",
+      "sha256": "36caee321ed0f6765b783811f9b9d91eea8e588a7ac4f392508dc6552bce4d21"
+    },
+    {
+      "file": "assets/Props/meal_box/meal_box_bb0631cdb25c.png",
+      "source": "assets/Props/meal_box/meal_box_b9b1c52aa23c.png",
+      "sha256": "b9be3b213144ebf1752e610850765de8b006e0f43388c31669e8dad94163871c"
+    },
+    {
+      "file": "assets/Props/meal_box/meal_box_2cf714e812c5.png",
+      "source": "assets/Props/meal_box/meal_box_48dece3cced4.png",
+      "sha256": "ef157f656efec4a21066770bdbd48776e1919d92e0f2e6c29bbf6007884289ab"
+    },
+    {
+      "file": "assets/Props/carton/carton_35b2c26308e7.png",
+      "source": "assets/Props/carton/carton_9b630ed96953.png",
+      "sha256": "43021b010321d80d5133382cb17befe5beb743fa9e881dc9539560c4e76f8e41"
+    },
+    {
+      "file": "assets/Props/carton/carton_9e3ea76ad276.png",
+      "source": "assets/Props/carton/carton_a0b4dbce6668.png",
+      "sha256": "2789d87f09fbb6943c1afd48516ea36db494f13aa218f4d39410ef10140057bc"
+    },
+    {
+      "file": "assets/Props/carton/carton_61cfc99f1829.png",
+      "source": "assets/Props/carton/carton_3301d6702da2.png",
+      "sha256": "90b410a488cfca3ace8c9e1a80976e7f3574184357ec50351e70198d5beb3700"
+    },
+    {
+      "file": "assets/Props/glove/glove_06cd422d794d.png",
+      "source": "assets/Props/glove/glove_f92824ab0c59.png",
+      "sha256": "1ea34417aa3ba0da60679a48d47fe1168437c4c826615a30ab0050eec0dd1305"
+    },
+    {
+      "file": "assets/Props/towel/towel_8b5cde8e39f2.png",
+      "source": "assets/Props/towel/towel_542384b3a916.png",
+      "sha256": "cc5d193be987873f0584a0d36d09fb5501bb13636013d31367c58142118c6b56"
+    },
+    {
+      "file": "assets/Props/book/book_de28776a1f34.png",
+      "source": "assets/Props/book/book_e831ea9d3beb.png",
+      "sha256": "2738261b15e4c4885ef192147413c7eb9ef31a7b3fd193b48a054da0430c0d15"
+    },
+    {
+      "file": "assets/Props/waste_paper/waste_paper_10969ed3d96e.png",
+      "source": "assets/Props/waste_paper/waste_paper_db9dec2d0497.png",
+      "sha256": "33e0f2b25a2cd1585665542d569ec320e95602d474abd3764297d918607c27f3"
+    },
+    {
+      "file": "assets/Props/waste_paper/waste_paper_acb1167b5bba.png",
+      "source": "assets/Props/waste_paper/waste_paper_7d085aed959e.png",
+      "sha256": "49695551c83f04369049c0b9541c902dc77bac25b1753829df303c1bb0b21aea"
+    },
+    {
+      "file": "assets/Props/waste_paper/waste_paper_36d793511369.png",
+      "source": "assets/Props/waste_paper/waste_paper_5190a929b91f.png",
+      "sha256": "fcc5ed1a49c49b180d2150aacbda38259d32fe687e135c89cc19aa4e85ab23a6"
+    },
+    {
+      "file": "assets/Props/sock/sock_4e7a51c4672a.png",
+      "source": "assets/Props/sock/sock_09ab77b8392f.png",
+      "sha256": "39f9deab4804d95f813c9deff8f41a058461002b384b066b8330912e73e0ccab"
+    },
+    {
+      "file": "assets/Props/sock/sock_e5ed20f4bb60.png",
+      "source": "assets/Props/sock/sock_96d1fad3731b.png",
+      "sha256": "3f50b2b3831b5dd833054878de0fb7ac6c10efc3dfac33105cd844c033ff59a4"
+    },
+    {
+      "file": "assets/Props/key/key_9242e04b600f.png",
+      "source": "assets/Props/key/key_ed430a5f795a.png",
+      "sha256": "2934609a48687db4306d10f3819e69b19a6ccdb444a0871e5de001e736afa59c"
+    },
+    {
+      "file": "assets/Props/sock/sock_b50d12408424.png",
+      "source": "assets/Props/sock/sock_c007117d9be2.png",
+      "sha256": "86fd4135e23d4f868a9b220486e217d31b3eeb07fbb5be84362c54d7d97a320e"
+    },
+    {
+      "file": "assets/Props/key/key_c340e282bbe2.png",
+      "source": "assets/Props/key/key_66db82ef810c.png",
+      "sha256": "917ef82eb6b2cc77741be265245cef92c3fe93ba6771673bb1a1186b4d951c1d"
+    }
+  ],
+  "layoutPreserved": true,
+  "sourcePrefabSHA256": "86af6fd2a14756bdc05f244160c0d84b1259a9a4636349282e3a3a4313c3797e"
+}

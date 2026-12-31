@@ -1,0 +1,444 @@
+{
+  "summary": {
+    "activeFiles": 530,
+    "activeStyles": 503,
+    "activeInstances": 481,
+    "unused": 66,
+    "typeCount": 56,
+    "retiredFiles": 82,
+    "retiredLevel": 5,
+    "missingFiles": 6,
+    "missingSceneNodes": 1,
+    "sceneNodes": 482
+  },
+  "issues": [
+    {
+      "kind": "素材文件缺失",
+      "count": 6,
+      "description": "6条原资源记录已没有对应图片，其中1个场景节点仍引用缺失贴图。留档图不计入现存资产数量。"
+    },
+    {
+      "kind": "工单物品未在场景中",
+      "level": 4,
+      "count": 9,
+      "description": "第4关配置 179 件，当前预设 170 件。缺项仍可能被工单索取。",
+      "items": [
+        {
+          "id": "level004-012",
+          "name": "窗台小杯垫三件组",
+          "kind": "decor"
+        },
+        {
+          "id": "level004-016",
+          "name": "窗台右侧垂吊绿植",
+          "kind": "decor"
+        },
+        {
+          "id": "level004-065",
+          "name": "椅座粉格坐垫",
+          "kind": "textile"
+        },
+        {
+          "id": "level004-072",
+          "name": "圆桌盘中小饼干",
+          "kind": "food"
+        },
+        {
+          "id": "level004-144",
+          "name": "地面纸筒包装卷",
+          "kind": "kitchen"
+        },
+        {
+          "id": "level004-188",
+          "name": "前景小张白色收据",
+          "kind": "paper"
+        },
+        {
+          "id": "level004-196",
+          "name": "前景小红酸奶杯",
+          "kind": "food"
+        },
+        {
+          "id": "level004-204",
+          "name": "前景奶油长条包装",
+          "kind": "food"
+        },
+        {
+          "id": "level004-225",
+          "name": "右地两块纸巾团",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "kind": "工单物品未在场景中",
+      "level": 6,
+      "count": 22,
+      "description": "第6关配置 126 件，当前预设 104 件。缺项仍可能被工单索取。",
+      "items": [
+        {
+          "id": "level006-187",
+          "name": "深蓝肩带_前右",
+          "kind": "package"
+        },
+        {
+          "id": "level006-163",
+          "name": "粉色小盒_前左",
+          "kind": "package"
+        },
+        {
+          "id": "level006-162",
+          "name": "米色粗针织围脖_前左",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-147",
+          "name": "蓝色小奶嘴_右桌",
+          "kind": "toy"
+        },
+        {
+          "id": "level006-146",
+          "name": "粉色奶嘴_右桌",
+          "kind": "toy"
+        },
+        {
+          "id": "level006-145",
+          "name": "婴儿黄色毯_右桌",
+          "kind": "bedding"
+        },
+        {
+          "id": "level006-142",
+          "name": "粉色盒_右桌",
+          "kind": "package"
+        },
+        {
+          "id": "level006-137",
+          "name": "蓝色织物_中下",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-122",
+          "name": "米色小软布_中间",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-112",
+          "name": "粉色折叠布_推车",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-111",
+          "name": "米色针织巾_推车",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-105",
+          "name": "米色小卷布_推车右",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-101",
+          "name": "灰白盒_推车",
+          "kind": "package"
+        },
+        {
+          "id": "level006-098",
+          "name": "蓝灰卷毯_推车",
+          "kind": "bedding"
+        },
+        {
+          "id": "level006-097",
+          "name": "白色星星毯_推车",
+          "kind": "bedding"
+        },
+        {
+          "id": "level006-079",
+          "name": "黄色安抚奶嘴_床中",
+          "kind": "toy"
+        },
+        {
+          "id": "level006-073",
+          "name": "米色折叠布_床左上",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-069",
+          "name": "儿童安全座椅",
+          "kind": "tool"
+        },
+        {
+          "id": "level006-062",
+          "name": "粉色折布_中上",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-049",
+          "name": "粉色小折布_登记台",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-041",
+          "name": "白色叠布_中上",
+          "kind": "package"
+        },
+        {
+          "id": "level006-040",
+          "name": "灰色小盒_中上",
+          "kind": "package"
+        }
+      ]
+    },
+    {
+      "kind": "未使用资源",
+      "count": 66,
+      "description": "图片仍在项目中，但没有在所属关卡当前预设中摆放。"
+    },
+    {
+      "kind": "同图重复文件",
+      "count": 26,
+      "description": "发现 26 组像素与尺寸完全相同的图片。保留独立 UUID，图鉴中合并展示并列出关卡。"
+    },
+    {
+      "kind": "组合素材",
+      "count": 71,
+      "description": "有些图包含一双手套、叠碗、多个物体或带物品的容器。视觉物体数与收集节点数需要统一口径。"
+    },
+    {
+      "kind": "资源尺寸清单过期",
+      "level": 2,
+      "count": 1,
+      "description": "前景蓝格抹布与白布：清单曾记为 [233, 121]，实际 PNG 为 [175, 121]。本次只校正尺寸记录。"
+    }
+  ],
+  "duplicateGroups": 26,
+  "levels": [
+    {
+      "level": 1,
+      "title": "包吃住，今天入职",
+      "bundle": "level-warehouse",
+      "prefab": "assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab",
+      "prefabSHA256": "02b54850f683fb794af5b46a1001135ee46a2e293814ace19ae7067fee31c2af",
+      "instances": 35,
+      "configItems": 35,
+      "missingItems": [],
+      "retired": false,
+      "lastReviewedPrefabSHA256": "c7e56a013d1fbfd4e9d61156619f50fb81eee1f1a0b5459cc52542cdd639cf8c"
+    },
+    {
+      "level": 2,
+      "title": "打烊以后的面馆",
+      "bundle": "level-restaurant",
+      "prefab": "assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab",
+      "prefabSHA256": "4d6894c0b5439b3160af1f3b1606ddca752eafe85fa470bae11d11fd1312201e",
+      "instances": 63,
+      "configItems": 63,
+      "missingItems": [],
+      "retired": false,
+      "lastReviewedPrefabSHA256": "3760b5540bea0e7488e8e9ebdeaa353ebfe887bae7d5be68d06f948ec7043cf3"
+    },
+    {
+      "level": 3,
+      "title": "凶宅直播间：身后有人",
+      "bundle": "level-livestream",
+      "prefab": "assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab",
+      "prefabSHA256": "7768ac1df3f96893445a2332d6d58831fe4fbc236d838c41495f61327c91e391",
+      "instances": 110,
+      "configItems": 110,
+      "missingItems": [],
+      "retired": false,
+      "lastReviewedPrefabSHA256": "25a7eea16d2f62e746df0c6495241e6e08c68bede46d995d8ab923ef94be05ba"
+    },
+    {
+      "level": 4,
+      "title": "凶宅直播间：别拿报警器当节目效果",
+      "bundle": "level-kitchen",
+      "prefab": "assets/bundles/LevelPart/level-kitchen/prefabs/chapters/Level004.prefab",
+      "prefabSHA256": "3110d0ff83f4b014935f134a6b4466483b148c5cbcd6e8993c315e1cf12daced",
+      "instances": 170,
+      "configItems": 179,
+      "missingItems": [
+        {
+          "id": "level004-012",
+          "name": "窗台小杯垫三件组",
+          "kind": "decor"
+        },
+        {
+          "id": "level004-016",
+          "name": "窗台右侧垂吊绿植",
+          "kind": "decor"
+        },
+        {
+          "id": "level004-065",
+          "name": "椅座粉格坐垫",
+          "kind": "textile"
+        },
+        {
+          "id": "level004-072",
+          "name": "圆桌盘中小饼干",
+          "kind": "food"
+        },
+        {
+          "id": "level004-144",
+          "name": "地面纸筒包装卷",
+          "kind": "kitchen"
+        },
+        {
+          "id": "level004-188",
+          "name": "前景小张白色收据",
+          "kind": "paper"
+        },
+        {
+          "id": "level004-196",
+          "name": "前景小红酸奶杯",
+          "kind": "food"
+        },
+        {
+          "id": "level004-204",
+          "name": "前景奶油长条包装",
+          "kind": "food"
+        },
+        {
+          "id": "level004-225",
+          "name": "右地两块纸巾团",
+          "kind": "paper"
+        }
+      ],
+      "retired": false,
+      "lastReviewedPrefabSHA256": "fcf965347398b72c3fc0278fe076b45d9b4e0937b138465e725629851b3d7312"
+    },
+    {
+      "level": 5,
+      "title": "午夜网约车：尾号 0413",
+      "bundle": "level-car",
+      "prefab": "assets/bundles/LevelPart/level-car/prefabs/chapters/Level005.prefab",
+      "prefabSHA256": "ec4461652cd306ef532e5ab8915255e81e2cb210d77e9b9ba3c3a349a6325aa1",
+      "instances": 82,
+      "configItems": 82,
+      "missingItems": [],
+      "retired": true
+    },
+    {
+      "level": 6,
+      "title": "产科失物招领",
+      "bundle": "level-maternity",
+      "prefab": "assets/bundles/LevelPart/level-maternity/prefabs/chapters/Level006.prefab",
+      "prefabSHA256": "c9c3faf0cea5a41c39b20560da3d027c2e2aaa47cf3474c0cd767e084db71878",
+      "instances": 104,
+      "configItems": 126,
+      "missingItems": [
+        {
+          "id": "level006-187",
+          "name": "深蓝肩带_前右",
+          "kind": "package"
+        },
+        {
+          "id": "level006-163",
+          "name": "粉色小盒_前左",
+          "kind": "package"
+        },
+        {
+          "id": "level006-162",
+          "name": "米色粗针织围脖_前左",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-147",
+          "name": "蓝色小奶嘴_右桌",
+          "kind": "toy"
+        },
+        {
+          "id": "level006-146",
+          "name": "粉色奶嘴_右桌",
+          "kind": "toy"
+        },
+        {
+          "id": "level006-145",
+          "name": "婴儿黄色毯_右桌",
+          "kind": "bedding"
+        },
+        {
+          "id": "level006-142",
+          "name": "粉色盒_右桌",
+          "kind": "package"
+        },
+        {
+          "id": "level006-137",
+          "name": "蓝色织物_中下",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-122",
+          "name": "米色小软布_中间",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-112",
+          "name": "粉色折叠布_推车",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-111",
+          "name": "米色针织巾_推车",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-105",
+          "name": "米色小卷布_推车右",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-101",
+          "name": "灰白盒_推车",
+          "kind": "package"
+        },
+        {
+          "id": "level006-098",
+          "name": "蓝灰卷毯_推车",
+          "kind": "bedding"
+        },
+        {
+          "id": "level006-097",
+          "name": "白色星星毯_推车",
+          "kind": "bedding"
+        },
+        {
+          "id": "level006-079",
+          "name": "黄色安抚奶嘴_床中",
+          "kind": "toy"
+        },
+        {
+          "id": "level006-073",
+          "name": "米色折叠布_床左上",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-069",
+          "name": "儿童安全座椅",
+          "kind": "tool"
+        },
+        {
+          "id": "level006-062",
+          "name": "粉色折布_中上",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-049",
+          "name": "粉色小折布_登记台",
+          "kind": "textile"
+        },
+        {
+          "id": "level006-041",
+          "name": "白色叠布_中上",
+          "kind": "package"
+        },
+        {
+          "id": "level006-040",
+          "name": "灰色小盒_中上",
+          "kind": "package"
+        }
+      ],
+      "retired": false,
+      "lastReviewedPrefabSHA256": "3477c29bf299dbbc9bd67cde63e94db81709b955b45459feeb503ec5c7d24f22"
+    }
+  ]
+}

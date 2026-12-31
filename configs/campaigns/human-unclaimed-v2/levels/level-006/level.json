@@ -9,7 +9,7 @@
   "battle": false,
   "status": "scene-assembled",
   "runtimeEnabled": false,
-  "previousLevelId": "level-005",
+  "previousLevelId": "level-004",
   "nextLevelId": "level-007",
   "uiProfile": "collection",
   "actorIds": [
@@ -57,12 +57,57 @@
           "required": 3
         },
         {
+          "id": "maternity-care-1",
+          "kind": "care",
+          "required": 5
+        },
+        {
           "id": "maternity-package-2",
           "kind": "package",
-          "required": 3
+          "required": 4
         },
         {
           "id": "maternity-textile-2",
+          "kind": "textile",
+          "required": 3
+        },
+        {
+          "id": "maternity-toy-1",
+          "kind": "toy",
+          "required": 3
+        },
+        {
+          "id": "maternity-food-1",
+          "kind": "food",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-3",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-3",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-tool-1",
+          "kind": "tool",
+          "required": 3
+        },
+        {
+          "id": "maternity-food-2",
+          "kind": "food",
+          "required": 4
+        },
+        {
+          "id": "maternity-paper-1",
+          "kind": "paper",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-4",
           "kind": "textile",
           "required": 4
         },
@@ -72,37 +117,7 @@
           "required": 3
         },
         {
-          "id": "maternity-package-3",
-          "kind": "package",
-          "required": 3
-        },
-        {
-          "id": "maternity-textile-3",
-          "kind": "textile",
-          "required": 4
-        },
-        {
-          "id": "maternity-bedding-3",
-          "kind": "bedding",
-          "required": 4
-        },
-        {
           "id": "maternity-package-4",
-          "kind": "package",
-          "required": 4
-        },
-        {
-          "id": "maternity-textile-4",
-          "kind": "textile",
-          "required": 4
-        },
-        {
-          "id": "maternity-bedding-4",
-          "kind": "bedding",
-          "required": 4
-        },
-        {
-          "id": "maternity-package-5",
           "kind": "package",
           "required": 4
         },
@@ -112,12 +127,22 @@
           "required": 4
         },
         {
-          "id": "maternity-toy-1",
-          "kind": "toy",
-          "required": 3
+          "id": "maternity-tool-2",
+          "kind": "tool",
+          "required": 4
         },
         {
-          "id": "maternity-package-6",
+          "id": "maternity-toy-2",
+          "kind": "toy",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-3",
+          "kind": "bedding",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-5",
           "kind": "package",
           "required": 4
         },
@@ -127,58 +152,13 @@
           "required": 4
         },
         {
-          "id": "maternity-bedding-5",
+          "id": "maternity-bedding-4",
           "kind": "bedding",
           "required": 4
         },
         {
-          "id": "maternity-package-7",
+          "id": "maternity-package-6",
           "kind": "package",
-          "required": 4
-        },
-        {
-          "id": "maternity-textile-7",
-          "kind": "textile",
-          "required": 4
-        },
-        {
-          "id": "maternity-tool-1",
-          "kind": "tool",
-          "required": 4
-        },
-        {
-          "id": "maternity-package-8",
-          "kind": "package",
-          "required": 4
-        },
-        {
-          "id": "maternity-toy-2",
-          "kind": "toy",
-          "required": 4
-        },
-        {
-          "id": "maternity-food-1",
-          "kind": "food",
-          "required": 4
-        },
-        {
-          "id": "maternity-textile-8",
-          "kind": "textile",
-          "required": 4
-        },
-        {
-          "id": "maternity-bedding-6",
-          "kind": "bedding",
-          "required": 4
-        },
-        {
-          "id": "maternity-package-9",
-          "kind": "package",
-          "required": 4
-        },
-        {
-          "id": "maternity-tool-2",
-          "kind": "tool",
           "required": 4
         },
         {
@@ -187,8 +167,33 @@
           "required": 4
         },
         {
-          "id": "maternity-food-2",
-          "kind": "food",
+          "id": "maternity-textile-7",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-7",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-5",
+          "kind": "bedding",
+          "required": 4
+        },
+        {
+          "id": "maternity-textile-8",
+          "kind": "textile",
+          "required": 4
+        },
+        {
+          "id": "maternity-package-8",
+          "kind": "package",
+          "required": 4
+        },
+        {
+          "id": "maternity-bedding-6",
+          "kind": "bedding",
           "required": 4
         },
         {
@@ -197,13 +202,8 @@
           "required": 4
         },
         {
-          "id": "maternity-care-1",
-          "kind": "care",
-          "required": 5
-        },
-        {
-          "id": "maternity-paper-1",
-          "kind": "paper",
+          "id": "maternity-package-9",
+          "kind": "package",
           "required": 4
         }
       ]

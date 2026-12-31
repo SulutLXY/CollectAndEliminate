@@ -102,28 +102,6 @@
       "scenePresentation": "cover-pan"
     },
     {
-      "id": "chapter-05",
-      "slotId": 5,
-      "title": "午夜网约车：尾号 0413",
-      "relicId": null,
-      "progressId": 5,
-      "mode": "collection",
-      "uiProfile": "collection",
-      "scene": {
-        "bundle": "level-car",
-        "path": "prefabs/chapters/Level005"
-      },
-      "config": {
-        "bundle": "level-car",
-        "path": "configs/chapter-05"
-      },
-      "designSize": [
-        2000,
-        2000
-      ],
-      "scenePresentation": "cover-pan"
-    },
-    {
       "id": "chapter-06",
       "slotId": 6,
       "title": "产科失物招领",

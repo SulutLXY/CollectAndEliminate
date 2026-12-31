@@ -325,7 +325,7 @@
     "_string": "上一页",
     "_fontSize": 35,
     "_lineHeight": 42,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 52,
@@ -337,11 +337,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -566,7 +563,7 @@
     "_string": "下一页",
     "_fontSize": 35,
     "_lineHeight": 42,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -578,11 +575,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -681,7 +675,7 @@
     "_string": "1 / 1",
     "_fontSize": 32,
     "_lineHeight": 38.4,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -693,11 +687,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "_name": "",

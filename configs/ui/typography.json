@@ -1,8 +1,15 @@
 {
-  "version": 1,
+  "version": 2,
   "fonts": {
-    "title": "Noto Serif SC 800",
-    "body": "Noto Sans SC 400"
+    "body": {
+      "system": true,
+      "family": "sans-serif"
+    },
+    "title": {
+      "asset": "ui-fonts/noto-serif-sc",
+      "bold": true,
+      "sourceWeight": 400
+    }
   },
   "text": {
     "ui-subscribe/订阅有礼_标题": {

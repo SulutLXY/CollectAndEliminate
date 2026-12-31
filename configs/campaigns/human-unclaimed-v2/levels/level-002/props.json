@@ -218,7 +218,7 @@
   "instances": [
     {
       "id": "restaurant-v2-021",
-      "assetKey": "props/condiment/complete-v2/021",
+      "assetKey": "props/condiment/condiment_e7f606867677",
       "assetId": "restaurant-03e418f7-530",
       "categoryKind": "condiment",
       "role": "item",
@@ -289,7 +289,7 @@
     },
     {
       "id": "restaurant-v2-063",
-      "assetKey": "props/waste_paper/complete-v2/063",
+      "assetKey": "props/waste_paper/waste_paper_cc82e328068f",
       "assetId": "restaurant-4fe91aa0-acf",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -532,7 +532,7 @@
     },
     {
       "id": "restaurant-v2-003",
-      "assetKey": "props/condiment/complete-v2/003",
+      "assetKey": "props/condiment/condiment_a48f10e6ee3d",
       "assetId": "restaurant-4128eec6-f4e",
       "categoryKind": "condiment",
       "role": "item",
@@ -605,7 +605,7 @@
     },
     {
       "id": "restaurant-v2-019",
-      "assetKey": "props/condiment/complete-v2/019",
+      "assetKey": "props/condiment/condiment_9f9d1753ed14",
       "assetId": "restaurant-988fe90a-98b",
       "categoryKind": "condiment",
       "role": "item",
@@ -726,7 +726,7 @@
     },
     {
       "id": "restaurant-v2-020",
-      "assetKey": "props/condiment/complete-v2/020",
+      "assetKey": "props/condiment/condiment_361c8f6eaff8",
       "assetId": "restaurant-6247056b-b3a",
       "categoryKind": "condiment",
       "role": "item",
@@ -797,7 +797,7 @@
     },
     {
       "id": "restaurant-v2-034",
-      "assetKey": "props/bag/complete-v2/034",
+      "assetKey": "props/paper_bag/paper_bag_ba58b1fd4bc3",
       "assetId": "restaurant-b6982e31-964",
       "categoryKind": "bag",
       "role": "item",
@@ -942,7 +942,7 @@
     },
     {
       "id": "restaurant-v2-035",
-      "assetKey": "props/carton/complete-v2/035",
+      "assetKey": "props/carton/carton_fda9fb361309",
       "assetId": "restaurant-043242e7-1a1",
       "categoryKind": "carton",
       "role": "item",
@@ -1053,7 +1053,7 @@
     },
     {
       "id": "restaurant-v2-036",
-      "assetKey": "props/cookware/complete-v2/036",
+      "assetKey": "props/packaging_material/packaging_material_e275a4197c3f",
       "assetId": "restaurant-aac035b3-137",
       "categoryKind": "cookware",
       "role": "item",
@@ -1146,7 +1146,7 @@
     },
     {
       "id": "restaurant-v2-050",
-      "assetKey": "props/bag/complete-v2/050",
+      "assetKey": "props/paper_bag/paper_bag_c03178866690",
       "assetId": "restaurant-1ba1ab9f-4e1",
       "categoryKind": "bag",
       "role": "item",
@@ -1403,7 +1403,7 @@
     },
     {
       "id": "restaurant-v2-053",
-      "assetKey": "props/bag/complete-v2/053",
+      "assetKey": "props/paper_bag/paper_bag_4bc1d9e03a1a",
       "assetId": "restaurant-0a9f9c58-4ce",
       "categoryKind": "bag",
       "role": "item",
@@ -1690,7 +1690,7 @@
     },
     {
       "id": "restaurant-v2-006",
-      "assetKey": "props/dish/complete-v2/006",
+      "assetKey": "props/tableware/tableware_da329cfe0426",
       "assetId": "restaurant-11a83169-dcf",
       "categoryKind": "dish",
       "role": "item",
@@ -1755,7 +1755,7 @@
     },
     {
       "id": "restaurant-v2-013",
-      "assetKey": "props/dish/complete-v2/013",
+      "assetKey": "props/tableware/tableware_e81645b376b4",
       "assetId": "restaurant-4594f39b-dfc",
       "categoryKind": "dish",
       "role": "item",
@@ -1864,7 +1864,7 @@
     },
     {
       "id": "restaurant-v2-042",
-      "assetKey": "props/dish/complete-v2/042",
+      "assetKey": "props/tableware/tableware_7d22e9ddf0be",
       "assetId": "restaurant-bc79e809-e0e",
       "categoryKind": "dish",
       "role": "item",
@@ -2033,7 +2033,7 @@
     },
     {
       "id": "restaurant-v2-043",
-      "assetKey": "props/dish/complete-v2/043",
+      "assetKey": "props/tableware/tableware_651ed5c9c392",
       "assetId": "restaurant-66af1df1-543",
       "categoryKind": "dish",
       "role": "item",
@@ -2178,7 +2178,7 @@
     },
     {
       "id": "restaurant-v2-046",
-      "assetKey": "props/cookware/complete-v2/046",
+      "assetKey": "props/cookware/cookware_fae60a28873e",
       "assetId": "restaurant-95d6d68d-f2b",
       "categoryKind": "cookware",
       "role": "item",
@@ -2349,7 +2349,7 @@
     },
     {
       "id": "restaurant-v2-056",
-      "assetKey": "props/cookware/complete-v2/056",
+      "assetKey": "props/cookware/cookware_3a3d7d1d7280",
       "assetId": "restaurant-6aca694d-504",
       "categoryKind": "cookware",
       "role": "item",
@@ -2570,7 +2570,7 @@
     },
     {
       "id": "restaurant-v2-072",
-      "assetKey": "props/dish/complete-v2/072",
+      "assetKey": "props/tableware/tableware_13cec974cdce",
       "assetId": "restaurant-fdc93018-269",
       "categoryKind": "dish",
       "role": "item",
@@ -2649,7 +2649,7 @@
     },
     {
       "id": "restaurant-glove-light-blue",
-      "assetKey": "props/glove/shared/glove_light_blue",
+      "assetKey": "props/glove/glove_3407c81f1a23",
       "assetId": "restaurant-2ce5376b-7c7",
       "categoryKind": "glove",
       "role": "item",
@@ -3120,7 +3120,7 @@
     },
     {
       "id": "restaurant-v2-016",
-      "assetKey": "props/waste_paper/complete-v2/016",
+      "assetKey": "props/waste_paper/waste_paper_c5845d4724b8",
       "assetId": "restaurant-8bddbd65-825",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -3199,7 +3199,7 @@
     },
     {
       "id": "restaurant-v2-014",
-      "assetKey": "props/cleaning/complete-v2/014",
+      "assetKey": "props/cleaning/cleaning_cc2dfbb5ba3a",
       "assetId": "restaurant-1b8874be-2e9",
       "categoryKind": "cleaning",
       "role": "item",
@@ -3254,7 +3254,7 @@
     },
     {
       "id": "restaurant-glove-fluorescent",
-      "assetKey": "props/glove/shared/glove_fluorescent",
+      "assetKey": "props/glove/glove_e1751699fcc0",
       "assetId": "restaurant-ae26f0bc-846",
       "categoryKind": "glove",
       "role": "item",
@@ -3639,7 +3639,7 @@
     },
     {
       "id": "restaurant-v2-015",
-      "assetKey": "props/cleaning/complete-v2/015",
+      "assetKey": "props/cleaning/cleaning_b68bc013fc7c",
       "assetId": "restaurant-f3d9ad5f-66e",
       "categoryKind": "cleaning",
       "role": "item",
@@ -3780,7 +3780,7 @@
     },
     {
       "id": "restaurant-v2-017",
-      "assetKey": "props/cloth/complete-v2/017",
+      "assetKey": "props/towel/towel_207ef32318eb",
       "assetId": "restaurant-673e0ec5-afe",
       "categoryKind": "cloth",
       "role": "item",
@@ -3941,7 +3941,7 @@
     },
     {
       "id": "restaurant-v2-054",
-      "assetKey": "props/cleaning/complete-v2/054",
+      "assetKey": "props/cleaning/cleaning_53483ee3fc7d",
       "assetId": "restaurant-276b221e-52d",
       "categoryKind": "cleaning",
       "role": "item",
@@ -4234,7 +4234,7 @@
     },
     {
       "id": "restaurant-v2-055",
-      "assetKey": "props/cleaning/complete-v2/055",
+      "assetKey": "props/cleaning/cleaning_5e0532538a34",
       "assetId": "restaurant-6b90aff6-3a7",
       "categoryKind": "cleaning",
       "role": "item",
@@ -4421,7 +4421,7 @@
     },
     {
       "id": "restaurant-v2-057",
-      "assetKey": "props/cleaning/complete-v2/057",
+      "assetKey": "props/cleaning/cleaning_c558e71e30a8",
       "assetId": "restaurant-b35af0ee-11e",
       "categoryKind": "cleaning",
       "role": "item",
@@ -4562,7 +4562,7 @@
     },
     {
       "id": "restaurant-v2-060",
-      "assetKey": "props/cloth/complete-v2/060",
+      "assetKey": "props/dishcloth/dishcloth_140f24417a90",
       "assetId": "restaurant-7bc719e1-c03",
       "categoryKind": "cloth",
       "role": "item",
@@ -4807,7 +4807,7 @@
     },
     {
       "id": "restaurant-v2-062",
-      "assetKey": "props/cloth/complete-v2/062",
+      "assetKey": "props/dishcloth/dishcloth_5e69ea19d3ab",
       "assetId": "restaurant-513f2e86-a14",
       "categoryKind": "cloth",
       "role": "item",
@@ -4962,7 +4962,7 @@
     },
     {
       "id": "restaurant-v2-078",
-      "assetKey": "props/waste_paper/complete-v2/078",
+      "assetKey": "props/waste_paper/waste_paper_db9dec2d0497",
       "assetId": "restaurant-8ca0bb30-4df",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -5047,7 +5047,7 @@
     },
     {
       "id": "restaurant-v2-009",
-      "assetKey": "props/cookware/complete-v2/009",
+      "assetKey": "props/cookware/cookware_f9aad787b7a6",
       "assetId": "restaurant-0ab03397-585",
       "categoryKind": "cookware",
       "role": "item",
@@ -5178,7 +5178,7 @@
     },
     {
       "id": "restaurant-glove-gray",
-      "assetKey": "props/glove/shared/glove_gray",
+      "assetKey": "props/glove/glove_da94c2b62ec4",
       "assetId": "restaurant-8f05f68d-db2",
       "categoryKind": "glove",
       "role": "item",
@@ -5519,7 +5519,7 @@
     },
     {
       "id": "restaurant-v2-011",
-      "assetKey": "props/cookware/complete-v2/011",
+      "assetKey": "props/cookware/cookware_d640b4f07616",
       "assetId": "restaurant-6890811d-d60",
       "categoryKind": "cookware",
       "role": "item",
@@ -5658,7 +5658,7 @@
     },
     {
       "id": "restaurant-v2-022",
-      "assetKey": "props/cookware/complete-v2/022",
+      "assetKey": "props/cookware/cookware_d255825a0aab",
       "assetId": "restaurant-153d0b30-ac3",
       "categoryKind": "cookware",
       "role": "item",
@@ -5833,7 +5833,7 @@
     },
     {
       "id": "restaurant-v2-037",
-      "assetKey": "props/cookware/complete-v2/037",
+      "assetKey": "props/cookware/cookware_0221db4e8743",
       "assetId": "restaurant-3e1dae9d-f3c",
       "categoryKind": "cookware",
       "role": "item",
@@ -6032,7 +6032,7 @@
     },
     {
       "id": "restaurant-v2-048",
-      "assetKey": "props/meal_box/complete-v2/048",
+      "assetKey": "props/meal_box/meal_box_b9b1c52aa23c",
       "assetId": "restaurant-a925fcd3-9a9",
       "categoryKind": "meal_box",
       "role": "item",
@@ -6159,7 +6159,7 @@
     },
     {
       "id": "restaurant-v2-049",
-      "assetKey": "props/meal_box/complete-v2/049",
+      "assetKey": "props/meal_box/meal_box_eaea2bed2f13",
       "assetId": "restaurant-31de61c2-18a",
       "categoryKind": "meal_box",
       "role": "item",
@@ -6308,7 +6308,7 @@
     },
     {
       "id": "restaurant-v2-078-2",
-      "assetKey": "props/waste_paper/complete-v2/078",
+      "assetKey": "props/waste_paper/waste_paper_db9dec2d0497",
       "assetId": "restaurant-8ca0bb30-4df",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -6393,7 +6393,7 @@
     },
     {
       "id": "restaurant-v2-047",
-      "assetKey": "props/meal_box/complete-v2/047",
+      "assetKey": "props/meal_box/meal_box_48dece3cced4",
       "assetId": "restaurant-c75e57ea-b8f",
       "categoryKind": "meal_box",
       "role": "item",
@@ -6534,7 +6534,7 @@
     },
     {
       "id": "restaurant-v2-069",
-      "assetKey": "props/meal_box/complete-v2/069",
+      "assetKey": "props/meal_box/meal_box_1a105a8a2fb5",
       "assetId": "restaurant-b9f0354b-375",
       "categoryKind": "meal_box",
       "role": "item",
@@ -6675,7 +6675,7 @@
     },
     {
       "id": "restaurant-v2-069-2",
-      "assetKey": "props/meal_box/complete-v2/069",
+      "assetKey": "props/meal_box/meal_box_1a105a8a2fb5",
       "assetId": "restaurant-b9f0354b-375",
       "categoryKind": "meal_box",
       "role": "item",
@@ -6816,7 +6816,7 @@
     },
     {
       "id": "restaurant-v2-023",
-      "assetKey": "props/electronics/complete-v2/023",
+      "assetKey": "props/electronics/electronics_c3eefe82f538",
       "assetId": "restaurant-ed2ea79a-56f",
       "categoryKind": "electronics",
       "role": "item",
@@ -6929,7 +6929,7 @@
     },
     {
       "id": "restaurant-v2-025",
-      "assetKey": "props/electronics/complete-v2/025",
+      "assetKey": "props/electronics/electronics_982ee6b862c3",
       "assetId": "restaurant-7e92c785-c4b",
       "categoryKind": "electronics",
       "role": "item",
@@ -7040,7 +7040,7 @@
     },
     {
       "id": "restaurant-v2-030",
-      "assetKey": "props/waste_paper/complete-v2/030",
+      "assetKey": "props/waste_paper/waste_paper_7d085aed959e",
       "assetId": "restaurant-40e711db-307",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -7133,7 +7133,7 @@
     },
     {
       "id": "restaurant-v2-033",
-      "assetKey": "props/waste_paper/complete-v2/033",
+      "assetKey": "props/waste_paper/waste_paper_1680d4b42c24",
       "assetId": "restaurant-31baf3dc-150",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -7204,7 +7204,7 @@
     },
     {
       "id": "restaurant-v2-002",
-      "assetKey": "props/condiment/complete-v2/002",
+      "assetKey": "props/condiment/condiment_33d295345511",
       "assetId": "restaurant-a1c71d6c-a03",
       "categoryKind": "condiment",
       "role": "item",
@@ -7261,7 +7261,7 @@
     },
     {
       "id": "restaurant-v2-064",
-      "assetKey": "props/waste_paper/complete-v2/064",
+      "assetKey": "props/waste_paper/waste_paper_d39a7a0cd0c6",
       "assetId": "restaurant-25043693-73c",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -7376,7 +7376,7 @@
     },
     {
       "id": "restaurant-v2-040",
-      "assetKey": "props/carton/complete-v2/040",
+      "assetKey": "props/carton/carton_2bf1f7dcbe43",
       "assetId": "restaurant-60da7044-a3e",
       "categoryKind": "carton",
       "role": "item",
@@ -7615,7 +7615,7 @@
     },
     {
       "id": "restaurant-v2-067",
-      "assetKey": "props/waste_paper/complete-v2/067",
+      "assetKey": "props/waste_paper/waste_paper_633b90b66690",
       "assetId": "restaurant-f5a4fb50-5a7",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -7718,7 +7718,7 @@
     },
     {
       "id": "restaurant-v2-045",
-      "assetKey": "props/bag/complete-v2/045",
+      "assetKey": "props/paper_bag/paper_bag_b507728c0b88",
       "assetId": "restaurant-6364cc07-f1b",
       "categoryKind": "bag",
       "role": "item",
@@ -7943,7 +7943,7 @@
     },
     {
       "id": "restaurant-v2-039",
-      "assetKey": "props/carton/complete-v2/039",
+      "assetKey": "props/carton/carton_ae7cee1f1914",
       "assetId": "restaurant-7ce17c82-e46",
       "categoryKind": "carton",
       "role": "item",
@@ -8196,7 +8196,7 @@
     },
     {
       "id": "restaurant-v2-061",
-      "assetKey": "props/cloth/complete-v2/061",
+      "assetKey": "props/dishcloth/dishcloth_80c475a31d07",
       "assetId": "restaurant-5bd2f8ef-ca5",
       "categoryKind": "cloth",
       "role": "item",
@@ -8379,7 +8379,7 @@
     },
     {
       "id": "restaurant-v2-083",
-      "assetKey": "props/waste_paper/complete-v2/083",
+      "assetKey": "props/waste_paper/waste_paper_5190a929b91f",
       "assetId": "restaurant-84f7a3bc-dbf",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -8430,7 +8430,7 @@
     },
     {
       "id": "restaurant-v2-073",
-      "assetKey": "props/dish/complete-v2/073",
+      "assetKey": "props/tableware/tableware_d1e274b46c62",
       "assetId": "restaurant-60dea7f5-6ae",
       "categoryKind": "dish",
       "role": "item",
@@ -8605,7 +8605,7 @@
     },
     {
       "id": "restaurant-v2-084",
-      "assetKey": "props/waste_paper/complete-v2/084",
+      "assetKey": "props/waste_paper/waste_paper_5d82e10f9250",
       "assetId": "restaurant-a4ad44ea-f14",
       "categoryKind": "waste_paper",
       "role": "item",
@@ -8746,7 +8746,7 @@
     },
     {
       "id": "restaurant-v2-012",
-      "assetKey": "props/cookware/complete-v2/012",
+      "assetKey": "props/cookware/cookware_f30e5d8aa3f2",
       "assetId": "restaurant-d7f1d2f5-288",
       "categoryKind": "cookware",
       "role": "item",
@@ -8887,7 +8887,7 @@
     },
     {
       "id": "restaurant-carton-sealed",
-      "assetKey": "props/carton/shared/carton_sealed",
+      "assetKey": "props/carton/carton_82d22022bf4e",
       "assetId": "restaurant-e914899c-5c2",
       "categoryKind": "carton",
       "role": "item",
@@ -9194,7 +9194,7 @@
     },
     {
       "id": "restaurant-v2-074",
-      "assetKey": "props/dish/complete-v2/074",
+      "assetKey": "props/tableware/tableware_a7c6740d5a3f",
       "assetId": "restaurant-6f8dd12e-ddd",
       "categoryKind": "dish",
       "role": "item",
@@ -9323,7 +9323,7 @@
     },
     {
       "id": "restaurant-v2-058",
-      "assetKey": "props/cleaning/complete-v2/058",
+      "assetKey": "props/cleaning/cleaning_27a92750ff85",
       "assetId": "restaurant-f8057801-a79",
       "categoryKind": "cleaning",
       "role": "item",
@@ -9426,7 +9426,7 @@
     },
     {
       "id": "restaurant-glove-yellow",
-      "assetKey": "props/glove/shared/glove_yellow",
+      "assetKey": "props/glove/glove_77cca714b845",
       "assetId": "restaurant-da0d03cc-52e",
       "categoryKind": "glove",
       "role": "item",
@@ -9805,7 +9805,7 @@
     },
     {
       "id": "restaurant-v2-071",
-      "assetKey": "props/dish/complete-v2/071",
+      "assetKey": "props/tableware/tableware_4043843d825e",
       "assetId": "restaurant-39ee702a-51e",
       "categoryKind": "dish",
       "role": "item",
@@ -9922,7 +9922,7 @@
     },
     {
       "id": "restaurant-glove-yellow-2",
-      "assetKey": "props/glove/shared/glove_yellow",
+      "assetKey": "props/glove/glove_77cca714b845",
       "assetId": "restaurant-da0d03cc-52e",
       "categoryKind": "glove",
       "role": "item",
@@ -10301,7 +10301,7 @@
     },
     {
       "id": "restaurant-v2-017-2",
-      "assetKey": "props/cloth/complete-v2/017",
+      "assetKey": "props/towel/towel_207ef32318eb",
       "assetId": "restaurant-673e0ec5-afe",
       "categoryKind": "cloth",
       "role": "item",
@@ -10462,7 +10462,7 @@
     },
     {
       "id": "restaurant-package-gray",
-      "assetKey": "props/carton/shared/package_gray",
+      "assetKey": "props/storage/storage_6987ed99bd5e",
       "assetId": "restaurant-cb683aed-08c",
       "categoryKind": "carton",
       "role": "item",

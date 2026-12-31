@@ -1,13 +1,13 @@
 {
-  "version": "native-maternity-psd-v1",
-  "sourcePSD": "outputs/Level006_产科失物招领_PSD导入/源PSD/c9bcd55b3243/拾遗司_产科失物招领_道具独立拆层01.psd",
-  "sourceSHA256": "c9bcd55b3243b66d6e40a989c734d4fc7c19ecab43ddf66df6d3b6750161ce04",
+  "version": "maternity-complete-v2",
+  "sourcePSD": "outputs/Level006_产科失物招领_完整道具重绘/Level006_2000_完整道具重绘.psd",
+  "sourceSHA256": "07f9db97eb2ac59994366500830baf582c2be18816fb8c39b1901025a5d2995c",
+  "sourceMode": "complete-maternity-atlases-v2",
+  "hiddenPartsRedrawn": true,
+  "redrawnMasters": 126,
+  "originalPixelsPasted": 0,
   "designSize": [
     2000,
     2000
-  ],
-  "nativePixelScale": 1,
-  "hiddenPartsRedrawn": false,
-  "exportedSprites": 186,
-  "partialLayers": 8
+  ]
 }

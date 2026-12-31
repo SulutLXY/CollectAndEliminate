@@ -1,40 +1,31 @@
-"""Build embedded static UI fonts; requires fonttools (or .tmp/font-libs)."""
+"""Subset the original Noto Serif SC; body text uses the platform system font."""
 from pathlib import Path
-import sys,json,uuid,hashlib
-ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT/'.tmp/font-libs'))
+import hashlib,json,shutil,subprocess,sys
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'.tmp/font-libs'))
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools import subset
-from asset_locations import bundle_dir, feature_dir
-DEST=feature_dir('ui-fonts')
-DEST.mkdir(exist_ok=True)
-def meta(p,importer,ver,files=[]):
-    target=Path(str(p)+'.meta')
-    if not target.exists():target.write_text(json.dumps({'ver':ver,'importer':importer,'imported':True,'uuid':str(uuid.uuid5(uuid.NAMESPACE_URL,p.relative_to(ROOT).as_posix())),'files':files,'subMetas':{},'userData':{}},indent=2)+'\n',encoding='utf-8')
-meta(DEST,'directory','1.2.0')
-text=''.join(p.read_text(encoding='utf-8-sig') for base in ['assets/scripts','configs'] for p in (ROOT/base).rglob('*') if p.suffix in ['.ts','.json'])
-common=set()
-for a in range(0xa1,0xf8):
-    for b in range(0xa1,0xff):
-        try:common.update(bytes([a,b]).decode('gb2312'))
-        except UnicodeDecodeError:pass
-chars=set(text)|common|set(chr(i) for i in range(32,127))|set('★☆×…—·“”‘’￥0123456789%/')
-report=[]
-for role,family,weight,name in [('body','NotoSansSC',400,'RelicUISans-Regular'),('title','NotoSerifSC',800,'RelicUISerif-ExtraBold')]:
-    src=Path('C:/Windows/Fonts')/(family+'-VF.ttf');font=TTFont(src)
-    # Body keeps common GB2312 coverage; display text needs only project words.
-    # Both regenerate from current config/source when wording is expanded.
-    coverage=chars if role=='body' else set(text)|set(chr(i) for i in range(32,127))|set('★☆×…—·“”‘’￥%/')
-    cmap=font.getBestCmap();unicodes={ord(c) for c in coverage if ord(c) in cmap}
-    options=subset.Options();options.name_IDs=['*'];options.name_legacy=True;options.name_languages=['*'];options.recalc_bounds=True
-    sub=subset.Subsetter(options);sub.populate(unicodes=unicodes);sub.subset(font)
-    font=instantiateVariableFont(font,{'wght':weight},inplace=True)
-    for record in font['name'].names:
-        if record.nameID in [1,2,3,4,6,16,17]:
-            value={1:name,2:'Regular',3:name+'-1.0',4:name,6:name,16:name,17:'Regular'}[record.nameID]
-            record.string=value.encode(record.getEncoding())
-    target=DEST/(name+'.ttf');font.save(target);meta(target,'ttf-font','1.0.1',['.json',target.name])
-    report.append({'role':role,'source':str(src),'sourceSHA256':hashlib.sha256(src.read_bytes()).hexdigest(),'family':family,'weight':weight,'font':target.relative_to(ROOT).as_posix(),'glyphCharacters':len(unicodes),'bytes':target.stat().st_size})
-(ROOT/'docs/generated/font-review/font-build.json').write_text(json.dumps({'fonts':report,'coverage':'GB2312 + current project text + ASCII and UI symbols; rerun after adding rare characters','license':'SIL OFL 1.1; original license files are distributed beside the fonts'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-print(json.dumps(report,ensure_ascii=False))
+from asset_locations import feature_dir
+DEST=feature_dir('ui-fonts');target=DEST/'noto-serif-sc.ttf';source=ROOT/'sources/fonts/noto-serif-sc-full.ttf'
+source.parent.mkdir(parents=True,exist_ok=True)
+if not source.exists():
+    assert target.stat().st_size>10*1024*1024,'Original full font is required before the first subset build.'
+    shutil.copy2(target,source)
+    license=DEST/'OFL-NotoSerifSC.txt'
+    if license.exists():shutil.copy2(license,source.parent/license.name)
+coverage=json.loads(subprocess.run(['node',str(ROOT/'tools/collect-ui-font-characters.cjs')],cwd=ROOT,check=True,capture_output=True,text=True,encoding='utf8').stdout)
+font=TTFont(source);original_cmap=font.getBestCmap();requested=set(coverage['codepoints']);supported=requested&set(original_cmap);missing=requested-set(original_cmap)
+# Use one regular face plus Label.isBold, rather than a second bold font file.
+if 'fvar' in font:font=instantiateVariableFont(font,{'wght':400},inplace=True)
+options=subset.Options();options.name_IDs=['*'];options.name_legacy=True;options.name_languages=['*'];options.recalc_bounds=True
+sub=subset.Subsetter(options);sub.populate(unicodes=supported);sub.subset(font)
+for record in font['name'].names:
+    if record.nameID in [1,2,3,4,6,16,17]:
+        value={1:'Noto Serif SC',2:'Regular',3:'NotoSerifSC-ProjectSubset',4:'Noto Serif SC Regular',6:'NotoSerifSC-Regular',16:'Noto Serif SC',17:'Regular'}[record.nameID]
+        record.string=value.encode(record.getEncoding())
+font.save(target)
+reopened=TTFont(target);assert 'fvar' not in reopened and reopened['OS/2'].usWeightClass==400;assert supported<=set(reopened.getBestCmap())
+out=ROOT/'docs/generated/font-review';out.mkdir(parents=True,exist_ok=True)
+report=dict(fonts=[dict(role='title',source=source.relative_to(ROOT).as_posix(),sourceSHA256=hashlib.sha256(source.read_bytes()).hexdigest(),font=target.relative_to(ROOT).as_posix(),uuid=json.loads(Path(str(target)+'.meta').read_text('utf8'))['uuid'],family='Noto Serif SC',weight=400,labelBold=True,glyphCharacters=len(reopened.getBestCmap()),bytes=target.stat().st_size,sourceBytes=source.stat().st_size)],body=dict(system=True,family='sans-serif',embeddedAsset=None),coverage=coverage['note'],requiredCodepoints=sorted(supported),unsupportedCodepoints=sorted(missing),unsupportedCharacters=''.join(chr(x) for x in sorted(missing)),sources=coverage['sources'],license='Original OFL retained beside runtime subset and outside-assets font source.')
+(out/'font-build.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n','utf8')
+print(json.dumps(dict(font=report['fonts'][0],requested=len(requested),unsupported=report['unsupportedCharacters']),ensure_ascii=False))

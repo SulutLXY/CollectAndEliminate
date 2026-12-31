@@ -1,6 +1,6 @@
 {
   "scene": "assets/bundles/LevelPart/level-warehouse/prefabs/chapters/Level001.prefab",
-  "authorityPrefabSHA256": "02b54850f683fb794af5b46a1001135ee46a2e293814ace19ae7067fee31c2af",
+  "authorityPrefabSHA256": "c7e56a013d1fbfd4e9d61156619f50fb81eee1f1a0b5459cc52542cdd639cf8c",
   "designSize": [
     777,
     1254
@@ -100,8 +100,8 @@
   "bindingChanges": [
     {
       "id": "new-warehouse-024",
-      "old": "props/认可_封口纸箱",
-      "assetKey": "props/认可_黄色封口箱"
+      "old": "props/carton/carton_9b630ed96953",
+      "assetKey": "props/carton/carton_a0b4dbce6668"
     }
   ],
   "artworkChanged": false,

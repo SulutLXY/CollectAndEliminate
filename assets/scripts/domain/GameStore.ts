@@ -45,6 +45,10 @@ export class GameStore {
                 }
                 const lastPlayable = LEVELS.filter(l=>l.playable).slice(-1)[0]?.id || 1;
                 value.unlockedLevel = Math.min(value.unlockedLevel,lastPlayable);
+                if(!LEVELS.some(l=>l.playable&&l.id===value.unlockedLevel)){
+                    value.unlockedLevel=LEVELS.filter(l=>l.playable&&l.id<=value.unlockedLevel).slice(-1)[0]?.id||1;
+                    this.loadWarning='原委托已下线，已返回最近的可用委托。金币和完成记录已保留。';
+                }
                 this.data = value;
             }
         } catch { this.loadWarning = '未能读取旧记录，本次使用新进度。'; }

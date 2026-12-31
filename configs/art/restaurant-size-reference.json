@@ -39,7 +39,7 @@
         1
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/misc/001.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/001.png",
+      "runtimePNG": "assets/Props/plant/plant_062e7c6bc5f3.png",
       "beforeNodeSize": [
         192.00000000000003,
         253.54703832752617
@@ -82,7 +82,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/condiment/002.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/002.png",
+      "runtimePNG": "assets/Props/condiment/condiment_33d295345511.png",
       "beforeNodeSize": [
         33.413897280966765,
         70
@@ -125,7 +125,7 @@
         5
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/condiment/003.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/003.png",
+      "runtimePNG": "assets/Props/condiment/condiment_a48f10e6ee3d.png",
       "beforeNodeSize": [
         39,
         55.92765957446808
@@ -168,7 +168,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/condiment/018.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/018.png",
+      "runtimePNG": "assets/Props/condiment/condiment_341d36f98b44.png",
       "beforeNodeSize": [
         30.82882882882883,
         59
@@ -211,7 +211,7 @@
         4
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/condiment/019.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/019.png",
+      "runtimePNG": "assets/Props/condiment/condiment_9f9d1753ed14.png",
       "beforeNodeSize": [
         44.00000000000001,
         89.5529411764706
@@ -254,7 +254,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/condiment/020.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/020.png",
+      "runtimePNG": "assets/Props/condiment/condiment_361c8f6eaff8.png",
       "beforeNodeSize": [
         38.898203592814376,
         58
@@ -297,7 +297,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/condiment/021.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/condiment/complete-v2/021.png",
+      "runtimePNG": "assets/Props/condiment/condiment_e7f606867677.png",
       "beforeNodeSize": [
         33.525,
         81
@@ -899,7 +899,7 @@
         1
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/006.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/006.png",
+      "runtimePNG": "assets/Props/tableware/tableware_da329cfe0426.png",
       "beforeNodeSize": [
         45,
         35.06688963210703
@@ -942,7 +942,7 @@
         3
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/008.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/008.png",
+      "runtimePNG": "assets/Props/tableware/tableware_8fe39f0bbf8a.png",
       "beforeNodeSize": [
         62,
         56.12068965517241
@@ -985,7 +985,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/013.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/013.png",
+      "runtimePNG": "assets/Props/tableware/tableware_e81645b376b4.png",
       "beforeNodeSize": [
         67.20180722891567,
         67
@@ -1028,7 +1028,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/042.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/042.png",
+      "runtimePNG": "assets/Props/tableware/tableware_7d22e9ddf0be.png",
       "beforeNodeSize": [
         87.75510204081633,
         100
@@ -1071,7 +1071,7 @@
         1
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/043.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/043.png",
+      "runtimePNG": "assets/Props/tableware/tableware_651ed5c9c392.png",
       "beforeNodeSize": [
         86,
         86.25519287833828
@@ -1157,7 +1157,7 @@
         2
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/052.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/052.png",
+      "runtimePNG": "assets/Props/tableware/tableware_31bc6167616b.png",
       "beforeNodeSize": [
         109.99999999999999,
         90.78873239436619
@@ -1243,7 +1243,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/071.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/071.png",
+      "runtimePNG": "assets/Props/tableware/tableware_4043843d825e.png",
       "beforeNodeSize": [
         81.81428571428572,
         69
@@ -1286,7 +1286,7 @@
         3
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/072.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/072.png",
+      "runtimePNG": "assets/Props/tableware/tableware_13cec974cdce.png",
       "beforeNodeSize": [
         87.5,
         68.78930817610062
@@ -1329,7 +1329,7 @@
         7
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/073.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/073.png",
+      "runtimePNG": "assets/Props/tableware/tableware_d1e274b46c62.png",
       "beforeNodeSize": [
         111,
         105.69850746268656
@@ -1372,7 +1372,7 @@
         1
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/074.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/074.png",
+      "runtimePNG": "assets/Props/tableware/tableware_a7c6740d5a3f.png",
       "beforeNodeSize": [
         89,
         68.23333333333333
@@ -1415,7 +1415,7 @@
         1
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/075.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/075.png",
+      "runtimePNG": "assets/Props/tableware/tableware_498d92b43293.png",
       "beforeNodeSize": [
         55.99999999999999,
         39.4140127388535
@@ -1458,7 +1458,7 @@
         1
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/077.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/077.png",
+      "runtimePNG": "assets/Props/tableware/tableware_d072ec379a8d.png",
       "beforeNodeSize": [
         57,
         79.47560975609757
@@ -1501,7 +1501,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/dish/081.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/dish/complete-v2/081.png",
+      "runtimePNG": "assets/Props/tableware/tableware_40545f44be2e.png",
       "beforeNodeSize": [
         64.08450704225352,
         42
@@ -1544,7 +1544,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/014.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/014.png",
+      "runtimePNG": "assets/Props/cleaning/cleaning_cc2dfbb5ba3a.png",
       "beforeNodeSize": [
         60,
         48.94259818731118
@@ -1587,7 +1587,7 @@
         2
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/015.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/015.png",
+      "runtimePNG": "assets/Props/cleaning/cleaning_b68bc013fc7c.png",
       "beforeNodeSize": [
         48,
         93.27272727272727
@@ -1673,7 +1673,7 @@
         2
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/044.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/044.png",
+      "runtimePNG": "assets/Props/waste_paper/waste_paper_609e1adb0484.png",
       "beforeNodeSize": [
         59,
         56.84146341463414
@@ -1716,7 +1716,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/054.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/054.png",
+      "runtimePNG": "assets/Props/cleaning/cleaning_53483ee3fc7d.png",
       "beforeNodeSize": [
         187,
         255.1917293233083
@@ -1759,7 +1759,7 @@
         18
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/055.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/055.png",
+      "runtimePNG": "assets/Props/cleaning/cleaning_5e0532538a34.png",
       "beforeNodeSize": [
         70,
         121.37931034482759
@@ -1802,7 +1802,7 @@
         5
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/057.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/057.png",
+      "runtimePNG": "assets/Props/cleaning/cleaning_c558e71e30a8.png",
       "beforeNodeSize": [
         75,
         142.2554347826087
@@ -1845,7 +1845,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/058.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/058.png",
+      "runtimePNG": "assets/Props/cleaning/cleaning_27a92750ff85.png",
       "beforeNodeSize": [
         69.29496402877697,
         56
@@ -2017,7 +2017,7 @@
         4
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cleaning/068.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cleaning/complete-v2/068.png",
+      "runtimePNG": "assets/Props/dishcloth/dishcloth_ea6b3a2d420f.png",
       "beforeNodeSize": [
         75,
         94.79553903345725
@@ -2103,7 +2103,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cookware/009.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/009.png",
+      "runtimePNG": "assets/Props/cookware/cookware_f9aad787b7a6.png",
       "beforeNodeSize": [
         166.77215189873417,
         93
@@ -2146,7 +2146,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cookware/010.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/010.png",
+      "runtimePNG": "assets/Props/cookware/cookware_585af8e63666.png",
       "beforeNodeSize": [
         65,
         142.46113989637306
@@ -2189,7 +2189,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cookware/011.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/011.png",
+      "runtimePNG": "assets/Props/cookware/cookware_d640b4f07616.png",
       "beforeNodeSize": [
         118.24593967517401,
         137
@@ -2233,7 +2233,7 @@
         3
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cookware/012.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/012.png",
+      "runtimePNG": "assets/Props/cookware/cookware_f30e5d8aa3f2.png",
       "beforeNodeSize": [
         98,
         100.80729166666666
@@ -2276,7 +2276,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cookware/022.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/022.png",
+      "runtimePNG": "assets/Props/cookware/cookware_d255825a0aab.png",
       "beforeNodeSize": [
         135.2127659574468,
         123.99999999999999
@@ -2319,7 +2319,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cookware/037.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/037.png",
+      "runtimePNG": "assets/Props/cookware/cookware_0221db4e8743.png",
       "beforeNodeSize": [
         162,
         154.61870503597123
@@ -2491,7 +2491,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/cookware/059.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/cookware/complete-v2/059.png",
+      "runtimePNG": "assets/Props/cookware/cookware_be1d8a1c1190.png",
       "beforeNodeSize": [
         198.1981981981982,
         100
@@ -2749,7 +2749,7 @@
         0
       ],
       "png": "outputs/Level002_按原PSD尺寸校正_20261225/按PSD尺寸PNG/misc/026.png",
-      "runtimePNG": "assets/bundles/LevelPart/level-restaurant/textures/props/misc/complete-v2/026.png",
+      "runtimePNG": "assets/Props/waste_paper/waste_paper_806f8d856cca.png",
       "beforeNodeSize": [
         80,
         72.70655270655271

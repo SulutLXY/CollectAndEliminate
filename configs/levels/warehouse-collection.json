@@ -129,11 +129,12 @@
     "认可_胶带.png"
   ],
   "artWorkflow": "full-redraw-atlas",
-  "classificationAuthority": "texture-folder",
+  "classificationAuthority": "prop-catalog",
   "sceneSize": [
     777,
     1254
   ],
   "layoutRevision": "saved-prefab",
-  "sourcePSDIsHistorical": true
+  "sourcePSDIsHistorical": true,
+  "assetCatalog": "configs/assets/prop-catalog.json"
 }

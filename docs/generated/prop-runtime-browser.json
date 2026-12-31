@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "level": 1,
+      "props": 35,
+      "backgrounds": 1,
+      "sprites": 36,
+      "broken": []
+    },
+    {
+      "level": 2,
+      "props": 63,
+      "backgrounds": 1,
+      "sprites": 64,
+      "broken": []
+    },
+    {
+      "level": 3,
+      "props": 110,
+      "backgrounds": 1,
+      "sprites": 111,
+      "broken": []
+    },
+    {
+      "level": 4,
+      "props": 172,
+      "backgrounds": 1,
+      "sprites": 173,
+      "broken": []
+    },
+    {
+      "level": 6,
+      "props": 104,
+      "backgrounds": 1,
+      "sprites": 105,
+      "broken": []
+    }
+  ],
+  "retiredFifthLevelAbsent": true,
+  "bytedanceSubpackages": [
+    "level-maternity",
+    "MainUI",
+    "level-config",
+    "level-kitchen",
+    "level-livestream",
+    "level-restaurant",
+    "level-warehouse",
+    "ui-gameplay"
+  ],
+  "errors": []
+}

@@ -45,7 +45,7 @@ export class UiView {
     }
     protected replace(original: string, name: string, value: string, box: number[], size = 30, color = '#233344', authored=true): Label {
         const existing=find(this.root,original)?.getComponent(Label);
-        if(authored&&existing){existing.node.active=true;existing.string=value;if(!existing.font)UiTypography.apply(existing);return existing;}
+        if(authored&&existing){existing.node.active=true;existing.string=value;if(!existing.font&&!existing.useSystemFont)UiTypography.apply(existing);return existing;}
         this.hide(original); return label(this.root.getChildByName('WindowVisual')||this.root, 'Data_' + name, value, box, size, color);
     }
     protected grayscale(n: Node, enabled: boolean): void { all(n, child => !!child.getComponent(Sprite)).forEach(child => child.getComponent(Sprite)!.grayscale = enabled); }

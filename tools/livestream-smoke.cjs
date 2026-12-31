@@ -1,9 +1,11 @@
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
 const {chromium}=require(process.env.UI_PLAYWRIGHT_PATH||'playwright');
-const root=path.resolve(__dirname,'..'),build=path.join(root,'build/web-mobile'),out=path.join(root,'docs/generated/livestream-browser');fs.mkdirSync(out,{recursive:true});
+const pickMode=process.env.LIVESTREAM_PICK_MODE||'hint',pickSeed=Number(process.env.LIVESTREAM_PICK_SEED||1);assert(['hint','random','left','right','top'].includes(pickMode));
+const root=path.resolve(__dirname,'..'),build=path.join(root,'build/web-mobile'),out=path.join(root,'docs/generated',pickMode==='hint'?'livestream-browser':'livestream-browser-'+pickMode);fs.mkdirSync(out,{recursive:true});
 const ts=require(process.env.TYPESCRIPT_PATH||'D:/CocosCreator/v3.8.8/resources/app.asar.unpacked/node_modules/typescript');
 require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2018,module:ts.ModuleKind.CommonJS}}).outputText,f);
 const {CollectionModel}=require('../assets/scripts/core/CollectionModel.ts');
+const expectedBoard=require('./lib/collection-prefab-layout.cjs').definitions(JSON.parse(fs.readFileSync(path.join(root,'assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab'),'utf8')),require('../configs/levels/chapters/chapter-03.json').items);
 const expectedItems=require('../configs/levels/chapters/chapter-03.json').items.length;
 const sourceSize=require('../docs/generated/livestream-import.json').designSize;
 const artSource=require('../docs/generated/livestream-import.json');
@@ -27,11 +29,15 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   await page.goto(`http://127.0.0.1:${server.address().port}/`,{waitUntil:'networkidle'});await ready('home');await click(375,1375);await ready('gameplay');
   assert.equal((await state()).assembly.scenePrefab,'prefabs/chapters/Level003');await shot('01-intro');await drain();
   let game=(await state()).gameplay;const initialScale=game.viewport.scale;assert(initialScale>0);assert(Math.abs(game.boardToUi.scaleX-initialScale)<1e-6);assert(Math.abs(game.boardToUi.scaleY-initialScale)<1e-6);if(presentation==='native-pan')assert.equal(initialScale,1);assert.equal(game.board.length,expectedItems);await shot('02-native-center');
+  for(const actual of game.board){const expected=expectedBoard.find(i=>i.id===actual.id);assert(expected);assert.equal(actual.kind,expected.kind);assert.equal(actual.order,expected.order);assert(Math.abs(actual.x-expected.x)<.01&&Math.abs(actual.y-expected.y)<.01,'authored center '+actual.id);assert.equal(actual.hitPolygons.length,expected.hitPolygons.length);actual.hitPolygons.forEach((poly,i)=>poly.forEach((p,j)=>assert(Math.abs(p.x-expected.hitPolygons[i][j].x)<.01&&Math.abs(p.y-expected.hitPolygons[i][j].y)<.01,'authored contour '+actual.id)));}
   await drag(375,700,220,50);game=(await state()).gameplay;assert(game.viewport.position.x>150,'native viewport pans');assert.equal(game.steps,0,'drag never picks an item');await shot('03-native-pan');
   game=(await state()).gameplay;
   const model=new CollectionModel(game.board,game.orderDefinitions);let undone=false,peakTray=0,miscScreenshot=false;
+  const planned=pickMode==='hint'?null:require('./lib/collection-order-difficulty.cjs').evaluator(game.board).run(game.orderDefinitions,pickMode,pickSeed,true).steps;
   while(model.status==='playing'){
-   const target=model.hint();assert(target);await menuAction('hint');await page.waitForTimeout(60);game=(await state()).gameplay;
+   const target=planned?model.get(planned[model.steps].id):model.hint();assert(target);
+   if(pickMode==='hint')await menuAction('hint');else await page.evaluate(async id=>{const cc=await globalThis.System.import('cc'),session=cc.director.getScene().getComponentInChildren(cc.js.getClassByName('GameplaySession'));session.sceneView.showHint(id);},target.id);
+   await page.waitForTimeout(60);game=(await state()).gameplay;
    if(target.kind==='misc'&&!miscScreenshot){miscScreenshot=true;await shot('06-misc-collection');}
    const map=game.boardToUi;const pixel=p=>({x:(Math.round((map.offsetX+p.x*map.scaleX)/2)*2-map.offsetX)/map.scaleX,y:(Math.round((map.offsetY+p.y*map.scaleY)/2)*2-map.offsetY)/map.scaleY});
    const safe=p=>[[0,0],[.4,0],[-.4,0],[0,.4],[0,-.4]].every(([dx,dy])=>model.pick({x:p.x+dx,y:p.y+dy})?.id===target.id);
@@ -43,6 +49,6 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    if((await state()).gameplay.dialogue)await drain();
   }
   assert.equal(model.status,'won');assert.equal(model.remaining,0);assert.equal(model.steps,expectedItems);await ready('gameplay','success');await shot('05-cleared');assert.equal((await state()).save.unlockedLevel,Math.min(4,lastPlayableLevel));assert.equal(errors.length,0,errors.join('\n'));
-  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,sourceMode:artSource.sourceMode,sourceSHA256:artSource.sourceSHA256,sceneScale:initialScale,scenePresentation:presentation,sourceSize,collectibleInstances:expectedItems,pickups:model.steps,remaining:model.remaining,peakTray,miscCollectibles:model.items.filter(i=>i.kind==='misc').length,dragSuppressesPick:true,hintRevealsOffscreenTarget:true,undo:true,lastPlayableLevel,errors},null,2));console.log('PASS livestream: '+model.steps+' items fully cleared, pan and undo; active levels through '+lastPlayableLevel+'; peak tray '+peakTray+'/7.');
- }catch(e){await shot('FAILED');throw e;}finally{await browser.close();server.close();}
+  fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:true,pickMode,pickSeed,sourceMode:artSource.sourceMode,sceneScale:initialScale,scenePresentation:presentation,sourceSize,collectibleInstances:expectedItems,categories:Object.keys(require('../assets/bundles/LevelPart/level-livestream/configs/scene-items.json').stock).length,orders:game.orderDefinitions.length,pickups:model.steps,remaining:model.remaining,peakTray,authoredPositionsAndContoursMatch:true,dragSuppressesPick:true,hintRevealsOffscreenTarget:true,undo:true,firstClearUnlock:Math.min(4,lastPlayableLevel),lastPlayableLevel,errors},null,2));console.log('PASS livestream ('+pickMode+'): '+model.steps+' items fully cleared, pan and undo; peak tray '+peakTray+'/7.');
+ }catch(e){try{await shot('FAILED');}catch{}let failedState;try{failedState=await state();}catch{}fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({passed:false,error:e.message,errors,state:failedState},null,2));throw e;}finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

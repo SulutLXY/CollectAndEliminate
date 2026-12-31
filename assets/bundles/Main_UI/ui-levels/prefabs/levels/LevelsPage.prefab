@@ -639,9 +639,10 @@
     "_enableWrapText": false,
     "_isSystemFontUsed": false,
     "_font": {
-      "__uuid__": "c84e1ab9-99eb-5a91-8ff4-b32eccd0408b",
+      "__uuid__": "93f6ceeb-dac5-43dd-8903-178d05cba46a",
       "__expectedType__": "cc.Font"
-    }
+    },
+    "_isBold": true
   },
   {
     "__type__": "cc.Node",
@@ -1614,7 +1615,7 @@
     "_string": "第1关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -1626,11 +1627,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -2065,7 +2063,7 @@
     "_string": "第2关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -2077,11 +2075,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -2516,7 +2511,7 @@
     "_string": "第3关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -2528,11 +2523,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -2967,7 +2959,7 @@
     "_string": "第4关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -2979,11 +2971,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -3418,7 +3407,7 @@
     "_string": "第5关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -3430,11 +3419,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -3869,7 +3855,7 @@
     "_string": "第6关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -3881,11 +3867,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -4320,7 +4303,7 @@
     "_string": "第7关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -4332,11 +4315,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -4771,7 +4751,7 @@
     "_string": "第8关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -4783,11 +4763,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -5222,7 +5199,7 @@
     "_string": "第9关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -5234,11 +5211,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -5673,7 +5647,7 @@
     "_string": "第10关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -5685,11 +5659,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -6124,7 +6095,7 @@
     "_string": "第11关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -6136,11 +6107,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",
@@ -6575,7 +6543,7 @@
     "_string": "第12关",
     "_fontSize": 29,
     "_lineHeight": 34.8,
-    "_fontFamily": "Microsoft YaHei",
+    "_fontFamily": "sans-serif",
     "_color": {
       "__type__": "cc.Color",
       "r": 240,
@@ -6587,11 +6555,8 @@
     "_verticalAlign": 1,
     "_overflow": 2,
     "_enableWrapText": false,
-    "_isSystemFontUsed": false,
-    "_font": {
-      "__uuid__": "4f926bda-d33a-5f1d-98fe-6b68736912e3",
-      "__expectedType__": "cc.Font"
-    }
+    "_isSystemFontUsed": true,
+    "_font": null
   },
   {
     "__type__": "cc.Node",

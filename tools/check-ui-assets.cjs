@@ -9,11 +9,12 @@ for(const p of paths.filter(p=>p.endsWith('.meta'))){const m=JSON.parse(fs.readF
 const bundleRoot=path.join(root,'assets','bundles');
 const bundles=[...enabled.keys()];
 const requiredBundles=['MainUI','ui-gameplay','level-config'];
-for(const retired of ['level-dorm','level-tomb','level-stories'])assert(!bundles.includes(retired),'retired bundle recreated: '+retired);
+for(const retired of ['level-dorm','level-tomb','level-stories','level-car'])assert(!bundles.includes(retired),'retired bundle recreated: '+retired);
 assert(requiredBundles.every(b=>bundles.includes(b)),'missing required UI/gameplay bundle');
 assert(!bundles.includes('ui-fonts')&&!bundles.includes('characters'),'shared modules now belong to MainUI');
 assert(enabled.get('MainUI').settings.priority>enabled.get('ui-gameplay').settings.priority,'shared UI assets must remain in the boot-loaded MainUI bundle');
-for(const name of ['RelicUISans-Regular','RelicUISerif-ExtraBold'])assert(fs.existsSync(path.join(enabled.get('MainUI').dir,'ui-fonts',name+'.ttf')),'missing dynamic font '+name);
+assert(fs.existsSync(path.join(enabled.get('MainUI').dir,'ui-fonts/noto-serif-sc.ttf')),'missing subset Noto font');
+for(const name of ['RelicUISans-Regular','RelicUISerif-ExtraBold'])assert(!fs.existsSync(path.join(enabled.get('MainUI').dir,'ui-fonts',name+'.ttf')),'retired embedded font restored: '+name);
 let count=0;
 for(const bundle of bundles){
  const dir=enabled.get(bundle).dir,m=JSON.parse(fs.readFileSync(dir+'.meta','utf8'));
@@ -29,11 +30,12 @@ for(const bundle of bundles){
      const id=obj._spriteFrame.__uuid__,target=uuids.get(id)||builtin.get(id);assert(target,`missing sprite ${id}`);
      const targetBundle=[...enabled.values()].find(b=>target.startsWith(b.dir+path.sep))?.name;
      const sharedCharacter=target.startsWith(path.join(enabled.get('MainUI').dir,'characters')+path.sep);
-     assert(builtin.has(id)||target.startsWith(dir+path.sep)||targetBundle?.startsWith('shared-')||sharedCharacter,`illegal cross-feature dependency: ${p} -> ${target}`);
+     const sharedProp=bundle.startsWith('level-')&&locations.propCatalog().some(a=>!a.retired&&a.spriteFrame===id&&target===path.join(root,a.file));
+     assert(builtin.has(id)||target.startsWith(dir+path.sep)||targetBundle?.startsWith('shared-')||sharedCharacter||sharedProp,`illegal cross-feature dependency: ${p} -> ${target}`);
     }
    }
    for(const match of JSON.stringify(data).matchAll(/"__id__":(\d+)/g))assert(Number(match[1])<data.length,`invalid internal id in ${p}`);
-   for(const obj of data.filter(o=>o.__type__==='cc.Label')){assert(obj._font&&uuids.has(obj._font.__uuid__),'UI text must use an embedded project font: '+p);assert.equal(obj._isSystemFontUsed,false);}
+   for(const obj of data.filter(o=>o.__type__==='cc.Label')){if(obj._font){assert(uuids.has(obj._font.__uuid__),'missing embedded font: '+p);assert.equal(obj._isSystemFontUsed,false);}else assert.equal(obj._isSystemFontUsed,true,'body text must use the system font: '+p);}
   }
  }
 }
@@ -89,7 +91,10 @@ for(const level of registry.levels){
   const bindings=scene.filter(n=>n.role==='item'),ids=bindings.map(b=>b.id);assert.equal(new Set(ids).size,ids.length,'duplicate chapter instance IDs');
   assert.equal(ids.length,data.items.length,'chapter/config item count mismatch');
   for(const item of data.items){const binding=bindings.find(b=>b.id===item.id);assert(binding&&binding.assetKey===item.assetKey,'missing or mismatched chapter binding');assert(!['x','y','box','order'].some(k=>k in item),'placement must be authored only in the chapter prefab');}
-  if(level.id==='chapter-01'){
+  if(locations.propCatalog().length){
+   const rows=new Map(locations.propCatalog().filter(a=>!a.retired).map(a=>[a.spriteFrame,a]));
+   for(const item of data.items){const binding=bindings.find(b=>b.id===item.id),node=scene[binding.node.__id__],sprite=node._components.map(c=>scene[c.__id__]).find(c=>c.__type__==='cc.Sprite'),row=rows.get(sprite._spriteFrame.__uuid__);assert(row&&row.collectionKinds.includes(item.kind),'prop catalog/gameplay classification mismatch: '+item.id);assert.equal(path.basename(path.dirname(uuids.get(sprite._spriteFrame.__uuid__))),row.type,'prop catalog/folder mismatch: '+item.id);}
+  }else if(level.id==='chapter-01'){
    const policy=JSON.parse(fs.readFileSync(path.join(root,'configs/levels/warehouse-collection.json'),'utf8'));
    if(policy.classificationAuthority==='texture-folder')for(const item of data.items){
     const binding=bindings.find(b=>b.id===item.id),node=scene[binding.node.__id__];

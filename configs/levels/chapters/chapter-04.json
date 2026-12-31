@@ -4,7 +4,7 @@
   "items": [
     {
       "id": "level004-003",
-      "assetKey": "props/paper/complete-v1/003_窗台左侧绿色书叠",
+      "assetKey": "props/book/book_fc6f55f7a06f",
       "kind": "paper",
       "name": "窗台左侧绿色书叠",
       "shape": [
@@ -82,7 +82,7 @@
     },
     {
       "id": "level004-005",
-      "assetKey": "props/decor/complete-v1/005_窗台左侧藤条香薰",
+      "assetKey": "props/fragrance/fragrance_3caac59a9fe4",
       "kind": "decor",
       "name": "窗台左侧藤条香薰",
       "shape": [
@@ -338,7 +338,7 @@
     },
     {
       "id": "level004-006",
-      "assetKey": "props/kitchen/complete-v1/006_窗台小白圆罐",
+      "assetKey": "props/storage/storage_3585b5dfc1ba",
       "kind": "kitchen",
       "name": "窗台小白圆罐",
       "shape": [
@@ -398,7 +398,7 @@
     },
     {
       "id": "level004-007",
-      "assetKey": "props/decor/complete-v1/007_窗台地球仪含支架",
+      "assetKey": "props/ornament/ornament_3bec2d9d18e2",
       "kind": "decor",
       "name": "窗台地球仪含支架",
       "shape": [
@@ -566,7 +566,7 @@
     },
     {
       "id": "level004-008",
-      "assetKey": "props/tool/complete-v1/008_窗台复古相机",
+      "assetKey": "props/electronics/electronics_071eb7314d8f",
       "kind": "tool",
       "name": "窗台复古相机",
       "shape": [
@@ -686,7 +686,7 @@
     },
     {
       "id": "level004-009",
-      "assetKey": "props/decor/complete-v1/009_窗台木质沙漏",
+      "assetKey": "props/ornament/ornament_46ce16d8be28",
       "kind": "decor",
       "name": "窗台木质沙漏",
       "shape": [
@@ -750,7 +750,7 @@
     },
     {
       "id": "level004-010",
-      "assetKey": "props/food/complete-v1/010_窗台饼干玻璃罐",
+      "assetKey": "props/food/food_c8494bc7e66e",
       "kind": "food",
       "name": "窗台饼干玻璃罐",
       "shape": [
@@ -824,7 +824,7 @@
     },
     {
       "id": "level004-011",
-      "assetKey": "props/package/complete-v1/011_窗台棕色长方铁盒",
+      "assetKey": "props/storage/storage_83d72c6e805e",
       "kind": "package",
       "name": "窗台棕色长方铁盒",
       "shape": [
@@ -906,7 +906,7 @@
     },
     {
       "id": "level004-012",
-      "assetKey": "props/decor/complete-v1/012_窗台小杯垫三件组",
+      "assetKey": "props/mat/mat_02d11d644ca6",
       "kind": "decor",
       "name": "窗台小杯垫三件组",
       "shape": [
@@ -938,7 +938,7 @@
     },
     {
       "id": "level004-013",
-      "assetKey": "props/decor/ortho30-v2/013_窗台右侧小圆碟",
+      "assetKey": "props/tableware/tableware_35c3cc9f7aeb",
       "kind": "decor",
       "name": "窗台右侧小圆碟",
       "shape": [
@@ -984,7 +984,7 @@
     },
     {
       "id": "level004-016",
-      "assetKey": "props/decor/complete-v1/016_窗台右侧垂吊绿植",
+      "assetKey": "props/plant/plant_38462637bd40",
       "kind": "decor",
       "name": "窗台右侧垂吊绿植",
       "shape": [
@@ -1470,7 +1470,7 @@
     },
     {
       "id": "level004-017",
-      "assetKey": "props/decor/complete-v1/017_窗台山水画相框",
+      "assetKey": "props/photo_frame/photo_frame_3055bea42914",
       "kind": "decor",
       "name": "窗台山水画相框",
       "shape": [
@@ -1620,7 +1620,7 @@
     },
     {
       "id": "level004-018",
-      "assetKey": "props/decor/complete-v1/018_窗台右侧藤条香薰",
+      "assetKey": "props/fragrance/fragrance_e281ca7ed4a0",
       "kind": "decor",
       "name": "窗台右侧藤条香薰",
       "shape": [
@@ -1826,7 +1826,7 @@
     },
     {
       "id": "level004-019",
-      "assetKey": "props/package/complete-v1/019_后排牛皮纸购物袋",
+      "assetKey": "props/paper_bag/paper_bag_7813e53c28bf",
       "kind": "package",
       "name": "后排牛皮纸购物袋",
       "shape": [
@@ -1950,7 +1950,7 @@
     },
     {
       "id": "level004-020",
-      "assetKey": "props/package/complete-v1/020_后排灰色布袋含红盒",
+      "assetKey": "props/cloth_bag/cloth_bag_2dfb5e8df555",
       "kind": "package",
       "name": "后排灰色布袋含红盒",
       "shape": [
@@ -2108,7 +2108,7 @@
     },
     {
       "id": "level004-021",
-      "assetKey": "props/package/complete-v1/021_后排红色小收纳盒",
+      "assetKey": "props/storage/storage_354850069505",
       "kind": "package",
       "name": "后排红色小收纳盒",
       "shape": [
@@ -2172,7 +2172,7 @@
     },
     {
       "id": "level004-022",
-      "assetKey": "props/food/complete-v1/022_木箱蔬菜组合",
+      "assetKey": "props/food/food_4908cb36f9ea",
       "kind": "food",
       "name": "木箱蔬菜组合",
       "shape": [
@@ -2416,7 +2416,7 @@
     },
     {
       "id": "level004-023",
-      "assetKey": "props/food/complete-v1/023_后排网袋土豆",
+      "assetKey": "props/food/food_da941d90eeb1",
       "kind": "food",
       "name": "后排网袋土豆",
       "shape": [
@@ -2548,7 +2548,7 @@
     },
     {
       "id": "level004-025",
-      "assetKey": "props/package/complete-v1/025_后排粉色封口箱",
+      "assetKey": "props/carton/carton_9ce377fe810c",
       "kind": "package",
       "name": "后排粉色封口箱",
       "shape": [
@@ -2638,7 +2638,7 @@
     },
     {
       "id": "level004-027",
-      "assetKey": "props/kitchen/complete-v1/027_后排机械厨房秤含碗",
+      "assetKey": "props/cookware/cookware_cea0c2a14f91",
       "kind": "kitchen",
       "name": "后排机械厨房秤含碗",
       "shape": [
@@ -2790,7 +2790,7 @@
     },
     {
       "id": "level004-028",
-      "assetKey": "props/kitchen/complete-v1/028_后排不锈钢漏盆",
+      "assetKey": "props/cookware/cookware_d3792fe04df3",
       "kind": "kitchen",
       "name": "后排不锈钢漏盆",
       "shape": [
@@ -2908,7 +2908,7 @@
     },
     {
       "id": "level004-029",
-      "assetKey": "props/food/complete-v1/029_后排绿色油瓶",
+      "assetKey": "props/condiment/condiment_d07c74706cf3",
       "kind": "food",
       "name": "后排绿色油瓶",
       "shape": [
@@ -2958,7 +2958,7 @@
     },
     {
       "id": "level004-030",
-      "assetKey": "props/food/complete-v1/030_后排琥珀色调味瓶",
+      "assetKey": "props/condiment/condiment_fc790165ab40",
       "kind": "food",
       "name": "后排琥珀色调味瓶",
       "shape": [
@@ -3022,7 +3022,7 @@
     },
     {
       "id": "level004-031",
-      "assetKey": "props/food/complete-v1/031_后排长黄色食用油瓶",
+      "assetKey": "props/condiment/condiment_e14415b6107a",
       "kind": "food",
       "name": "后排长黄色食用油瓶",
       "shape": [
@@ -3110,7 +3110,7 @@
     },
     {
       "id": "level004-032",
-      "assetKey": "props/package/complete-v1/032_后排小提篮",
+      "assetKey": "props/basket/basket_963ee2d123ae",
       "kind": "package",
       "name": "后排小提篮",
       "shape": [
@@ -3198,7 +3198,7 @@
     },
     {
       "id": "level004-033",
-      "assetKey": "props/kitchen/complete-v1/033_后排米色带盖圆罐",
+      "assetKey": "props/storage/storage_1e9ff3cbb850",
       "kind": "kitchen",
       "name": "后排米色带盖圆罐",
       "shape": [
@@ -3270,7 +3270,7 @@
     },
     {
       "id": "level004-034",
-      "assetKey": "props/textile/complete-v1/034_后排地面小白布",
+      "assetKey": "props/cloth/cloth_3a392709a0a7",
       "kind": "textile",
       "name": "后排地面小白布",
       "shape": [
@@ -3350,7 +3350,7 @@
     },
     {
       "id": "level004-035",
-      "assetKey": "props/decor/complete-v1/035_水槽上方吊盆绿植",
+      "assetKey": "props/plant/plant_11ba5c314891",
       "kind": "decor",
       "name": "水槽上方吊盆绿植",
       "shape": [
@@ -3812,7 +3812,7 @@
     },
     {
       "id": "level004-036",
-      "assetKey": "props/kitchen/complete-v1/036_吊盆小花盆",
+      "assetKey": "props/plant/plant_30ede10eaa62",
       "kind": "kitchen",
       "name": "吊盆小花盆",
       "shape": [
@@ -3870,7 +3870,7 @@
     },
     {
       "id": "level004-037",
-      "assetKey": "props/food/complete-v1/037_水槽旁洗洁精压泵瓶",
+      "assetKey": "props/cleaning/cleaning_add5893395cc",
       "kind": "food",
       "name": "水槽旁洗洁精压泵瓶",
       "shape": [
@@ -3952,7 +3952,7 @@
     },
     {
       "id": "level004-038",
-      "assetKey": "props/food/complete-v1/038_水槽旁金色圆罐",
+      "assetKey": "props/storage/storage_f4a005df18f7",
       "kind": "food",
       "name": "水槽旁金色圆罐",
       "shape": [
@@ -4018,7 +4018,7 @@
     },
     {
       "id": "level004-040",
-      "assetKey": "props/kitchen/complete-v1/040_水槽边茶碗碟组合",
+      "assetKey": "props/tea/tea_8e4ea5e3814c",
       "kind": "kitchen",
       "name": "水槽边茶碗碟组合",
       "shape": [
@@ -4124,7 +4124,7 @@
     },
     {
       "id": "level004-041",
-      "assetKey": "props/kitchen/complete-v1/041_水槽边肥皂碟",
+      "assetKey": "props/cleaning/cleaning_733bd73b93ba",
       "kind": "kitchen",
       "name": "水槽边肥皂碟",
       "shape": [
@@ -4174,7 +4174,7 @@
     },
     {
       "id": "level004-042",
-      "assetKey": "props/textile/complete-v1/042_水槽边粉格擦手巾",
+      "assetKey": "props/towel/towel_a78f4cb75ee8",
       "kind": "textile",
       "name": "水槽边粉格擦手巾",
       "shape": [
@@ -4298,7 +4298,7 @@
     },
     {
       "id": "level004-043",
-      "assetKey": "props/kitchen/complete-v1/043_水槽旁长托盘",
+      "assetKey": "props/tableware/tableware_72460597d9c5",
       "kind": "kitchen",
       "name": "水槽旁长托盘",
       "shape": [
@@ -4352,7 +4352,7 @@
     },
     {
       "id": "level004-044",
-      "assetKey": "props/kitchen/complete-v1/044_灶台旁金属厨具筒",
+      "assetKey": "props/cookware/cookware_48c5a5b42308",
       "kind": "kitchen",
       "name": "灶台旁金属厨具筒",
       "shape": [
@@ -4516,7 +4516,7 @@
     },
     {
       "id": "level004-045",
-      "assetKey": "props/food/complete-v1/045_灶台左棕色调味罐",
+      "assetKey": "props/condiment/condiment_47153597e170",
       "kind": "food",
       "name": "灶台左棕色调味罐",
       "shape": [
@@ -4578,7 +4578,7 @@
     },
     {
       "id": "level004-046",
-      "assetKey": "props/food/complete-v1/046_灶台中高调味罐",
+      "assetKey": "props/condiment/condiment_e9dae030c088",
       "kind": "food",
       "name": "灶台中高调味罐",
       "shape": [
@@ -4632,7 +4632,7 @@
     },
     {
       "id": "level004-049",
-      "assetKey": "props/textile/complete-v1/049_沙发米色麻花毯",
+      "assetKey": "props/blanket/blanket_5a12a9f9542d",
       "kind": "textile",
       "name": "沙发米色麻花毯",
       "shape": [
@@ -4820,7 +4820,7 @@
     },
     {
       "id": "level004-050",
-      "assetKey": "props/decor/complete-v1/050_沙发米色兔子玩偶",
+      "assetKey": "props/toy/toy_f07e9c0d88fe",
       "kind": "decor",
       "name": "沙发米色兔子玩偶",
       "shape": [
@@ -5010,7 +5010,7 @@
     },
     {
       "id": "level004-051",
-      "assetKey": "props/paper/complete-v1/051_沙发右角棕红叠书",
+      "assetKey": "props/book/book_ed23fe6595ab",
       "kind": "paper",
       "name": "沙发右角棕红叠书",
       "shape": [
@@ -5104,7 +5104,7 @@
     },
     {
       "id": "level004-052",
-      "assetKey": "props/textile/complete-v1/052_沙发右扶手粉格毯",
+      "assetKey": "props/scarf/scarf_550aebc769dc",
       "kind": "textile",
       "name": "沙发右扶手粉格毯",
       "shape": [
@@ -5244,7 +5244,7 @@
     },
     {
       "id": "level004-053",
-      "assetKey": "props/paper/complete-v1/053_沙发右扶手翻开笔记本",
+      "assetKey": "props/book/book_dd1e2448e209",
       "kind": "paper",
       "name": "沙发右扶手翻开笔记本",
       "shape": [
@@ -5322,7 +5322,7 @@
     },
     {
       "id": "level004-054",
-      "assetKey": "props/textile/complete-v1/054_沙发左座粉格毯",
+      "assetKey": "props/scarf/scarf_5c3e8fd48d0a",
       "kind": "textile",
       "name": "沙发左座粉格毯",
       "shape": [
@@ -5466,7 +5466,7 @@
     },
     {
       "id": "level004-055",
-      "assetKey": "props/paper/complete-v1/055_沙发左座红色叠书",
+      "assetKey": "props/book/book_a0333ee98aa7",
       "kind": "paper",
       "name": "沙发左座红色叠书",
       "shape": [
@@ -5560,7 +5560,7 @@
     },
     {
       "id": "level004-056",
-      "assetKey": "props/paper/complete-v1/056_沙发左座摊开植物画册",
+      "assetKey": "props/book/book_01c5423a4212",
       "kind": "paper",
       "name": "沙发左座摊开植物画册",
       "shape": [
@@ -5700,7 +5700,7 @@
     },
     {
       "id": "level004-058",
-      "assetKey": "props/tool/complete-v1/058_沙发米黑色头戴耳机",
+      "assetKey": "props/electronics/electronics_6398e6c95a93",
       "kind": "tool",
       "name": "沙发米黑色头戴耳机",
       "shape": [
@@ -5818,7 +5818,7 @@
     },
     {
       "id": "level004-059",
-      "assetKey": "props/paper/complete-v1/059_沙发座小棕封面书",
+      "assetKey": "props/book/book_0afaec9cef2d",
       "kind": "paper",
       "name": "沙发座小棕封面书",
       "shape": [
@@ -5868,7 +5868,7 @@
     },
     {
       "id": "level004-060",
-      "assetKey": "props/package/complete-v1/060_圆桌下针织篮含毛线",
+      "assetKey": "props/basket/basket_5dc63dabff21",
       "kind": "package",
       "name": "圆桌下针织篮含毛线",
       "shape": [
@@ -6168,7 +6168,7 @@
     },
     {
       "id": "level004-061",
-      "assetKey": "props/package/complete-v1/061_左座下灰色购物纸袋",
+      "assetKey": "props/paper_bag/paper_bag_f92b991d3935",
       "kind": "package",
       "name": "左座下灰色购物纸袋",
       "shape": [
@@ -6282,7 +6282,7 @@
     },
     {
       "id": "level004-063",
-      "assetKey": "props/paper/complete-v1/063_椅下叠书组",
+      "assetKey": "props/book/book_ca8ed472a3c7",
       "kind": "paper",
       "name": "椅下叠书组",
       "shape": [
@@ -6416,7 +6416,7 @@
     },
     {
       "id": "level004-064",
-      "assetKey": "props/textile/complete-v1/064_椅背粉格毛巾",
+      "assetKey": "props/towel/towel_542384b3a916",
       "kind": "textile",
       "name": "椅背粉格毛巾",
       "shape": [
@@ -6606,7 +6606,7 @@
     },
     {
       "id": "level004-065",
-      "assetKey": "props/textile/complete-v1/065_椅座粉格坐垫",
+      "assetKey": "props/mat/mat_780298c7a3dc",
       "kind": "textile",
       "name": "椅座粉格坐垫",
       "shape": [
@@ -6680,7 +6680,7 @@
     },
     {
       "id": "level004-066",
-      "assetKey": "props/package/complete-v1/066_椅背棕色斜挎小包",
+      "assetKey": "props/shoulder_bag/shoulder_bag_46e8567ab9a7",
       "kind": "package",
       "name": "椅背棕色斜挎小包",
       "shape": [
@@ -6944,7 +6944,7 @@
     },
     {
       "id": "level004-067",
-      "assetKey": "props/decor/complete-v1/067_圆桌紫色绣球花瓶",
+      "assetKey": "props/plant/plant_26cb00306e35",
       "kind": "decor",
       "name": "圆桌紫色绣球花瓶",
       "shape": [
@@ -7180,7 +7180,7 @@
     },
     {
       "id": "level004-068",
-      "assetKey": "props/kitchen/complete-v1/068_圆桌花纹小茶壶",
+      "assetKey": "props/tea/tea_55935641653b",
       "kind": "kitchen",
       "name": "圆桌花纹小茶壶",
       "shape": [
@@ -7342,7 +7342,7 @@
     },
     {
       "id": "level004-069",
-      "assetKey": "props/kitchen/complete-v1/069_圆桌蓝花茶杯碟",
+      "assetKey": "props/tea/tea_9725e4e52392",
       "kind": "kitchen",
       "name": "圆桌蓝花茶杯碟",
       "shape": [
@@ -7428,7 +7428,7 @@
     },
     {
       "id": "level004-070",
-      "assetKey": "props/kitchen/complete-v1/070_圆桌右上花纹茶杯",
+      "assetKey": "props/tea/tea_cce66c38f3dc",
       "kind": "kitchen",
       "name": "圆桌右上花纹茶杯",
       "shape": [
@@ -7516,7 +7516,7 @@
     },
     {
       "id": "level004-071",
-      "assetKey": "props/food/complete-v1/071_圆桌草莓蛋糕及碟",
+      "assetKey": "props/food/food_faee00e11354",
       "kind": "food",
       "name": "圆桌草莓蛋糕及碟",
       "shape": [
@@ -7616,7 +7616,7 @@
     },
     {
       "id": "level004-072",
-      "assetKey": "props/food/ortho30-v2/072_圆桌盘中小饼干",
+      "assetKey": "props/food/food_9ea68dbee08d",
       "kind": "food",
       "name": "圆桌盘中小饼干",
       "shape": [
@@ -7682,7 +7682,7 @@
     },
     {
       "id": "level004-073",
-      "assetKey": "props/kitchen/ortho30-v2/073_圆桌吃剩食物小盘",
+      "assetKey": "props/food/food_9d082ffa053e",
       "kind": "kitchen",
       "name": "圆桌吃剩食物小盘",
       "shape": [
@@ -7788,7 +7788,7 @@
     },
     {
       "id": "level004-077",
-      "assetKey": "props/package/complete-v1/077_岛台后棕色长方茶盒",
+      "assetKey": "props/storage/storage_25bdb114a896",
       "kind": "package",
       "name": "岛台后棕色长方茶盒",
       "shape": [
@@ -7848,7 +7848,7 @@
     },
     {
       "id": "level004-078",
-      "assetKey": "props/tool/complete-v1/078_岛台小票打印机",
+      "assetKey": "props/electronics/electronics_2eeac98962e7",
       "kind": "tool",
       "name": "岛台小票打印机",
       "shape": [
@@ -7944,7 +7944,7 @@
     },
     {
       "id": "level004-081",
-      "assetKey": "props/tool/complete-v1/081_黑色收银机含屏幕",
+      "assetKey": "props/electronics/electronics_420df6dd5bcf",
       "kind": "tool",
       "name": "黑色收银机含屏幕",
       "shape": [
@@ -8218,7 +8218,7 @@
     },
     {
       "id": "level004-082",
-      "assetKey": "props/tool/ortho30-v2/082_收银机右小计算器",
+      "assetKey": "props/electronics/electronics_f3448c9694c3",
       "kind": "tool",
       "name": "收银机右小计算器",
       "shape": [
@@ -8320,7 +8320,7 @@
     },
     {
       "id": "level004-083",
-      "assetKey": "props/paper/complete-v1/083_收银机后餐巾纸叠",
+      "assetKey": "props/waste_paper/waste_paper_addb22e325c5",
       "kind": "paper",
       "name": "收银机后餐巾纸叠",
       "shape": [
@@ -8398,7 +8398,7 @@
     },
     {
       "id": "level004-085",
-      "assetKey": "props/kitchen/complete-v1/085_岛台后竹制蒸笼叠",
+      "assetKey": "props/cookware/cookware_cb49c5cdc968",
       "kind": "kitchen",
       "name": "岛台后竹制蒸笼叠",
       "shape": [
@@ -8512,7 +8512,7 @@
     },
     {
       "id": "level004-086",
-      "assetKey": "props/kitchen/ortho30-v2/086_岛台后蒸笼金属托盘",
+      "assetKey": "props/cookware/cookware_7074a2213f73",
       "kind": "kitchen",
       "name": "岛台后蒸笼金属托盘",
       "shape": [
@@ -8610,7 +8610,7 @@
     },
     {
       "id": "level004-087",
-      "assetKey": "props/food/ortho30-v2/087_岛台包子蒸点碗",
+      "assetKey": "props/food/food_b7ec95366502",
       "kind": "food",
       "name": "岛台包子蒸点碗",
       "shape": [
@@ -8744,7 +8744,7 @@
     },
     {
       "id": "level004-088",
-      "assetKey": "props/kitchen/complete-v1/088_岛台搅拌盆含打蛋器",
+      "assetKey": "props/cookware/cookware_9bf34cca9d87",
       "kind": "kitchen",
       "name": "岛台搅拌盆含打蛋器",
       "shape": [
@@ -8872,7 +8872,7 @@
     },
     {
       "id": "level004-089",
-      "assetKey": "props/food/complete-v1/089_岛台黄色短调味瓶",
+      "assetKey": "props/condiment/condiment_6aad5a0ed1b3",
       "kind": "food",
       "name": "岛台黄色短调味瓶",
       "shape": [
@@ -8966,7 +8966,7 @@
     },
     {
       "id": "level004-090",
-      "assetKey": "props/food/complete-v1/090_岛台深色酱油瓶",
+      "assetKey": "props/condiment/condiment_2de32963cd5c",
       "kind": "food",
       "name": "岛台深色酱油瓶",
       "shape": [
@@ -9064,7 +9064,7 @@
     },
     {
       "id": "level004-091",
-      "assetKey": "props/food/complete-v1/091_岛台红色挤酱瓶",
+      "assetKey": "props/condiment/condiment_719db7c8b756",
       "kind": "food",
       "name": "岛台红色挤酱瓶",
       "shape": [
@@ -9136,7 +9136,7 @@
     },
     {
       "id": "level004-092",
-      "assetKey": "props/food/complete-v1/092_岛台白糖玻璃罐",
+      "assetKey": "props/condiment/condiment_bf8457de0314",
       "kind": "food",
       "name": "岛台白糖玻璃罐",
       "shape": [
@@ -9216,7 +9216,7 @@
     },
     {
       "id": "level004-093",
-      "assetKey": "props/food/ortho30-v2/093_岛台敞口鸡蛋盒",
+      "assetKey": "props/food/food_44f5631c4520",
       "kind": "food",
       "name": "岛台敞口鸡蛋盒",
       "shape": [
@@ -9392,7 +9392,7 @@
     },
     {
       "id": "level004-094",
-      "assetKey": "props/kitchen/complete-v1/094_岛台木擀面杖",
+      "assetKey": "props/cookware/cookware_99a6edc207df",
       "kind": "kitchen",
       "name": "岛台木擀面杖",
       "shape": [
@@ -9516,7 +9516,7 @@
     },
     {
       "id": "level004-095",
-      "assetKey": "props/food/ortho30-v2/095_岛台青菜小碟",
+      "assetKey": "props/food/food_59ce7b8b37e9",
       "kind": "food",
       "name": "岛台青菜小碟",
       "shape": [
@@ -9622,7 +9622,7 @@
     },
     {
       "id": "level004-097",
-      "assetKey": "props/food/complete-v1/097_岛台切葱组合",
+      "assetKey": "props/food/food_ce6a2236b966",
       "kind": "food",
       "name": "岛台切葱组合",
       "shape": [
@@ -9828,7 +9828,7 @@
     },
     {
       "id": "level004-098",
-      "assetKey": "props/kitchen/complete-v1/098_岛台银色菜刀",
+      "assetKey": "props/cookware/cookware_a89f4e3d205d",
       "kind": "kitchen",
       "name": "岛台银色菜刀",
       "shape": [
@@ -9880,7 +9880,7 @@
     },
     {
       "id": "level004-099",
-      "assetKey": "props/food/ortho30-v2/099_岛台右侧辣酱碗",
+      "assetKey": "props/condiment/condiment_f11f8e00227f",
       "kind": "food",
       "name": "岛台右侧辣酱碗",
       "shape": [
@@ -9974,7 +9974,7 @@
     },
     {
       "id": "level004-100",
-      "assetKey": "props/paper/ortho30-v2/100_岛台左散落单据",
+      "assetKey": "props/waste_paper/waste_paper_e4e848ae8c3b",
       "kind": "paper",
       "name": "岛台左散落单据",
       "shape": [
@@ -10108,7 +10108,7 @@
     },
     {
       "id": "level004-101",
-      "assetKey": "props/paper/ortho30-v2/101_岛台中间夹板清单",
+      "assetKey": "props/stationery/stationery_aada49b02c92",
       "kind": "paper",
       "name": "岛台中间夹板清单",
       "shape": [
@@ -10228,7 +10228,7 @@
     },
     {
       "id": "level004-104",
-      "assetKey": "props/food/complete-v1/104_岛台红辣椒三根",
+      "assetKey": "props/food/food_ed9cb8329b28",
       "kind": "food",
       "name": "岛台红辣椒三根",
       "shape": [
@@ -10368,7 +10368,7 @@
     },
     {
       "id": "level004-105",
-      "assetKey": "props/paper/ortho30-v2/105_岛台前叠放菜谱本",
+      "assetKey": "props/book/book_d2ab319bb46d",
       "kind": "paper",
       "name": "岛台前叠放菜谱本",
       "shape": [
@@ -10516,7 +10516,7 @@
     },
     {
       "id": "level004-107",
-      "assetKey": "props/kitchen/complete-v1/107_岛台前长木擀面杖",
+      "assetKey": "props/cookware/cookware_e3b23a400f1b",
       "kind": "kitchen",
       "name": "岛台前长木擀面杖",
       "shape": [
@@ -10634,7 +10634,7 @@
     },
     {
       "id": "level004-108",
-      "assetKey": "props/paper/complete-v1/108_岛台凳上书本组合",
+      "assetKey": "props/book/book_e831ea9d3beb",
       "kind": "paper",
       "name": "岛台凳上书本组合",
       "shape": [
@@ -10732,7 +10732,7 @@
     },
     {
       "id": "level004-109",
-      "assetKey": "props/package/complete-v1/109_左后奶白封口纸箱",
+      "assetKey": "props/carton/carton_3bfe7ba0ee58",
       "kind": "package",
       "name": "左后奶白封口纸箱",
       "shape": [
@@ -10830,7 +10830,7 @@
     },
     {
       "id": "level004-110",
-      "assetKey": "props/food/complete-v1/110_左后小红食品盒",
+      "assetKey": "props/food/food_5bd0e8147e44",
       "kind": "food",
       "name": "左后小红食品盒",
       "shape": [
@@ -10876,7 +10876,7 @@
     },
     {
       "id": "level004-113",
-      "assetKey": "props/kitchen/complete-v1/113_左后有提手金属罐",
+      "assetKey": "props/storage/storage_83caaa6c565c",
       "kind": "kitchen",
       "name": "左后有提手金属罐",
       "shape": [
@@ -10970,7 +10970,7 @@
     },
     {
       "id": "level004-114",
-      "assetKey": "props/food/complete-v1/114_左后深色圆食品罐",
+      "assetKey": "props/food/food_baec315c60cc",
       "kind": "food",
       "name": "左后深色圆食品罐",
       "shape": [
@@ -11042,7 +11042,7 @@
     },
     {
       "id": "level004-115",
-      "assetKey": "props/food/complete-v1/115_左后白色方形调味罐",
+      "assetKey": "props/condiment/condiment_e5e9e72c0dfa",
       "kind": "food",
       "name": "左后白色方形调味罐",
       "shape": [
@@ -11094,7 +11094,7 @@
     },
     {
       "id": "level004-118",
-      "assetKey": "props/kitchen/complete-v1/118_纸箱上不锈钢夹两件组",
+      "assetKey": "props/cookware/cookware_e49eb51d6a87",
       "kind": "kitchen",
       "name": "纸箱上不锈钢夹两件组",
       "shape": [
@@ -11210,7 +11210,7 @@
     },
     {
       "id": "level004-119",
-      "assetKey": "props/package/complete-v1/119_左前大封口纸箱",
+      "assetKey": "props/carton/carton_69d1ad987cb3",
       "kind": "package",
       "name": "左前大封口纸箱",
       "shape": [
@@ -11284,7 +11284,7 @@
     },
     {
       "id": "level004-120",
-      "assetKey": "props/kitchen/ortho30-v2/120_黑色平底锅含手柄",
+      "assetKey": "props/cookware/cookware_2792c8e1c84e",
       "kind": "kitchen",
       "name": "黑色平底锅含手柄",
       "shape": [
@@ -11444,7 +11444,7 @@
     },
     {
       "id": "level004-121",
-      "assetKey": "props/textile/complete-v1/121_纸箱上粉格擦手巾",
+      "assetKey": "props/towel/towel_bcde18b084fc",
       "kind": "textile",
       "name": "纸箱上粉格擦手巾",
       "shape": [
@@ -11606,7 +11606,7 @@
     },
     {
       "id": "level004-122",
-      "assetKey": "props/food/complete-v1/122_左前红盖花纹食品罐",
+      "assetKey": "props/food/food_b7f8700523aa",
       "kind": "food",
       "name": "左前红盖花纹食品罐",
       "shape": [
@@ -11722,7 +11722,7 @@
     },
     {
       "id": "level004-123",
-      "assetKey": "props/kitchen/ortho30-v2/123_左前小红碗",
+      "assetKey": "props/tableware/tableware_39f97cade8dd",
       "kind": "kitchen",
       "name": "左前小红碗",
       "shape": [
@@ -11806,7 +11806,7 @@
     },
     {
       "id": "level004-124",
-      "assetKey": "props/kitchen/complete-v1/124_左前托盘含两只调味罐",
+      "assetKey": "props/condiment/condiment_6f3c0c8174ee",
       "kind": "kitchen",
       "name": "左前托盘含两只调味罐",
       "shape": [
@@ -11892,7 +11892,7 @@
     },
     {
       "id": "level004-125",
-      "assetKey": "props/kitchen/complete-v1/125_左前大烤盘含双盖锅",
+      "assetKey": "props/cookware/cookware_9ffd23441a10",
       "kind": "kitchen",
       "name": "左前大烤盘含双盖锅",
       "shape": [
@@ -12056,7 +12056,7 @@
     },
     {
       "id": "level004-126",
-      "assetKey": "props/kitchen/complete-v1/126_左前圆盖浅锅",
+      "assetKey": "props/cookware/cookware_828e7a3064e3",
       "kind": "kitchen",
       "name": "左前圆盖浅锅",
       "shape": [
@@ -12166,7 +12166,7 @@
     },
     {
       "id": "level004-127",
-      "assetKey": "props/kitchen/complete-v1/127_左前小圆盖饭盒",
+      "assetKey": "props/meal_box/meal_box_8cf0bca87712",
       "kind": "kitchen",
       "name": "左前小圆盖饭盒",
       "shape": [
@@ -12280,7 +12280,7 @@
     },
     {
       "id": "level004-128",
-      "assetKey": "props/kitchen/complete-v1/128_托盘右侧蓝花茶杯碟",
+      "assetKey": "props/tea/tea_fe0ed10be4f9",
       "kind": "kitchen",
       "name": "托盘右侧蓝花茶杯碟",
       "shape": [
@@ -12398,7 +12398,7 @@
     },
     {
       "id": "level004-130",
-      "assetKey": "props/food/complete-v1/130_中后透明饭盒",
+      "assetKey": "props/meal_box/meal_box_eb017abb7c16",
       "kind": "food",
       "name": "中后透明饭盒",
       "shape": [
@@ -12536,7 +12536,7 @@
     },
     {
       "id": "level004-131",
-      "assetKey": "props/kitchen/complete-v1/131_地面长金属锅铲",
+      "assetKey": "props/cookware/cookware_cbb91c6499fa",
       "kind": "kitchen",
       "name": "地面长金属锅铲",
       "shape": [
@@ -12602,7 +12602,7 @@
     },
     {
       "id": "level004-132",
-      "assetKey": "props/food/complete-v1/132_地面青葱两根组合",
+      "assetKey": "props/food/food_4c9fffec15df",
       "kind": "food",
       "name": "地面青葱两根组合",
       "shape": [
@@ -12778,7 +12778,7 @@
     },
     {
       "id": "level004-133",
-      "assetKey": "props/kitchen/ortho30-v2/133_中左漏盆与金属滤网",
+      "assetKey": "props/cookware/cookware_7e4780365705",
       "kind": "kitchen",
       "name": "中左漏盆与金属滤网",
       "shape": [
@@ -13010,7 +13010,7 @@
     },
     {
       "id": "level004-134",
-      "assetKey": "props/food/complete-v1/134_中地棕色圆玻璃罐",
+      "assetKey": "props/storage/storage_ff68649e3fcf",
       "kind": "food",
       "name": "中地棕色圆玻璃罐",
       "shape": [
@@ -13096,7 +13096,7 @@
     },
     {
       "id": "level004-135",
-      "assetKey": "props/food/complete-v1/135_中地外卖纸盒含面条筷子",
+      "assetKey": "props/food/food_3b625b4caae7",
       "kind": "food",
       "name": "中地外卖纸盒含面条筷子",
       "shape": [
@@ -13344,7 +13344,7 @@
     },
     {
       "id": "level004-136",
-      "assetKey": "props/food/complete-v1/136_岛台凳后棕色玻璃罐",
+      "assetKey": "props/storage/storage_27f41070e43e",
       "kind": "food",
       "name": "岛台凳后棕色玻璃罐",
       "shape": [
@@ -13406,7 +13406,7 @@
     },
     {
       "id": "level004-137",
-      "assetKey": "props/kitchen/complete-v1/137_岛台凳后金属调味筒",
+      "assetKey": "props/condiment/condiment_66137b02dd16",
       "kind": "kitchen",
       "name": "岛台凳后金属调味筒",
       "shape": [
@@ -13480,7 +13480,7 @@
     },
     {
       "id": "level004-139",
-      "assetKey": "props/kitchen/ortho30-v2/139_地面酱汁碗含小勺",
+      "assetKey": "props/cookware/cookware_781895885768",
       "kind": "kitchen",
       "name": "地面酱汁碗含小勺",
       "shape": [
@@ -13606,7 +13606,7 @@
     },
     {
       "id": "level004-140",
-      "assetKey": "props/package/complete-v1/140_地面小棕色方食品盒",
+      "assetKey": "props/food/food_c732f40749dd",
       "kind": "package",
       "name": "地面小棕色方食品盒",
       "shape": [
@@ -13662,7 +13662,7 @@
     },
     {
       "id": "level004-141",
-      "assetKey": "props/food/complete-v1/141_地面小红调料袋",
+      "assetKey": "props/condiment/condiment_025476428412",
       "kind": "food",
       "name": "地面小红调料袋",
       "shape": [
@@ -13738,7 +13738,7 @@
     },
     {
       "id": "level004-142",
-      "assetKey": "props/kitchen/complete-v1/142_地面金属打蛋器含木柄",
+      "assetKey": "props/cookware/cookware_cf604d567f1d",
       "kind": "kitchen",
       "name": "地面金属打蛋器含木柄",
       "shape": [
@@ -13830,7 +13830,7 @@
     },
     {
       "id": "level004-143",
-      "assetKey": "props/kitchen/complete-v1/143_围裙后长木擀面杖",
+      "assetKey": "props/cookware/cookware_2dd036c16f22",
       "kind": "kitchen",
       "name": "围裙后长木擀面杖",
       "shape": [
@@ -13922,7 +13922,7 @@
     },
     {
       "id": "level004-144",
-      "assetKey": "props/kitchen/complete-v1/144_地面纸筒包装卷",
+      "assetKey": "props/packaging_material/packaging_material_e83f7c0ae58e",
       "kind": "kitchen",
       "name": "地面纸筒包装卷",
       "shape": [
@@ -13984,7 +13984,7 @@
     },
     {
       "id": "level004-145",
-      "assetKey": "props/package/complete-v1/145_围裙后绿色帆布背包",
+      "assetKey": "props/backpack/backpack_19f683a462f7",
       "kind": "package",
       "name": "围裙后绿色帆布背包",
       "shape": [
@@ -14266,7 +14266,7 @@
     },
     {
       "id": "level004-146",
-      "assetKey": "props/package/complete-v1/146_围裙右棕色小购物袋",
+      "assetKey": "props/handbag/handbag_a77bf8c3613e",
       "kind": "package",
       "name": "围裙右棕色小购物袋",
       "shape": [
@@ -14372,7 +14372,7 @@
     },
     {
       "id": "level004-147",
-      "assetKey": "props/textile/complete-v1/147_米色花纹厨房围裙",
+      "assetKey": "props/clothes/clothes_19749a88b8e1",
       "kind": "textile",
       "name": "米色花纹厨房围裙",
       "shape": [
@@ -14936,7 +14936,7 @@
     },
     {
       "id": "level004-148",
-      "assetKey": "props/paper/ortho30-v2/148_围裙左侧地面纸件组",
+      "assetKey": "props/waste_paper/waste_paper_b35036cb46ad",
       "kind": "paper",
       "name": "围裙左侧地面纸件组",
       "shape": [
@@ -15066,7 +15066,7 @@
     },
     {
       "id": "level004-151",
-      "assetKey": "props/paper/ortho30-v2/151_围裙右侧线圈菜谱本",
+      "assetKey": "props/book/book_c3a44712a572",
       "kind": "paper",
       "name": "围裙右侧线圈菜谱本",
       "shape": [
@@ -15246,7 +15246,7 @@
     },
     {
       "id": "level004-152",
-      "assetKey": "props/food/complete-v1/152_围裙右前透明饭盒",
+      "assetKey": "props/meal_box/meal_box_9f49f518b7e7",
       "kind": "food",
       "name": "围裙右前透明饭盒",
       "shape": [
@@ -15378,7 +15378,7 @@
     },
     {
       "id": "level004-153",
-      "assetKey": "props/food/ortho30-v2/153_前景小辣酱碗",
+      "assetKey": "props/condiment/condiment_79e9ef3598c6",
       "kind": "food",
       "name": "前景小辣酱碗",
       "shape": [
@@ -15490,7 +15490,7 @@
     },
     {
       "id": "level004-154",
-      "assetKey": "props/kitchen/complete-v1/154_围裙前木柄小勺",
+      "assetKey": "props/cookware/cookware_3bfa4089aa28",
       "kind": "kitchen",
       "name": "围裙前木柄小勺",
       "shape": [
@@ -15626,7 +15626,7 @@
     },
     {
       "id": "level004-155",
-      "assetKey": "props/package/complete-v1/155_右后高长方纸盒",
+      "assetKey": "props/storage/storage_c3400738f2d5",
       "kind": "package",
       "name": "右后高长方纸盒",
       "shape": [
@@ -15700,7 +15700,7 @@
     },
     {
       "id": "level004-156",
-      "assetKey": "props/package/complete-v1/156_右后棕色手提纸袋",
+      "assetKey": "props/paper_bag/paper_bag_6310f96033b6",
       "kind": "package",
       "name": "右后棕色手提纸袋",
       "shape": [
@@ -15792,7 +15792,7 @@
     },
     {
       "id": "level004-157",
-      "assetKey": "props/food/complete-v1/157_右后长玻璃调味瓶",
+      "assetKey": "props/condiment/condiment_9857a529363f",
       "kind": "food",
       "name": "右后长玻璃调味瓶",
       "shape": [
@@ -15882,7 +15882,7 @@
     },
     {
       "id": "level004-158",
-      "assetKey": "props/food/complete-v1/158_右后小红调料盒",
+      "assetKey": "props/condiment/condiment_25d7054de23a",
       "kind": "food",
       "name": "右后小红调料盒",
       "shape": [
@@ -15960,7 +15960,7 @@
     },
     {
       "id": "level004-159",
-      "assetKey": "props/package/complete-v1/159_右后白色外卖纸盒",
+      "assetKey": "props/meal_box/meal_box_d049331b9f34",
       "kind": "package",
       "name": "右后白色外卖纸盒",
       "shape": [
@@ -16106,7 +16106,7 @@
     },
     {
       "id": "level004-161",
-      "assetKey": "props/package/ortho30-v2/161_右后敞口食品纸箱组合",
+      "assetKey": "props/carton/carton_03d90306b63f",
       "kind": "package",
       "name": "右后敞口食品纸箱组合",
       "shape": [
@@ -16226,7 +16226,7 @@
     },
     {
       "id": "level004-162",
-      "assetKey": "props/package/complete-v1/162_右后浅灰纸袋",
+      "assetKey": "props/paper_bag/paper_bag_0194e2e29dbf",
       "kind": "package",
       "name": "右后浅灰纸袋",
       "shape": [
@@ -16318,7 +16318,7 @@
     },
     {
       "id": "level004-163",
-      "assetKey": "props/kitchen/complete-v1/163_右后小木刷",
+      "assetKey": "props/cleaning/cleaning_279d36068dad",
       "kind": "kitchen",
       "name": "右后小木刷",
       "shape": [
@@ -16388,7 +16388,7 @@
     },
     {
       "id": "level004-164",
-      "assetKey": "props/decor/complete-v1/164_右地小绿植盆栽",
+      "assetKey": "props/plant/plant_3da4ab53fd9c",
       "kind": "decor",
       "name": "右地小绿植盆栽",
       "shape": [
@@ -16608,7 +16608,7 @@
     },
     {
       "id": "level004-166",
-      "assetKey": "props/kitchen/complete-v1/166_右地灰色垃圾桶",
+      "assetKey": "props/cleaning/cleaning_7fd36cfa54ed",
       "kind": "kitchen",
       "name": "右地灰色垃圾桶",
       "shape": [
@@ -16858,7 +16858,7 @@
     },
     {
       "id": "level004-167",
-      "assetKey": "props/textile/complete-v1/167_垃圾桶上黄色擦手巾",
+      "assetKey": "props/towel/towel_d6ab2244fef7",
       "kind": "textile",
       "name": "垃圾桶上黄色擦手巾",
       "shape": [
@@ -16992,7 +16992,7 @@
     },
     {
       "id": "level004-168",
-      "assetKey": "props/kitchen/complete-v1/168_右地灰色高杯",
+      "assetKey": "props/tableware/tableware_85149bef540e",
       "kind": "kitchen",
       "name": "右地灰色高杯",
       "shape": [
@@ -17050,7 +17050,7 @@
     },
     {
       "id": "level004-169",
-      "assetKey": "props/food/complete-v1/169_右地蓝色清洁喷壶",
+      "assetKey": "props/cleaning/cleaning_638fc6a0d972",
       "kind": "food",
       "name": "右地蓝色清洁喷壶",
       "shape": [
@@ -17244,7 +17244,7 @@
     },
     {
       "id": "level004-170",
-      "assetKey": "props/package/complete-v1/170_右地白盖塑料收纳盒",
+      "assetKey": "props/storage/storage_48a88bc75bc7",
       "kind": "package",
       "name": "右地白盖塑料收纳盒",
       "shape": [
@@ -17422,7 +17422,7 @@
     },
     {
       "id": "level004-171",
-      "assetKey": "props/food/complete-v1/171_右地浅灰透明饭盒",
+      "assetKey": "props/meal_box/meal_box_0ec25f9444c1",
       "kind": "food",
       "name": "右地浅灰透明饭盒",
       "shape": [
@@ -17542,7 +17542,7 @@
     },
     {
       "id": "level004-172",
-      "assetKey": "props/food/complete-v1/172_右地木质胡椒研磨器",
+      "assetKey": "props/condiment/condiment_00e8b2417501",
       "kind": "food",
       "name": "右地木质胡椒研磨器",
       "shape": [
@@ -17688,7 +17688,7 @@
     },
     {
       "id": "level004-173",
-      "assetKey": "props/food/complete-v1/173_右地白盐小玻璃瓶",
+      "assetKey": "props/condiment/condiment_ffabc9671fc5",
       "kind": "food",
       "name": "右地白盐小玻璃瓶",
       "shape": [
@@ -17766,7 +17766,7 @@
     },
     {
       "id": "level004-174",
-      "assetKey": "props/textile/complete-v1/174_右地叠放粉格毛巾",
+      "assetKey": "props/towel/towel_fd42e29923d8",
       "kind": "textile",
       "name": "右地叠放粉格毛巾",
       "shape": [
@@ -17894,7 +17894,7 @@
     },
     {
       "id": "level004-175",
-      "assetKey": "props/textile/complete-v1/175_右地黄色橡胶手套一双",
+      "assetKey": "props/glove/glove_f92824ab0c59",
       "kind": "textile",
       "name": "右地黄色橡胶手套一双",
       "shape": [
@@ -18088,7 +18088,7 @@
     },
     {
       "id": "level004-177",
-      "assetKey": "props/paper/ortho30-v2/177_右地纸箱上白色清单",
+      "assetKey": "props/waste_paper/waste_paper_5cdf33e8f7c8",
       "kind": "paper",
       "name": "右地纸箱上白色清单",
       "shape": [
@@ -18264,7 +18264,7 @@
     },
     {
       "id": "level004-178",
-      "assetKey": "props/kitchen/complete-v1/178_右地黄绿色洗碗海绵",
+      "assetKey": "props/cleaning/cleaning_262dd5c9893b",
       "kind": "kitchen",
       "name": "右地黄绿色洗碗海绵",
       "shape": [
@@ -18418,7 +18418,7 @@
     },
     {
       "id": "level004-179",
-      "assetKey": "props/package/complete-v1/179_右前竖放纸盒叠",
+      "assetKey": "props/storage/storage_5f7b33b2d566",
       "kind": "package",
       "name": "右前竖放纸盒叠",
       "shape": [
@@ -18544,7 +18544,7 @@
     },
     {
       "id": "level004-181",
-      "assetKey": "props/decor/complete-v1/181_左前金色服务铃",
+      "assetKey": "props/ornament/ornament_825653e11b75",
       "kind": "decor",
       "name": "左前金色服务铃",
       "shape": [
@@ -18644,7 +18644,7 @@
     },
     {
       "id": "level004-184",
-      "assetKey": "props/paper/complete-v1/184_左后纸袋旁纸巾团",
+      "assetKey": "props/waste_paper/waste_paper_83e8ece68996",
       "kind": "paper",
       "name": "左后纸袋旁纸巾团",
       "shape": [
@@ -18738,7 +18738,7 @@
     },
     {
       "id": "level004-188",
-      "assetKey": "props/paper/ortho30-v2/188_前景小张白色收据",
+      "assetKey": "props/waste_paper/waste_paper_e1a32f3e1e78",
       "kind": "paper",
       "name": "前景小张白色收据",
       "shape": [
@@ -18808,7 +18808,7 @@
     },
     {
       "id": "level004-189",
-      "assetKey": "props/paper/ortho30-v2/189_前景黄色小菜单册",
+      "assetKey": "props/book/book_f5ce33fbc38e",
       "kind": "paper",
       "name": "前景黄色小菜单册",
       "shape": [
@@ -18934,7 +18934,7 @@
     },
     {
       "id": "level004-191",
-      "assetKey": "props/tool/complete-v1/191_红调料袋旁小黑夹",
+      "assetKey": "props/clip/clip_da53e5c4aa4a",
       "kind": "tool",
       "name": "红调料袋旁小黑夹",
       "shape": [
@@ -19022,7 +19022,7 @@
     },
     {
       "id": "level004-192",
-      "assetKey": "props/package/complete-v1/192_前景半透明方饭盒叠",
+      "assetKey": "props/meal_box/meal_box_f08ad84c5e78",
       "kind": "package",
       "name": "前景半透明方饭盒叠",
       "shape": [
@@ -19168,7 +19168,7 @@
     },
     {
       "id": "level004-193",
-      "assetKey": "props/package/complete-v1/193_前景深灰长方铁盒",
+      "assetKey": "props/storage/storage_c2bc255c2c1a",
       "kind": "package",
       "name": "前景深灰长方铁盒",
       "shape": [
@@ -19262,7 +19262,7 @@
     },
     {
       "id": "level004-196",
-      "assetKey": "props/food/complete-v1/196_前景小红酸奶杯",
+      "assetKey": "props/food/food_3b7d8a141eb8",
       "kind": "food",
       "name": "前景小红酸奶杯",
       "shape": [
@@ -19346,7 +19346,7 @@
     },
     {
       "id": "level004-199",
-      "assetKey": "props/food/complete-v1/199_前景倒置棕色纸杯",
+      "assetKey": "props/tableware/tableware_6b1da7e77687",
       "kind": "food",
       "name": "前景倒置棕色纸杯",
       "shape": [
@@ -19470,7 +19470,7 @@
     },
     {
       "id": "level004-200",
-      "assetKey": "props/kitchen/complete-v1/200_前景奶白餐具筒含餐勺",
+      "assetKey": "props/tableware/tableware_98d6603a0a7c",
       "kind": "kitchen",
       "name": "前景奶白餐具筒含餐勺",
       "shape": [
@@ -19684,7 +19684,7 @@
     },
     {
       "id": "level004-201",
-      "assetKey": "props/food/complete-v1/201_前景奶茶饮料杯含吸管",
+      "assetKey": "props/food/food_72aaa9950cba",
       "kind": "food",
       "name": "前景奶茶饮料杯含吸管",
       "shape": [
@@ -19836,7 +19836,7 @@
     },
     {
       "id": "level004-202",
-      "assetKey": "props/package/complete-v1/202_前景铁丝篮含食品包装",
+      "assetKey": "props/basket/basket_1aab8aeaba21",
       "kind": "package",
       "name": "前景铁丝篮含食品包装",
       "shape": [
@@ -20048,7 +20048,7 @@
     },
     {
       "id": "level004-204",
-      "assetKey": "props/food/complete-v1/204_前景奶油长条包装",
+      "assetKey": "props/food/food_48a69fad4060",
       "kind": "food",
       "name": "前景奶油长条包装",
       "shape": [
@@ -20106,7 +20106,7 @@
     },
     {
       "id": "level004-205",
-      "assetKey": "props/food/complete-v1/205_前景白色小调料罐",
+      "assetKey": "props/condiment/condiment_504ea0a1e9ef",
       "kind": "food",
       "name": "前景白色小调料罐",
       "shape": [
@@ -20180,7 +20180,7 @@
     },
     {
       "id": "level004-207",
-      "assetKey": "props/paper/ortho30-v2/207_前景倾倒纸杯下表格单",
+      "assetKey": "props/waste_paper/waste_paper_766ef337de8b",
       "kind": "paper",
       "name": "前景倾倒纸杯下表格单",
       "shape": [
@@ -20332,7 +20332,7 @@
     },
     {
       "id": "level004-208",
-      "assetKey": "props/paper/complete-v1/208_前景纸杯右散落单据",
+      "assetKey": "props/waste_paper/waste_paper_c4281a9512df",
       "kind": "paper",
       "name": "前景纸杯右散落单据",
       "shape": [
@@ -20430,7 +20430,7 @@
     },
     {
       "id": "level004-210",
-      "assetKey": "props/paper/complete-v1/210_前景左手写单据",
+      "assetKey": "props/waste_paper/waste_paper_65be9f85fc5f",
       "kind": "paper",
       "name": "前景左手写单据",
       "shape": [
@@ -20508,7 +20508,7 @@
     },
     {
       "id": "level004-211",
-      "assetKey": "props/paper/ortho30-v2/211_前景表格清单",
+      "assetKey": "props/waste_paper/waste_paper_e8b056321eaf",
       "kind": "paper",
       "name": "前景表格清单",
       "shape": [
@@ -20616,7 +20616,7 @@
     },
     {
       "id": "level004-213",
-      "assetKey": "props/tool/ortho30-v2/213_前景小计算器",
+      "assetKey": "props/electronics/electronics_aa564628a2eb",
       "kind": "tool",
       "name": "前景小计算器",
       "shape": [
@@ -20754,7 +20754,7 @@
     },
     {
       "id": "level004-214",
-      "assetKey": "props/paper/complete-v1/214_计算器上方两张小票",
+      "assetKey": "props/waste_paper/waste_paper_06a4d8770d6a",
       "kind": "paper",
       "name": "计算器上方两张小票",
       "shape": [
@@ -20872,7 +20872,7 @@
     },
     {
       "id": "level004-216",
-      "assetKey": "props/kitchen/complete-v1/216_右前开启茶点铁盒",
+      "assetKey": "props/storage/storage_77bb9c90cf5e",
       "kind": "kitchen",
       "name": "右前开启茶点铁盒",
       "shape": [
@@ -21090,7 +21090,7 @@
     },
     {
       "id": "level004-217",
-      "assetKey": "props/paper/ortho30-v2/217_右前大菜单夹板",
+      "assetKey": "props/stationery/stationery_df497a428cdd",
       "kind": "paper",
       "name": "右前大菜单夹板",
       "shape": [
@@ -21282,7 +21282,7 @@
     },
     {
       "id": "level004-218",
-      "assetKey": "props/kitchen/ortho30-v2/218_右前金属长柄汤勺",
+      "assetKey": "props/cookware/cookware_9a1c0dcc82b3",
       "kind": "kitchen",
       "name": "右前金属长柄汤勺",
       "shape": [
@@ -21422,7 +21422,7 @@
     },
     {
       "id": "level004-219",
-      "assetKey": "props/kitchen/complete-v1/219_右前短木刷",
+      "assetKey": "props/cleaning/cleaning_6ad264f5f941",
       "kind": "kitchen",
       "name": "右前短木刷",
       "shape": [
@@ -21514,7 +21514,7 @@
     },
     {
       "id": "level004-223",
-      "assetKey": "props/package/complete-v1/223_右前折叠白纸袋",
+      "assetKey": "props/paper_bag/paper_bag_02958b88499a",
       "kind": "package",
       "name": "右前折叠白纸袋",
       "shape": [
@@ -21648,7 +21648,7 @@
     },
     {
       "id": "level004-225",
-      "assetKey": "props/paper/complete-v1/225_右地两块纸巾团",
+      "assetKey": "props/waste_paper/waste_paper_be76b2b2b309",
       "kind": "paper",
       "name": "右地两块纸巾团",
       "shape": [
@@ -21752,7 +21752,7 @@
     },
     {
       "id": "level004-227",
-      "assetKey": "props/decor/complete-v1/227_岛台左前小盆绿植",
+      "assetKey": "props/plant/plant_4a1eb75362ce",
       "kind": "decor",
       "name": "岛台左前小盆绿植",
       "shape": [
@@ -22006,7 +22006,7 @@
     },
     {
       "id": "level004-229",
-      "assetKey": "props/package/complete-v1/229_岛台左脚大牛皮袋含纸件",
+      "assetKey": "props/paper_bag/paper_bag_dc1393904ca8",
       "kind": "package",
       "name": "岛台左脚大牛皮袋含纸件",
       "shape": [
@@ -22096,7 +22096,7 @@
     },
     {
       "id": "level004-230",
-      "assetKey": "props/package/complete-v1/230_岛台左脚白色标识纸袋",
+      "assetKey": "props/paper_bag/paper_bag_dc9d0b046729",
       "kind": "package",
       "name": "岛台左脚白色标识纸袋",
       "shape": [
@@ -22200,7 +22200,7 @@
     },
     {
       "id": "level004-231",
-      "assetKey": "props/food/complete-v1/231_岛台左脚高玻璃罐",
+      "assetKey": "props/storage/storage_618f88a5265b",
       "kind": "food",
       "name": "岛台左脚高玻璃罐",
       "shape": [
@@ -22272,7 +22272,7 @@
     },
     {
       "id": "level004-232",
-      "assetKey": "props/food/ortho30-v2/232_岛台左脚汤碗",
+      "assetKey": "props/tableware/tableware_56017069806c",
       "kind": "food",
       "name": "岛台左脚汤碗",
       "shape": [
@@ -22408,7 +22408,7 @@
     },
     {
       "id": "level004-233",
-      "assetKey": "props/kitchen/complete-v1/233_地面黑色餐刀",
+      "assetKey": "props/cookware/cookware_c8ba9e0941fc",
       "kind": "kitchen",
       "name": "地面黑色餐刀",
       "shape": [
@@ -22478,7 +22478,7 @@
     },
     {
       "id": "level004-234",
-      "assetKey": "props/tool/complete-v1/234_前景长收据上黑夹",
+      "assetKey": "props/clip/clip_c22712ca4499",
       "kind": "tool",
       "name": "前景长收据上黑夹",
       "shape": [

@@ -4,7 +4,7 @@ import argparse, json, uuid
 from asset_locations import bundle_dir, bundles
 ROOT=Path(__file__).resolve().parents[1]
 BR=ROOT/'assets/bundles'
-RETIRED={'level-dorm','level-tomb','level-stories'}
+RETIRED={'level-dorm','level-tomb','level-stories','level-car'}
 NS=uuid.UUID('a7bc2816-dcfa-4622-9f28-764ee10fe368')
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def write(p,data):p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

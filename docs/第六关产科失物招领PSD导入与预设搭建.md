@@ -1,6 +1,8 @@
 # 第六关产科失物招领PSD导入与预设搭建
 
-当前版本 `native-maternity-psd-v1`，从用户提供的 `拾遗司_产科失物招领_道具独立拆层01.psd` 导入。画布2000×2000，保留186个可见道具层和1张底图，共187张运行PNG；按PSD原像素、位置和图层顺序搭建，没有额外缩放。
+本文保留最初 `native-maternity-psd-v1` 导入记录。当前用户清理后的126件已切换为完整重绘版本，见[第六关126道具清理重绘与图集替换](第六关126道具清理重绘与图集替换.md)。以下186件、187张PNG和49份工单为历史数据。
+
+最初从用户提供的 `拾遗司_产科失物招领_道具独立拆层01.psd` 导入。画布2000×2000，保留186个可见道具层和1张底图，共187张运行PNG；按PSD原像素、位置和图层顺序搭建，没有额外缩放。
 
 预设为 `assets/bundles/LevelPart/level-maternity/prefabs/chapters/Level006.prefab`，包含Background、Furniture、Items、Hotspots、StoryAnchors、Effects六个根。道具逐件位于Items，保留原编号与名称，独立SpriteFrame、收集ID和透明区域点击轮廓齐备。根和道具缩放为1，UI尺寸与PNG匹配。素材在 `textures/props/<分类>/source-v1/`，背景为 `textures/backgrounds/maternity-v1.png`。
 

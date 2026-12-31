@@ -1,0 +1,1464 @@
+{
+  "revision": "bag-textile-v1",
+  "movedImages": 112,
+  "changedRecords": 114,
+  "presentPropImages": 530,
+  "physicalTypes": 56,
+  "subtypes": {
+    "paper_bag": {
+      "name": "纸袋",
+      "files": 11,
+      "instances": 11
+    },
+    "cloth_bag": {
+      "name": "布袋/帆布袋",
+      "files": 8,
+      "instances": 9
+    },
+    "drawstring_bag": {
+      "name": "束口袋",
+      "files": 3,
+      "instances": 3
+    },
+    "wallet": {
+      "name": "钱包",
+      "files": 2,
+      "instances": 2
+    },
+    "pouch": {
+      "name": "拉链收纳包",
+      "files": 7,
+      "instances": 7
+    },
+    "handbag": {
+      "name": "手提包",
+      "files": 7,
+      "instances": 7
+    },
+    "shoulder_bag": {
+      "name": "单肩包/斜挎包",
+      "files": 3,
+      "instances": 3
+    },
+    "backpack": {
+      "name": "双肩背包",
+      "files": 1,
+      "instances": 1
+    },
+    "travel_bag": {
+      "name": "旅行包",
+      "files": 2,
+      "instances": 2
+    },
+    "carry_case": {
+      "name": "手提箱",
+      "files": 1,
+      "instances": 1
+    },
+    "blanket": {
+      "name": "毯子",
+      "files": 26,
+      "instances": 23
+    },
+    "quilt": {
+      "name": "棉被",
+      "files": 3,
+      "instances": 3
+    },
+    "pillow": {
+      "name": "枕头",
+      "files": 3,
+      "instances": 3
+    },
+    "towel": {
+      "name": "毛巾/方巾",
+      "files": 21,
+      "instances": 16
+    },
+    "dishcloth": {
+      "name": "抹布",
+      "files": 7,
+      "instances": 6
+    },
+    "scarf": {
+      "name": "围巾/围脖",
+      "files": 10,
+      "instances": 8
+    },
+    "cloth": {
+      "name": "布料",
+      "files": 2,
+      "instances": 2
+    },
+    "storage": {
+      "name": "收纳箱盒",
+      "files": 38,
+      "instances": 30
+    },
+    "clothes": {
+      "name": "衣物/围裙",
+      "files": 4,
+      "instances": 7
+    }
+  },
+  "changes": [
+    {
+      "id": "ba58b1fd-4bc3-5d59-91f5-40397026d433",
+      "name": "左后立式外卖袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_ba58b1fd4bc3.png",
+      "file": "assets/Props/paper_bag/paper_bag_ba58b1fd4bc3.png",
+      "oldAssetKey": "props/bag/bag_ba58b1fd4bc3",
+      "assetKey": "props/paper_bag/paper_bag_ba58b1fd4bc3"
+    },
+    {
+      "id": "b507728c-0b88-58ff-8614-f8f5ec9947f8",
+      "name": "绿色外卖纸袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_b507728c0b88.png",
+      "file": "assets/Props/paper_bag/paper_bag_b507728c0b88.png",
+      "oldAssetKey": "props/bag/bag_b507728c0b88",
+      "assetKey": "props/paper_bag/paper_bag_b507728c0b88"
+    },
+    {
+      "id": "c0317886-6690-5fed-a43f-baf52852caad",
+      "name": "右地面外卖纸袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_c03178866690.png",
+      "file": "assets/Props/paper_bag/paper_bag_c03178866690.png",
+      "oldAssetKey": "props/bag/bag_c03178866690",
+      "assetKey": "props/paper_bag/paper_bag_c03178866690"
+    },
+    {
+      "id": "4bc1d9e0-3a1a-525f-aa5c-c897b07f7ef5",
+      "name": "右绿色折叠外卖袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_4bc1d9e03a1a.png",
+      "file": "assets/Props/paper_bag/paper_bag_4bc1d9e03a1a.png",
+      "oldAssetKey": "props/bag/bag_4bc1d9e03a1a",
+      "assetKey": "props/paper_bag/paper_bag_4bc1d9e03a1a"
+    },
+    {
+      "id": "ea6b3a2d-420f-57b0-b0be-cf7698cbddf0",
+      "name": "餐桌左垂落条纹抹布",
+      "oldType": "cloth",
+      "type": "dishcloth",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_ea6b3a2d420f.png",
+      "file": "assets/Props/dishcloth/dishcloth_ea6b3a2d420f.png",
+      "oldAssetKey": "props/cloth/cloth_ea6b3a2d420f",
+      "assetKey": "props/dishcloth/dishcloth_ea6b3a2d420f"
+    },
+    {
+      "id": "207ef323-18eb-589f-8906-b23a44189c1b",
+      "name": "水槽边条纹毛巾",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_207ef32318eb.png",
+      "file": "assets/Props/towel/towel_207ef32318eb.png",
+      "oldAssetKey": "props/cloth/cloth_207ef32318eb",
+      "assetKey": "props/towel/towel_207ef32318eb"
+    },
+    {
+      "id": "140f2441-7a90-56df-b75f-3e3b3cc4f7e4",
+      "name": "前景蓝格抹布与白布",
+      "oldType": "cloth",
+      "type": "dishcloth",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_140f24417a90.png",
+      "file": "assets/Props/dishcloth/dishcloth_140f24417a90.png",
+      "oldAssetKey": "props/cloth/cloth_140f24417a90",
+      "assetKey": "props/dishcloth/dishcloth_140f24417a90"
+    },
+    {
+      "id": "80c475a3-1d07-56fe-b2f5-31132361f8db",
+      "name": "左凳粉色抹布",
+      "oldType": "cloth",
+      "type": "dishcloth",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_80c475a31d07.png",
+      "file": "assets/Props/dishcloth/dishcloth_80c475a31d07.png",
+      "oldAssetKey": "props/cloth/cloth_80c475a31d07",
+      "assetKey": "props/dishcloth/dishcloth_80c475a31d07"
+    },
+    {
+      "id": "5e69ea19-d3ab-5a5d-860d-a42b5fefdbc1",
+      "name": "右凳条纹抹布",
+      "oldType": "cloth",
+      "type": "dishcloth",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_5e69ea19d3ab.png",
+      "file": "assets/Props/dishcloth/dishcloth_5e69ea19d3ab.png",
+      "oldAssetKey": "props/cloth/cloth_5e69ea19d3ab",
+      "assetKey": "props/dishcloth/dishcloth_5e69ea19d3ab"
+    },
+    {
+      "id": "4e089b67-3e8f-5267-8cee-9090089d1638",
+      "name": "后排绿色手提布袋",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_4e089b673e8f.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_4e089b673e8f.png",
+      "oldAssetKey": "props/bag/bag_4e089b673e8f",
+      "assetKey": "props/cloth_bag/cloth_bag_4e089b673e8f"
+    },
+    {
+      "id": "4b825831-7024-5c32-9906-297bfc6b98f3",
+      "name": "后排花纹束口袋",
+      "oldType": "bag",
+      "type": "drawstring_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_4b8258317024.png",
+      "file": "assets/Props/drawstring_bag/drawstring_bag_4b8258317024.png",
+      "oldAssetKey": "props/bag/bag_4b8258317024",
+      "assetKey": "props/drawstring_bag/drawstring_bag_4b8258317024"
+    },
+    {
+      "id": "cf8c8574-5033-5c14-87da-b9b87642dde2",
+      "name": "后排蓝条纹手提袋",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_cf8c85745033.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_cf8c85745033.png",
+      "oldAssetKey": "props/bag/bag_cf8c85745033",
+      "assetKey": "props/cloth_bag/cloth_bag_cf8c85745033"
+    },
+    {
+      "id": "024fdba4-79f7-51a3-bd19-e7d470a42239",
+      "name": "右侧米色餐具布袋",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_024fdba479f7.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_024fdba479f7.png",
+      "oldAssetKey": "props/bag/bag_024fdba479f7",
+      "assetKey": "props/cloth_bag/cloth_bag_024fdba479f7"
+    },
+    {
+      "id": "74e17913-12de-5c74-a8ac-60916236d850",
+      "name": "沙发侧深蓝花纹小包",
+      "oldType": "bag",
+      "type": "wallet",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_74e1791312de.png",
+      "file": "assets/Props/wallet/wallet_74e1791312de.png",
+      "oldAssetKey": "props/bag/bag_74e1791312de",
+      "assetKey": "props/wallet/wallet_74e1791312de"
+    },
+    {
+      "id": "9d468cbf-848a-534c-8198-a3835ad2a859",
+      "name": "地面红色束口袋",
+      "oldType": "bag",
+      "type": "drawstring_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_9d468cbf848a.png",
+      "file": "assets/Props/drawstring_bag/drawstring_bag_9d468cbf848a.png",
+      "oldAssetKey": "props/bag/bag_9d468cbf848a",
+      "assetKey": "props/drawstring_bag/drawstring_bag_9d468cbf848a"
+    },
+    {
+      "id": "3caf5f51-5778-5ec3-b430-14c76dbf170e",
+      "name": "地面灰色工具肩包",
+      "oldType": "bag",
+      "type": "shoulder_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_3caf5f515778.png",
+      "file": "assets/Props/shoulder_bag/shoulder_bag_3caf5f515778.png",
+      "oldAssetKey": "props/bag/bag_3caf5f515778",
+      "assetKey": "props/shoulder_bag/shoulder_bag_3caf5f515778"
+    },
+    {
+      "id": "2b375319-dc08-58cc-8aef-aace2980d9cf",
+      "name": "前景米色花纹手提包",
+      "oldType": "bag",
+      "type": "handbag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_2b375319dc08.png",
+      "file": "assets/Props/handbag/handbag_2b375319dc08.png",
+      "oldAssetKey": "props/bag/bag_2b375319dc08",
+      "assetKey": "props/handbag/handbag_2b375319dc08"
+    },
+    {
+      "id": "e2e63426-3727-5df6-8a32-e1185ba78326",
+      "name": "前景深蓝花纹拉链包",
+      "oldType": "bag",
+      "type": "wallet",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_e2e634263727.png",
+      "file": "assets/Props/wallet/wallet_e2e634263727.png",
+      "oldAssetKey": "props/bag/bag_e2e634263727",
+      "assetKey": "props/wallet/wallet_e2e634263727"
+    },
+    {
+      "id": "1e7d6787-2adf-50e6-b378-4c0320fb7c9f",
+      "name": "后排底层米色毛毯",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_1e7d67872adf.png",
+      "file": "assets/Props/blanket/blanket_1e7d67872adf.png",
+      "oldAssetKey": "props/bedding/bedding_1e7d67872adf",
+      "assetKey": "props/blanket/blanket_1e7d67872adf"
+    },
+    {
+      "id": "f36e7b5a-ce6b-535b-b013-3eb200a87fb6",
+      "name": "后排中层米色毛毯",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_f36e7b5ace6b.png",
+      "file": "assets/Props/blanket/blanket_f36e7b5ace6b.png",
+      "oldAssetKey": "props/bedding/bedding_f36e7b5ace6b",
+      "assetKey": "props/blanket/blanket_f36e7b5ace6b"
+    },
+    {
+      "id": "dc7a70cf-92ca-5a63-b2ba-d50be04e6cfe",
+      "name": "后排红格毛毯",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_dc7a70cf92ca.png",
+      "file": "assets/Props/blanket/blanket_dc7a70cf92ca.png",
+      "oldAssetKey": "props/bedding/bedding_dc7a70cf92ca",
+      "assetKey": "props/blanket/blanket_dc7a70cf92ca"
+    },
+    {
+      "id": "1f5e5e26-7534-5875-90a7-ef05fdb08de0",
+      "name": "左地面花纹棉被",
+      "oldType": "bedding",
+      "type": "quilt",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_1f5e5e267534.png",
+      "file": "assets/Props/quilt/quilt_1f5e5e267534.png",
+      "oldAssetKey": "props/bedding/bedding_1f5e5e267534",
+      "assetKey": "props/quilt/quilt_1f5e5e267534"
+    },
+    {
+      "id": "a531c238-2372-5581-babc-17234652923f",
+      "name": "右后箱上红色毯子",
+      "oldType": "bedding",
+      "type": "scarf",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_a531c2382372.png",
+      "file": "assets/Props/scarf/scarf_a531c2382372.png",
+      "oldAssetKey": "props/bedding/bedding_a531c2382372",
+      "assetKey": "props/scarf/scarf_a531c2382372"
+    },
+    {
+      "id": "75ddfff0-c6b2-5d8c-8297-0e37be710ac9",
+      "name": "沙发左底层米色卷毯",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_75ddfff0c6b2.png",
+      "file": "assets/Props/blanket/blanket_75ddfff0c6b2.png",
+      "oldAssetKey": "props/bedding/bedding_75ddfff0c6b2",
+      "assetKey": "props/blanket/blanket_75ddfff0c6b2"
+    },
+    {
+      "id": "3449c297-1bf2-5f62-bf6b-e107b25baa06",
+      "name": "沙发左米色条纹卷毯",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_3449c2971bf2.png",
+      "file": "assets/Props/blanket/blanket_3449c2971bf2.png",
+      "oldAssetKey": "props/bedding/bedding_3449c2971bf2",
+      "assetKey": "props/blanket/blanket_3449c2971bf2"
+    },
+    {
+      "id": "a8b54a61-90e5-52c7-913e-3bbe3c391be5",
+      "name": "右前米红格纹卷被",
+      "oldType": "bedding",
+      "type": "quilt",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_a8b54a6190e5.png",
+      "file": "assets/Props/quilt/quilt_a8b54a6190e5.png",
+      "oldAssetKey": "props/bedding/bedding_a8b54a6190e5",
+      "assetKey": "props/quilt/quilt_a8b54a6190e5"
+    },
+    {
+      "id": "6c62820e-b4c0-5641-9dc3-e5e4d7c17ee8",
+      "name": "工具后米色卷布",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_6c62820eb4c0.png",
+      "file": "assets/Props/towel/towel_6c62820eb4c0.png",
+      "oldAssetKey": "props/cloth/cloth_6c62820eb4c0",
+      "assetKey": "props/towel/towel_6c62820eb4c0"
+    },
+    {
+      "id": "6633f04c-cd82-575c-8741-cce80329f6ad",
+      "name": "前景蓝格抹布与白布",
+      "oldType": "cloth",
+      "type": "dishcloth",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_6633f04ccd82.png",
+      "file": "assets/Props/dishcloth/dishcloth_6633f04ccd82.png",
+      "oldAssetKey": "props/cloth/cloth_6633f04ccd82",
+      "assetKey": "props/dishcloth/dishcloth_6633f04ccd82"
+    },
+    {
+      "id": "8b5cde8e-39f2-5249-8b74-6db9d566fc12",
+      "name": "椅背粉格毛巾",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_8b5cde8e39f2.png",
+      "file": "assets/Props/towel/towel_8b5cde8e39f2.png",
+      "oldAssetKey": "props/cloth/cloth_8b5cde8e39f2",
+      "assetKey": "props/towel/towel_8b5cde8e39f2"
+    },
+    {
+      "id": "645e83d4-c91e-590f-82b5-df4193ff73ea",
+      "name": "右凳条纹抹布",
+      "oldType": "cloth",
+      "type": "dishcloth",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_645e83d4c91e.png",
+      "file": "assets/Props/dishcloth/dishcloth_645e83d4c91e.png",
+      "oldAssetKey": "props/cloth/cloth_645e83d4c91e",
+      "assetKey": "props/dishcloth/dishcloth_645e83d4c91e"
+    },
+    {
+      "id": "f0fb9f7e-d83d-5066-9b8f-3ef9dc9e736f",
+      "name": "左凳粉色抹布",
+      "oldType": "cloth",
+      "type": "dishcloth",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_f0fb9f7ed83d.png",
+      "file": "assets/Props/dishcloth/dishcloth_f0fb9f7ed83d.png",
+      "oldAssetKey": "props/cloth/cloth_f0fb9f7ed83d",
+      "assetKey": "props/dishcloth/dishcloth_f0fb9f7ed83d"
+    },
+    {
+      "id": "7813e53c-28bf-5b93-9192-4b0b48cacaf0",
+      "name": "后排牛皮纸购物袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_7813e53c28bf.png",
+      "file": "assets/Props/paper_bag/paper_bag_7813e53c28bf.png",
+      "oldAssetKey": "props/bag/bag_7813e53c28bf",
+      "assetKey": "props/paper_bag/paper_bag_7813e53c28bf"
+    },
+    {
+      "id": "2dfb5e8d-f555-5d19-98eb-ebbb1996964c",
+      "name": "后排灰色布袋含红盒",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_2dfb5e8df555.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_2dfb5e8df555.png",
+      "oldAssetKey": "props/bag/bag_2dfb5e8df555",
+      "assetKey": "props/cloth_bag/cloth_bag_2dfb5e8df555"
+    },
+    {
+      "id": "f92b991d-3935-5fb5-8465-7386ed8f98b8",
+      "name": "左座下灰色购物纸袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_f92b991d3935.png",
+      "file": "assets/Props/paper_bag/paper_bag_f92b991d3935.png",
+      "oldAssetKey": "props/bag/bag_f92b991d3935",
+      "assetKey": "props/paper_bag/paper_bag_f92b991d3935"
+    },
+    {
+      "id": "46e8567a-b9a7-5d69-9978-8e01cdd1a910",
+      "name": "椅背棕色斜挎小包",
+      "oldType": "bag",
+      "type": "shoulder_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_46e8567ab9a7.png",
+      "file": "assets/Props/shoulder_bag/shoulder_bag_46e8567ab9a7.png",
+      "oldAssetKey": "props/bag/bag_46e8567ab9a7",
+      "assetKey": "props/shoulder_bag/shoulder_bag_46e8567ab9a7"
+    },
+    {
+      "id": "19f683a4-62f7-589e-b50c-65782a990135",
+      "name": "围裙后绿色帆布背包",
+      "oldType": "bag",
+      "type": "backpack",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_19f683a462f7.png",
+      "file": "assets/Props/backpack/backpack_19f683a462f7.png",
+      "oldAssetKey": "props/bag/bag_19f683a462f7",
+      "assetKey": "props/backpack/backpack_19f683a462f7"
+    },
+    {
+      "id": "a77bf8c3-613e-51eb-aa9a-3af736645d1e",
+      "name": "围裙右棕色小购物袋",
+      "oldType": "bag",
+      "type": "handbag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_a77bf8c3613e.png",
+      "file": "assets/Props/handbag/handbag_a77bf8c3613e.png",
+      "oldAssetKey": "props/bag/bag_a77bf8c3613e",
+      "assetKey": "props/handbag/handbag_a77bf8c3613e"
+    },
+    {
+      "id": "6310f960-33b6-5493-8872-70b71b156a40",
+      "name": "右后棕色手提纸袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_6310f96033b6.png",
+      "file": "assets/Props/paper_bag/paper_bag_6310f96033b6.png",
+      "oldAssetKey": "props/bag/bag_6310f96033b6",
+      "assetKey": "props/paper_bag/paper_bag_6310f96033b6"
+    },
+    {
+      "id": "0194e2e2-9dbf-56db-858c-a7216b238873",
+      "name": "右后浅灰纸袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_0194e2e29dbf.png",
+      "file": "assets/Props/paper_bag/paper_bag_0194e2e29dbf.png",
+      "oldAssetKey": "props/bag/bag_0194e2e29dbf",
+      "assetKey": "props/paper_bag/paper_bag_0194e2e29dbf"
+    },
+    {
+      "id": "02958b88-499a-5fc2-8c52-d2ebb46c1191",
+      "name": "右前折叠白纸袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_02958b88499a.png",
+      "file": "assets/Props/paper_bag/paper_bag_02958b88499a.png",
+      "oldAssetKey": "props/bag/bag_02958b88499a",
+      "assetKey": "props/paper_bag/paper_bag_02958b88499a"
+    },
+    {
+      "id": "dc139390-4ca8-5e36-9f19-2a69c3879aa6",
+      "name": "岛台左脚大牛皮袋含纸件",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_dc1393904ca8.png",
+      "file": "assets/Props/paper_bag/paper_bag_dc1393904ca8.png",
+      "oldAssetKey": "props/bag/bag_dc1393904ca8",
+      "assetKey": "props/paper_bag/paper_bag_dc1393904ca8"
+    },
+    {
+      "id": "dc9d0b04-6729-59e9-850b-d79e5cbb910a",
+      "name": "岛台左脚白色标识纸袋",
+      "oldType": "bag",
+      "type": "paper_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_dc9d0b046729.png",
+      "file": "assets/Props/paper_bag/paper_bag_dc9d0b046729.png",
+      "oldAssetKey": "props/bag/bag_dc9d0b046729",
+      "assetKey": "props/paper_bag/paper_bag_dc9d0b046729"
+    },
+    {
+      "id": "a78f4cb7-5ee8-58b2-88af-0a0649f82beb",
+      "name": "水槽边粉格擦手巾",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_a78f4cb75ee8.png",
+      "file": "assets/Props/towel/towel_a78f4cb75ee8.png",
+      "oldAssetKey": "props/cloth/cloth_a78f4cb75ee8",
+      "assetKey": "props/towel/towel_a78f4cb75ee8"
+    },
+    {
+      "id": "5a12a9f9-542d-54b2-862a-ac48988c3521",
+      "name": "沙发米色麻花毯",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_5a12a9f9542d.png",
+      "file": "assets/Props/blanket/blanket_5a12a9f9542d.png",
+      "oldAssetKey": "props/bedding/bedding_5a12a9f9542d",
+      "assetKey": "props/blanket/blanket_5a12a9f9542d"
+    },
+    {
+      "id": "550aebc7-69dc-50f7-88d0-20db4b4a75d4",
+      "name": "沙发右扶手粉格毯",
+      "oldType": "bedding",
+      "type": "scarf",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_550aebc769dc.png",
+      "file": "assets/Props/scarf/scarf_550aebc769dc.png",
+      "oldAssetKey": "props/bedding/bedding_550aebc769dc",
+      "assetKey": "props/scarf/scarf_550aebc769dc"
+    },
+    {
+      "id": "5c3e8fd4-8d0a-5935-a7f1-fa88b7f69018",
+      "name": "沙发左座粉格毯",
+      "oldType": "bedding",
+      "type": "scarf",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_5c3e8fd48d0a.png",
+      "file": "assets/Props/scarf/scarf_5c3e8fd48d0a.png",
+      "oldAssetKey": "props/bedding/bedding_5c3e8fd48d0a",
+      "assetKey": "props/scarf/scarf_5c3e8fd48d0a"
+    },
+    {
+      "id": "542384b3-a916-5dcc-85c3-5b0a0ef1d10b",
+      "name": "椅背粉格毛巾",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_542384b3a916.png",
+      "file": "assets/Props/towel/towel_542384b3a916.png",
+      "oldAssetKey": "props/cloth/cloth_542384b3a916",
+      "assetKey": "props/towel/towel_542384b3a916"
+    },
+    {
+      "id": "bcde18b0-84fc-5459-9e08-5daa4d048f87",
+      "name": "纸箱上粉格擦手巾",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_bcde18b084fc.png",
+      "file": "assets/Props/towel/towel_bcde18b084fc.png",
+      "oldAssetKey": "props/cloth/cloth_bcde18b084fc",
+      "assetKey": "props/towel/towel_bcde18b084fc"
+    },
+    {
+      "id": "d6ab2244-fef7-5535-b2a0-dbffca08c8eb",
+      "name": "垃圾桶上黄色擦手巾",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_d6ab2244fef7.png",
+      "file": "assets/Props/towel/towel_d6ab2244fef7.png",
+      "oldAssetKey": "props/cloth/cloth_d6ab2244fef7",
+      "assetKey": "props/towel/towel_d6ab2244fef7"
+    },
+    {
+      "id": "fd42e299-23d8-5e4a-8e9a-448f15c924e1",
+      "name": "右地叠放粉格毛巾",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_fd42e29923d8.png",
+      "file": "assets/Props/towel/towel_fd42e29923d8.png",
+      "oldAssetKey": "props/cloth/cloth_fd42e29923d8",
+      "assetKey": "props/towel/towel_fd42e29923d8"
+    },
+    {
+      "id": "233b02df-e177-5a75-ab1e-a3f1797016f7",
+      "name": "黄色婴儿毯_柜顶",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_233b02dfe177.png",
+      "file": "assets/Props/blanket/blanket_233b02dfe177.png",
+      "oldAssetKey": "props/bedding/bedding_233b02dfe177",
+      "assetKey": "props/blanket/blanket_233b02dfe177"
+    },
+    {
+      "id": "566ebdb5-e351-5d38-8cef-85ef66cb6011",
+      "name": "婴儿U形枕_中上",
+      "oldType": "bedding",
+      "type": "pillow",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_566ebdb5e351.png",
+      "file": "assets/Props/pillow/pillow_566ebdb5e351.png",
+      "oldAssetKey": "props/bedding/bedding_566ebdb5e351",
+      "assetKey": "props/pillow/pillow_566ebdb5e351"
+    },
+    {
+      "id": "52516021-4f7d-553c-b016-011811610107",
+      "name": "粉色格纹毛毯_床上",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_525160214f7d.png",
+      "file": "assets/Props/blanket/blanket_525160214f7d.png",
+      "oldAssetKey": "props/bedding/bedding_525160214f7d",
+      "assetKey": "props/blanket/blanket_525160214f7d"
+    },
+    {
+      "id": "b80083a9-c9c0-5c91-a373-a5789353ae57",
+      "name": "奶黄毯_床中",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_b80083a9c9c0.png",
+      "file": "assets/Props/blanket/blanket_b80083a9c9c0.png",
+      "oldAssetKey": "props/bedding/bedding_b80083a9c9c0",
+      "assetKey": "props/blanket/blanket_b80083a9c9c0"
+    },
+    {
+      "id": "99a09945-e85b-59ba-9380-217f4cd79496",
+      "name": "米色卷毯_床右",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_99a09945e85b.png",
+      "file": "assets/Props/blanket/blanket_99a09945e85b.png",
+      "oldAssetKey": "props/bedding/bedding_99a09945e85b",
+      "assetKey": "props/blanket/blanket_99a09945e85b"
+    },
+    {
+      "id": "3bdaf3d0-abb0-58ba-86a3-38be33d042e2",
+      "name": "蓝灰折叠毯_床右",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_3bdaf3d0abb0.png",
+      "file": "assets/Props/blanket/blanket_3bdaf3d0abb0.png",
+      "oldAssetKey": "props/bedding/bedding_3bdaf3d0abb0",
+      "assetKey": "props/blanket/blanket_3bdaf3d0abb0"
+    },
+    {
+      "id": "198ceb0e-4ed4-5932-895c-c2fe9a413be1",
+      "name": "粉色毛毯_床沿",
+      "oldType": "bedding",
+      "type": "scarf",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_198ceb0e4ed4.png",
+      "file": "assets/Props/scarf/scarf_198ceb0e4ed4.png",
+      "oldAssetKey": "props/bedding/bedding_198ceb0e4ed4",
+      "assetKey": "props/scarf/scarf_198ceb0e4ed4"
+    },
+    {
+      "id": "3ea6ac7e-77d3-52a4-a81c-e51514bf4762",
+      "name": "米色小毯_床左",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_3ea6ac7e77d3.png",
+      "file": "assets/Props/blanket/blanket_3ea6ac7e77d3.png",
+      "oldAssetKey": "props/bedding/bedding_3ea6ac7e77d3",
+      "assetKey": "props/blanket/blanket_3ea6ac7e77d3"
+    },
+    {
+      "id": "a076e187-c978-5ea7-ab0d-b9216789b752",
+      "name": "白色星星毯_推车",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_a076e187c978.png",
+      "file": "assets/Props/blanket/blanket_a076e187c978.png",
+      "oldAssetKey": "props/bedding/bedding_a076e187c978",
+      "assetKey": "props/blanket/blanket_a076e187c978"
+    },
+    {
+      "id": "e389c241-afc5-5425-87e6-3027933a4bd4",
+      "name": "蓝灰卷毯_推车",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": false,
+      "oldFile": "assets/Props/bedding/bedding_e389c241afc5.png",
+      "file": "assets/Props/blanket/blanket_e389c241afc5.png",
+      "oldAssetKey": "props/bedding/bedding_e389c241afc5",
+      "assetKey": "props/blanket/blanket_e389c241afc5"
+    },
+    {
+      "id": "84309ddb-aaba-596c-8ccb-d0cbe313e2fb",
+      "name": "蓝色软毯_推车右",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_84309ddbaaba.png",
+      "file": "assets/Props/blanket/blanket_84309ddbaaba.png",
+      "oldAssetKey": "props/bedding/bedding_84309ddbaaba",
+      "assetKey": "props/blanket/blanket_84309ddbaaba"
+    },
+    {
+      "id": "aef3c206-6fe5-5cb0-b7ff-28651dcdeef9",
+      "name": "米色大折毯_中间",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_aef3c2066fe5.png",
+      "file": "assets/Props/blanket/blanket_aef3c2066fe5.png",
+      "oldAssetKey": "props/bedding/bedding_aef3c2066fe5",
+      "assetKey": "props/blanket/blanket_aef3c2066fe5"
+    },
+    {
+      "id": "3a956b43-b577-58c4-bfb0-72689260c5ed",
+      "name": "粉色叠毯_中间",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_3a956b43b577.png",
+      "file": "assets/Props/blanket/blanket_3a956b43b577.png",
+      "oldAssetKey": "props/bedding/bedding_3a956b43b577",
+      "assetKey": "props/blanket/blanket_3a956b43b577"
+    },
+    {
+      "id": "6cc24271-776c-56a2-ac11-4bd7ba3e1028",
+      "name": "深蓝卷毯_中间",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_6cc24271776c.png",
+      "file": "assets/Props/blanket/blanket_6cc24271776c.png",
+      "oldAssetKey": "props/bedding/bedding_6cc24271776c",
+      "assetKey": "props/blanket/blanket_6cc24271776c"
+    },
+    {
+      "id": "3200f9de-7c8b-53c6-bff3-a4cea98c7477",
+      "name": "米色针织毯_中间",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_3200f9de7c8b.png",
+      "file": "assets/Props/blanket/blanket_3200f9de7c8b.png",
+      "oldAssetKey": "props/bedding/bedding_3200f9de7c8b",
+      "assetKey": "props/blanket/blanket_3200f9de7c8b"
+    },
+    {
+      "id": "1344cda6-8ebf-55f2-8d40-28660c9cba68",
+      "name": "白色星星软枕_中下",
+      "oldType": "bedding",
+      "type": "pillow",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_1344cda68ebf.png",
+      "file": "assets/Props/pillow/pillow_1344cda68ebf.png",
+      "oldAssetKey": "props/bedding/bedding_1344cda68ebf",
+      "assetKey": "props/pillow/pillow_1344cda68ebf"
+    },
+    {
+      "id": "69ed8779-8bf8-521e-b2ec-5982697bbd92",
+      "name": "婴儿黄色毯_右桌",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_69ed87798bf8.png",
+      "file": "assets/Props/blanket/blanket_69ed87798bf8.png",
+      "oldAssetKey": "props/bedding/bedding_69ed87798bf8",
+      "assetKey": "props/blanket/blanket_69ed87798bf8"
+    },
+    {
+      "id": "6955f305-ca2c-5a98-a39a-c158fd50fd8f",
+      "name": "星星枕头_右下",
+      "oldType": "bedding",
+      "type": "pillow",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_6955f305ca2c.png",
+      "file": "assets/Props/pillow/pillow_6955f305ca2c.png",
+      "oldAssetKey": "props/bedding/bedding_6955f305ca2c",
+      "assetKey": "props/pillow/pillow_6955f305ca2c"
+    },
+    {
+      "id": "7fdf336a-3128-54d1-8370-351861372232",
+      "name": "粉色卷毯_前中",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_7fdf336a3128.png",
+      "file": "assets/Props/blanket/blanket_7fdf336a3128.png",
+      "oldAssetKey": "props/bedding/bedding_7fdf336a3128",
+      "assetKey": "props/blanket/blanket_7fdf336a3128"
+    },
+    {
+      "id": "4c92c121-7075-5b46-9a23-2555146694e0",
+      "name": "白色星星毯_前中",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_4c92c1217075.png",
+      "file": "assets/Props/blanket/blanket_4c92c1217075.png",
+      "oldAssetKey": "props/bedding/bedding_4c92c1217075",
+      "assetKey": "props/blanket/blanket_4c92c1217075"
+    },
+    {
+      "id": "2d21936f-b770-51c6-8fd5-6c0265abdefa",
+      "name": "米色针织毯_前右",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_2d21936fb770.png",
+      "file": "assets/Props/blanket/blanket_2d21936fb770.png",
+      "oldAssetKey": "props/bedding/bedding_2d21936fb770",
+      "assetKey": "props/blanket/blanket_2d21936fb770"
+    },
+    {
+      "id": "476920a2-9685-5484-9c73-037bf99700d2",
+      "name": "蓝粉格子毛毯_前右",
+      "oldType": "bedding",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/bedding/bedding_476920a29685.png",
+      "file": "assets/Props/blanket/blanket_476920a29685.png",
+      "oldAssetKey": "props/bedding/bedding_476920a29685",
+      "assetKey": "props/blanket/blanket_476920a29685"
+    },
+    {
+      "id": "a9a252f1-cbbd-55bd-a953-d840ea72ac55",
+      "name": "蓝色星星包_柜顶",
+      "oldType": "bag",
+      "type": "pouch",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_a9a252f1cbbd.png",
+      "file": "assets/Props/pouch/pouch_a9a252f1cbbd.png",
+      "oldAssetKey": "props/bag/bag_a9a252f1cbbd",
+      "assetKey": "props/pouch/pouch_a9a252f1cbbd"
+    },
+    {
+      "id": "79952f9e-0203-55a6-b569-4635187461e2",
+      "name": "叶子帆布包_中上",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_79952f9e0203.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_79952f9e0203.png",
+      "oldAssetKey": "props/bag/bag_79952f9e0203",
+      "assetKey": "props/cloth_bag/cloth_bag_79952f9e0203"
+    },
+    {
+      "id": "bfc3ad6b-b024-574a-bf7d-c93fb0c5e601",
+      "name": "白色叠布_中上",
+      "oldType": "cloth",
+      "type": "storage",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_bfc3ad6bb024.png",
+      "file": "assets/Props/storage/storage_bfc3ad6bb024.png",
+      "oldAssetKey": "props/cloth/cloth_bfc3ad6bb024",
+      "assetKey": "props/storage/storage_bfc3ad6bb024"
+    },
+    {
+      "id": "10ddc8c9-2451-513d-9e67-70485865938c",
+      "name": "粉色手提包_中上",
+      "oldType": "bag",
+      "type": "handbag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_10ddc8c92451.png",
+      "file": "assets/Props/handbag/handbag_10ddc8c92451.png",
+      "oldAssetKey": "props/bag/bag_10ddc8c92451",
+      "assetKey": "props/handbag/handbag_10ddc8c92451"
+    },
+    {
+      "id": "de4ba033-f322-5575-a379-bb55114e7dbb",
+      "name": "深蓝手提包_安全座椅后",
+      "oldType": "bag",
+      "type": "handbag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_de4ba033f322.png",
+      "file": "assets/Props/handbag/handbag_de4ba033f322.png",
+      "oldAssetKey": "props/bag/bag_de4ba033f322",
+      "assetKey": "props/handbag/handbag_de4ba033f322"
+    },
+    {
+      "id": "3619002c-a425-541d-a0a6-8797ecf7bec9",
+      "name": "蓝色熊手提包_床左",
+      "oldType": "bag",
+      "type": "handbag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_3619002ca425.png",
+      "file": "assets/Props/handbag/handbag_3619002ca425.png",
+      "oldAssetKey": "props/bag/bag_3619002ca425",
+      "assetKey": "props/handbag/handbag_3619002ca425"
+    },
+    {
+      "id": "90a7d76d-8aa7-5f58-9ad0-9750a6385626",
+      "name": "米色束口袋_右侧",
+      "oldType": "bag",
+      "type": "drawstring_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_90a7d76d8aa7.png",
+      "file": "assets/Props/drawstring_bag/drawstring_bag_90a7d76d8aa7.png",
+      "oldAssetKey": "props/bag/bag_90a7d76d8aa7",
+      "assetKey": "props/drawstring_bag/drawstring_bag_90a7d76d8aa7"
+    },
+    {
+      "id": "4659617b-d665-57c0-82b5-52199b338750",
+      "name": "蓝色手提包_右侧",
+      "oldType": "bag",
+      "type": "handbag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_4659617bd665.png",
+      "file": "assets/Props/handbag/handbag_4659617bd665.png",
+      "oldAssetKey": "props/bag/bag_4659617bd665",
+      "assetKey": "props/handbag/handbag_4659617bd665"
+    },
+    {
+      "id": "0a9a94e2-64bd-5b3d-945c-628ec0f67b1b",
+      "name": "蓝色星星拉链包_左侧",
+      "oldType": "bag",
+      "type": "pouch",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_0a9a94e264bd.png",
+      "file": "assets/Props/pouch/pouch_0a9a94e264bd.png",
+      "oldAssetKey": "props/bag/bag_0a9a94e264bd",
+      "assetKey": "props/pouch/pouch_0a9a94e264bd"
+    },
+    {
+      "id": "add1df0c-d260-5206-b346-038fee9775c8",
+      "name": "大星星帆布包_左侧",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_add1df0cd260.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_add1df0cd260.png",
+      "oldAssetKey": "props/bag/bag_add1df0cd260",
+      "assetKey": "props/cloth_bag/cloth_bag_add1df0cd260"
+    },
+    {
+      "id": "c14814bf-2bbb-5ecb-a6ee-92ea1cfe2985",
+      "name": "粉色花纹小包_推车",
+      "oldType": "bag",
+      "type": "pouch",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_c14814bf2bbb.png",
+      "file": "assets/Props/pouch/pouch_c14814bf2bbb.png",
+      "oldAssetKey": "props/bag/bag_c14814bf2bbb",
+      "assetKey": "props/pouch/pouch_c14814bf2bbb"
+    },
+    {
+      "id": "f42a25af-4ab9-5ce3-a183-ec72932b7027",
+      "name": "米色提袋_推车后",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_f42a25af4ab9.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_f42a25af4ab9.png",
+      "oldAssetKey": "props/bag/bag_f42a25af4ab9",
+      "assetKey": "props/cloth_bag/cloth_bag_f42a25af4ab9"
+    },
+    {
+      "id": "3d6c563f-ee47-52d3-87e7-28efcd346aea",
+      "name": "蓝色小熊方包_左下",
+      "oldType": "bag",
+      "type": "pouch",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_3d6c563fee47.png",
+      "file": "assets/Props/pouch/pouch_3d6c563fee47.png",
+      "oldAssetKey": "props/bag/bag_3d6c563fee47",
+      "assetKey": "props/pouch/pouch_3d6c563fee47"
+    },
+    {
+      "id": "709a7f19-c67b-51e0-aa21-8347a45230f3",
+      "name": "黄色小提盒_中右",
+      "oldType": "storage",
+      "type": "handbag",
+      "present": true,
+      "oldFile": "assets/Props/storage/storage_709a7f19c67b.png",
+      "file": "assets/Props/handbag/handbag_709a7f19c67b.png",
+      "oldAssetKey": "props/storage/storage_709a7f19c67b",
+      "assetKey": "props/handbag/handbag_709a7f19c67b"
+    },
+    {
+      "id": "dfc436ce-0d87-5258-932f-808fadca8dfc",
+      "name": "米色叶子帆布包_中右",
+      "oldType": "bag",
+      "type": "cloth_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_dfc436ce0d87.png",
+      "file": "assets/Props/cloth_bag/cloth_bag_dfc436ce0d87.png",
+      "oldAssetKey": "props/bag/bag_dfc436ce0d87",
+      "assetKey": "props/cloth_bag/cloth_bag_dfc436ce0d87"
+    },
+    {
+      "id": "8eb28c42-313a-516f-bf0c-68c2bad3157b",
+      "name": "蓝色云朵方包_中下",
+      "oldType": "bag",
+      "type": "pouch",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_8eb28c42313a.png",
+      "file": "assets/Props/pouch/pouch_8eb28c42313a.png",
+      "oldAssetKey": "props/bag/bag_8eb28c42313a",
+      "assetKey": "props/pouch/pouch_8eb28c42313a"
+    },
+    {
+      "id": "ed881ec5-8b87-5d6b-b208-27459442aac1",
+      "name": "蓝色云朵盒_右桌",
+      "oldType": "storage",
+      "type": "pouch",
+      "present": true,
+      "oldFile": "assets/Props/storage/storage_ed881ec58b87.png",
+      "file": "assets/Props/pouch/pouch_ed881ec58b87.png",
+      "oldAssetKey": "props/storage/storage_ed881ec58b87",
+      "assetKey": "props/pouch/pouch_ed881ec58b87"
+    },
+    {
+      "id": "f16b75b7-b15f-5bee-a5da-d58fd921c42b",
+      "name": "深蓝手提箱_右下",
+      "oldType": "storage",
+      "type": "carry_case",
+      "present": true,
+      "oldFile": "assets/Props/storage/storage_f16b75b7b15f.png",
+      "file": "assets/Props/carry_case/carry_case_f16b75b7b15f.png",
+      "oldAssetKey": "props/storage/storage_f16b75b7b15f",
+      "assetKey": "props/carry_case/carry_case_f16b75b7b15f"
+    },
+    {
+      "id": "9158295b-cb5e-57f5-bbdc-675157483b83",
+      "name": "大米蓝旅行包_前左",
+      "oldType": "bag",
+      "type": "travel_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_9158295bcb5e.png",
+      "file": "assets/Props/travel_bag/travel_bag_9158295bcb5e.png",
+      "oldAssetKey": "props/bag/bag_9158295bcb5e",
+      "assetKey": "props/travel_bag/travel_bag_9158295bcb5e"
+    },
+    {
+      "id": "32f785dc-ec80-5b33-ac35-2fc1e7089f02",
+      "name": "粉色花纹包_前中",
+      "oldType": "bag",
+      "type": "pouch",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_32f785dcec80.png",
+      "file": "assets/Props/pouch/pouch_32f785dcec80.png",
+      "oldAssetKey": "props/bag/bag_32f785dcec80",
+      "assetKey": "props/pouch/pouch_32f785dcec80"
+    },
+    {
+      "id": "c73e3c14-6121-5e86-b03d-32892549f990",
+      "name": "蓝色斜挎包_前中",
+      "oldType": "bag",
+      "type": "shoulder_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_c73e3c146121.png",
+      "file": "assets/Props/shoulder_bag/shoulder_bag_c73e3c146121.png",
+      "oldAssetKey": "props/bag/bag_c73e3c146121",
+      "assetKey": "props/shoulder_bag/shoulder_bag_c73e3c146121"
+    },
+    {
+      "id": "3ea12b9e-732d-57f0-8219-9431d280adc0",
+      "name": "蓝色旅行袋_前底",
+      "oldType": "bag",
+      "type": "travel_bag",
+      "present": true,
+      "oldFile": "assets/Props/bag/bag_3ea12b9e732d.png",
+      "file": "assets/Props/travel_bag/travel_bag_3ea12b9e732d.png",
+      "oldAssetKey": "props/bag/bag_3ea12b9e732d",
+      "assetKey": "props/travel_bag/travel_bag_3ea12b9e732d"
+    },
+    {
+      "id": "a610759b-98a5-5a2f-9caf-b5b7a5759943",
+      "name": "深蓝肩带_前右",
+      "oldType": "bag",
+      "type": "bag_accessory",
+      "present": false,
+      "oldFile": "assets/Props/bag/bag_a610759b98a5.png",
+      "file": "assets/Props/bag_accessory/bag_accessory_a610759b98a5.png",
+      "oldAssetKey": "props/bag/bag_a610759b98a5",
+      "assetKey": "props/bag_accessory/bag_accessory_a610759b98a5"
+    },
+    {
+      "id": "1126253b-daa7-5489-b6a3-8bd1b926651b",
+      "name": "粉色小折布_登记台",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_1126253bdaa7.png",
+      "file": "assets/Props/towel/towel_1126253bdaa7.png",
+      "oldAssetKey": "props/cloth/cloth_1126253bdaa7",
+      "assetKey": "props/towel/towel_1126253bdaa7"
+    },
+    {
+      "id": "4814b0bb-7ad1-5e20-a3bf-8478b47f3442",
+      "name": "蓝色星星布_中上",
+      "oldType": "cloth",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_4814b0bb7ad1.png",
+      "file": "assets/Props/blanket/blanket_4814b0bb7ad1.png",
+      "oldAssetKey": "props/cloth/cloth_4814b0bb7ad1",
+      "assetKey": "props/blanket/blanket_4814b0bb7ad1"
+    },
+    {
+      "id": "b0952dd4-5385-5b7a-959e-9087f8a46f0f",
+      "name": "粉色折布_中上",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_b0952dd45385.png",
+      "file": "assets/Props/towel/towel_b0952dd45385.png",
+      "oldAssetKey": "props/cloth/cloth_b0952dd45385",
+      "assetKey": "props/towel/towel_b0952dd45385"
+    },
+    {
+      "id": "dd3d2eb7-e98a-56aa-8a9c-794562171f4d",
+      "name": "米色叠巾_中上右",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_dd3d2eb7e98a.png",
+      "file": "assets/Props/towel/towel_dd3d2eb7e98a.png",
+      "oldAssetKey": "props/cloth/cloth_dd3d2eb7e98a",
+      "assetKey": "props/towel/towel_dd3d2eb7e98a"
+    },
+    {
+      "id": "330be430-6bd7-5977-86fe-e26243d1ffdc",
+      "name": "米色折叠布_床左上",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_330be4306bd7.png",
+      "file": "assets/Props/towel/towel_330be4306bd7.png",
+      "oldAssetKey": "props/cloth/cloth_330be4306bd7",
+      "assetKey": "props/towel/towel_330be4306bd7"
+    },
+    {
+      "id": "c01e8146-9aad-5b33-a5f0-28680a916c0c",
+      "name": "蓝色叠布_床左",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_c01e81469aad.png",
+      "file": "assets/Props/towel/towel_c01e81469aad.png",
+      "oldAssetKey": "props/cloth/cloth_c01e81469aad",
+      "assetKey": "props/towel/towel_c01e81469aad"
+    },
+    {
+      "id": "02f91bbe-a276-58a6-a617-885a2551c4ae",
+      "name": "米色小卷布_推车右",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_02f91bbea276.png",
+      "file": "assets/Props/towel/towel_02f91bbea276.png",
+      "oldAssetKey": "props/cloth/cloth_02f91bbea276",
+      "assetKey": "props/towel/towel_02f91bbea276"
+    },
+    {
+      "id": "6735de5d-9d52-5b99-b29f-790d38dabe30",
+      "name": "粉色折叠布_推车",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_6735de5d9d52.png",
+      "file": "assets/Props/towel/towel_6735de5d9d52.png",
+      "oldAssetKey": "props/cloth/cloth_6735de5d9d52",
+      "assetKey": "props/towel/towel_6735de5d9d52"
+    },
+    {
+      "id": "13582a1a-8d7a-53af-9cc3-1c6c7deb8010",
+      "name": "米色叠布_中左",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_13582a1a8d7a.png",
+      "file": "assets/Props/towel/towel_13582a1a8d7a.png",
+      "oldAssetKey": "props/cloth/cloth_13582a1a8d7a",
+      "assetKey": "props/towel/towel_13582a1a8d7a"
+    },
+    {
+      "id": "679cab46-132a-5f98-978b-a870ff7376b7",
+      "name": "小熊方巾_中间",
+      "oldType": "cloth",
+      "type": "clothes",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_679cab46132a.png",
+      "file": "assets/Props/clothes/clothes_679cab46132a.png",
+      "oldAssetKey": "props/cloth/cloth_679cab46132a",
+      "assetKey": "props/clothes/clothes_679cab46132a"
+    },
+    {
+      "id": "39dbb32c-52df-569d-bb3c-1fc6f92c0b5d",
+      "name": "米色小软布_中间",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_39dbb32c52df.png",
+      "file": "assets/Props/towel/towel_39dbb32c52df.png",
+      "oldAssetKey": "props/cloth/cloth_39dbb32c52df",
+      "assetKey": "props/towel/towel_39dbb32c52df"
+    },
+    {
+      "id": "7b79813b-1930-5c37-a793-4c75aaa9558d",
+      "name": "灰白折布_中右",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_7b79813b1930.png",
+      "file": "assets/Props/towel/towel_7b79813b1930.png",
+      "oldAssetKey": "props/cloth/cloth_7b79813b1930",
+      "assetKey": "props/towel/towel_7b79813b1930"
+    },
+    {
+      "id": "124cc64a-da8f-598a-976b-0241ab9cd181",
+      "name": "粉色叠布_中右",
+      "oldType": "cloth",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_124cc64ada8f.png",
+      "file": "assets/Props/blanket/blanket_124cc64ada8f.png",
+      "oldAssetKey": "props/cloth/cloth_124cc64ada8f",
+      "assetKey": "props/blanket/blanket_124cc64ada8f"
+    },
+    {
+      "id": "b5525764-964e-51e4-9d38-27ce6ff6f1b6",
+      "name": "蓝色织物_中下",
+      "oldType": "cloth",
+      "type": "blanket",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_b5525764964e.png",
+      "file": "assets/Props/blanket/blanket_b5525764964e.png",
+      "oldAssetKey": "props/cloth/cloth_b5525764964e",
+      "assetKey": "props/blanket/blanket_b5525764964e"
+    },
+    {
+      "id": "83d455dd-b920-505c-8c3b-cb8bfc60f266",
+      "name": "小熊折叠布_右桌",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_83d455ddb920.png",
+      "file": "assets/Props/towel/towel_83d455ddb920.png",
+      "oldAssetKey": "props/cloth/cloth_83d455ddb920",
+      "assetKey": "props/towel/towel_83d455ddb920"
+    },
+    {
+      "id": "049704f1-5d36-5c83-885a-105c00c34398",
+      "name": "米色垂挂布_右桌",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_049704f15d36.png",
+      "file": "assets/Props/towel/towel_049704f15d36.png",
+      "oldAssetKey": "props/cloth/cloth_049704f15d36",
+      "assetKey": "props/towel/towel_049704f15d36"
+    },
+    {
+      "id": "aeabd1c8-e3f2-5564-9b77-112d7f58b264",
+      "name": "粉色折布_右桌",
+      "oldType": "cloth",
+      "type": "towel",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_aeabd1c8e3f2.png",
+      "file": "assets/Props/towel/towel_aeabd1c8e3f2.png",
+      "oldAssetKey": "props/cloth/cloth_aeabd1c8e3f2",
+      "assetKey": "props/towel/towel_aeabd1c8e3f2"
+    },
+    {
+      "id": "2f934f52-f673-5e31-8542-ec7d80c591d5",
+      "name": "粉色织物_右桌下",
+      "oldType": "cloth",
+      "type": "scarf",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_2f934f52f673.png",
+      "file": "assets/Props/scarf/scarf_2f934f52f673.png",
+      "oldAssetKey": "props/cloth/cloth_2f934f52f673",
+      "assetKey": "props/scarf/scarf_2f934f52f673"
+    },
+    {
+      "id": "734e25e8-7636-5ec3-887a-1df23b31585f",
+      "name": "米色叠布_前中",
+      "oldType": "cloth",
+      "type": "quilt",
+      "present": true,
+      "oldFile": "assets/Props/cloth/cloth_734e25e87636.png",
+      "file": "assets/Props/quilt/quilt_734e25e87636.png",
+      "oldAssetKey": "props/cloth/cloth_734e25e87636",
+      "assetKey": "props/quilt/quilt_734e25e87636"
+    }
+  ],
+  "missingBefore": [
+    {
+      "id": "ff0351d7-36ac-5ddc-a715-f9a718805de1",
+      "name": "左架棕色钥匙套",
+      "file": "assets/Props/key/key_ff0351d736ac.png",
+      "placedCount": 0,
+      "instanceIDs": []
+    },
+    {
+      "id": "da94c2b6-2ec4-55b0-8471-f261963b914b",
+      "name": "后架中下灰色手套",
+      "file": "assets/Props/glove/glove_da94c2b62ec4.png",
+      "placedCount": 1,
+      "instanceIDs": [
+        "restaurant-glove-gray"
+      ]
+    },
+    {
+      "id": "02d11d64-4ca6-5665-97b3-36191b941350",
+      "name": "窗台小杯垫三件组",
+      "file": "assets/Props/mat/mat_02d11d644ca6.png",
+      "placedCount": 1,
+      "instanceIDs": [
+        "level004-012"
+      ]
+    },
+    {
+      "id": "9ea68dbe-e08d-5cfd-8844-60854cd7a18e",
+      "name": "圆桌盘中小饼干",
+      "file": "assets/Props/food/food_9ea68dbee08d.png",
+      "placedCount": 1,
+      "instanceIDs": [
+        "level004-072"
+      ]
+    },
+    {
+      "id": "e389c241-afc5-5425-87e6-3027933a4bd4",
+      "name": "蓝灰卷毯_推车",
+      "file": "assets/Props/bedding/bedding_e389c241afc5.png",
+      "placedCount": 0,
+      "instanceIDs": []
+    },
+    {
+      "id": "a610759b-98a5-5a2f-9caf-b5b7a5759943",
+      "name": "深蓝肩带_前右",
+      "file": "assets/Props/bag/bag_a610759b98a5.png",
+      "placedCount": 0,
+      "instanceIDs": []
+    }
+  ],
+  "missingNow": [
+    {
+      "id": "ff0351d7-36ac-5ddc-a715-f9a718805de1",
+      "name": "左架棕色钥匙套",
+      "file": "assets/Props/key/key_ff0351d736ac.png",
+      "placedCount": 0,
+      "instanceIDs": []
+    },
+    {
+      "id": "da94c2b6-2ec4-55b0-8471-f261963b914b",
+      "name": "后架中下灰色手套",
+      "file": "assets/Props/glove/glove_da94c2b62ec4.png",
+      "placedCount": 1,
+      "instanceIDs": [
+        "restaurant-glove-gray"
+      ]
+    },
+    {
+      "id": "02d11d64-4ca6-5665-97b3-36191b941350",
+      "name": "窗台小杯垫三件组",
+      "file": "assets/Props/mat/mat_02d11d644ca6.png",
+      "placedCount": 1,
+      "instanceIDs": [
+        "level004-012"
+      ]
+    },
+    {
+      "id": "9ea68dbe-e08d-5cfd-8844-60854cd7a18e",
+      "name": "圆桌盘中小饼干",
+      "file": "assets/Props/food/food_9ea68dbee08d.png",
+      "placedCount": 1,
+      "instanceIDs": [
+        "level004-072"
+      ]
+    },
+    {
+      "id": "e389c241-afc5-5425-87e6-3027933a4bd4",
+      "name": "蓝灰卷毯_推车",
+      "file": "assets/Props/blanket/blanket_e389c241afc5.png",
+      "placedCount": 0,
+      "instanceIDs": []
+    },
+    {
+      "id": "a610759b-98a5-5a2f-9caf-b5b7a5759943",
+      "name": "深蓝肩带_前右",
+      "file": "assets/Props/bag_accessory/bag_accessory_a610759b98a5.png",
+      "placedCount": 0,
+      "instanceIDs": []
+    }
+  ],
+  "imageBytesPreserved": true,
+  "spriteUUIDsPreserved": true,
+  "gameplayKindsAndOrdersUnchanged": true,
+  "walletDecision": "User confirmed both blue floral zipper bags are coin/long wallets."
+}

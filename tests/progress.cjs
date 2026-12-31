@@ -67,3 +67,10 @@ test('retired-level saves retain rewards and records while resuming at the last 
  const storage=memory();storage.setItem('relic-moving.save.v1',JSON.stringify(old));const s=new GameStore(storage);
  assert.equal(s.currentLevel,lastActive);assert(s.canEnter(lastActive));assert(!s.canEnter(lastActive+1));assert(!s.canEnter(7));assert.equal(s.state.coins,700);assert.equal(s.state.records[7].stars,3);assert.deepEqual(s.state.relics,['temple-key']);
 });
+test('a retired middle level resumes at the previous playable level and skips its slot on completion',()=>{
+ if(LEVELS[4]?.playable||!LEVELS[5]?.playable)return;
+ const old=initialSave();old.unlockedLevel=5;old.coins=500;old.records={'4':{stars:3,bestTimeMs:1000},'5':{stars:2,bestTimeMs:2000}};old.receipts=['level:4','level:5'];
+ const storage=memory();storage.setItem('relic-moving.save.v1',JSON.stringify(old));const s=new GameStore(storage);
+ assert.equal(s.currentLevel,4);assert(!s.canEnter(5));assert.equal(s.state.coins,500);assert.equal(s.state.records[5].stars,2);
+ assert.equal(s.completeLevel(4,1000,12).coins,0);assert.equal(s.currentLevel,6);assert(s.canEnter(6));assert.equal(s.state.coins,500);
+});

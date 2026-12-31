@@ -142,7 +142,7 @@
     "cookware",
     "condiment"
   ],
-  "classificationAuthority": "texture-folder",
+  "classificationAuthority": "prop-catalog",
   "orderBatchSizeOverrides": {
     "electronics": {
       "min": 2,
@@ -156,5 +156,6 @@
     "validationSeeds": 2048,
     "validationSeedStart": 9401001,
     "openingMinimumExposed": 3
-  }
+  },
+  "assetCatalog": "configs/assets/prop-catalog.json"
 }

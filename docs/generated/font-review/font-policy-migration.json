@@ -1,0 +1,416 @@
+{
+  "counts": {
+    "system": 67,
+    "serifBold": 16,
+    "existingSerif": 37
+  },
+  "changed": [
+    {
+      "prefab": "assets/bundles/ui-gameplay/prefabs/dialogue/DialogueOverlay.prefab",
+      "labels": [
+        {
+          "node": "Speaker",
+          "role": "system"
+        },
+        {
+          "node": "DialogueBody",
+          "role": "system"
+        },
+        {
+          "node": "Direction",
+          "role": "system"
+        },
+        {
+          "node": "Continue",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/ui-gameplay/prefabs/gameplay/GameplayPage.prefab",
+      "labels": [
+        {
+          "node": "Coins",
+          "role": "system"
+        },
+        {
+          "node": "StageTitle",
+          "role": "serif-bold"
+        },
+        {
+          "node": "ThirdOrderLocked",
+          "role": "system"
+        },
+        {
+          "node": "Order_0",
+          "role": "system"
+        },
+        {
+          "node": "GameplayNotice",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-subscribe/prefabs/subscribe/SubscribeDialog.prefab",
+      "labels": [
+        {
+          "node": "订阅搬迁通知_主文案",
+          "role": "system"
+        },
+        {
+          "node": "首次订阅_说明文字",
+          "role": "system"
+        },
+        {
+          "node": "金币_奖励数量",
+          "role": "system"
+        },
+        {
+          "node": "提示券_奖励数量",
+          "role": "system"
+        },
+        {
+          "node": "奖励仅可领取一次_文字",
+          "role": "system"
+        },
+        {
+          "node": "订阅成功即可领取_说明",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab",
+      "labels": [
+        {
+          "node": "已签到2天_文字",
+          "role": "system"
+        },
+        {
+          "node": "laber_Day",
+          "role": "system"
+        },
+        {
+          "node": "laber",
+          "role": "system"
+        },
+        {
+          "node": "laber_Day",
+          "role": "system"
+        },
+        {
+          "node": "laber",
+          "role": "system"
+        },
+        {
+          "node": "laber_Day",
+          "role": "system"
+        },
+        {
+          "node": "laber",
+          "role": "system"
+        },
+        {
+          "node": "laber_Day",
+          "role": "system"
+        },
+        {
+          "node": "laber",
+          "role": "system"
+        },
+        {
+          "node": "laber_Day",
+          "role": "system"
+        },
+        {
+          "node": "laber",
+          "role": "system"
+        },
+        {
+          "node": "laber_Day",
+          "role": "system"
+        },
+        {
+          "node": "laber",
+          "role": "system"
+        },
+        {
+          "node": "laber_Day",
+          "role": "system"
+        },
+        {
+          "node": "laber",
+          "role": "system"
+        },
+        {
+          "node": "每日登录提示",
+          "role": "system"
+        },
+        {
+          "node": "领取奖励_文字",
+          "role": "serif-bold"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-settlement/prefabs/SuccessSettlement.prefab",
+      "labels": [
+        {
+          "node": "text_action_next",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_action_replay",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_action_home",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_action_retry",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_action_home",
+          "role": "serif-bold"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-settings/prefabs/SettingsDialog.prefab",
+      "labels": [
+        {
+          "node": "text_settings_title",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_paused",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_music",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_sound",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_action_home",
+          "role": "serif-bold"
+        },
+        {
+          "node": "text_action_continue",
+          "role": "serif-bold"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-message/prefabs/message/MessageDialog.prefab",
+      "labels": [
+        {
+          "node": "提示正文_发现未登记遗物",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelCard.prefab",
+      "labels": [
+        {
+          "node": "CurrentCaption",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Status",
+          "role": "system"
+        },
+        {
+          "node": "BestTime",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelsPage.prefab",
+      "labels": [
+        {
+          "node": "关卡列表_文字",
+          "role": "serif-bold"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        },
+        {
+          "node": "Number",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-levels/prefabs/levels/PaginationBar.prefab",
+      "labels": [
+        {
+          "node": "Caption",
+          "role": "system"
+        },
+        {
+          "node": "Caption",
+          "role": "system"
+        },
+        {
+          "node": "PageNumber",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab",
+      "labels": [
+        {
+          "node": "称号_搬家新人",
+          "role": "system"
+        },
+        {
+          "node": "开始游戏_文字",
+          "role": "serif-bold"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionPage.prefab",
+      "labels": [
+        {
+          "node": "收藏册_操作提示",
+          "role": "system"
+        },
+        {
+          "node": "返回_文字",
+          "role": "serif-bold"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        },
+        {
+          "node": "PreviewName",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionProgress.prefab",
+      "labels": [
+        {
+          "node": "Percent",
+          "role": "system"
+        }
+      ]
+    },
+    {
+      "prefab": "assets/bundles/Main_UI/ui-collection/prefabs/collection/RelicCard.prefab",
+      "labels": [
+        {
+          "node": "FallbackName",
+          "role": "system"
+        },
+        {
+          "node": "Status",
+          "role": "system"
+        }
+      ]
+    }
+  ],
+  "removed": [
+    "RelicUISans-Regular.ttf",
+    "RelicUISerif-ExtraBold.ttf"
+  ],
+  "preserved": "Node hierarchy, geometry, text content, actions and the original Noto UUID."
+}

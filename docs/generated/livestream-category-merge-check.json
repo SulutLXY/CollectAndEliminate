@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "removedNodes": 2,
+  "removedSerializedObjects": 16,
+  "remainingProps": 107,
+  "categories": 22,
+  "internalReferencesValid": true,
+  "parentChildAndComponentLinksValid": true,
+  "removedIDsAbsentFromConfigs": true,
+  "existingOrderQuantitiesAdjusted": true,
+  "fullGameplayReconfigurationPending": true
+}

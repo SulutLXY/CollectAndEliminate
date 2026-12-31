@@ -24,8 +24,7 @@ REF = OUT / '参考图'
 SOURCE = Image.open(REF / '胜利失败_用户最终选定.png').convert('RGB')
 SETTINGS = Image.open(REF / '设置页_已确认设计.png').convert('RGB')
 W, H = 750, 1668
-SERIF = ROOT / 'assets/bundles/Main_UI/ui-fonts/RelicUISerif-ExtraBold.ttf'
-SANS = ROOT / 'assets/bundles/Main_UI/ui-fonts/RelicUISans-Regular.ttf'
+SERIF = ROOT / 'assets/bundles/Main_UI/ui-fonts/noto-serif-sc.ttf'
 ALL = []
 
 def write(p, obj):
@@ -47,7 +46,7 @@ def mark_type(layer, text, font_size, font_name, color):
     """Add native TySh/EngineData; retain the independently composited glyph cache."""
     text = text.replace('\n', '\r')
     n = len(text.encode('utf-16-be')) // 2 + 1
-    style = {'Font': 0, 'FontSize': float(font_size), 'FauxBold': False,
+    style = {'Font': 0, 'FontSize': float(font_size), 'FauxBold': True,
              'FauxItalic': False, 'AutoLeading': True, 'Leading': float(font_size * 1.2),
              'HorizontalScale': 1.0, 'VerticalScale': 1.0, 'Tracking': 0,
              'FillColor': {'Type': 1, 'Values': [1.0, *[float(c / 255) for c in color[:3]]]},
@@ -141,7 +140,7 @@ class Page:
                'box':[px,py,*im.size],'source':source,'runtimeAsset':runtime and text is None,
                'text':text, **extra}
         if text is not None:
-            rec['font'] = 'RelicUISerif-ExtraBold'
+            rec['font'] = 'NotoSerifSC-Regular'
             rec['fontSize'] = round(extra.get('fontSize', (bb[3]-bb[1])*.9)*self.scale,2)
         self.layers.append((rec,im)); self.rows.append(rec)
         return rec
@@ -424,7 +423,7 @@ def main():
         writer=csv.writer(f);writer.writerow(['页面','分组','图层','X','Y','宽','高','是否运行素材','文字','PNG','来源'])
         for r in ALL:writer.writerow([r['page'],r['group'],r['name'],*r['box'],r['runtimeAsset'],r['text'],r['file'],r['source']])
     fonts=OUT/'字体';fonts.mkdir(exist_ok=True)
-    for p in [SERIF,SANS]:shutil.copy2(p,fonts/p.name)
+    for p in [SERIF]:shutil.copy2(p,fonts/p.name)
     for p in SERIF.parent.glob('*OFL*'):shutil.copy2(p,fonts/p.name)
     write(OUT/'校验报告.json',{'passed':True,'pages':reports,'pngLayers':len(ALL),
         'nativeTypeLayers':sum(p['nativeTypeLayers'] for p in reports),

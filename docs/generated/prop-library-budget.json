@@ -1,0 +1,74 @@
+{
+  "propFiles": 536,
+  "styles": 508,
+  "sourceBytes": 20862408,
+  "exactDuplicateSavingsBytes": 1899132,
+  "stylesPlacedInMultipleLevels": 26,
+  "baseRGBAEstimateBytes": 52081072,
+  "RGBAEstimateNote": "Dimension-based base-level RGBA estimate only; excludes backgrounds, UI, mipmaps, CPU/GPU copies and runtime overhead. Not a measured memory peak.",
+  "buildDirectoryBytes": {
+    "web-mobile": {
+      "internal": 284148,
+      "level-config": 3992,
+      "level-kitchen": 8332687,
+      "level-livestream": 9833607,
+      "level-maternity": 9849069,
+      "level-restaurant": 3885017,
+      "level-warehouse": 6348019,
+      "main": 380948,
+      "MainUI": 16241908,
+      "ui-gameplay": 150715
+    },
+    "bytedance-mini-game": {
+      "level-config": 3621,
+      "level-kitchen": 8294294,
+      "level-livestream": 9809888,
+      "level-maternity": 9825132,
+      "level-restaurant": 3871151,
+      "level-warehouse": 6340326,
+      "MainUI": 16149280,
+      "ui-gameplay": 140878
+    }
+  },
+  "originalFont": {
+    "path": "sources/fonts/noto-serif-sc-full.ttf",
+    "bytes": 25125512,
+    "references": [],
+    "outsideRuntimeAssets": true
+  },
+  "completed": [
+    "Centralized editor source library under assets/Props",
+    "Preserved image pixels, UUIDs and authored transforms",
+    "No startup whole-library load added",
+    "Removed both Relic UI fonts; system body and subset Noto serif are bound and glyph-checked"
+  ],
+  "notImplemented": [
+    "Cross-level canonical sprite deduplication",
+    "Theme/common runtime resource packs",
+    "Reference-counted asset eviction and bounded prefetch",
+    "UI package split"
+  ],
+  "successfulPrefabCacheHasEviction": false,
+  "cacheEvidence": "assets/scripts/services/BundleLoader.ts: successful prepare() stores the Prefab promise in a Map; only failures remove it. No release/eviction API currently exists.",
+  "runtimeFont": {
+    "path": "assets/bundles/Main_UI/ui-fonts/noto-serif-sc.ttf",
+    "bytes": 348612,
+    "bodySystemFont": true,
+    "serifLabelBold": true,
+    "references": [
+      "assets/bundles/ui-gameplay/prefabs/gameplay/GameplayPage.prefab",
+      "assets/bundles/Main_UI/ui-subscribe/prefabs/subscribe/SubscribeDialog.prefab",
+      "assets/bundles/Main_UI/ui-signin/prefabs/signin/SignInDialog.prefab",
+      "assets/bundles/Main_UI/ui-settlement/prefabs/SuccessSettlement.prefab",
+      "assets/bundles/Main_UI/ui-settings/prefabs/SettingsDialog.prefab",
+      "assets/bundles/Main_UI/ui-message/prefabs/message/MessageDialog.prefab",
+      "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelCard.prefab",
+      "assets/bundles/Main_UI/ui-levels/prefabs/levels/LevelsPage.prefab",
+      "assets/bundles/Main_UI/ui-home/prefabs/home/HomePage.prefab",
+      "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionPage.prefab",
+      "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionProgress.prefab",
+      "assets/bundles/Main_UI/ui-collection/prefabs/collection/CollectionTabs.prefab",
+      "assets/bundles/Main_UI/ui-collection/prefabs/collection/RelicCard.prefab"
+    ]
+  }
+}

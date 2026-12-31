@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sourcePSD": "outputs/Level006_产科失物招领_PSD导入/源PSD/c9bcd55b3243/拾遗司_产科失物招领_道具独立拆层01.psd",
-  "sourceSHA256": "c9bcd55b3243b66d6e40a989c734d4fc7c19ecab43ddf66df6d3b6750161ce04",
+  "sourcePSD": "outputs/Level006_产科失物招领_完整道具重绘/Level006_2000_完整道具重绘.psd",
+  "sourceSHA256": "07f9db97eb2ac59994366500830baf582c2be18816fb8c39b1901025a5d2995c",
   "sceneSize": [
     2000,
     2000
@@ -26,8 +26,8 @@
     ],
     "package": [
       3,
-      3,
-      3,
+      4,
+      4,
       4,
       4,
       4,
@@ -36,7 +36,7 @@
       4
     ],
     "tool": [
-      4,
+      3,
       4
     ],
     "toy": [
@@ -50,7 +50,7 @@
     ],
     "textile": [
       3,
-      4,
+      3,
       4,
       4,
       4,
@@ -67,18 +67,22 @@
     ]
   },
   "layoutAuthority": "scene-prefab",
-  "partialArtworkMarked": true,
-  "artWorkflow": "native-maternity-psd-v1",
+  "partialArtworkMarked": false,
+  "artWorkflow": "complete-maternity-atlases-v2",
   "orderPriority": [
-    "bedding",
     "package",
-    "tool",
-    "toy",
-    "food",
     "textile",
+    "bedding",
     "care",
-    "paper"
+    "package",
+    "textile",
+    "toy",
+    "food"
   ],
   "authorityPrefab": "assets/bundles/LevelPart/level-maternity/prefabs/chapters/Level006.prefab",
-  "authorityPrefabSHA256": "3de0d16f771ced3af826a44c10e2ae275f996ed13ead788f3fcab07cda549c89"
+  "authorityPrefabSHA256": "3477c29bf299dbbc9bd67cde63e94db81709b955b45459feeb503ec5c7d24f22",
+  "originalUserPSD": "outputs/Level006_产科失物招领_PSD导入/源PSD/c9bcd55b3243/拾遗司_产科失物招领_道具独立拆层01.psd",
+  "originalUserSHA256": "c9bcd55b3243b66d6e40a989c734d4fc7c19ecab43ddf66df6d3b6750161ce04",
+  "classificationAuthority": "prop-catalog",
+  "assetCatalog": "configs/assets/prop-catalog.json"
 }

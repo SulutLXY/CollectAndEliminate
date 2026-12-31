@@ -1753,12 +1753,12 @@
     },
     "_string": "设置",
     "_fontSize": 48.52,
-    "_fontFamily": "RelicUISerif-ExtraBold",
+    "_fontFamily": "",
     "_lineHeight": 60.650000000000006,
     "_isSystemFontUsed": false,
     "_font": {
-      "__uuid__": "c84e1ab9-99eb-5a91-8ff4-b32eccd0408b",
-      "__expectedType__": "cc.TTFFont"
+      "__uuid__": "93f6ceeb-dac5-43dd-8903-178d05cba46a",
+      "__expectedType__": "cc.Font"
     },
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
@@ -1766,7 +1766,7 @@
     "_enableWrapText": true,
     "_spacingX": 0,
     "_cacheMode": 0,
-    "_isBold": false,
+    "_isBold": true,
     "_isItalic": false,
     "_isUnderline": false
   },
@@ -1982,12 +1982,12 @@
     },
     "_string": "游戏已暂停",
     "_fontSize": 35.13,
-    "_fontFamily": "RelicUISerif-ExtraBold",
+    "_fontFamily": "",
     "_lineHeight": 43.9125,
     "_isSystemFontUsed": false,
     "_font": {
-      "__uuid__": "c84e1ab9-99eb-5a91-8ff4-b32eccd0408b",
-      "__expectedType__": "cc.TTFFont"
+      "__uuid__": "93f6ceeb-dac5-43dd-8903-178d05cba46a",
+      "__expectedType__": "cc.Font"
     },
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
@@ -1995,7 +1995,7 @@
     "_enableWrapText": true,
     "_spacingX": 0,
     "_cacheMode": 0,
-    "_isBold": false,
+    "_isBold": true,
     "_isItalic": false,
     "_isUnderline": false
   },
@@ -2211,12 +2211,12 @@
     },
     "_string": "音乐",
     "_fontSize": 41.83,
-    "_fontFamily": "RelicUISerif-ExtraBold",
+    "_fontFamily": "",
     "_lineHeight": 52.287499999999994,
     "_isSystemFontUsed": false,
     "_font": {
-      "__uuid__": "c84e1ab9-99eb-5a91-8ff4-b32eccd0408b",
-      "__expectedType__": "cc.TTFFont"
+      "__uuid__": "93f6ceeb-dac5-43dd-8903-178d05cba46a",
+      "__expectedType__": "cc.Font"
     },
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
@@ -2224,7 +2224,7 @@
     "_enableWrapText": true,
     "_spacingX": 0,
     "_cacheMode": 0,
-    "_isBold": false,
+    "_isBold": true,
     "_isItalic": false,
     "_isUnderline": false
   },
@@ -2900,12 +2900,12 @@
     },
     "_string": "音效",
     "_fontSize": 41.83,
-    "_fontFamily": "RelicUISerif-ExtraBold",
+    "_fontFamily": "",
     "_lineHeight": 52.287499999999994,
     "_isSystemFontUsed": false,
     "_font": {
-      "__uuid__": "c84e1ab9-99eb-5a91-8ff4-b32eccd0408b",
-      "__expectedType__": "cc.TTFFont"
+      "__uuid__": "93f6ceeb-dac5-43dd-8903-178d05cba46a",
+      "__expectedType__": "cc.Font"
     },
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
@@ -2913,7 +2913,7 @@
     "_enableWrapText": true,
     "_spacingX": 0,
     "_cacheMode": 0,
-    "_isBold": false,
+    "_isBold": true,
     "_isItalic": false,
     "_isUnderline": false
   },
@@ -3589,12 +3589,12 @@
     },
     "_string": "返回主页",
     "_fontSize": 41.83,
-    "_fontFamily": "RelicUISerif-ExtraBold",
+    "_fontFamily": "",
     "_lineHeight": 52.287499999999994,
     "_isSystemFontUsed": false,
     "_font": {
-      "__uuid__": "c84e1ab9-99eb-5a91-8ff4-b32eccd0408b",
-      "__expectedType__": "cc.TTFFont"
+      "__uuid__": "93f6ceeb-dac5-43dd-8903-178d05cba46a",
+      "__expectedType__": "cc.Font"
     },
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
@@ -3602,7 +3602,7 @@
     "_enableWrapText": true,
     "_spacingX": 0,
     "_cacheMode": 0,
-    "_isBold": false,
+    "_isBold": true,
     "_isItalic": false,
     "_isUnderline": false
   },
@@ -3818,12 +3818,12 @@
     },
     "_string": "继续游戏",
     "_fontSize": 41.83,
-    "_fontFamily": "RelicUISerif-ExtraBold",
+    "_fontFamily": "",
     "_lineHeight": 52.287499999999994,
     "_isSystemFontUsed": false,
     "_font": {
-      "__uuid__": "c84e1ab9-99eb-5a91-8ff4-b32eccd0408b",
-      "__expectedType__": "cc.TTFFont"
+      "__uuid__": "93f6ceeb-dac5-43dd-8903-178d05cba46a",
+      "__expectedType__": "cc.Font"
     },
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
@@ -3831,7 +3831,7 @@
     "_enableWrapText": true,
     "_spacingX": 0,
     "_cacheMode": 0,
-    "_isBold": false,
+    "_isBold": true,
     "_isItalic": false,
     "_isUnderline": false
   },

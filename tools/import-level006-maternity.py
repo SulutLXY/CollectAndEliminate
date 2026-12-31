@@ -13,7 +13,7 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def rel(p):return p.relative_to(R).as_posix()
 source_hash=sha(UPSTREAM)
 current=read(REPORT) if REPORT.exists() else {}
-if not args.force and current.get('sourceSHA256')==source_hash:
+if not args.force and (current.get('sourceSHA256')==source_hash or (current.get('sourceMode')=='complete-maternity-atlases-v2' and current.get('originalUserSHA256')==source_hash)):
     print('The unchanged maternity PSD is already imported; current prefab edits were preserved.');raise SystemExit(0)
 if PF.exists() and not REPORT.exists():raise AssertionError('An existing untracked Level006 prefab needs review before replacement.')
 SOURCE=O/'源PSD'/source_hash[:12]/UPSTREAM.name;SOURCE.parent.mkdir(parents=True,exist_ok=True)
@@ -46,7 +46,7 @@ assert rows and len({r['id'] for r in rows})==len(rows)
 # PSD raster layers already resolve occlusion; retain its current stacking order.
 stock=dict(collections.Counter(r['kind'] for r in rows));quantities={}
 for kind,n in stock.items():
-    count=math.ceil(n/4);q,extra=divmod(n,count);quantities[kind]=[q+(j>=count-extra) for j in range(count)];assert min(quantities[kind])>=3,(kind,'Too few retained props for the existing order rules')
+    count=max(1,min(n//3,math.ceil(n/4)));q,extra=divmod(n,count);quantities[kind]=[q+(j>=count-extra) for j in range(count)];assert min(quantities[kind])>=3,(kind,'Too few retained props for the existing order rules')
 todo=copy.deepcopy(quantities);orders=[]
 while any(todo.values()):
     choices=[k for k,v in todo.items() if v and k not in [o['kind'] for o in orders[-2:]]];assert choices;kind=max(choices,key=lambda k:len(todo[k]));batch=len(quantities[kind])-len(todo[kind])+1;orders.append(dict(id=f'maternity-{kind}-{batch}',kind=kind,required=todo[kind].pop(0)))

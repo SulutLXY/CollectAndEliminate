@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "types": {
+    "paper_bag": "纸袋",
+    "cloth_bag": "布袋/帆布袋",
+    "drawstring_bag": "束口袋",
+    "wallet": "钱包",
+    "pouch": "拉链收纳包",
+    "handbag": "手提包",
+    "shoulder_bag": "单肩包/斜挎包",
+    "backpack": "双肩背包",
+    "travel_bag": "旅行包",
+    "carry_case": "手提箱",
+    "bag_accessory": "包带配件",
+    "blanket": "毯子",
+    "quilt": "棉被",
+    "pillow": "枕头",
+    "towel": "毛巾/方巾",
+    "dishcloth": "抹布"
+  },
+  "decisions": {
+    "ba58b1fd-4bc3-5d59-91f5-40397026d433": {
+      "type": "paper_bag",
+      "name": "左后立式外卖袋"
+    },
+    "b507728c-0b88-58ff-8614-f8f5ec9947f8": {
+      "type": "paper_bag",
+      "name": "绿色外卖纸袋"
+    },
+    "c0317886-6690-5fed-a43f-baf52852caad": {
+      "type": "paper_bag",
+      "name": "右地面外卖纸袋"
+    },
+    "4bc1d9e0-3a1a-525f-aa5c-c897b07f7ef5": {
+      "type": "paper_bag",
+      "name": "右绿色折叠外卖袋"
+    },
+    "ea6b3a2d-420f-57b0-b0be-cf7698cbddf0": {
+      "type": "dishcloth",
+      "name": "餐桌左垂落条纹抹布"
+    },
+    "207ef323-18eb-589f-8906-b23a44189c1b": {
+      "type": "towel",
+      "name": "水槽边条纹毛巾"
+    },
+    "140f2441-7a90-56df-b75f-3e3b3cc4f7e4": {
+      "type": "dishcloth",
+      "name": "前景蓝格抹布与白布"
+    },
+    "80c475a3-1d07-56fe-b2f5-31132361f8db": {
+      "type": "dishcloth",
+      "name": "左凳粉色抹布"
+    },
+    "5e69ea19-d3ab-5a5d-860d-a42b5fefdbc1": {
+      "type": "dishcloth",
+      "name": "右凳条纹抹布"
+    },
+    "4e089b67-3e8f-5267-8cee-9090089d1638": {
+      "type": "cloth_bag",
+      "name": "后排绿色手提布袋"
+    },
+    "4b825831-7024-5c32-9906-297bfc6b98f3": {
+      "type": "drawstring_bag",
+      "name": "后排花纹束口袋"
+    },
+    "cf8c8574-5033-5c14-87da-b9b87642dde2": {
+      "type": "cloth_bag",
+      "name": "后排蓝条纹手提袋"
+    },
+    "024fdba4-79f7-51a3-bd19-e7d470a42239": {
+      "type": "cloth_bag",
+      "name": "右侧米色餐具布袋"
+    },
+    "74e17913-12de-5c74-a8ac-60916236d850": {
+      "type": "wallet",
+      "name": "沙发侧深蓝花纹零钱包"
+    },
+    "9d468cbf-848a-534c-8198-a3835ad2a859": {
+      "type": "drawstring_bag",
+      "name": "地面红色束口袋"
+    },
+    "3caf5f51-5778-5ec3-b430-14c76dbf170e": {
+      "type": "shoulder_bag",
+      "name": "地面灰色工具肩包"
+    },
+    "2b375319-dc08-58cc-8aef-aace2980d9cf": {
+      "type": "handbag",
+      "name": "前景米色花纹手提包"
+    },
+    "e2e63426-3727-5df6-8a32-e1185ba78326": {
+      "type": "wallet",
+      "name": "前景深蓝花纹长钱包"
+    },
+    "1e7d6787-2adf-50e6-b378-4c0320fb7c9f": {
+      "type": "blanket",
+      "name": "后排底层米色毛毯"
+    },
+    "f36e7b5a-ce6b-535b-b013-3eb200a87fb6": {
+      "type": "blanket",
+      "name": "后排中层米色毛毯"
+    },
+    "dc7a70cf-92ca-5a63-b2ba-d50be04e6cfe": {
+      "type": "blanket",
+      "name": "后排红格毛毯"
+    },
+    "1f5e5e26-7534-5875-90a7-ef05fdb08de0": {
+      "type": "quilt",
+      "name": "左地面花纹棉被"
+    },
+    "a531c238-2372-5581-babc-17234652923f": {
+      "type": "scarf",
+      "name": "右后箱上红色流苏围巾"
+    },
+    "75ddfff0-c6b2-5d8c-8297-0e37be710ac9": {
+      "type": "blanket",
+      "name": "沙发左底层米色卷毯"
+    },
+    "3449c297-1bf2-5f62-bf6b-e107b25baa06": {
+      "type": "blanket",
+      "name": "沙发左米色条纹卷毯"
+    },
+    "a8b54a61-90e5-52c7-913e-3bbe3c391be5": {
+      "type": "quilt",
+      "name": "右前米红格纹卷被"
+    },
+    "6c62820e-b4c0-5641-9dc3-e5e4d7c17ee8": {
+      "type": "towel",
+      "name": "工具后米色卷布"
+    },
+    "6633f04c-cd82-575c-8741-cce80329f6ad": {
+      "type": "dishcloth",
+      "name": "前景蓝格抹布与白布"
+    },
+    "8b5cde8e-39f2-5249-8b74-6db9d566fc12": {
+      "type": "towel",
+      "name": "椅背粉格毛巾"
+    },
+    "645e83d4-c91e-590f-82b5-df4193ff73ea": {
+      "type": "dishcloth",
+      "name": "右凳条纹抹布"
+    },
+    "f0fb9f7e-d83d-5066-9b8f-3ef9dc9e736f": {
+      "type": "dishcloth",
+      "name": "左凳粉色抹布"
+    },
+    "7813e53c-28bf-5b93-9192-4b0b48cacaf0": {
+      "type": "paper_bag",
+      "name": "后排牛皮纸购物袋"
+    },
+    "2dfb5e8d-f555-5d19-98eb-ebbb1996964c": {
+      "type": "cloth_bag",
+      "name": "后排灰色布袋含红盒"
+    },
+    "f92b991d-3935-5fb5-8465-7386ed8f98b8": {
+      "type": "paper_bag",
+      "name": "左座下灰色购物纸袋"
+    },
+    "46e8567a-b9a7-5d69-9978-8e01cdd1a910": {
+      "type": "shoulder_bag",
+      "name": "椅背棕色斜挎小包"
+    },
+    "19f683a4-62f7-589e-b50c-65782a990135": {
+      "type": "backpack",
+      "name": "围裙后绿色帆布背包"
+    },
+    "a77bf8c3-613e-51eb-aa9a-3af736645d1e": {
+      "type": "handbag",
+      "name": "围裙右棕色小购物袋"
+    },
+    "6310f960-33b6-5493-8872-70b71b156a40": {
+      "type": "paper_bag",
+      "name": "右后棕色手提纸袋"
+    },
+    "0194e2e2-9dbf-56db-858c-a7216b238873": {
+      "type": "paper_bag",
+      "name": "右后浅灰纸袋"
+    },
+    "02958b88-499a-5fc2-8c52-d2ebb46c1191": {
+      "type": "paper_bag",
+      "name": "右前折叠白纸袋"
+    },
+    "dc139390-4ca8-5e36-9f19-2a69c3879aa6": {
+      "type": "paper_bag",
+      "name": "岛台左脚大牛皮袋含纸件"
+    },
+    "dc9d0b04-6729-59e9-850b-d79e5cbb910a": {
+      "type": "paper_bag",
+      "name": "岛台左脚白色标识纸袋"
+    },
+    "a78f4cb7-5ee8-58b2-88af-0a0649f82beb": {
+      "type": "towel",
+      "name": "水槽边粉格擦手巾"
+    },
+    "5a12a9f9-542d-54b2-862a-ac48988c3521": {
+      "type": "blanket",
+      "name": "沙发米色麻花毯"
+    },
+    "550aebc7-69dc-50f7-88d0-20db4b4a75d4": {
+      "type": "scarf",
+      "name": "沙发右扶手粉格围巾"
+    },
+    "5c3e8fd4-8d0a-5935-a7f1-fa88b7f69018": {
+      "type": "scarf",
+      "name": "沙发左座粉格围巾"
+    },
+    "542384b3-a916-5dcc-85c3-5b0a0ef1d10b": {
+      "type": "towel",
+      "name": "椅背粉格毛巾"
+    },
+    "bcde18b0-84fc-5459-9e08-5daa4d048f87": {
+      "type": "towel",
+      "name": "纸箱上粉格擦手巾"
+    },
+    "d6ab2244-fef7-5535-b2a0-dbffca08c8eb": {
+      "type": "towel",
+      "name": "垃圾桶上黄色擦手巾"
+    },
+    "fd42e299-23d8-5e4a-8e9a-448f15c924e1": {
+      "type": "towel",
+      "name": "右地叠放粉格毛巾"
+    },
+    "233b02df-e177-5a75-ab1e-a3f1797016f7": {
+      "type": "blanket",
+      "name": "黄色婴儿毯_柜顶"
+    },
+    "566ebdb5-e351-5d38-8cef-85ef66cb6011": {
+      "type": "pillow",
+      "name": "婴儿U形枕_中上"
+    },
+    "52516021-4f7d-553c-b016-011811610107": {
+      "type": "blanket",
+      "name": "粉色格纹毛毯_床上"
+    },
+    "b80083a9-c9c0-5c91-a373-a5789353ae57": {
+      "type": "blanket",
+      "name": "奶黄毯_床中"
+    },
+    "99a09945-e85b-59ba-9380-217f4cd79496": {
+      "type": "blanket",
+      "name": "米色卷毯_床右"
+    },
+    "3bdaf3d0-abb0-58ba-86a3-38be33d042e2": {
+      "type": "blanket",
+      "name": "蓝灰折叠毯_床右"
+    },
+    "198ceb0e-4ed4-5932-895c-c2fe9a413be1": {
+      "type": "scarf",
+      "name": "粉色流苏围巾_床沿"
+    },
+    "3ea6ac7e-77d3-52a4-a81c-e51514bf4762": {
+      "type": "blanket",
+      "name": "米色小毯_床左"
+    },
+    "a076e187-c978-5ea7-ab0d-b9216789b752": {
+      "type": "blanket",
+      "name": "白色星星毯_推车"
+    },
+    "e389c241-afc5-5425-87e6-3027933a4bd4": {
+      "type": "blanket",
+      "name": "蓝灰卷毯_推车"
+    },
+    "84309ddb-aaba-596c-8ccb-d0cbe313e2fb": {
+      "type": "blanket",
+      "name": "蓝色软毯_推车右"
+    },
+    "aef3c206-6fe5-5cb0-b7ff-28651dcdeef9": {
+      "type": "blanket",
+      "name": "米色大折毯_中间"
+    },
+    "3a956b43-b577-58c4-bfb0-72689260c5ed": {
+      "type": "blanket",
+      "name": "粉色叠毯_中间"
+    },
+    "6cc24271-776c-56a2-ac11-4bd7ba3e1028": {
+      "type": "blanket",
+      "name": "深蓝卷毯_中间"
+    },
+    "3200f9de-7c8b-53c6-bff3-a4cea98c7477": {
+      "type": "blanket",
+      "name": "米色针织毯_中间"
+    },
+    "1344cda6-8ebf-55f2-8d40-28660c9cba68": {
+      "type": "pillow",
+      "name": "白色星星软枕_中下"
+    },
+    "69ed8779-8bf8-521e-b2ec-5982697bbd92": {
+      "type": "blanket",
+      "name": "婴儿黄色毯_右桌"
+    },
+    "6955f305-ca2c-5a98-a39a-c158fd50fd8f": {
+      "type": "pillow",
+      "name": "星星枕头_右下"
+    },
+    "7fdf336a-3128-54d1-8370-351861372232": {
+      "type": "blanket",
+      "name": "粉色卷毯_前中"
+    },
+    "4c92c121-7075-5b46-9a23-2555146694e0": {
+      "type": "blanket",
+      "name": "白色星星毯_前中"
+    },
+    "2d21936f-b770-51c6-8fd5-6c0265abdefa": {
+      "type": "blanket",
+      "name": "米色针织毯_前右"
+    },
+    "476920a2-9685-5484-9c73-037bf99700d2": {
+      "type": "blanket",
+      "name": "蓝粉格子毛毯_前右"
+    },
+    "a9a252f1-cbbd-55bd-a953-d840ea72ac55": {
+      "type": "pouch",
+      "name": "蓝色星星包_柜顶"
+    },
+    "79952f9e-0203-55a6-b569-4635187461e2": {
+      "type": "cloth_bag",
+      "name": "叶子帆布包_中上"
+    },
+    "bfc3ad6b-b024-574a-bf7d-c93fb0c5e601": {
+      "type": "storage",
+      "name": "白色带盖收纳盒_中上"
+    },
+    "10ddc8c9-2451-513d-9e67-70485865938c": {
+      "type": "handbag",
+      "name": "粉色手提包_中上"
+    },
+    "de4ba033-f322-5575-a379-bb55114e7dbb": {
+      "type": "handbag",
+      "name": "深蓝手提包_安全座椅后"
+    },
+    "3619002c-a425-541d-a0a6-8797ecf7bec9": {
+      "type": "handbag",
+      "name": "蓝色熊手提包_床左"
+    },
+    "90a7d76d-8aa7-5f58-9ad0-9750a6385626": {
+      "type": "drawstring_bag",
+      "name": "米色束口袋_右侧"
+    },
+    "4659617b-d665-57c0-82b5-52199b338750": {
+      "type": "handbag",
+      "name": "蓝色手提包_右侧"
+    },
+    "0a9a94e2-64bd-5b3d-945c-628ec0f67b1b": {
+      "type": "pouch",
+      "name": "蓝色星星拉链包_左侧"
+    },
+    "add1df0c-d260-5206-b346-038fee9775c8": {
+      "type": "cloth_bag",
+      "name": "大星星帆布包_左侧"
+    },
+    "c14814bf-2bbb-5ecb-a6ee-92ea1cfe2985": {
+      "type": "pouch",
+      "name": "粉色花纹小包_推车"
+    },
+    "f42a25af-4ab9-5ce3-a183-ec72932b7027": {
+      "type": "cloth_bag",
+      "name": "米色提袋_推车后"
+    },
+    "3d6c563f-ee47-52d3-87e7-28efcd346aea": {
+      "type": "pouch",
+      "name": "蓝色小熊方包_左下"
+    },
+    "709a7f19-c67b-51e0-aa21-8347a45230f3": {
+      "type": "handbag",
+      "name": "黄色手提包_中右"
+    },
+    "dfc436ce-0d87-5258-932f-808fadca8dfc": {
+      "type": "cloth_bag",
+      "name": "米色叶子帆布包_中右"
+    },
+    "8eb28c42-313a-516f-bf0c-68c2bad3157b": {
+      "type": "pouch",
+      "name": "蓝色云朵方包_中下"
+    },
+    "ed881ec5-8b87-5d6b-b208-27459442aac1": {
+      "type": "pouch",
+      "name": "蓝色云朵拉链收纳包_右桌"
+    },
+    "f16b75b7-b15f-5bee-a5da-d58fd921c42b": {
+      "type": "carry_case",
+      "name": "深蓝手提箱_右下"
+    },
+    "9158295b-cb5e-57f5-bbdc-675157483b83": {
+      "type": "travel_bag",
+      "name": "大米蓝旅行包_前左"
+    },
+    "32f785dc-ec80-5b33-ac35-2fc1e7089f02": {
+      "type": "pouch",
+      "name": "粉色花纹包_前中"
+    },
+    "c73e3c14-6121-5e86-b03d-32892549f990": {
+      "type": "shoulder_bag",
+      "name": "蓝色斜挎包_前中"
+    },
+    "3ea12b9e-732d-57f0-8219-9431d280adc0": {
+      "type": "travel_bag",
+      "name": "蓝色旅行袋_前底"
+    },
+    "a610759b-98a5-5a2f-9caf-b5b7a5759943": {
+      "type": "bag_accessory",
+      "name": "深蓝肩带_前右"
+    },
+    "1126253b-daa7-5489-b6a3-8bd1b926651b": {
+      "type": "towel",
+      "name": "粉色小折布_登记台"
+    },
+    "4814b0bb-7ad1-5e20-a3bf-8478b47f3442": {
+      "type": "blanket",
+      "name": "蓝色星星布_中上"
+    },
+    "b0952dd4-5385-5b7a-959e-9087f8a46f0f": {
+      "type": "towel",
+      "name": "粉色折布_中上"
+    },
+    "dd3d2eb7-e98a-56aa-8a9c-794562171f4d": {
+      "type": "towel",
+      "name": "米色叠巾_中上右"
+    },
+    "330be430-6bd7-5977-86fe-e26243d1ffdc": {
+      "type": "towel",
+      "name": "米色折叠布_床左上"
+    },
+    "c01e8146-9aad-5b33-a5f0-28680a916c0c": {
+      "type": "towel",
+      "name": "蓝色叠布_床左"
+    },
+    "02f91bbe-a276-58a6-a617-885a2551c4ae": {
+      "type": "towel",
+      "name": "米色小卷布_推车右"
+    },
+    "6735de5d-9d52-5b99-b29f-790d38dabe30": {
+      "type": "towel",
+      "name": "粉色折叠布_推车"
+    },
+    "13582a1a-8d7a-53af-9cc3-1c6c7deb8010": {
+      "type": "towel",
+      "name": "米色叠布_中左"
+    },
+    "679cab46-132a-5f98-978b-a870ff7376b7": {
+      "type": "clothes",
+      "name": "小熊婴儿背心_中间"
+    },
+    "39dbb32c-52df-569d-bb3c-1fc6f92c0b5d": {
+      "type": "towel",
+      "name": "米色小软布_中间"
+    },
+    "7b79813b-1930-5c37-a793-4c75aaa9558d": {
+      "type": "towel",
+      "name": "灰白折布_中右"
+    },
+    "124cc64a-da8f-598a-976b-0241ab9cd181": {
+      "type": "blanket",
+      "name": "粉色叠布_中右"
+    },
+    "b5525764-964e-51e4-9d38-27ce6ff6f1b6": {
+      "type": "blanket",
+      "name": "蓝色织物_中下"
+    },
+    "83d455dd-b920-505c-8c3b-cb8bfc60f266": {
+      "type": "towel",
+      "name": "小熊折叠布_右桌"
+    },
+    "049704f1-5d36-5c83-885a-105c00c34398": {
+      "type": "towel",
+      "name": "米色垂挂布_右桌"
+    },
+    "aeabd1c8-e3f2-5564-9b77-112d7f58b264": {
+      "type": "towel",
+      "name": "粉色折布_右桌"
+    },
+    "2f934f52-f673-5e31-8542-ec7d80c591d5": {
+      "type": "scarf",
+      "name": "粉色针织围巾_右桌下"
+    },
+    "734e25e8-7636-5ec3-887a-1df23b31585f": {
+      "type": "quilt",
+      "name": "米色格纹棉被_前中"
+    }
+  },
+  "walletDecision": "User confirmed both blue floral zipper bags are coin/long wallets."
+}

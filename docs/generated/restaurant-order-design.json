@@ -1,6 +1,6 @@
 {
   "authorityPrefab": "assets/bundles/LevelPart/level-restaurant/prefabs/chapters/Level002.prefab",
-  "authorityPrefabSHA256": "c1b65ad29ff5661368c015ca82109df340fe92843a017ae7f58ae3ad447bca0c",
+  "authorityPrefabSHA256": "3760b5540bea0e7488e8e9ebdeaa353ebfe887bae7d5be68d06f948ec7043cf3",
   "collectibles": 63,
   "stock": {
     "condiment": 5,

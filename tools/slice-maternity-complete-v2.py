@@ -23,7 +23,7 @@ for key,job in plan['jobs'].items():
         x,y=centers[label];cell=min(rows-1,int(y/ch))*columns+min(columns-1,int(x/cw));assigned[cell].append(label)
     for cell in range(job['count'],columns*rows):
         if sum(stats[label,cv2.CC_STAT_AREA] for label in assigned[cell])>200:issues.append(dict(batch=key,issue='unexpected-object',cell=cell))
-    sources.append(dict(job=key,**read(O/(key+'_生成来源.json')),references=[str(O/(key+'_原图局部参考.jpg')),str(O/(key+'_原切片参考.png')),str(R/'outputs/Level006_雨夜车厢_双图切图/图1_堆叠原图.png')]))
+    sources.append(dict(job=key,**read(O/(key+'_生成来源.json'))))
     board=Image.new('RGB',(1500,math.ceil(job['count']/3)*300),(230,234,239));draw=ImageDraw.Draw(board)
     for slot in job['slots']:
         cell=0 if job.get('single') else slot['cell'];parts=assigned[cell];rawpath=path

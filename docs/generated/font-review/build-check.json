@@ -1,0 +1,18 @@
+{
+  "web-mobile": {
+    "embeddedFonts": [
+      "assets/MainUI/native/93/93f6ceeb-dac5-43dd-8903-178d05cba46a/noto-serif-sc.ttf"
+    ],
+    "fontBytes": 348612,
+    "MainUIBytes": 16241908
+  },
+  "bytedance-mini-game": {
+    "embeddedFonts": [
+      "subpackages/MainUI/native/93/93f6ceeb-dac5-43dd-8903-178d05cba46a/noto-serif-sc.ttf"
+    ],
+    "fontBytes": 348612,
+    "MainUIBytes": 16149280
+  },
+  "passed": true,
+  "nonFontIssue": "Level002 still references a gray glove SpriteFrame whose PNG/meta are currently absent; prop assets were left unchanged in the font-only task."
+}

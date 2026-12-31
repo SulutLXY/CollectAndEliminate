@@ -8,6 +8,10 @@ from psd_tools import PSDImage
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 report=read(R/'docs/generated/maternity-import.json')
+if report.get('sourceMode')=='complete-maternity-atlases-v2':
+    import runpy
+    runpy.run_path(str(R/'tools/check-maternity-complete-v2.py'),run_name='__main__')
+    raise SystemExit(0)
 source=R/report['sourcePSD'];assert sha(source)==report['sourceSHA256'];assert sha(Path(report['upstreamSourcePSD']))==report['upstreamSourceSHA256']==report['sourceSHA256'];psd=PSDImage.open(source);assert list(psd.size)==report['designSize']==[2000,2000];W,H=psd.size
 B=R/'assets/bundles/LevelPart/level-maternity';prefab=read(R/report['scenePrefab']);root=prefab[prefab[0]['data']['__id__']];cfg=read(R/'configs/levels/chapters/chapter-06.json');assert cfg==read(B/'configs/chapter-06.json');assert read(B/'configs/scene-items.json')['items']==cfg['items']
 component=lambda n,t:next(prefab[c['__id__']] for c in n['_components'] if prefab[c['__id__']]['__type__']==t)

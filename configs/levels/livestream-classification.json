@@ -1,0 +1,1111 @@
+{
+  "version": 2,
+  "levelId": "chapter-03",
+  "status": "configured",
+  "authorityPrefab": "assets/bundles/LevelPart/level-livestream/prefabs/chapters/Level003.prefab",
+  "authorityPrefabSHA256": "25a7eea16d2f62e746df0c6495241e6e08c68bede46d995d8ab923ef94be05ba",
+  "categories": [
+    {
+      "kind": "carton",
+      "name": "纸箱/包裹",
+      "count": 6
+    },
+    {
+      "kind": "storage",
+      "name": "收纳箱盒",
+      "count": 6
+    },
+    {
+      "kind": "bag",
+      "name": "包袋",
+      "count": 10
+    },
+    {
+      "kind": "book",
+      "name": "书本/笔记本",
+      "count": 11
+    },
+    {
+      "kind": "waste_paper",
+      "name": "废纸",
+      "count": 8
+    },
+    {
+      "kind": "photo_frame",
+      "name": "相框",
+      "count": 1
+    },
+    {
+      "kind": "bedding",
+      "name": "被褥/毛毯",
+      "count": 8
+    },
+    {
+      "kind": "clothes",
+      "name": "衣物",
+      "count": 5
+    },
+    {
+      "kind": "glove",
+      "name": "手套",
+      "count": 4
+    },
+    {
+      "kind": "sock",
+      "name": "袜子",
+      "count": 6
+    },
+    {
+      "kind": "cloth",
+      "name": "抹布/毛巾/布料",
+      "count": 6
+    },
+    {
+      "kind": "mat",
+      "name": "垫子",
+      "count": 2
+    },
+    {
+      "kind": "slipper",
+      "name": "拖鞋",
+      "count": 2
+    },
+    {
+      "kind": "meal_box",
+      "name": "饭盒/保鲜盒",
+      "count": 4
+    },
+    {
+      "kind": "tea",
+      "name": "茶具",
+      "count": 3
+    },
+    {
+      "kind": "tableware",
+      "name": "餐具",
+      "count": 8
+    },
+    {
+      "kind": "cookware",
+      "name": "锅具/漏盆",
+      "count": 3
+    },
+    {
+      "kind": "electronics",
+      "name": "电子电器及配件",
+      "count": 6
+    },
+    {
+      "kind": "key",
+      "name": "钥匙",
+      "count": 4
+    },
+    {
+      "kind": "tool",
+      "name": "五金工具",
+      "count": 3
+    },
+    {
+      "kind": "pet",
+      "name": "宠物用品",
+      "count": 4
+    }
+  ],
+  "items": [
+    {
+      "id": "level003-025",
+      "name": "左地面花纹棉被",
+      "kind": "bedding",
+      "assetKey": "props/quilt/quilt_1f5e5e267534",
+      "spriteFrame": "1f5e5e26-7534-5875-90a7-ef05fdb08de0@f9941",
+      "sourceSpriteFrame": "1f5e5e26-7534-5875-90a7-ef05fdb08de0@f9941",
+      "nodeFileId": "b03d84695c9c5f0f9379ce"
+    },
+    {
+      "id": "level003-001",
+      "name": "后排左封口纸箱",
+      "kind": "carton",
+      "assetKey": "props/carton/carton_763f3c0b1689",
+      "spriteFrame": "763f3c0b-1689-5b0e-a361-bc035d3dfcbc@f9941",
+      "sourceSpriteFrame": "763f3c0b-1689-5b0e-a361-bc035d3dfcbc@f9941",
+      "nodeFileId": "9bb3d06fad9951c78ee8de"
+    },
+    {
+      "id": "level003-023",
+      "name": "深灰折叠毛衣",
+      "kind": "clothes",
+      "assetKey": "props/clothes/clothes_261d53c757c2",
+      "spriteFrame": "261d53c7-57c2-5e99-9a23-b17f0add0a33@f9941",
+      "sourceSpriteFrame": "261d53c7-57c2-5e99-9a23-b17f0add0a33@f9941",
+      "nodeFileId": "916f8PtRlOMbtQIrCjrdBm"
+    },
+    {
+      "id": "level003-clothes-5af28680",
+      "name": "米色折叠针织衫",
+      "kind": "clothes",
+      "assetKey": "props/clothes/clothes_3c2be197190f",
+      "spriteFrame": "3c2be197-190f-5f29-a57a-f66e5629e526@f9941",
+      "sourceSpriteFrame": "3c2be197-190f-5f29-a57a-f66e5629e526@f9941",
+      "nodeFileId": "78oMgPX4RIzquiiowLG1Ut"
+    },
+    {
+      "id": "level003-tableware-83117d89",
+      "name": "周转筐白碗堆",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_eff18ce62ba5",
+      "spriteFrame": "eff18ce6-2ba5-5f0b-bc7b-86341d9a55a8@f9941",
+      "sourceSpriteFrame": "7d22e9dd-f0be-5c40-b306-407c814406be@f9941",
+      "nodeFileId": "caFc2QkDZHnadoyM/CKMI0"
+    },
+    {
+      "id": "level003-004",
+      "name": "后排右侧纸箱",
+      "kind": "carton",
+      "assetKey": "props/carton/carton_50a53d2886ae",
+      "spriteFrame": "50a53d28-86ae-5c7f-98b5-ef913a8df342@f9941",
+      "sourceSpriteFrame": "50a53d28-86ae-5c7f-98b5-ef913a8df342@f9941",
+      "nodeFileId": "fdc0853864de531a9c1c04"
+    },
+    {
+      "id": "level003-005",
+      "name": "后排透明收纳箱",
+      "kind": "storage",
+      "assetKey": "props/storage/storage_9a3cb1b61362",
+      "spriteFrame": "9a3cb1b6-1362-5489-9aef-6da0bf2407cc@f9941",
+      "sourceSpriteFrame": "9a3cb1b6-1362-5489-9aef-6da0bf2407cc@f9941",
+      "nodeFileId": "d2e3c4909b065f8ca48969"
+    },
+    {
+      "id": "level003-009",
+      "name": "后排小花纹收纳盒",
+      "kind": "storage",
+      "assetKey": "props/storage/storage_11940c1c266b",
+      "spriteFrame": "11940c1c-266b-54cf-8a1c-95e09d322719@f9941",
+      "sourceSpriteFrame": "11940c1c-266b-54cf-8a1c-95e09d322719@f9941",
+      "nodeFileId": "327d81fdbd28582a978dbe"
+    },
+    {
+      "id": "level003-073",
+      "name": "左下小圆托盘",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_a9bf82626465",
+      "spriteFrame": "a9bf8262-6465-58d9-8746-a2da070034be@f9941",
+      "sourceSpriteFrame": "a9bf8262-6465-58d9-8746-a2da070034be@f9941",
+      "nodeFileId": "6fb3745c8fed581899d981"
+    },
+    {
+      "id": "level003-024",
+      "name": "左侧木纹纸箱",
+      "kind": "carton",
+      "assetKey": "props/carton/carton_9e93907a4e23",
+      "spriteFrame": "9e93907a-4e23-57be-8fe3-d5a4242a276c@f9941",
+      "sourceSpriteFrame": "9e93907a-4e23-57be-8fe3-d5a4242a276c@f9941",
+      "nodeFileId": "3f83dcf22abe5c6889d9f3"
+    },
+    {
+      "id": "level003-086",
+      "name": "米色条纹长袜一双",
+      "kind": "sock",
+      "assetKey": "props/sock/sock_1d556e672cbd",
+      "spriteFrame": "1d556e67-2cbd-5c9c-9ed4-9f23a05aefb3@f9941",
+      "sourceSpriteFrame": "1d556e67-2cbd-5c9c-9ed4-9f23a05aefb3@f9941",
+      "nodeFileId": "a8a707ba77445bbf8a2d77"
+    },
+    {
+      "id": "level003-040",
+      "name": "右后格纹收纳盒",
+      "kind": "storage",
+      "assetKey": "props/storage/storage_1fe65d53461f",
+      "spriteFrame": "1fe65d53-461f-5089-87b5-c3b1a0d38b6a@f9941",
+      "sourceSpriteFrame": "1fe65d53-461f-5089-87b5-c3b1a0d38b6a@f9941",
+      "nodeFileId": "48cf62e2b149530ca30745"
+    },
+    {
+      "id": "level003-093",
+      "name": "右侧椭圆食盆垫",
+      "kind": "mat",
+      "assetKey": "props/mat/mat_376d6c4cace5",
+      "spriteFrame": "376d6c4c-ace5-5ffe-9f45-c8594cbb8c14@f9941",
+      "sourceSpriteFrame": "376d6c4c-ace5-5ffe-9f45-c8594cbb8c14@f9941",
+      "nodeFileId": "7afa7e60a96c5384be932e"
+    },
+    {
+      "id": "level003-062",
+      "name": "椅后透明收纳箱",
+      "kind": "storage",
+      "assetKey": "props/storage/storage_5173fb3bfe1b",
+      "spriteFrame": "5173fb3b-fe1b-5226-9d82-7f9210ec9518@f9941",
+      "sourceSpriteFrame": "5173fb3b-fe1b-5226-9d82-7f9210ec9518@f9941",
+      "nodeFileId": "217ff2c1a32254619e3b90"
+    },
+    {
+      "id": "level003-070",
+      "name": "沙发侧深蓝花纹小包",
+      "kind": "bag",
+      "assetKey": "props/wallet/wallet_74e1791312de",
+      "spriteFrame": "74e17913-12de-5c74-a8ac-60916236d850@f9941",
+      "sourceSpriteFrame": "74e17913-12de-5c74-a8ac-60916236d850@f9941",
+      "nodeFileId": "33399e239aec5f53b047cb"
+    },
+    {
+      "id": "level003-075",
+      "name": "左下蓝花圆罐",
+      "kind": "storage",
+      "assetKey": "props/storage/storage_859611125211",
+      "spriteFrame": "85961112-5211-502a-b462-36803904be21@f9941",
+      "sourceSpriteFrame": "85961112-5211-502a-b462-36803904be21@f9941",
+      "nodeFileId": "a3371ff2fa325c57a96849"
+    },
+    {
+      "id": "level003-078",
+      "name": "地面红色束口袋",
+      "kind": "bag",
+      "assetKey": "props/drawstring_bag/drawstring_bag_9d468cbf848a",
+      "spriteFrame": "9d468cbf-848a-534c-8198-a3835ad2a859@f9941",
+      "sourceSpriteFrame": "9d468cbf-848a-534c-8198-a3835ad2a859@f9941",
+      "nodeFileId": "5bf8aa27e9ea5971b8feee"
+    },
+    {
+      "id": "level003-081",
+      "name": "地面灰色工具肩包",
+      "kind": "bag",
+      "assetKey": "props/shoulder_bag/shoulder_bag_3caf5f515778",
+      "spriteFrame": "3caf5f51-5778-5ec3-b430-14c76dbf170e@f9941",
+      "sourceSpriteFrame": "3caf5f51-5778-5ec3-b430-14c76dbf170e@f9941",
+      "nodeFileId": "89631f961d3b5e0ebbadb1"
+    },
+    {
+      "id": "level003-088",
+      "name": "前景米色花纹手提包",
+      "kind": "bag",
+      "assetKey": "props/handbag/handbag_2b375319dc08",
+      "spriteFrame": "2b375319-dc08-58cc-8aef-aace2980d9cf@f9941",
+      "sourceSpriteFrame": "2b375319-dc08-58cc-8aef-aace2980d9cf@f9941",
+      "nodeFileId": "83b04e2df5fc5bb8be9398"
+    },
+    {
+      "id": "level003-090",
+      "name": "前景深蓝花纹拉链包",
+      "kind": "bag",
+      "assetKey": "props/wallet/wallet_e2e634263727",
+      "spriteFrame": "e2e63426-3727-5df6-8a32-e1185ba78326@f9941",
+      "sourceSpriteFrame": "e2e63426-3727-5df6-8a32-e1185ba78326@f9941",
+      "nodeFileId": "65774f239a695dfbb9b0ac"
+    },
+    {
+      "id": "level003-116",
+      "name": "左侧灰色圆形收纳盒",
+      "kind": "storage",
+      "assetKey": "props/storage/storage_727b0439b747",
+      "spriteFrame": "727b0439-b747-5582-9315-dce9e310d46e@f9941",
+      "sourceSpriteFrame": "727b0439-b747-5582-9315-dce9e310d46e@f9941",
+      "nodeFileId": "81b920058d675ac48906b2"
+    },
+    {
+      "id": "level003-002",
+      "name": "后排竖放书册组",
+      "kind": "book",
+      "assetKey": "props/book/book_3d08ebfb2b85",
+      "spriteFrame": "3d08ebfb-2b85-52e6-bcbf-aa527430cb29@f9941",
+      "sourceSpriteFrame": "3d08ebfb-2b85-52e6-bcbf-aa527430cb29@f9941",
+      "nodeFileId": "87ef26cb3a0a5206a66597"
+    },
+    {
+      "id": "level003-010",
+      "name": "透明箱顶棕红书本",
+      "kind": "book",
+      "assetKey": "props/book/book_46b1a0d95994",
+      "spriteFrame": "46b1a0d9-5994-57cd-b2c7-4c0e160ee41f@f9941",
+      "sourceSpriteFrame": "46b1a0d9-5994-57cd-b2c7-4c0e160ee41f@f9941",
+      "nodeFileId": "ef369a867cf1583385b0db"
+    },
+    {
+      "id": "level003-031",
+      "name": "左地面锅下纸件组",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_9e60d2579584",
+      "spriteFrame": "9e60d257-9584-5407-b738-1e299779dd71@f9941",
+      "sourceSpriteFrame": "9e60d257-9584-5407-b738-1e299779dd71@f9941",
+      "nodeFileId": "66995685a133588f8248b6"
+    },
+    {
+      "id": "level003-038",
+      "name": "右后灰色竖放书册",
+      "kind": "book",
+      "assetKey": "props/book/book_994542707429",
+      "spriteFrame": "99454270-7429-55d9-b3d9-3943ffda8e79@f9941",
+      "sourceSpriteFrame": "99454270-7429-55d9-b3d9-3943ffda8e79@f9941",
+      "nodeFileId": "7836fbb6c8a25654864a13"
+    },
+    {
+      "id": "level003-044",
+      "name": "右侧地面竖放书册组",
+      "kind": "book",
+      "assetKey": "props/book/book_d97e32bfd278",
+      "spriteFrame": "d97e32bf-d278-565b-b36c-76c1539610eb@f9941",
+      "sourceSpriteFrame": "d97e32bf-d278-565b-b36c-76c1539610eb@f9941",
+      "nodeFileId": "4c2a1b58ab0e5eafa1c5d2"
+    },
+    {
+      "id": "level003-046",
+      "name": "后排合照相框",
+      "kind": "photo_frame",
+      "assetKey": "props/photo_frame/photo_frame_24e51f36e265",
+      "spriteFrame": "24e51f36-e265-515a-87dc-e43f15f7f4b1@f9941",
+      "sourceSpriteFrame": "24e51f36-e265-515a-87dc-e43f15f7f4b1@f9941",
+      "nodeFileId": "748d080c8b1350d7aca0f8"
+    },
+    {
+      "id": "level003-050",
+      "name": "沙发后斜放厚书",
+      "kind": "book",
+      "assetKey": "props/book/book_d19759978060",
+      "spriteFrame": "d1975997-8060-5a82-a2c6-77e4bce28263@f9941",
+      "sourceSpriteFrame": "d1975997-8060-5a82-a2c6-77e4bce28263@f9941",
+      "nodeFileId": "bf3084631e395a6cad0a7e"
+    },
+    {
+      "id": "level003-054",
+      "name": "相机后绿色封面书",
+      "kind": "book",
+      "assetKey": "props/book/book_d50f7d9284ff",
+      "spriteFrame": "d50f7d92-84ff-5d62-98bb-05737de918e3@f9941",
+      "sourceSpriteFrame": "d50f7d92-84ff-5d62-98bb-05737de918e3@f9941",
+      "nodeFileId": "f64c6ff5a3b557aebec0d1"
+    },
+    {
+      "id": "level003-059",
+      "name": "茶几前小卡片",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_f9d8e2a7fe52",
+      "spriteFrame": "f9d8e2a7-fe52-5277-abd7-491427e4fac1@f9941",
+      "sourceSpriteFrame": "f9d8e2a7-fe52-5277-abd7-491427e4fac1@f9941",
+      "nodeFileId": "61ee7f2c36d25b9493a733"
+    },
+    {
+      "id": "level003-063",
+      "name": "透明箱上红皮书",
+      "kind": "book",
+      "assetKey": "props/book/book_7ed03b67ecad",
+      "spriteFrame": "7ed03b67-ecad-57f5-b9b5-bfc37664de95@f9941",
+      "sourceSpriteFrame": "7ed03b67-ecad-57f5-b9b5-bfc37664de95@f9941",
+      "nodeFileId": "1c65896fae025a05ab0de9"
+    },
+    {
+      "id": "level003-064",
+      "name": "透明箱上蓝皮书",
+      "kind": "book",
+      "assetKey": "props/book/book_b58a7555459d",
+      "spriteFrame": "b58a7555-459d-5c7e-a6ea-6823561f00c5@f9941",
+      "sourceSpriteFrame": "b58a7555-459d-5c7e-a6ea-6823561f00c5@f9941",
+      "nodeFileId": "11928bddd71b596fa4699d"
+    },
+    {
+      "id": "level003-085",
+      "name": "前景红封面小书",
+      "kind": "book",
+      "assetKey": "props/book/book_bef5c7e0b4c7",
+      "spriteFrame": "bef5c7e0-b4c7-5964-a1fb-bb63853c2afb@f9941",
+      "sourceSpriteFrame": "bef5c7e0-b4c7-5964-a1fb-bb63853c2afb@f9941",
+      "nodeFileId": "4273b029379d548a939273"
+    },
+    {
+      "id": "level003-091",
+      "name": "前景植物封面笔记本",
+      "kind": "book",
+      "assetKey": "props/book/book_51a999a181d4",
+      "spriteFrame": "51a999a1-81d4-572d-8f24-00bc9a65aca9@f9941",
+      "sourceSpriteFrame": "51a999a1-81d4-572d-8f24-00bc9a65aca9@f9941",
+      "nodeFileId": "2ea944be46065a9a880a11"
+    },
+    {
+      "id": "level003-094",
+      "name": "落地灯旁票据组",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_dbcfe5b8cbce",
+      "spriteFrame": "dbcfe5b8-cbce-5466-b204-03807bc9dc60@f9941",
+      "sourceSpriteFrame": "dbcfe5b8-cbce-5466-b204-03807bc9dc60@f9941",
+      "nodeFileId": "e60757ba0be355ceaddb94"
+    },
+    {
+      "id": "level003-095",
+      "name": "右侧电线下纸片",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_dbf03f733e0d",
+      "spriteFrame": "dbf03f73-3e0d-5f7d-aa15-444d7ad928ea@f9941",
+      "sourceSpriteFrame": "dbf03f73-3e0d-5f7d-aa15-444d7ad928ea@f9941",
+      "nodeFileId": "824c6f635172541a98e0be"
+    },
+    {
+      "id": "level003-006",
+      "name": "后排底层米色毛毯",
+      "kind": "bedding",
+      "assetKey": "props/blanket/blanket_1e7d67872adf",
+      "spriteFrame": "1e7d6787-2adf-50e6-b378-4c0320fb7c9f@f9941",
+      "sourceSpriteFrame": "1e7d6787-2adf-50e6-b378-4c0320fb7c9f@f9941",
+      "nodeFileId": "b5e48ac9089454a387ca5b"
+    },
+    {
+      "id": "level003-007",
+      "name": "后排中层米色毛毯",
+      "kind": "bedding",
+      "assetKey": "props/blanket/blanket_f36e7b5ace6b",
+      "spriteFrame": "f36e7b5a-ce6b-535b-b013-3eb200a87fb6@f9941",
+      "sourceSpriteFrame": "f36e7b5a-ce6b-535b-b013-3eb200a87fb6@f9941",
+      "nodeFileId": "a1fcdc0d7063553e82d017"
+    },
+    {
+      "id": "level003-008",
+      "name": "后排红格毛毯",
+      "kind": "bedding",
+      "assetKey": "props/blanket/blanket_dc7a70cf92ca",
+      "spriteFrame": "dc7a70cf-92ca-5a63-b2ba-d50be04e6cfe@f9941",
+      "sourceSpriteFrame": "dc7a70cf-92ca-5a63-b2ba-d50be04e6cfe@f9941",
+      "nodeFileId": "74ca75455914502fb8741f"
+    },
+    {
+      "id": "level003-013",
+      "name": "红格隔热手套",
+      "kind": "glove",
+      "assetKey": "props/glove/glove_e9781085f036",
+      "spriteFrame": "e9781085-f036-5dad-a86d-05ab0cd71be5@f9941",
+      "sourceSpriteFrame": "e9781085-f036-5dad-a86d-05ab0cd71be5@f9941",
+      "nodeFileId": "0fdbca4fb2775c7680a229"
+    },
+    {
+      "id": "level003-014",
+      "name": "灰色隔热手套",
+      "kind": "glove",
+      "assetKey": "props/glove/glove_2c98c8831c21",
+      "spriteFrame": "2c98c883-1c21-5fd2-a07d-450994c215f0@f9941",
+      "sourceSpriteFrame": "2c98c883-1c21-5fd2-a07d-450994c215f0@f9941",
+      "nodeFileId": "d6718c6aa4d95a1ba16a57"
+    },
+    {
+      "id": "level003-118",
+      "name": "米色折叠针织衫",
+      "kind": "clothes",
+      "assetKey": "props/clothes/clothes_3c2be197190f",
+      "spriteFrame": "3c2be197-190f-5f29-a57a-f66e5629e526@f9941",
+      "sourceSpriteFrame": "3c2be197-190f-5f29-a57a-f66e5629e526@f9941",
+      "nodeFileId": "68d31390019054f299979f"
+    },
+    {
+      "id": "level003-023-2",
+      "name": "深灰折叠毛衣",
+      "kind": "clothes",
+      "assetKey": "props/clothes/clothes_261d53c757c2",
+      "spriteFrame": "261d53c7-57c2-5e99-9a23-b17f0add0a33@f9941",
+      "sourceSpriteFrame": "261d53c7-57c2-5e99-9a23-b17f0add0a33@f9941",
+      "nodeFileId": "cbca68278e2b5ceeb67ac4"
+    },
+    {
+      "id": "level003-043",
+      "name": "右后箱上红色毯子",
+      "kind": "bedding",
+      "assetKey": "props/scarf/scarf_a531c2382372",
+      "spriteFrame": "a531c238-2372-5581-babc-17234652923f@f9941",
+      "sourceSpriteFrame": "a531c238-2372-5581-babc-17234652923f@f9941",
+      "nodeFileId": "920c436dfd8359aabe4b89"
+    },
+    {
+      "id": "level003-066",
+      "name": "沙发左底层米色卷毯",
+      "kind": "bedding",
+      "assetKey": "props/blanket/blanket_75ddfff0c6b2",
+      "spriteFrame": "75ddfff0-c6b2-5d8c-8297-0e37be710ac9@f9941",
+      "sourceSpriteFrame": "75ddfff0-c6b2-5d8c-8297-0e37be710ac9@f9941",
+      "nodeFileId": "cbb1cf091121536db4e4ea"
+    },
+    {
+      "id": "level003-068",
+      "name": "沙发左米色条纹卷毯",
+      "kind": "bedding",
+      "assetKey": "props/blanket/blanket_3449c2971bf2",
+      "spriteFrame": "3449c297-1bf2-5f62-bf6b-e107b25baa06@f9941",
+      "sourceSpriteFrame": "3449c297-1bf2-5f62-bf6b-e107b25baa06@f9941",
+      "nodeFileId": "eeee77bfd2595dea9ffcde"
+    },
+    {
+      "id": "level003-079",
+      "name": "工具后米色卷布",
+      "kind": "cloth",
+      "assetKey": "props/towel/towel_6c62820eb4c0",
+      "spriteFrame": "6c62820e-b4c0-5641-9dc3-e5e4d7c17ee8@f9941",
+      "sourceSpriteFrame": "6c62820e-b4c0-5641-9dc3-e5e4d7c17ee8@f9941",
+      "nodeFileId": "4fd70d6397925bb9948f06"
+    },
+    {
+      "id": "level003-080",
+      "name": "工具下灰色布料",
+      "kind": "cloth",
+      "assetKey": "props/cloth/cloth_eb944ca72699",
+      "spriteFrame": "eb944ca7-2699-556e-946c-f60528b400ff@f9941",
+      "sourceSpriteFrame": "eb944ca7-2699-556e-946c-f60528b400ff@f9941",
+      "nodeFileId": "d858bf639bc0522ebc9dc6"
+    },
+    {
+      "id": "level003-087",
+      "name": "前景灰蓝瑜伽卷垫",
+      "kind": "mat",
+      "assetKey": "props/mat/mat_beb3fa84285c",
+      "spriteFrame": "beb3fa84-285c-5798-ab90-b50ddbb14d55@f9941",
+      "sourceSpriteFrame": "beb3fa84-285c-5798-ab90-b50ddbb14d55@f9941",
+      "nodeFileId": "89abe26c779f512c9c6944"
+    },
+    {
+      "id": "level003-089",
+      "name": "前景米色手套一双",
+      "kind": "glove",
+      "assetKey": "props/glove/glove_cc836feefad9",
+      "spriteFrame": "cc836fee-fad9-5a1f-94f1-ab380bd48fd6@f9941",
+      "sourceSpriteFrame": "cc836fee-fad9-5a1f-94f1-ab380bd48fd6@f9941",
+      "nodeFileId": "d0eaac825baf55c89998e7"
+    },
+    {
+      "id": "level003-101",
+      "name": "右前米红格纹卷被",
+      "kind": "bedding",
+      "assetKey": "props/quilt/quilt_a8b54a6190e5",
+      "spriteFrame": "a8b54a61-90e5-52c7-913e-3bbe3c391be5@f9941",
+      "sourceSpriteFrame": "a8b54a61-90e5-52c7-913e-3bbe3c391be5@f9941",
+      "nodeFileId": "07d3b49deab25e209a8814"
+    },
+    {
+      "id": "level003-102",
+      "name": "红格拖鞋一双",
+      "kind": "slipper",
+      "assetKey": "props/footwear/footwear_8a52ce3254f5",
+      "spriteFrame": "8a52ce32-54f5-550b-a2f4-7eb2b85bbd04@f9941",
+      "sourceSpriteFrame": "8a52ce32-54f5-550b-a2f4-7eb2b85bbd04@f9941",
+      "nodeFileId": "1876d1b1952153129cb75e"
+    },
+    {
+      "id": "level003-103",
+      "name": "蓝灰格拖鞋一双",
+      "kind": "slipper",
+      "assetKey": "props/footwear/footwear_18a43ef0aa51",
+      "spriteFrame": "18a43ef0-aa51-5ca8-99f0-692a1d0cf334@f9941",
+      "sourceSpriteFrame": "18a43ef0-aa51-5ca8-99f0-692a1d0cf334@f9941",
+      "nodeFileId": "2389c6873ffa547ca5c1f6"
+    },
+    {
+      "id": "level003-104",
+      "name": "右前条纹棉袜一双",
+      "kind": "sock",
+      "assetKey": "props/sock/sock_ef0225d85bbf",
+      "spriteFrame": "ef0225d8-5bbf-5e75-9e57-61370243503e@f9941",
+      "sourceSpriteFrame": "ef0225d8-5bbf-5e75-9e57-61370243503e@f9941",
+      "nodeFileId": "8f74b38f76475483a98ea6"
+    },
+    {
+      "id": "level003-015",
+      "name": "后排绿色手提布袋",
+      "kind": "bag",
+      "assetKey": "props/cloth_bag/cloth_bag_4e089b673e8f",
+      "spriteFrame": "4e089b67-3e8f-5267-8cee-9090089d1638@f9941",
+      "sourceSpriteFrame": "4e089b67-3e8f-5267-8cee-9090089d1638@f9941",
+      "nodeFileId": "89b32fdb80f35dc0ae4392"
+    },
+    {
+      "id": "level003-021",
+      "name": "左侧下层饭盒",
+      "kind": "meal_box",
+      "assetKey": "props/meal_box/meal_box_61b206e7c05d",
+      "spriteFrame": "61b206e7-c05d-5627-952e-90097930e62a@f9941",
+      "sourceSpriteFrame": "61b206e7-c05d-5627-952e-90097930e62a@f9941",
+      "nodeFileId": "4b48ada6669e5bc99cfe8a"
+    },
+    {
+      "id": "level003-022",
+      "name": "左侧绿色盖饭盒",
+      "kind": "meal_box",
+      "assetKey": "props/meal_box/meal_box_ec02845e2bf1",
+      "spriteFrame": "ec02845e-2bf1-53e8-a949-6d81049685a0@f9941",
+      "sourceSpriteFrame": "ec02845e-2bf1-53e8-a949-6d81049685a0@f9941",
+      "nodeFileId": "5406ad149e255e11a3f1b6"
+    },
+    {
+      "id": "level003-027",
+      "name": "左侧蓝花提梁水壶",
+      "kind": "tea",
+      "assetKey": "props/tea/tea_a54cd8755867",
+      "spriteFrame": "a54cd875-5867-53bd-8789-cff972388867@f9941",
+      "sourceSpriteFrame": "a54cd875-5867-53bd-8789-cff972388867@f9941",
+      "nodeFileId": "772dec08d12f595e84db88"
+    },
+    {
+      "id": "level003-047",
+      "name": "后排蓝条纹手提袋",
+      "kind": "bag",
+      "assetKey": "props/cloth_bag/cloth_bag_cf8c85745033",
+      "spriteFrame": "cf8c8574-5033-5c14-87da-b9b87642dde2@f9941",
+      "sourceSpriteFrame": "cf8c8574-5033-5c14-87da-b9b87642dde2@f9941",
+      "nodeFileId": "41a94bb8ca6e53e78694ef"
+    },
+    {
+      "id": "level003-016",
+      "name": "后排花纹束口袋",
+      "kind": "bag",
+      "assetKey": "props/drawstring_bag/drawstring_bag_4b8258317024",
+      "spriteFrame": "4b825831-7024-5c32-9906-297bfc6b98f3@f9941",
+      "sourceSpriteFrame": "4b825831-7024-5c32-9906-297bfc6b98f3@f9941",
+      "nodeFileId": "c021b1133c305716aa5912"
+    },
+    {
+      "id": "level003-key-310ec4c3",
+      "name": "原图_070_桌面纸箱棕套钥匙",
+      "kind": "key",
+      "assetKey": "props/key/key_e55865cca02e",
+      "spriteFrame": "e55865cc-a02e-5c58-a014-2be910c702be@f9941",
+      "sourceSpriteFrame": "0aecb38a-eaee-5718-ad9d-a7e2d9a0090c@f9941",
+      "nodeFileId": "caBNUyBT9I86XfCAaXEBMP"
+    },
+    {
+      "id": "level003-029",
+      "name": "左地面嵌套彩碗",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_28bb006f72dc",
+      "spriteFrame": "28bb006f-72dc-5ba7-a890-e5d93d683c07@f9941",
+      "sourceSpriteFrame": "28bb006f-72dc-5ba7-a890-e5d93d683c07@f9941",
+      "nodeFileId": "01aad2b2982f5522a34c8c"
+    },
+    {
+      "id": "level003-030",
+      "name": "左地面斜放漏盆",
+      "kind": "cookware",
+      "assetKey": "props/cookware/cookware_a4299677d7a5",
+      "spriteFrame": "a4299677-d7a5-5a30-95a1-5aa086fdabbd@f9941",
+      "sourceSpriteFrame": "a4299677-d7a5-5a30-95a1-5aa086fdabbd@f9941",
+      "nodeFileId": "9b185256d5c450b88ae5c1"
+    },
+    {
+      "id": "level003-032",
+      "name": "左地面米色带盖锅",
+      "kind": "cookware",
+      "assetKey": "props/cookware/cookware_0448a70a5441",
+      "spriteFrame": "0448a70a-5441-5d0e-9708-d547373a5f31@f9941",
+      "sourceSpriteFrame": "0448a70a-5441-5d0e-9708-d547373a5f31@f9941",
+      "nodeFileId": "7169261196ad529db47bc4"
+    },
+    {
+      "id": "level003-036",
+      "name": "后排花纹带盖保温罐",
+      "kind": "tea",
+      "assetKey": "props/tea/tea_4514e79bfd65",
+      "spriteFrame": "4514e79b-fd65-5038-aab1-69813105bcc4@f9941",
+      "sourceSpriteFrame": "4514e79b-fd65-5038-aab1-69813105bcc4@f9941",
+      "nodeFileId": "10aa922e26ec5bd9a88a7e"
+    },
+    {
+      "id": "level003-049",
+      "name": "右侧青花盘叠",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_115e5bc00017",
+      "spriteFrame": "115e5bc0-0017-50f6-9cf3-bd7db581f4d2@f9941",
+      "sourceSpriteFrame": "115e5bc0-0017-50f6-9cf3-bd7db581f4d2@f9941",
+      "nodeFileId": "bc734370d03552bca2eddc"
+    },
+    {
+      "id": "level003-057",
+      "name": "圆木托盘含咖啡杯碟",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_6696d9efd4c0",
+      "spriteFrame": "6696d9ef-d4c0-5801-b574-1bb3568e56a5@f9941",
+      "sourceSpriteFrame": "6696d9ef-d4c0-5801-b574-1bb3568e56a5@f9941",
+      "nodeFileId": "f725f7c7b3735396a6151d"
+    },
+    {
+      "id": "level003-108",
+      "name": "右前彩色嵌套碗",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_e5a6c8a834b3",
+      "spriteFrame": "e5a6c8a8-34b3-5557-a9e4-a8a2b139b7fc@f9941",
+      "sourceSpriteFrame": "e5a6c8a8-34b3-5557-a9e4-a8a2b139b7fc@f9941",
+      "nodeFileId": "ae7223dd45b95d09a7f894"
+    },
+    {
+      "id": "level003-109",
+      "name": "右前绿色茶叶罐",
+      "kind": "tea",
+      "assetKey": "props/tea/tea_5cd50d629cf1",
+      "spriteFrame": "5cd50d62-9cf1-53ab-ac76-b36deb74c349@f9941",
+      "sourceSpriteFrame": "5cd50d62-9cf1-53ab-ac76-b36deb74c349@f9941",
+      "nodeFileId": "733f59a0eae757d7910d1f"
+    },
+    {
+      "id": "level003-110",
+      "name": "右前米色花纹盖锅",
+      "kind": "cookware",
+      "assetKey": "props/cookware/cookware_b8038d2e2ed0",
+      "spriteFrame": "b8038d2e-2ed0-5029-a77d-70664c142b3d@f9941",
+      "sourceSpriteFrame": "b8038d2e-2ed0-5029-a77d-70664c142b3d@f9941",
+      "nodeFileId": "53c22ccbba1659bcbd27f9"
+    },
+    {
+      "id": "level003-048",
+      "name": "右侧米色餐具布袋",
+      "kind": "bag",
+      "assetKey": "props/cloth_bag/cloth_bag_024fdba479f7",
+      "spriteFrame": "024fdba4-79f7-51a3-bd19-e7d470a42239@f9941",
+      "sourceSpriteFrame": "024fdba4-79f7-51a3-bd19-e7d470a42239@f9941",
+      "nodeFileId": "c6fe1649a46b5cfca6a0aa"
+    },
+    {
+      "id": "level003-026",
+      "name": "左侧头戴耳机",
+      "kind": "electronics",
+      "assetKey": "props/electronics/electronics_1cfcd11556a5",
+      "spriteFrame": "1cfcd115-56a5-56e9-b425-9712db7c4665@f9941",
+      "sourceSpriteFrame": "1cfcd115-56a5-56e9-b425-9712db7c4665@f9941",
+      "nodeFileId": "d6ea96b4a88951c1b54536"
+    },
+    {
+      "id": "level003-033",
+      "name": "左侧插排含插头电线",
+      "kind": "electronics",
+      "assetKey": "props/electronics/electronics_a62f99b21e67",
+      "spriteFrame": "a62f99b2-1e67-5575-8a08-3313f92fc154@f9941",
+      "sourceSpriteFrame": "a62f99b2-1e67-5575-8a08-3313f92fc154@f9941",
+      "nodeFileId": "85e8a940d9345d24826dd1"
+    },
+    {
+      "id": "level003-053",
+      "name": "相机含毛绒麦克风",
+      "kind": "electronics",
+      "assetKey": "props/electronics/electronics_4a4323518861",
+      "spriteFrame": "4a432351-8861-575d-aab3-0d80a555902e@f9941",
+      "sourceSpriteFrame": "4a432351-8861-575d-aab3-0d80a555902e@f9941",
+      "nodeFileId": "17d69508d9705e288f8c16"
+    },
+    {
+      "id": "level003-060",
+      "name": "茶几钥匙圈含红挂件",
+      "kind": "key",
+      "assetKey": "props/key/key_d69c6bb5df92",
+      "spriteFrame": "d69c6bb5-df92-50db-8c76-77b896e25727@f9941",
+      "sourceSpriteFrame": "d69c6bb5-df92-50db-8c76-77b896e25727@f9941",
+      "nodeFileId": "22ade675a39d5140a2924d"
+    },
+    {
+      "id": "level003-082",
+      "name": "木柄小锤",
+      "kind": "tool",
+      "assetKey": "props/tool/tool_f41aa1cc9ec8",
+      "spriteFrame": "f41aa1cc-9ec8-5603-bb2a-7276ae26671c@f9941",
+      "sourceSpriteFrame": "f41aa1cc-9ec8-5603-bb2a-7276ae26671c@f9941",
+      "nodeFileId": "36804c1aed2553708d58ee"
+    },
+    {
+      "id": "level003-083",
+      "name": "银色开口扳手",
+      "kind": "tool",
+      "assetKey": "props/tool/tool_9f202f46203e",
+      "spriteFrame": "9f202f46-203e-5bc3-bfe1-adfafb6ed8b2@f9941",
+      "sourceSpriteFrame": "9f202f46-203e-5bc3-bfe1-adfafb6ed8b2@f9941",
+      "nodeFileId": "cf227d9fee765858afde44"
+    },
+    {
+      "id": "level003-096",
+      "name": "右侧充电器及线缆",
+      "kind": "electronics",
+      "assetKey": "props/electronics/electronics_14da8db8fdd5",
+      "spriteFrame": "14da8db8-fdd5-5e65-911c-6cbc6ff100e8@f9941",
+      "sourceSpriteFrame": "14da8db8-fdd5-5e65-911c-6cbc6ff100e8@f9941",
+      "nodeFileId": "f5d146bf56015b8f8ec328"
+    },
+    {
+      "id": "level003-097",
+      "name": "落地灯旁黄色卷尺",
+      "kind": "tool",
+      "assetKey": "props/tool/tool_f6031a4b2f68",
+      "spriteFrame": "f6031a4b-2f68-5f76-908f-1b9d21eb4135@f9941",
+      "sourceSpriteFrame": "f6031a4b-2f68-5f76-908f-1b9d21eb4135@f9941",
+      "nodeFileId": "2a041467957557ebb5a2e0"
+    },
+    {
+      "id": "level003-098",
+      "name": "猫形暖光小夜灯",
+      "kind": "electronics",
+      "assetKey": "props/electronics/electronics_3ddc6bd140ff",
+      "spriteFrame": "3ddc6bd1-40ff-57cc-86d1-90ebf4258d84@f9941",
+      "sourceSpriteFrame": "3ddc6bd1-40ff-57cc-86d1-90ebf4258d84@f9941",
+      "nodeFileId": "650430d59f5b5af28f30db"
+    },
+    {
+      "id": "level003-114",
+      "name": "前景黑色长遥控器",
+      "kind": "electronics",
+      "assetKey": "props/electronics/electronics_2138c455398c",
+      "spriteFrame": "2138c455-398c-508e-8787-ea93e08e052d@f9941",
+      "sourceSpriteFrame": "2138c455-398c-508e-8787-ea93e08e052d@f9941",
+      "nodeFileId": "79610279d02356c29d2581"
+    },
+    {
+      "id": "level003-099",
+      "name": "米色爪印食盆",
+      "kind": "pet",
+      "assetKey": "props/pet/pet_c972ecf90e1c",
+      "spriteFrame": "c972ecf9-0e1c-5729-b93f-9e1b4ddbb3ed@f9941",
+      "sourceSpriteFrame": "c972ecf9-0e1c-5729-b93f-9e1b4ddbb3ed@f9941",
+      "nodeFileId": "d29c06dd21845622becbcd"
+    },
+    {
+      "id": "level003-100",
+      "name": "绿色爪印食盆",
+      "kind": "pet",
+      "assetKey": "props/pet/pet_e135af1eb016",
+      "spriteFrame": "e135af1e-b016-50b4-a9a1-c60c865fbccb@f9941",
+      "sourceSpriteFrame": "e135af1e-b016-50b4-a9a1-c60c865fbccb@f9941",
+      "nodeFileId": "e07ba58504205dffaaa7eb"
+    },
+    {
+      "id": "level003-105",
+      "name": "橙色小鱼布玩具",
+      "kind": "pet",
+      "assetKey": "props/pet/pet_a08586ec1c8e",
+      "spriteFrame": "a08586ec-1c8e-5adc-8751-f57d9d26c98c@f9941",
+      "sourceSpriteFrame": "a08586ec-1c8e-5adc-8751-f57d9d26c98c@f9941",
+      "nodeFileId": "0db287a4a05455d39101ca"
+    },
+    {
+      "id": "level003-106",
+      "name": "蓝色小鱼布玩具",
+      "kind": "pet",
+      "assetKey": "props/pet/pet_c7466971dd4b",
+      "spriteFrame": "c7466971-dd4b-591a-9e46-e94b0f3bd219@f9941",
+      "sourceSpriteFrame": "c7466971-dd4b-591a-9e46-e94b0f3bd219@f9941",
+      "nodeFileId": "1d398ee5e93457b9bc8c3d"
+    },
+    {
+      "id": "level003-015-2",
+      "name": "后排绿色手提布袋",
+      "kind": "bag",
+      "assetKey": "props/cloth_bag/cloth_bag_4e089b673e8f",
+      "spriteFrame": "4e089b67-3e8f-5267-8cee-9090089d1638@f9941",
+      "sourceSpriteFrame": "4e089b67-3e8f-5267-8cee-9090089d1638@f9941",
+      "nodeFileId": "39IdTrG9hAZ5MZMKJdBwfW"
+    },
+    {
+      "id": "level003-cloth-e39299f3",
+      "name": "右凳条纹抹布",
+      "kind": "cloth",
+      "assetKey": "props/dishcloth/dishcloth_645e83d4c91e",
+      "spriteFrame": "645e83d4-c91e-590f-82b5-df4193ff73ea@f9941",
+      "sourceSpriteFrame": "5e69ea19-d3ab-5a5d-860d-a42b5fefdbc1@f9941",
+      "nodeFileId": "d2t6YMaX9E3rb5/kfiZMF0"
+    },
+    {
+      "id": "level003-cloth-ce0bbbf6",
+      "name": "前景蓝格抹布与白布",
+      "kind": "cloth",
+      "assetKey": "props/dishcloth/dishcloth_6633f04ccd82",
+      "spriteFrame": "6633f04c-cd82-575c-8741-cce80329f6ad@f9941",
+      "sourceSpriteFrame": "140f2441-7a90-56df-b75f-3e3b3cc4f7e4@f9941",
+      "nodeFileId": "bdBiDGwp9AcZ023LJHJXsx"
+    },
+    {
+      "id": "level003-cloth-8dad70ad",
+      "name": "左凳粉色抹布",
+      "kind": "cloth",
+      "assetKey": "props/dishcloth/dishcloth_f0fb9f7ed83d",
+      "spriteFrame": "f0fb9f7e-d83d-5066-9b8f-3ef9dc9e736f@f9941",
+      "sourceSpriteFrame": "80c475a3-1d07-56fe-b2f5-31132361f8db@f9941",
+      "nodeFileId": "70cVEfHNVNVauyYdF+Y/Le"
+    },
+    {
+      "id": "level003-tableware-5f86a408",
+      "name": "餐桌大碗含筷子",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_457f596a66b0",
+      "spriteFrame": "457f596a-66b0-5be3-a346-62e560477312@f9941",
+      "sourceSpriteFrame": "d1e274b4-6c62-5352-99ee-3fe1d9472e79@f9941",
+      "nodeFileId": "35n8J7o8FJpLdFMpRuVnwn"
+    },
+    {
+      "id": "level003-tableware-ef8e227f",
+      "name": "餐桌大碗含筷子",
+      "kind": "tableware",
+      "assetKey": "props/tableware/tableware_457f596a66b0",
+      "spriteFrame": "457f596a-66b0-5be3-a346-62e560477312@f9941",
+      "sourceSpriteFrame": "d1e274b4-6c62-5352-99ee-3fe1d9472e79@f9941",
+      "nodeFileId": "947hsUtDZNzJuuxVOYvOOy"
+    },
+    {
+      "id": "level003-meal_box-5ab37598",
+      "name": "左透明卤味保鲜盒",
+      "kind": "meal_box",
+      "assetKey": "props/meal_box/meal_box_bb0631cdb25c",
+      "spriteFrame": "bb0631cd-b25c-562e-8469-a19e4cf51a70@f9941",
+      "sourceSpriteFrame": "b9b1c52a-a23c-5b6b-906e-8860e772fa45@f9941",
+      "nodeFileId": "61feypso9Kz6KYEKWdDwhm"
+    },
+    {
+      "id": "level003-meal_box-66daa0e9",
+      "name": "左透明葱花保鲜盒",
+      "kind": "meal_box",
+      "assetKey": "props/meal_box/meal_box_2cf714e812c5",
+      "spriteFrame": "2cf714e8-12c5-54e9-9b10-c372fcd92705@f9941",
+      "sourceSpriteFrame": "48dece3c-ced4-509e-9dab-648a23fe3801@f9941",
+      "nodeFileId": "40E8K8rVVAjIOD3MYNH4yt"
+    },
+    {
+      "id": "level003-carton-51b78dbb",
+      "name": "右地面前方大纸箱",
+      "kind": "carton",
+      "assetKey": "props/carton/carton_35b2c26308e7",
+      "spriteFrame": "35b2c263-08e7-5c17-9828-4359a4a5fe0f@f9941",
+      "sourceSpriteFrame": "9b630ed9-6953-59d9-b37a-bbfc1b521b39@f9941",
+      "nodeFileId": "adymWMcpNO34h/3/e79MEj"
+    },
+    {
+      "id": "level003-carton-78f4cae7",
+      "name": "桌下左纸箱",
+      "kind": "carton",
+      "assetKey": "props/carton/carton_9e3ea76ad276",
+      "spriteFrame": "9e3ea76a-d276-5243-a04d-913c217aa1e1@f9941",
+      "sourceSpriteFrame": "a0b4dbce-6668-59ee-b57b-4ff7cff097c8@f9941",
+      "nodeFileId": "e6JZFx0WlGSYbfUItppdoe"
+    },
+    {
+      "id": "level003-carton-87c20fd1",
+      "name": "认可_扁长包裹",
+      "kind": "carton",
+      "assetKey": "props/carton/carton_61cfc99f1829",
+      "spriteFrame": "61cfc99f-1829-5752-9788-2b5a208ebd74@f9941",
+      "sourceSpriteFrame": "3301d670-2da2-50f0-8463-cd63154821f0@f9941",
+      "nodeFileId": "00nwp0MKBFnashTyBnnMH8"
+    },
+    {
+      "id": "level003-glove-c440bbb5",
+      "name": "右地黄色橡胶手套一双",
+      "kind": "glove",
+      "assetKey": "props/glove/glove_06cd422d794d",
+      "spriteFrame": "06cd422d-794d-5374-b9ab-9e5b39318672@f9941",
+      "sourceSpriteFrame": "f92824ab-0c59-54e5-86dc-445dc7038f8d@f9941",
+      "nodeFileId": "099+lNIApI+b25Ep4c4H2+"
+    },
+    {
+      "id": "level003-cloth-43299471",
+      "name": "椅背粉格毛巾",
+      "kind": "cloth",
+      "assetKey": "props/towel/towel_8b5cde8e39f2",
+      "spriteFrame": "8b5cde8e-39f2-5249-8b74-6db9d566fc12@f9941",
+      "sourceSpriteFrame": "542384b3-a916-5dcc-85c3-5b0a0ef1d10b@f9941",
+      "nodeFileId": "62HM0DtpRG7IQhJNwHEgXc"
+    },
+    {
+      "id": "level003-book-1b85e902",
+      "name": "岛台凳上书本组合",
+      "kind": "book",
+      "assetKey": "props/book/book_de28776a1f34",
+      "spriteFrame": "de28776a-1f34-53a1-bb2d-324e74048154@f9941",
+      "sourceSpriteFrame": "e831ea9d-3beb-5583-b5d2-cf4250259ae5@f9941",
+      "nodeFileId": "1aYKGxkw9GJq9XXLyzZ2jV"
+    },
+    {
+      "id": "level003-waste_paper-f9e75ba4",
+      "name": "揉纸团",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_10969ed3d96e",
+      "spriteFrame": "10969ed3-d96e-5650-a2bf-cce0c6c16c84@f9941",
+      "sourceSpriteFrame": "db9dec2d-0497-58ef-99fc-2ff7bf77a5ef@f9941",
+      "nodeFileId": "05peXrSKJO9YPel87ZoYvu"
+    },
+    {
+      "id": "level003-waste_paper-a0160733",
+      "name": "纸巾",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_acb1167b5bba",
+      "spriteFrame": "acb1167b-5bba-5db2-a562-063e7559a873@f9941",
+      "sourceSpriteFrame": "7d085aed-959e-5295-9755-e0804126aa78@f9941",
+      "nodeFileId": "c5aNerA/lJFKq5F/VDvNFq"
+    },
+    {
+      "id": "level003-waste_paper-32120ca5",
+      "name": "揉纸团",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_10969ed3d96e",
+      "spriteFrame": "10969ed3-d96e-5650-a2bf-cce0c6c16c84@f9941",
+      "sourceSpriteFrame": "db9dec2d-0497-58ef-99fc-2ff7bf77a5ef@f9941",
+      "nodeFileId": "35wPon5N5P6qoxkb2THr1K"
+    },
+    {
+      "id": "level003-waste_paper-44f6481b",
+      "name": "白色小票",
+      "kind": "waste_paper",
+      "assetKey": "props/waste_paper/waste_paper_36d793511369",
+      "spriteFrame": "36d79351-1369-5008-a37a-941b327bb4e2@f9941",
+      "sourceSpriteFrame": "5190a929-b91f-5485-bfcd-ed85f27f775a@f9941",
+      "nodeFileId": "78SRxnN1hJLrVzG9ldHP9v"
+    },
+    {
+      "id": "level003-sock-42b98f7c",
+      "name": "077_蓝白婴儿袜_床左",
+      "kind": "sock",
+      "assetKey": "props/sock/sock_4e7a51c4672a",
+      "spriteFrame": "4e7a51c4-672a-57f6-9937-a06b83a319a1@f9941",
+      "sourceSpriteFrame": "09ab77b8-392f-5956-962b-209e151567e2@f9941",
+      "nodeFileId": "3dYteoOOdMFZzIfbW6TDE4"
+    },
+    {
+      "id": "level003-sock-3fa12e3c",
+      "name": "109_灰白袜子_推车",
+      "kind": "sock",
+      "assetKey": "props/sock/sock_e5ed20f4bb60",
+      "spriteFrame": "e5ed20f4-bb60-5599-8ff4-938a9a8fb830@f9941",
+      "sourceSpriteFrame": "96d1fad3-731b-5b49-a984-90196f60db46@f9941",
+      "nodeFileId": "4asBkMERZNfbwbybIOcnLX"
+    },
+    {
+      "id": "level003-sock-98421bd8",
+      "name": "109_灰白袜子_推车",
+      "kind": "sock",
+      "assetKey": "props/sock/sock_e5ed20f4bb60",
+      "spriteFrame": "e5ed20f4-bb60-5599-8ff4-938a9a8fb830@f9941",
+      "sourceSpriteFrame": "96d1fad3-731b-5b49-a984-90196f60db46@f9941",
+      "nodeFileId": "14LyZAsT1NdYFEBFmDRKrW"
+    },
+    {
+      "id": "level003-key-d8bea9bc",
+      "name": "165_金色钥匙串_前中",
+      "kind": "key",
+      "assetKey": "props/key/key_9242e04b600f",
+      "spriteFrame": "9242e04b-600f-53ce-8fd9-b965224b3dc9@f9941",
+      "sourceSpriteFrame": "ed430a5f-795a-573f-9fa8-9614795cab8f@f9941",
+      "nodeFileId": "8dwH14RCtNR6e2tobn/05u"
+    },
+    {
+      "id": "level003-sock-5b512b78",
+      "name": "075_粉色小袜_床左",
+      "kind": "sock",
+      "assetKey": "props/sock/sock_b50d12408424",
+      "spriteFrame": "b50d1240-8424-53e7-b512-41bad6ef9c1c@f9941",
+      "sourceSpriteFrame": "c007117d-9be2-5337-b3a6-1b96af50ceb1@f9941",
+      "nodeFileId": "37BQlu6AlJypXVfElq3DQi"
+    },
+    {
+      "id": "level003-key-82edbea7",
+      "name": "原图_072_桌面前橙带钥匙",
+      "kind": "key",
+      "assetKey": "props/key/key_c340e282bbe2",
+      "spriteFrame": "c340e282-bbe2-51d3-b747-1322684c428f@f9941",
+      "sourceSpriteFrame": "66db82ef-810c-5c6e-a98e-7f965dc8f2c8@f9941",
+      "nodeFileId": "85lyfMTWFJQo4XvoJqHItr"
+    },
+    {
+      "id": "level003-clothes-877ecd78",
+      "name": "深灰折叠毛衣",
+      "kind": "clothes",
+      "assetKey": "props/clothes/clothes_261d53c757c2",
+      "spriteFrame": "261d53c7-57c2-5e99-9a23-b17f0add0a33@f9941",
+      "sourceSpriteFrame": "261d53c7-57c2-5e99-9a23-b17f0add0a33@f9941",
+      "nodeFileId": "d6mxD+00tOkbR1k1hb7lQb"
+    }
+  ],
+  "removedItems": [
+    "level003-028",
+    "level003-061",
+    "level003-113"
+  ]
+}
